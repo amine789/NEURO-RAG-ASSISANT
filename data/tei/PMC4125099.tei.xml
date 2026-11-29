@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">A spiking-neuron model of memory encoding and replay in hippocampus</title>
+				<funder ref="#_w7qx9Wv">
+					<orgName type="full">Canada Research Chairs</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Ontario Innovation Trust</orgName>
+				</funder>
+				<funder ref="#_chjav7n #_xBMvrqY">
+					<orgName type="full">NSERC</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Canadian Foundation for Innovation</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Oliver</forename><surname>Trujillo</surname></persName>
+							<email>otrujill@uwaterloo.ca</email>
+							<affiliation key="aff0">
+								<orgName type="department">Centre for Theoretical Neuroscience</orgName>
+								<orgName type="institution">University of Waterloo</orgName>
+								<address>
+									<postCode>N2L 3G1</postCode>
+									<settlement>Waterloo</settlement>
+									<region>Ontario</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chris</forename><surname>Eliasmith</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Centre for Theoretical Neuroscience</orgName>
+								<orgName type="institution">University of Waterloo</orgName>
+								<address>
+									<postCode>N2L 3G1</postCode>
+									<settlement>Waterloo</settlement>
+									<region>Ontario</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">A spiking-neuron model of memory encoding and replay in hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">6F154B49E6A9DB4B268F603A19AE58C6</idno>
+					<idno type="DOI">10.1186/1471-2202-15-S1-P166</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,62.93,615.25,469.45,7.04;1,62.93,625.22,41.17,7.04">Figure 1 Neural spike data collected from the model (A) and rats (B) showing similar neural spike data during the experiment (RUN) and during recall (POST).</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,56.69,254.44,233.93,8.94;1,56.69,266.40,233.85,8.94;1,56.69,278.36,233.83,8.94;1,56.69,290.32,233.95,8.94;1,56.69,302.28,233.80,8.94;1,56.69,314.24,233.77,8.94;1,56.69,326.15,233.91,8.94;1,56.69,338.11,196.74,8.94">Hippocampal cells replay sequences of neural activity that have been experienced in the past, implicating the hippocampus in episodic memory. We present a spiking-neuron attractor network model that can encode arbitrary experiences in a combination of learned connection weights and neural activity. The model can then recall part or all of the encoded experience based on contextual cues, simulating hippocampal replay.</p><p coords="1,64.69,350.07,225.93,8.94;1,56.69,362.03,76.04,8.94;1,151.60,362.03,138.88,8.94;1,56.69,373.99,17.34,8.94;1,89.42,373.99,201.13,8.94;1,304.72,254.42,233.82,8.94;1,304.72,266.38,233.81,8.94;1,304.72,278.34,233.84,8.94;1,304.72,290.30,233.84,8.94;1,304.72,302.26,78.53,8.94">The simulation is run using the Neural Engineering Framework (NEF) <ref type="bibr" target="#b0">[1]</ref> and the Nengo neural modelling tool <ref type="bibr" target="#b1">[2]</ref>. It consists of 77740 simulated spiking LIF neurons, divided into populations representing hippocampal areas CA3 and CA1, and part of EC. The NEF provides a method for dynamically representing vectorvalues and computing transformations on them with neural populations.</p><p coords="1,312.72,314.23,225.84,8.94;1,304.72,326.13,233.75,8.94;1,304.72,338.09,233.81,8.94;1,304.72,350.05,233.82,8.94;1,304.72,362.01,233.81,8.94;1,304.72,373.97,233.81,8.94;2,56.69,89.52,233.90,8.94;2,56.69,101.48,233.88,8.94;2,56.69,113.44,184.00,8.94;2,253.13,113.44,37.49,8.94;2,56.69,125.40,233.84,8.94;2,56.69,137.36,233.86,8.94;2,56.69,149.33,233.80,8.94;2,56.69,160.88,233.82,9.28;2,56.68,173.19,233.80,8.94;2,56.68,185.15,233.80,8.94;2,56.68,197.11,233.88,8.94;2,56.68,209.07,223.19,8.94">Our model takes as input a sequence of high-dimensional vectors representing sensory information entering the hippocampus from EC. These vectors can represent position information (place cells) or any other form of processed sensory data. Strong recurrently connected populations in area CA3 cycle through a series of temporal indices, and a Hebbian learning rule allows for these indices to be uniquely generated for a given environment. Using the NEF to compute a binding operator <ref type="bibr" target="#b2">[3]</ref>, the network associatively binds the sensory input vectors with an index. These bindings are stored in the neural activity of the recurrent CA1-EC loop. The network can switch between encoding and recall modes, and when in recall mode can look up the corresponding index bound to the experience being recalled and, using the same indexing system in CA3, can complete the pattern of neural activity corresponding to its previously remembered experience.</p><p coords="2,64.68,221.03,225.86,8.94;2,56.68,232.99,233.85,8.94;2,56.68,244.95,233.81,8.94;2,56.68,256.85,233.84,8.94;2,56.68,268.81,233.83,8.94;2,56.68,280.77,25.60,8.94;2,100.62,280.77,189.87,8.94;2,56.68,292.73,233.85,8.94;2,56.68,304.69,233.86,8.94;2,70.63,316.65,194.26,8.94;2,278.11,316.65,3.33,8.94">The model was run in encoding mode on a sequence of 5 different random HRR vectors in 64 dimensions over a period of 2.5 seconds. It was then given the first in the sequence of vectors as input. After 1 second of re-orientation, the model was switched into recall mode. Figure <ref type="figure">1A</ref> shows spike trains from neurons in the model at a point in the original run and at the corresponding point in the recalled sequence. For comparison, figure <ref type="figure">1B</ref> shows hippocampal recordings from rodents in <ref type="bibr" target="#b3">[4]</ref>.</p><p coords="2,64.68,328.61,225.82,8.94;2,56.68,340.57,233.84,8.94;2,56.68,352.47,233.91,8.94;2,56.68,364.43,233.86,8.94;2,56.68,376.39,233.83,8.94;2,56.68,388.35,233.77,8.94;2,56.68,400.31,233.81,8.94;2,56.68,412.27,95.46,8.94">To the best of our knowledge, this is the first spiking neural model to take into account both timing and sensory tuning of hippocampal cells, while exhibiting the ability to recall previously experienced sequences. In addition, it operates on arbitrary sensory vectors as input, thus not constraining the model to spatial or non-spatial information and allowing it to be extended to perform spatial navigation tasks.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="1,141.79,410.46,311.81,198.26"><graphic coords="1,141.79,410.46,311.81,198.26" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="2,56.69,443.48,63.86,6.87">Acknowledgements</head><p coords="2,56.69,452.70,213.57,6.60;2,56.69,461.66,198.81,6.60;2,56.69,470.67,212.39,6.60">Air Force Office of Scientific Research grant <rs type="grantNumber">FA8655-13-1-3084</rs>, <rs type="funder">Canada Research Chairs</rs>, <rs type="funder">NSERC</rs> <rs type="grantName">Discovery grant</rs>, <rs type="funder">Canadian Foundation for Innovation</rs>, <rs type="funder">Ontario Innovation Trust</rs>, <rs type="funder">NSERC</rs> <rs type="grantName">Postgraduate Scholarship</rs>.</p></div>
+<div><head coords="2,56.69,488.59,74.54,6.60">Published: 21 July 2014</head></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_w7qx9Wv">
+					<idno type="grant-number">FA8655-13-1-3084</idno>
+				</org>
+				<org type="funding" xml:id="_chjav7n">
+					<orgName type="grant-name">Discovery grant</orgName>
+				</org>
+				<org type="funding" xml:id="_xBMvrqY">
+					<orgName type="grant-name">Postgraduate Scholarship</orgName>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><surname>Eliasmith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Anderson</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Neural Engineering The MIT Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title/>
+		<author>
+			<persName><surname>Nengo</surname></persName>
+		</author>
+		<ptr target="http://www.nengo.ca" />
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<monogr>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Plate</surname></persName>
+		</author>
+		<title level="m">Holographic reduced representations. Neural networks, IEEE transactions</title>
+		<imprint>
+			<date type="published" when="1995">1995</date>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="623" to="641" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Coordinated memory replay in the visual cortex and hippocampus during sleep</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="100" to="107" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

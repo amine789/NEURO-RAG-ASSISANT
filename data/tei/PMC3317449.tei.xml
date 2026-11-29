@@ -1,0 +1,804 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Fast neutron irradiation deteriorates hippocampus-related memory ability in adult mice</title>
+				<funder ref="#_HWuHSAF">
+					<orgName type="full">National Research Foundation</orgName>
+					<orgName type="abbreviated">NRF</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Korean Ministry of Education, Science, and Technology (Regional Core Research Program/Biohousing Research Institute)</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Korean government</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Biohousing Research Center and Animal Medical Institute, Korea</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Miyoung</forename><surname>Yang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Veterinary Medicine and Animal Medical Institute</orgName>
+								<orgName type="institution">Chonnam National University</orgName>
+								<address>
+									<postCode>500-757</postCode>
+									<settlement>Gwangju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hwanseong</forename><surname>Kim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Veterinary Medicine and Animal Medical Institute</orgName>
+								<orgName type="institution">Chonnam National University</orgName>
+								<address>
+									<postCode>500-757</postCode>
+									<settlement>Gwangju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Juhwan</forename><surname>Kim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Veterinary Medicine and Animal Medical Institute</orgName>
+								<orgName type="institution">Chonnam National University</orgName>
+								<address>
+									<postCode>500-757</postCode>
+									<settlement>Gwangju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sung-Ho</forename><surname>Kim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Veterinary Medicine and Animal Medical Institute</orgName>
+								<orgName type="institution">Chonnam National University</orgName>
+								<address>
+									<postCode>500-757</postCode>
+									<settlement>Gwangju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jong-Choon</forename><surname>Kim</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Veterinary Medicine and Animal Medical Institute</orgName>
+								<orgName type="institution">Chonnam National University</orgName>
+								<address>
+									<postCode>500-757</postCode>
+									<settlement>Gwangju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chun-Sik</forename><surname>Bae</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">College of Veterinary Medicine and Animal Medical Institute</orgName>
+								<orgName type="institution">Chonnam National University</orgName>
+								<address>
+									<postCode>500-757</postCode>
+									<settlement>Gwangju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joong-Sun</forename><surname>Kim</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Research Center</orgName>
+								<orgName type="department" key="dep2">Dongnam Institute of Radiological &amp; Medical Science</orgName>
+								<address>
+									<postCode>619-753</postCode>
+									<settlement>Busan</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Taekyun</forename><surname>Shin</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">College of Veterinary Medicine and Research Institute for Subtropical Agriculture and Biotechnology</orgName>
+								<orgName type="institution">Jeju National University</orgName>
+								<address>
+									<postCode>690-756</postCode>
+									<settlement>Jeju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Changjong</forename><surname>Moon</surname></persName>
+							<email>moonc@chonnam.ac.kr</email>
+							<affiliation key="aff0">
+								<orgName type="department">College of Veterinary Medicine and Animal Medical Institute</orgName>
+								<orgName type="institution">Chonnam National University</orgName>
+								<address>
+									<postCode>500-757</postCode>
+									<settlement>Gwangju</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Fast neutron irradiation deteriorates hippocampus-related memory ability in adult mice</title>
+					</analytic>
+					<monogr>
+						<idno type="ISSN">p 1229-845X</idno>
+					</monogr>
+					<idno type="MD5">4BCFDB6F77249409900DB716DCC851DE</idno>
+					<idno type="DOI">10.4142/jvs.2012.13.1.1</idno>
+					<note type="submission">Received: 5 Oct. 2010, Revised: 16 Dec. 2011, Accepted: 2 Jan. 2012</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>fast neutron</term>
+					<term>hippocampus</term>
+					<term>learning and memory</term>
+					<term>neurogenesis</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,52.08,316.28,235.61,9.58;1,46.80,328.28,240.91,9.58;1,46.80,340.28,240.90,9.58;1,46.80,352.28,240.97,9.58;1,46.80,364.28,241.24,9.58;1,46.80,376.28,240.97,9.58;1,46.80,388.28,240.92,9.58;1,46.80,400.28,240.90,9.58;1,46.80,412.28,240.88,9.58;1,46.80,424.28,240.97,9.58;1,46.80,436.28,240.91,9.58;1,46.80,448.28,240.83,9.58;1,46.80,460.28,240.95,9.58;1,46.80,472.28,240.94,9.58;1,46.80,484.28,240.84,9.58;1,46.80,496.28,241.25,9.58;1,46.80,508.28,202.82,9.58">Object recognition memory and contextual fear conditioning task performance in adult C57BL/6 mice exposed to cranial fast neutron irradiation (0.8 Gy) were examined to evaluate hippocampus-related behavioral dysfunction following acute exposure to relatively low doses of fast neutrons. In addition, hippocampal neurogenesis changes in adult murine brain after cranial irradiation were analyzed using the neurogenesis immunohistochemical markers Ki-67 and doublecortin (DCX). In the object recognition memory test and contextual fear conditioning, mice trained 1 and 7 days after irradiation displayed significant memory deficits compared to the sham-irradiated controls. The number of Ki-67-and DCX-positive cells decreased significantly 24 h post-irradiation. These results indicate that acute exposure of the adult mouse brain to a relatively low dose of fast neutrons interrupts hippocampal functions, including learning and memory, possibly by inhibiting neurogenesis.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,46.80,574.54,65.18,12.10">Introduction</head><p coords="1,52.08,605.23,235.69,9.16;1,46.80,617.23,240.86,9.16;1,46.80,629.23,240.95,9.16;1,46.80,641.23,240.96,9.16;1,46.80,653.23,136.82,9.16;1,197.18,653.23,90.60,9.16;1,46.80,665.23,240.97,9.16;1,46.80,677.23,241.02,9.16;1,46.80,689.23,167.02,9.16;1,229.97,689.23,57.72,9.16;1,307.56,317.23,240.92,9.16;1,307.56,329.24,241.30,9.16;1,307.56,341.24,206.64,9.16;1,544.62,341.24,3.82,9.16;1,307.56,353.24,240.93,9.16;1,307.56,365.24,240.83,9.16;1,307.56,377.24,240.90,9.16;1,307.56,389.24,240.95,9.16;1,307.56,401.24,241.05,9.16;1,307.56,413.24,240.95,9.16;1,307.56,425.24,37.84,9.16;1,359.09,425.24,3.70,9.16">Radiation induces various types of damage in human and animals. Among the different radiation sources, highlinear energy transfer (LET) neutrons are several times more effective than low-LET X-and gamma (γ)-radiation for specifically damaging tissues <ref type="bibr" target="#b2">[3]</ref>. A main cause of cell death induced by high-LET radiation is non-reparable double strand DNA breaks which are produced at a higher rate compared to low-LET irradiation <ref type="bibr" target="#b2">[3]</ref>. In humans, exposure to neutrons can occur during nuclear fission reactions usually associated with the production of nuclear energy and cosmic radiation in the environment <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b4">5]</ref>. Consequently, it is very important to study the direct effects of neutrons on human organs and tissues to precisely ascertain the risk of high-LET radiation exposure. High-LET components, especially neutrons, contribute principally to this risk so that even small doses of neutron become magnified in the serious effects of radiation exposure <ref type="bibr" target="#b3">[4]</ref>.</p><p coords="1,312.84,437.24,235.54,9.16;1,307.56,449.24,241.17,9.16;1,307.56,461.24,240.96,9.16;1,307.56,472.25,240.91,10.17;1,307.56,485.24,240.93,9.16;1,307.56,497.24,40.73,9.16;1,384.39,497.24,164.13,9.16;1,307.56,509.24,241.06,9.16;1,307.56,521.24,70.21,9.16;1,413.89,521.24,134.66,9.16;1,307.56,533.24,241.09,9.16;1,307.56,545.24,240.89,9.16;1,307.56,556.26,175.65,10.17;1,502.08,557.24,46.38,9.16;1,307.56,569.24,240.92,9.16;1,307.56,581.24,240.93,9.16;1,307.56,593.24,127.94,9.16;1,478.31,593.24,70.18,9.16;1,307.56,605.25,240.99,9.16;1,307.56,617.25,240.92,9.16;1,307.56,629.25,216.69,9.16;1,312.84,641.25,235.78,9.16;1,307.56,653.25,241.22,9.16;1,307.56,665.25,241.20,9.16;1,307.56,677.25,241.00,9.16;1,307.56,689.25,240.87,9.16;2,46.80,109.75,240.93,9.16;2,46.80,121.75,240.82,9.16;2,46.80,133.75,240.97,9.16;2,46.80,145.75,240.90,9.16;2,46.80,157.75,240.96,9.16;2,46.80,169.75,240.94,9.16;2,46.80,181.75,99.82,9.16">Ionizing radiation has a variety of effects on the brain. Even though the adult brain is less vulnerable to irradiation than other organs, less tissue injury can occur after relatively low-dose irradiation with low-LET γ-rays, resulting in varying degrees of cognitive impairment in adult mammals <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b13">14]</ref>. Radiation-induced cognitive deficits are associated with inhibition of hippocampal neurogenesis in adult animals <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b12">13]</ref>. A recent study compared the level of neural progenitor cell death in mouse hippocampus following exposure to high-LET fast neutrons with low-LET γ-rays per unit of absorbed dose <ref type="bibr" target="#b14">[15]</ref>. Exposure to high-LET iron-56-particle radiation suppresses hippocampal neurogenesis and promotes the development of cognitive deficits in rodents <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12]</ref>. However, the behavioral aspect and precise mechanism underlying the effects of relatively low doses of high-LET fast neutrons on experimental animals remain poorly understood. The purpose of this study was to evaluate hippocampusrelated behavioral dysfunction following acute exposure to relatively low doses of fast neutrons. For this, we measured the object recognition memory and contextual fear conditioning task performance of adult C57BL/6 mice exposed to cranial fast neutron irradiation (0.8 Gy). In addition, neurogenesis in the dentate gyrus (DG) of hippocampi from adult C57BL/6 mice treated with cranial fast neutron irradiation (0.8 Gy) was evaluated using two immunohistochemical markers of neurogenesis, Ki-67 (a proliferating cell marker) and doublecortin (DCX; an immature progenitor cell marker).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,46.80,205.06,118.91,12.10">Materials and Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,46.80,228.95,39.08,11.09">Animals</head><p coords="2,52.08,241.75,235.68,9.16;2,46.80,253.75,241.02,9.16;2,46.80,265.75,240.92,9.16;2,46.80,277.75,240.95,9.16;2,46.80,289.75,241.16,9.16;2,46.80,301.75,28.17,9.16">Eight-week-old male C57BL/6 mice were obtained from Orient Bio. (Korea). The mice were fed a standard animal diet (Samyang Feed, Korea). All animal experiments followed a protocol approved by the Committee for Animal Experimentation at Chonnam National University, Korea.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,46.80,324.95,147.39,11.09">Irradiation and tissue sampling</head><p coords="2,52.08,337.75,236.15,9.16;2,46.80,349.75,241.02,9.16;2,46.80,361.75,240.87,9.16;2,46.80,373.75,240.90,9.16;2,46.80,385.75,240.90,9.16;2,46.80,397.75,240.89,9.16;2,46.80,409.75,241.01,9.16;2,46.80,421.75,39.31,9.16">Fast neutrons were generated by the Korea Cancer Center Hospital (Korea) cyclotron using a proton-beryllium reaction. The estimated forward neutron spectrum had a peak energy of 35 MeV. For fast neutrons, the mean dose rate was 94 mGy/min. The irradiation doses were measured with an IC-17 ionization chamber (Far West Technology, USA) and a RDM 2A electrometer (Therados, Sweden).</p><p coords="2,52.08,433.76,235.56,9.16;2,46.80,445.76,240.91,9.16;2,46.80,457.76,240.91,9.16;2,46.80,469.76,240.94,9.16;2,46.80,481.76,240.94,9.16;2,46.80,493.76,240.97,9.16;2,46.80,505.76,240.88,9.16;2,46.80,517.76,91.45,9.16;2,52.08,529.76,235.63,9.16;2,46.80,541.76,241.05,9.16;2,46.80,553.76,240.96,9.16;2,46.80,565.76,241.16,9.16;2,46.80,577.76,240.94,9.16;2,46.80,589.76,240.92,9.16;2,46.80,601.76,240.95,9.16;2,46.80,613.76,241.10,9.16">Behavioral dysfunction of the mice was evaluated after cranial irradiation with 0.8 Gy of fast neutrons by open field analysis (n = five mice/group), object recognition memory test (n = seven mice/group), and contextual fear conditioning (n = seven mice/group) on 1, 7, and 14 days post-irradiation (p.i.). Sham-irradiated control mice were also transported to the irradiation facility but were not irradiated (1 day p.i.). To observe the detrimental effect of fast neutrons on neurogenesis in adult hippocampi, the mice were cranially irradiated with 0.8 Gy of fast neutrons. The mice were sacrificed 24 h later and hippocampi from the mice in each group were removed (n = three mice/group). Samples of the hippocampi were fixed in 4% paraformaldehyde (Sigma-Aldrich, USA) in phosphate buffered saline (PBS, pH 7.4) and embedded in paraffin for histological analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,46.80,636.95,68.39,11.09">Open field test</head><p coords="2,52.08,649.75,235.65,9.16;2,46.80,661.75,240.93,9.16;2,46.80,673.75,240.89,9.16;2,46.80,685.75,240.87,9.16;2,46.80,697.75,240.83,9.16;2,46.80,709.75,108.93,9.16">Open field analysis was used to measure the activity of the mice in a novel environment. Total moving distance (cm), movement time (sec), number of movement episodes, and rest time (sec) were determined over 5 min using the TruScan Photo Beam Activity System (Coulbourn Instruments, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,46.80,732.95,148.52,11.09">Object recognition memory test</head><p coords="2,52.08,745.75,235.63,9.16;2,307.56,109.75,240.87,9.16;2,307.56,121.75,240.94,9.16;2,307.56,133.75,240.98,9.16;2,307.56,145.75,240.96,9.16;2,307.56,157.75,240.91,9.16;2,307.56,169.75,240.91,9.16;2,307.56,181.75,240.88,9.16;2,307.56,193.76,240.88,9.16;2,307.56,205.76,241.00,9.16;2,307.56,217.76,241.46,9.16;2,307.56,229.76,241.19,9.16;2,307.56,241.76,240.98,9.16;2,307.56,253.76,240.96,9.16;2,307.56,265.76,240.80,9.16;2,307.56,277.76,240.95,9.16;2,307.56,289.76,187.35,9.16;2,544.85,289.76,4.01,9.16">Eight-week-old mice were acclimated to the training/ testing acryl chamber (42 cm length, 28 cm width, and 20 cm height) for 24 h. The objects used for recognition testing were made from plastic and had three different shapes: cubes, pyramids, and cylinders. Each object was 3.5 cm high and could not be displaced by the mice. The chamber area and objects were cleaned with 75% ethanol between trials to prevent the buildup of olfactory cues. During training, two randomly selected objects with different shapes were presented to each mouse for 10 min. At 24 h after training, another set of objects (one previously presented object and one novel object) was presented to the trained mice. For example, if the cube-and pyramidshaped objects were presented during training, the cylinder-shaped object was used as a novel object during testing. Interactions of the mouse with each object, including approaches and sniffing, were scored <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17]</ref>.</p><p coords="2,307.56,301.76,240.88,9.16;2,307.56,313.76,241.40,9.16;2,307.56,325.76,240.98,9.16;2,307.56,337.76,241.02,9.16;2,307.56,349.76,240.82,9.16;2,307.56,361.76,32.32,9.16">If the mouse retained the memory of a previously encountered object, it would show preference for the novel object during testing. The percentage preference was defined as the number of interactions with a specific object divided by the total number of interactions with both objects.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,307.56,384.95,134.86,11.09">Contextual fear conditioning</head><p coords="2,312.84,397.75,236.04,9.16;2,307.56,409.75,240.94,9.16;2,307.56,421.75,241.11,9.16;2,307.56,433.75,240.98,9.16;2,307.56,445.75,240.85,9.16;2,307.56,457.75,240.98,9.16;2,307.56,469.75,240.92,9.16;2,307.56,481.75,137.19,9.16">During training for fear conditioning, mice were placed in an operant chamber with a metal grid floor (TruScan chamber with photobeam sensors; Coulbourn Instruments, USA) for 30 sec after which a mild electric foot shock was delivered (0.3 mA for 1 sec). At 24 h after training, mice were tested and scored to determine the percentage of freezing behavior (defined as immobility except for breathing) every 2 sec for 2 min.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,307.56,504.95,109.21,11.09">Immunohistochemistry</head><p coords="2,312.84,516.76,235.59,10.17;2,307.56,529.75,240.92,9.16;2,307.56,541.75,240.91,9.16;2,307.56,553.75,241.07,9.16;2,307.56,565.75,240.93,9.16;2,307.56,577.75,240.91,9.16;2,307.56,589.75,240.94,9.16;2,307.56,601.75,241.01,9.16;2,307.56,613.76,240.89,9.16;2,307.56,625.76,240.95,9.16;2,307.56,637.76,240.86,9.16;2,307.56,649.76,241.29,9.16;2,307.56,661.76,240.88,9.16;2,307.56,673.76,240.94,9.16;2,307.56,685.76,240.95,9.16;2,307.56,697.76,240.91,9.16;2,307.56,709.76,240.92,9.16;2,307.56,721.76,240.92,9.16;2,307.56,733.76,241.05,9.16;2,307.56,745.76,240.90,9.16;3,46.80,254.77,240.93,9.16;3,46.80,266.77,240.94,9.16;3,46.80,278.77,240.90,9.16;3,46.80,290.77,240.94,9.16;3,46.80,302.77,240.95,9.16;3,46.80,314.77,240.92,9.16;3,46.80,326.77,240.93,9.16;3,46.80,338.77,240.94,9.16;3,46.80,350.78,240.94,9.16;3,46.80,362.78,240.92,9.16;3,46.80,374.78,240.90,9.16;3,46.80,386.78,240.94,9.16;3,46.80,398.78,240.95,9.16;3,46.80,410.78,64.41,9.16">Coronal sections (5 μm-thick) were cut using a microtome (SM2010R; Leica, Germany) and deparaffinized using routine protocols before being incubated citrate buffer (0.01 M, pH 6.0) and heated in an autoclave for 10 min. All subsequent steps were performed at room temperature. The sections were treated with 0.3% hydrogen peroxide in methyl alcohol for 20 min to block endogenous peroxidase activity. After three washes with PBS, the sections were blocked with 10% normal goat serum (Vector Laboratories, USA) in PBS for 1 h and then incubated for 2 h with immunohistochemical markers for proliferating cells (monoclonal rabbit anti-Ki-67 antibody, 1 : 200 dilution; Acris Antibodies GmbH, Germany) and immature progenitor cells (polyclonal rabbit anti-DCX antibody, 1 : 400 dilution; Cell Signaling Technology, USA). After three washes in PBS, the sections were incubated with a 1 : 100 dilution of biotinylated goat anti-rabbit IgG (Vector Laboratories, USA) for 45 min. After three washes in PBS, the sections were incubated for 45 min with an avidin-biotin peroxidase complex (Vector Laboratories, USA) prepared according to the manufacturer's instructions. The sections were then washed three times in PBS, and antibody binding was detected by incubating for 3 min in a diaminobenzidine substrate (Vector Laboratories, USA) prepared according to the manufacturer's instructions. As a negative control, the primary antibodies were omitted when processing a few test sections from each experiment. After completion of color development, the sections were counterstained with Harris's hematoxylin (Sigma-Aldrich, USA) for 20 sec, washed in running tap water for 20 min, dehydrated by incubating in a graded series of ethanol solutions, washed with xylene, and mounted with Canadian balsam (Sigma-Aldrich, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,46.80,433.97,128.20,11.09">Cell number determination</head><p coords="3,52.08,446.77,235.87,9.16;3,46.80,458.77,240.98,9.16;3,46.80,470.77,240.96,9.16;3,46.80,482.77,241.10,9.16;3,104.76,494.77,183.07,9.16;3,46.80,506.77,240.98,9.16;3,46.80,518.77,240.95,9.16;3,46.80,530.77,240.95,9.16;3,46.80,541.79,241.11,10.17;3,46.80,554.78,240.99,9.16;3,46.80,566.78,240.87,9.16;3,46.80,577.79,241.03,10.17;3,46.80,590.78,240.92,9.16;3,46.80,602.78,241.01,9.16;3,46.80,614.78,241.23,9.16;3,46.80,626.78,240.99,9.16;3,46.80,638.78,241.09,9.16;3,46.80,650.78,241.47,9.16;3,46.80,662.78,106.44,9.16">The numbers of cells showing the specific characteristics of proliferating (immunopositive for Ki-67) and immature progenitor (immunopositive for DCX) cells in the hippocampus were scored using a histomorphometric approach <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17]</ref>. The observer was blind to the sample identities. Brain samples from each mouse were taken approximately 2.12 mm caudal to the bregma. For each mouse, a standardized counting area included the DG regions in three 5 μm-thick coronal sections chosen from a one-in-ten series of sections representing the rostral/ mid-hippocampus. One coronal section was chosen from each of the three regions of the hippocampus (about 50 μm apart) such that the sections did not overlap. All positively immunolabeled cells within the subgranular zone of the supra-and infra-pyrimidal blades of the DG were counted. The number of immunopositive cells was averaged across the DG region in each of the three brain sections so that the mean number of immunopositive cells in the three sections of each mouse was n = 1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,46.80,685.97,86.23,11.09">Statistical analysis</head><p coords="3,52.08,698.77,235.60,9.16;3,46.80,710.77,240.83,9.16;3,46.80,722.77,240.97,9.16;3,46.80,732.31,240.95,11.62;3,46.80,746.77,46.86,9.16">Data are reported as the mean ± SE and were analyzed using a one-way analysis of variance (ANOVA) followed by Student-Newman-Keuls post hoc test for multiple comparisons. In all cases, a p-value &lt; 0.05 was considered significant.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,307.56,254.08,37.31,12.10">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,307.56,277.97,240.93,11.09;3,307.56,289.97,240.82,11.09;3,307.56,301.97,132.03,11.09">Mice that have undergone acute cranial irradiation (0.8 Gy of fast neutrons) display normal locomotor activity in the open field test</head><p coords="3,312.84,314.77,235.71,9.16;3,307.56,326.77,240.82,9.16;3,307.56,338.77,240.95,9.16;3,307.56,350.77,240.94,9.16;3,307.56,362.77,241.11,9.16;3,307.56,374.77,240.89,9.16;3,307.56,386.77,82.58,9.16;3,541.15,506.78,7.54,9.16;3,307.56,518.78,241.22,9.16;3,307.56,530.78,241.37,9.16;3,307.56,542.78,241.01,9.16;3,307.56,554.78,178.77,9.16">The basal locomotor activity of sham-irradiated controls and mice 1, 7, and 14 days p.i. was examined in a novel environment using open field analysis (n = five in each group) because different levels of anxiety can affect the motivation and performance in learning and memory tests. There were no significant differences in movement distance (p = 0.854  <ref type="table" target="#tab_0">1</ref>). This suggested that acute cranial irradiation with 0.8 Gy of fast neutrons did not alter basal locomotor activity that can contribute to potential differences in hippocampus-related learning and memory behavior test results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,307.56,577.97,240.83,11.09;3,307.56,589.97,126.26,11.09">Acute fast neutron irradiation transiently decreases object recognition memory</head><p coords="3,312.84,602.77,235.80,9.16;3,307.56,614.77,240.89,9.16;3,307.56,626.77,88.18,9.16;3,451.20,626.77,97.28,9.16;3,307.56,638.77,240.83,9.16;3,307.56,650.77,240.94,9.16;3,307.56,662.77,217.72,9.16;3,538.98,662.77,9.47,9.16;3,307.56,674.77,240.98,9.16;3,307.56,684.31,240.86,11.62;3,307.56,696.31,240.88,11.62;3,307.56,710.78,241.02,9.16;3,307.56,722.78,240.92,9.16;3,307.56,734.78,49.18,9.16;3,368.14,734.78,180.37,9.16;3,307.56,746.78,240.94,9.16;4,396.83,275.30,151.48,8.27;4,46.80,284.78,501.24,8.27;4,46.80,294.26,501.45,8.27;4,46.80,303.80,501.61,8.27;4,46.80,313.28,501.39,8.27;4,46.80,322.76,501.13,8.27;4,46.80,332.30,501.84,8.27;4,46.80,341.78,501.30,8.27;4,46.80,349.03,289.85,10.49;4,46.80,449.86,499.94,7.85;4,46.80,459.88,305.84,7.85;4,46.80,493.87,241.24,9.16;4,46.80,505.87,241.09,9.16;4,46.80,517.87,240.97,9.16;4,46.80,529.87,240.94,9.16;4,46.80,541.87,240.88,9.16;4,46.80,553.87,228.12,9.16;4,280.66,553.87,7.48,9.16;4,46.80,565.87,240.95,9.16;4,46.80,577.87,185.03,9.16">Mice (n = seven in each group) were examined using the object recognition memory sensitive hippocampusdependent paradigm <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17]</ref>. The sham-irradiated controls and mice examined 1, 7, and 14 days after acute irradiation displayed an equal preference for a pair of two objects with different shapes during training (Fig. <ref type="figure" target="#fig_1">1A</ref>). Object recognition memory deficits were evident during testing in mice trained 1 day (p &lt; 0.01 vs. the shamirradiated controls) and 7 days (p &lt; 0.05 vs. the sham-irradiated controls) p.i. whereas the mice trained 14 days p.i. did not show any object recognition memory deficit (Fig. <ref type="figure" target="#fig_1">1B</ref>). During the test, preferences (mean ± SE) for a novel object were 68.6 ± 1.9% for the sham-irradiated The sham-irradiated controls (1 day after sham-irradiation) and mice 1, 7, and 14 days after acute irradiation with 0.8 Gy of fast neutrons were examined (n = seven for each group). During training, two objects were presented to each mouse for 10 min. After 24 h, one of the previously presented objects was replaced with a novel object (testing). If the mouse remembered the re-presented object, we hypothesized that it would spend more time with the novel object during testing as indicated by a higher percentage of object preference. (A) The sham-irradiated controls and mice 1, 7, and 14 days after irradiation showed equal preference for the two objects during training. (B) During testing, sham-irradiated control and mice trained 14 days after irradiation exhibited a significant preference for the novel object. A significant difference in novel object preference was found between sham-irradiated controls and mice trained 1 and 7 days post-irradiation (p.i). Data are reported as the mean ± SE. *p &lt; 0.05 and **p &lt; 0.01 vs. the sham-irradiated controls. Data for the controls (1 day after sham-irradiation) and mice 1, 7, and 14 days after cranial exposure to 0.8 Gy of fast neutrons were collected (n = seven for each group). p.i.: post-irradiation. Data are reported as the mean ± SE. controls, 57.6 ± 2.2% for the mice trained 1 day p.i., 56.0 ± 4.9% for mice trained 7 days p.i., and 64.6 ± 2.7% for mice trained 14 days p.i. There was no significant difference in the total number of interactions during training between the sham-irradiated control and mice examined on 1 (p = 0.105), 7 (p = 0.568), and 14 (p = 0.718) days p.i. (Table <ref type="table" target="#tab_1">2</ref>). This suggests that all mice had comparable levels of attention, motivation, and visual perception.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,46.80,601.07,240.94,11.09;4,46.80,613.07,202.55,11.09">Acutely irradiated mice display transient memory deficits during contextual fear conditioning</head><p coords="4,52.08,625.87,235.74,9.16;4,46.80,637.87,75.06,9.16;4,139.71,637.87,148.38,9.16;4,46.80,649.87,240.96,9.16;4,46.80,661.87,223.03,9.16;4,280.19,661.87,7.55,9.16;4,46.80,673.87,241.06,9.16;4,46.80,685.87,240.93,9.16;4,46.80,697.87,241.01,9.16;4,46.80,709.87,240.98,9.16;4,46.80,721.88,240.95,9.16;4,46.80,733.88,240.95,9.16;4,46.80,745.88,241.08,9.16;5,46.80,398.35,241.14,9.16;5,46.80,410.35,240.98,9.16;5,46.80,422.35,240.91,9.16;5,46.80,434.35,240.94,9.16;5,46.80,446.35,131.79,9.16;5,184.42,446.35,103.65,9.16;5,46.80,458.35,240.98,9.16;5,46.80,467.89,240.88,11.62;5,46.80,479.89,241.36,11.62;5,46.80,491.89,147.56,11.62;5,200.30,494.36,87.66,9.16;5,46.80,506.36,241.03,9.16;5,46.80,518.36,141.05,9.16;5,194.25,518.36,7.56,9.16">Contextual fear conditioning, another hippocampus-related learning paradigm <ref type="bibr" target="#b9">[10]</ref>, was used to examine seven mice in each group. During training, both sham-and fast neutronirradiated mice displayed minimal freezing (Fig. <ref type="figure" target="#fig_2">2</ref>). Sensitivity to electric foot-shock was further tested and no significant differences were observed in the threshold current required to elicit stereotypic responses, including flinching, vocalization, and jumping/vocalization, between the sham-and fast neutron-irradiated mice (data not shown). This finding suggests that the mice had comparable levels of sensitivity to the electric foot-shock. The memory retention trials (testing) were carried out 24 h after the acquisition trial (training). Sham-irradiated mice displayed a significant increase in freezing (61.3 ± 6.2%; mean ± SE) when tested 24 h after training (1 day after sham irradiation with 0 Gy; Fig. <ref type="figure" target="#fig_2">2</ref>). The mice trained 1 and 7 days p.i. displayed significantly lower levels of freezing during the test (1 day p.i., 35.2 ± 5.8%, p &lt; 0.01 vs. the sham-irradiated control; 7 days p.i., 26.3 ± 2.8%, p &lt; 0.001 vs. the sham-irradiated control; Fig. <ref type="figure" target="#fig_2">2</ref>). However, the mice trained 14 days p.i. did not show a significant deficit in contextual fear conditioning (Fig. <ref type="figure" target="#fig_2">2</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,46.80,541.55,240.93,11.09;5,46.80,553.55,240.89,11.09;5,46.80,565.55,144.08,11.09">Acute fast neutron irradiation significantly but transiently decreases Ki-67 and DCX expression in hippocampal DG of adult mice</head><p coords="5,52.08,578.35,53.21,9.16;5,143.34,578.35,144.69,9.16;5,46.80,590.35,133.52,9.16;5,229.05,590.35,58.64,9.16;5,46.80,602.35,241.15,9.16;5,46.80,614.35,241.02,9.16;5,46.80,626.35,240.92,9.16;5,46.80,638.35,241.00,9.16;5,46.80,647.89,240.88,11.62;5,84.74,662.35,202.95,9.16;5,46.80,671.89,240.94,11.62;5,46.80,683.89,174.83,11.62;5,261.47,686.36,9.14,9.16">Ki-67-(Figs. <ref type="figure" target="#fig_3">3A</ref> and <ref type="figure">B</ref>; 19.0 ± 1.5 cells/DG in three mice) and DCX-positive cells (Figs. <ref type="figure" target="#fig_3">3C</ref> and <ref type="figure">D</ref>; 62.7 ± 6.7 cells/DG in three mice) were consistently observed in the hippocampal DG of the adult control mice. The number of Ki-67-positive cells in the DG markedly declined 24 h following irradiation with 0.8 Gy of fast neutrons (3.7 ± 0.7 cells/DG, p &lt; 0.001 vs. the sham-irradiated control; Figs. <ref type="figure" target="#fig_3">3A</ref> and <ref type="figure">B</ref>). In comparison, the number of DCX-positive cells in the DG declined 24 h p.i. (18.3 ± 1.5 cells/DG, p &lt; 0.01 vs. the sham-irradiated control; Figs. <ref type="figure" target="#fig_3">3C</ref> and <ref type="figure">D</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,46.80,709.72,53.90,12.10">Discussion</head><p coords="5,52.08,734.35,235.73,9.16;5,46.80,746.35,240.82,9.16;5,307.56,109.75,241.01,9.16;5,307.56,121.75,240.91,9.16;5,307.56,133.75,240.94,9.16;5,307.56,145.75,241.03,9.16;5,307.56,157.75,240.96,9.16;5,307.56,169.75,240.95,9.16;5,307.56,181.75,240.99,9.16;5,307.56,193.76,174.10,9.16">The present study demonstrated that mice trained 1 and 7 days after acute exposure to a relatively low dose of fast neutrons (0.8 Gy) exhibited significant memory deficits in two hippocampus-related learning paradigms: object recognition memory testing and contextual fear conditioning. In addition, decreases in the level of neurogenesis were evident in the DG 24 h p.i. following irradiation with 0.8 Gy of fast neutrons, indicating a correlation between hippocampal neurogenesis and cognitive impairment caused by cranial fast neutron irradiation.</p><p coords="5,312.84,205.76,235.62,9.16;5,307.56,217.76,241.37,9.16;5,307.56,229.76,241.34,9.16;5,307.56,241.76,216.24,9.16;5,544.73,241.76,3.70,9.16;5,307.56,252.77,240.91,10.17;5,307.56,265.76,241.07,9.16;5,307.56,277.76,40.77,9.16;5,385.94,277.76,162.58,9.16;5,307.56,289.76,241.45,9.16;5,307.56,301.76,193.49,9.16;5,544.48,301.76,4.06,9.16;5,307.56,313.76,240.94,9.16;5,307.56,325.76,240.93,9.16;5,307.56,337.76,241.13,9.16;5,307.56,349.76,240.94,9.16;5,307.56,361.76,240.93,9.16;5,307.56,373.76,240.99,9.16;5,307.56,385.76,240.83,9.16;5,307.56,397.76,154.32,9.16;5,312.84,409.76,235.61,9.16;5,307.56,421.76,240.95,9.16;5,307.56,433.76,164.99,9.16;5,498.14,433.76,50.64,9.16;5,307.56,445.76,240.83,9.16;5,307.56,457.76,240.89,9.16;5,307.56,469.77,240.92,9.16;5,307.56,481.77,20.39,9.16;5,342.18,481.77,206.28,9.16;5,307.56,492.78,240.90,10.17;5,307.56,505.77,240.93,9.16;5,307.56,516.78,240.95,10.17;5,307.56,529.77,240.92,9.16;5,307.56,541.77,240.99,9.16;5,307.56,553.77,241.16,9.16;5,307.56,565.77,241.01,9.16;5,307.56,577.77,74.02,9.16;5,394.73,577.77,153.84,9.16;5,307.56,589.77,240.91,9.16;5,307.56,601.77,240.87,9.16;5,307.56,613.77,240.94,9.16;5,307.56,625.77,240.98,9.16;5,307.56,637.77,241.03,9.16;5,307.56,649.77,240.97,9.16;5,307.56,661.77,240.92,9.16;5,307.56,673.77,241.02,9.16;5,307.56,685.77,240.91,9.16;5,307.56,697.77,240.98,9.16;5,307.56,709.77,240.98,9.16;5,307.56,721.77,240.87,9.16;5,307.56,733.78,240.89,9.16;5,307.56,745.78,24.65,9.16">Radiation has deleterious effects on the adult brain. Neural progenitor cells in the DG of the adult hippocampus are particularly vulnerable to irradiation which may impair hippocampus-dependent learning and memory <ref type="bibr" target="#b6">[7]</ref>. Relatively low doses of irradiation with low-LET γ-rays results in varying degrees of cognitive impairment in adult mammals <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b13">14]</ref>. In comparison, high-LET iron-56particle radiation also suppresses hippocampal neurogenesis and promotes cognitive deficit in rodents <ref type="bibr" target="#b8">[9,</ref><ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b11">12]</ref>. However, little is known about the detrimental effects of high-LET fast neutrons on hippocampal functions in adult animals. Therefore, it is important to clarify the behavioral aspects associated with and precise mechanisms underlying the effects of relatively low doses of high-LET fast neutrons on experimental animals, and the vulnerability of neural progenitor cells of the adult hippocampus DG to relatively low doses of fast neutrons. The doses of irradiation needed to kill proliferating progenitor cells in an adult brain without inducing serious short-term side effects has been reported <ref type="bibr" target="#b6">[7,</ref><ref type="bibr" target="#b12">13]</ref>. A previous study showed that a 10 Gy dose of X-rays results in significant and prolonged loss of DG proliferating cells and their progeny 3∼4 months after irradiation in adult mice <ref type="bibr" target="#b7">[8]</ref>. However, a recent study reported that 0.5∼4.0 Gy of γ-irradiation produces few changes in the hippocampal structure in adult mice. However, the amount of γ-irradiation altered hippocampal neurogenesis in the mice, and reduced hippocampal neurogenesis temporally correlated with hippocampal-dependent memory retention deficits. Furthermore, recovered hippocampal neurogenesis correlated with the recovery of hippocampal-dependent memory retention <ref type="bibr" target="#b6">[7]</ref>. In the current study, irradiation with a relatively low dose (0.8 Gy) of fast neutrons had a reversible effect on two hippocampus-related learning paradigms, object recognition memory testing and contextual fear conditioning, in adult mice. Our findings suggest that this model is suitable for studying short-term cognitive impairment caused by transient inhibition of hippocampal neurogenesis. However, more studies are needed to identify an unequivocal link between changes in hippocampal neurogenesis and behavior. Furthermore, since other brain regions were not evaluated in this analysis, the possibility remains that neural changes in other brain regions may contribute to the fast neutroninduced cognitive impairment observed in the present study.</p><p coords="6,52.08,109.75,235.65,9.16;6,46.80,121.75,240.92,9.16;6,46.80,133.75,240.94,9.16;6,46.80,145.75,240.93,9.16;6,46.80,157.75,241.01,9.16;6,46.80,169.75,240.92,9.16;6,46.80,181.75,46.62,9.16">In conclusion, our data showed that exposure of adult mouse brain to high-LET fast neutrons causes hippocampusrelated memory dysfunction, possibly by reducing the rate of hippocampal neurogenesis. These findings suggest that this type of irradiation can transiently interrupt hippocampus functioning, including learning and memory, in adult mice.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="3,393.42,384.31,155.02,11.62;3,307.56,396.31,240.89,11.62;3,307.56,408.31,240.89,11.62;3,307.56,420.31,240.95,11.62;3,307.56,432.31,240.98,11.62;3,307.56,444.31,240.83,11.62;3,307.56,456.31,241.36,11.62;3,307.56,468.31,240.94,11.62;3,307.56,482.78,240.93,9.16;3,307.56,494.78,240.92,9.16;3,307.56,506.78,227.77,9.16"><figDesc>[1 day], p = 0.521 [7 days], and p = 0.922 [14 days] vs. the sham-irradiated controls), movement time (p = 0.741 [1 day], p = 1.000 [7 days], and p = 0.587 [14 days] vs. the sham-irradiated controls), movement episodes (p = 0.158 [1 day], p = 0.347 [7 days], and p = 0.129 [14 days] vs. the sham-irradiated controls), and resting time (p = 0.741 [1 day], p = 1.000 [7 days], and p = 0.587 [14 days] vs. the sham-irradiated controls) between the sham-irradiated controls and mice 1, 7 and 14 days p.i. All mice had comparable moving distances, movement times and episodes, and resting times (Table</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="4,46.80,275.30,501.52,8.27;4,46.80,284.78,501.24,8.27;4,46.80,294.26,501.45,8.27;4,46.80,303.80,501.61,8.27;4,46.80,313.28,501.39,8.27;4,46.80,322.76,501.13,8.27;4,46.80,332.30,501.84,8.27;4,46.80,341.78,501.30,8.27;4,46.80,349.03,289.85,10.49"><head>Fig. 1 .</head><label>1</label><figDesc>Fig.1. Acute fast neutron irradiation transiently decreases object recognition memory in mice. The sham-irradiated controls (1 day after sham-irradiation) and mice 1, 7, and 14 days after acute irradiation with 0.8 Gy of fast neutrons were examined (n = seven for each group). During training, two objects were presented to each mouse for 10 min. After 24 h, one of the previously presented objects was replaced with a novel object (testing). If the mouse remembered the re-presented object, we hypothesized that it would spend more time with the novel object during testing as indicated by a higher percentage of object preference. (A) The sham-irradiated controls and mice 1, 7, and 14 days after irradiation showed equal preference for the two objects during training. (B) During testing, sham-irradiated control and mice trained 14 days after irradiation exhibited a significant preference for the novel object. A significant difference in novel object preference was found between sham-irradiated controls and mice trained 1 and 7 days post-irradiation (p.i). Data are reported as the mean ± SE. *p &lt; 0.05 and **p &lt; 0.01 vs. the sham-irradiated controls.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="4,307.62,652.76,240.87,8.27;4,307.62,662.24,240.81,8.27;4,307.62,671.78,240.88,8.27;4,307.62,681.26,240.90,8.27;4,307.62,690.74,240.82,8.27;4,307.62,700.28,240.84,8.27;4,307.62,709.76,240.90,8.27;4,307.62,719.24,241.26,8.27;4,307.62,728.78,240.86,8.27;4,307.62,736.03,240.87,10.49;4,307.62,747.74,94.81,8.27"><head>Fig. 2 .</head><label>2</label><figDesc>Fig.2. Irradiated mice display a transient deficit in contextual fear conditioning. Sham-irradiated controls (1 day after shamirradiation) and mice examined 1, 7, and 14 days after acute irradiation with 0.8 Gy of fast neutrons underwent contextual fear conditioning (n = seven for each group). The freezing behavior of the mice was evaluated 24 h after training. Mice trained 1 and 7 days p.i. exhibited lower levels of learning and memory formation than the sham-irradiated controls as indicated by significantly lower rates of freezing during testing. Data are reported as the mean ± SE. **p &lt; 0.01 and ***p &lt; 0.001 vs. sham-irradiated controls.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="5,46.80,301.10,240.92,8.27;5,46.80,310.58,240.91,8.27;5,46.80,320.06,240.88,8.27;5,46.80,329.60,240.83,8.27;5,46.80,339.08,240.93,8.27;5,46.80,348.56,240.88,8.27;5,46.80,357.21,75.87,9.19;5,72.36,205.50,104.82,84.78"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. Representative images showing Ki-67-positive proliferating cells and DCX-positive immature progenitor cells in the adult hippocampus dentate gyrus (DG) after fast neutron irradiation. Ki-67 (panels A and B) and DCX immunoreactivity (panels C and D) in the subgranular zone of the DG decreased after exposure to 0.8 Gy of fast neutrons. GCL: granular cell layer. Scale bars = 40 μm.</figDesc><graphic coords="5,72.36,205.50,104.82,84.78" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0" coords="3,46.80,110.96,499.94,117.66"><head>Table 1 .</head><label>1</label><figDesc>Open-field analysis of mice 1, 7, and 14 days after acute exposure to fast neutrons in a novel environment Data for the controls (1 day after sham-irradiation) and mice 1, 7, and 14 days after cranial exposure to 0.8 Gy of fast neutrons were collected (n = five for each group). p.i.: post-irradiation. Data are reported as the mean ± SE.</figDesc><table coords="3,56.82,131.84,474.98,66.11"><row><cell></cell><cell>Distance (cm)</cell><cell>Movement time (sec)</cell><cell>Movement episodes</cell><cell>Resting time (sec)</cell></row><row><cell>Control</cell><cell>505.2 ± 22.5</cell><cell>266.2 ± 4.5</cell><cell>25.0 ± 2.1</cell><cell>33.8 ± 4.5</cell></row><row><cell>1 day p.i.</cell><cell>495.3 ± 47.1</cell><cell>264.6 ± 1.3</cell><cell>28.8 ± 1.2</cell><cell>35.4 ± 1.3</cell></row><row><cell>7 days p.i.</cell><cell>541.6 ± 49.3</cell><cell>266.2 ± 3.6</cell><cell>27.4 ± 1.2</cell><cell>33.8 ± 3.6</cell></row><row><cell>14 days p.i.</cell><cell>500.6 ± 40.6</cell><cell>263.4 ± 2.1</cell><cell>29.0 ± 1.1</cell><cell>36.6 ± 2.1</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1" coords="4,46.80,387.08,474.91,49.97"><head>Table 2 .</head><label>2</label><figDesc>Total number of interactions of mice 1, 7, and 14 days after acute exposure to fast neutrons during training</figDesc><table coords="4,63.06,407.90,458.65,29.15"><row><cell>Group</cell><cell>Control</cell><cell>1 day p.i.</cell><cell>7 days p.i.</cell><cell>14 days p.i.</cell></row><row><cell>No. of interactions</cell><cell>16.86 ± 1.28</cell><cell>13.29 ± 1.58</cell><cell>15.43 ± 2.07</cell><cell>15.71 ± 2.81</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_0" coords="2,59.46,85.22,74.22,9.96"><p>Miyoung Yang et al.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="6" xml:id="foot_1" coords="6,59.46,85.22,74.22,9.96"><p>Miyoung Yang et al.</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="6,46.80,205.06,93.78,12.10">Acknowledgments</head><p coords="6,52.08,229.75,235.67,9.16;6,46.80,241.75,240.91,9.16;6,46.80,253.75,240.88,9.16;6,46.80,265.75,241.15,9.16;6,46.80,277.75,240.96,9.16;6,46.80,289.75,241.01,9.16;6,46.80,301.75,187.24,9.16">This work was supported by a <rs type="funder">National Research Foundation (NRF) of Korea</rs> grant (<rs type="grantNumber">2010-0017537</rs>) funded by the <rs type="funder">Korean government</rs> and a grant from the <rs type="funder">Korean Ministry of Education, Science, and Technology (Regional Core Research Program/Biohousing Research Institute)</rs>. This work was also supported by the <rs type="funder">Biohousing Research Center and Animal Medical Institute, Korea</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_HWuHSAF">
+					<idno type="grant-number">2010-0017537</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Differential neutron energy spectra measured on spacecraft in low earth orbit</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">E</forename><surname>Dudkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Potapov</forename><surname>Yuv</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Akopova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">V</forename><surname>Melkumyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">V</forename><surname>Benton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Frank</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Rad Appl Instrum D</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="87" to="91" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Secondary radiation environments in heavy space vehicles and instruments</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Dyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Truscott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Evans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sims</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Hammond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Comber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv Space Res</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="53" to="58" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">The role of DNA repair on cell killing by charged particles</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Eguchi-Kasai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Murakami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Itsukaichi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Fukutsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kanai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Furusawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Sato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ohara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Yatagai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv Space Res</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="109" to="118" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Genetic risks associated with radiation exposures during space flight</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Grahn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv Space Res</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="161" to="170" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Neutron spectrum and dose-equivalent in shuttle flights during solar maximum</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Keith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Badhwar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Lindstrom</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Rad Appl Instrum</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="41" to="47" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Differences in immunoreactivities of Ki-67 and doublecortin in the adult hippocampus in three strains of mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Histochem</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page" from="150" to="156" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Transient impairment of hippocampus-dependent learning and memory in relatively low-dose of acute radiation syndrome is associated with inhibition of hippocampal neurogenesis</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Bae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Jin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Radiat Res (Tokyo)</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="517" to="526" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Radiationinduced cognitive impairments are associated with changes in indicators of hippocampal neurogenesis</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Raber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lefevour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Morhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Curley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mizumatsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Vandenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Fike</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Radiat Res</title>
+		<imprint>
+			<biblScope unit="volume">162</biblScope>
+			<biblScope unit="page" from="39" to="47" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Indicators of hippocampal neurogenesis are altered by 56 Fe-particle irradiation in a dose-dependent manner</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Otsuka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Obenaus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Nelson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Limoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Vandenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Fike</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Radiat Res</title>
+		<imprint>
+			<biblScope unit="volume">162</biblScope>
+			<biblScope unit="page" from="442" to="446" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Toluene inhibits hippocampal neurogenesis in adult mice</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Seo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacol Biochem Behav</title>
+		<imprint>
+			<biblScope unit="volume">94</biblScope>
+			<biblScope unit="page" from="588" to="594" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Cognitive deficits induced by 56 Fe radiation exposure</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shukitt-Hale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Casadesus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Cantuti-Castelvetri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Rabin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Joseph</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Adv Space Res</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="119" to="126" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Spatial learning and memory deficits induced by exposure to iron-56-particle radiation</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shukitt-Hale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Casadesus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Mcewen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Rabin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Joseph</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Radiat Res</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="page" from="28" to="33" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A role for adult neurogenesis in spatial long-term memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wojtowicz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">130</biblScope>
+			<biblScope unit="page" from="843" to="852" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Xirradiation causes a prolonged reduction in cell proliferation in the dentate gyrus of adult rats</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Tada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Parent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Lowenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Fike</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="33" to="41" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Dose-response and relative biological effectiveness of fast neutrons: induction of apoptosis and inhibition of neurogenesis in the hippocampus of adult mice</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Radiat Biol</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="page" from="476" to="485" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Neurotoxicity of methotrexate to hippocampal cells in vivo and in vitro</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="72" to="80" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Cyclophosphamide impairs hippocampus-dependent learning and memory in adult mice: possible involvement of hippocampal neurogenesis in chemotherapy-induced memory deficits</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Bae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="487" to="494" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

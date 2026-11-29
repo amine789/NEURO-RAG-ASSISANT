@@ -1,0 +1,1656 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Steroid Receptor Coactivator 3 Regulates Synaptic Plasticity and Hippocampus-dependent Memory</title>
+				<funder ref="#_yJG3jCn">
+					<orgName type="full">Fundamental Research Funds for the Central Universities</orgName>
+				</funder>
+				<funder ref="#_SDrnyXd">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2021-07-06">6 July 2021</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Hai-Long</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Key Laboratory of Brain Functional Genomics</orgName>
+								<orgName type="department" key="dep2">Ministry of Education and Shanghai</orgName>
+								<orgName type="department" key="dep3">School of Life Science</orgName>
+								<orgName type="institution">East China Normal University</orgName>
+								<address>
+									<postCode>200062</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Bing</forename><surname>Zhao</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">MOE Frontiers Center for Brain Science</orgName>
+								<orgName type="department" key="dep2">Institute for Translational Brain Research</orgName>
+								<orgName type="institution">Fudan University</orgName>
+								<address>
+									<addrLine>Shang- hai 200032</addrLine>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pin</forename><surname>Yang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Key Laboratory of Brain Functional Genomics</orgName>
+								<orgName type="department" key="dep2">Ministry of Education and Shanghai</orgName>
+								<orgName type="department" key="dep3">School of Life Science</orgName>
+								<orgName type="institution">East China Normal University</orgName>
+								<address>
+									<postCode>200062</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yin-Quan</forename><surname>Du</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Key Laboratory of Brain Functional Genomics</orgName>
+								<orgName type="department" key="dep2">Ministry of Education and Shanghai</orgName>
+								<orgName type="department" key="dep3">School of Life Science</orgName>
+								<orgName type="institution">East China Normal University</orgName>
+								<address>
+									<postCode>200062</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Wei</forename><surname>Han</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Key Laboratory of Brain Functional Genomics</orgName>
+								<orgName type="department" key="dep2">Ministry of Education and Shanghai</orgName>
+								<orgName type="department" key="dep3">School of Life Science</orgName>
+								<orgName type="institution">East China Normal University</orgName>
+								<address>
+									<postCode>200062</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jianming</forename><surname>Xu</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Molecular and Cellular Biology</orgName>
+								<orgName type="institution">Baylor College of Medicine</orgName>
+								<address>
+									<postCode>77030</postCode>
+									<settlement>Houston</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Dong-Min</forename><surname>Yin</surname></persName>
+							<email>dmyin@brain.ecnu.edu.cn</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Key Laboratory of Brain Functional Genomics</orgName>
+								<orgName type="department" key="dep2">Ministry of Education and Shanghai</orgName>
+								<orgName type="department" key="dep3">School of Life Science</orgName>
+								<orgName type="institution">East China Normal University</orgName>
+								<address>
+									<postCode>200062</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Steroid Receptor Coactivator 3 Regulates Synaptic Plasticity and Hippocampus-dependent Memory</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2021-07-06">6 July 2021</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">783B2D248DA5129710A5081152BB7082</idno>
+					<idno type="DOI">10.1007/s12264-021-00741-5</idno>
+					<note type="submission">Received: 23 December 2020 / Accepted: 27 February 2021 /</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:42+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>SRC3</term>
+					<term>Steroid receptor</term>
+					<term>Synaptic plasticity</term>
+					<term>Learning and memory</term>
+					<term>Hippocampus</term>
+					<term>N-Methyl-Daspartate receptor</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,93.15,283.79,195.94,8.76;1,51.02,296.20,238.10,8.76;1,51.02,308.67,238.02,8.76;1,51.02,321.15,238.09,8.76;1,51.02,333.56,238.06,8.76;1,51.02,346.03,238.09,8.76;1,51.02,358.51,238.10,8.76;1,51.02,370.92,238.08,8.76;1,51.02,383.39,238.10,8.76;1,51.02,395.87,238.10,8.76;1,51.02,408.28,151.99,8.76;1,203.07,406.06,13.77,5.84;1,220.54,408.28,68.53,8.76;1,51.02,420.76,238.07,8.76;1,51.02,433.23,238.03,8.76;1,51.02,445.64,200.24,8.76;1,251.26,443.42,13.77,5.84;1,269.57,445.64,19.49,8.76;1,51.02,458.12,238.09,8.76;1,51.02,470.59,238.03,8.76;1,51.02,483.00,156.47,8.76;1,207.55,480.78,13.77,5.84;1,223.71,483.00,65.36,8.76;1,51.02,495.48,238.11,8.76;1,51.02,507.95,238.08,8.76;1,51.02,520.36,238.02,8.76;1,51.02,532.84,238.08,8.76;1,51.02,545.25,238.02,8.76;1,306.14,283.79,238.04,8.76;1,306.14,296.20,238.09,8.76;1,306.14,308.67,138.16,8.76">Steroid hormones play important roles in brain development and function. The signaling of steroid hormones depends on the interaction between steroid receptors and their coactivators. Although the function of steroid receptor coactivators has been extensively studied in other tissues, their functions in the central nervous system are less well investigated. In this study, we addressed the function of steroid receptor coactivator 3 (SRC3) -a member of the p160 SRC protein family that is expressed predominantly in the hippocampus. While hippocampal development was not altered in Src3 ?/-mice, hippocampus-dependent functions such as short-term memory and spatial memory were impaired. We further demonstrated that the deficient learning and memory in Src3 ?/-mice was strongly associated with the impairment of long-term potentiation (LTP) at Schaffer Collateral-CA1 synapses. Mechanistic studies indicated that Src3 ?/-mutation altered the composition of N-methyl-D-aspartate receptor subunits in the postsynaptic densities of hippocampal neurons. Finally, we showed that SRC3 regulated synaptic plasticity and learning mainly dependent on its lysine acetyltransferase activity. Taken together, these results reveal previously unknown functions of SRC3 in the hippocampus and thus may provide insight into how steroid hormones regulate brain function.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="10" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="11" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="12" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="13" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,306.14,395.05,59.55,9.65">Introduction</head><p coords="1,306.14,420.76,238.05,8.76;1,306.14,433.23,159.01,8.76;1,483.48,433.23,60.75,8.76;1,306.14,445.70,238.06,8.76;1,306.14,458.12,208.10,8.76;1,528.62,458.12,15.59,8.76;1,306.14,470.59,238.04,8.76;1,306.14,483.06,218.62,8.76;1,540.70,483.06,3.52,8.76;1,306.14,495.48,238.08,8.76;1,306.14,507.95,238.00,8.76;1,306.14,520.42,123.90,8.76;1,455.30,520.42,88.89,8.76;1,306.14,532.84,238.10,8.76;1,306.14,545.31,238.02,8.76;1,306.14,557.78,20.01,8.76;1,354.63,557.78,189.58,8.76;1,306.14,570.19,124.58,8.76;1,449.40,570.19,3.83,8.76">Steroid hormones and their receptors play important roles in brain development and function <ref type="bibr" target="#b0">[1]</ref>, and steroid receptors act in a classic genomic signaling pathway to bind with target DNA and alter gene transcription <ref type="bibr" target="#b1">[2]</ref>. In addition, these receptors can act in a rapid, non-genomic manner to activate intracellular signaling pathways <ref type="bibr" target="#b2">[3]</ref>. The relative abundance and interactions between steroid receptors and their co-activators determine the cellular responses to steroid hormones <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5]</ref>. Steroid receptor coactivators (SRCs) have been extensively studied in the fields of cancer, metabolism, endocrinology, and development <ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref>, but the functions of SRCs in the adult brain are relatively less well studied <ref type="bibr" target="#b10">[11]</ref>.</p><p coords="1,317.48,582.67,226.71,8.76;1,306.14,595.08,238.10,8.76;1,306.14,607.55,238.10,8.76;1,306.14,620.03,238.07,8.76;1,306.14,632.44,155.16,8.76;1,494.66,632.44,49.55,8.76;1,306.14,644.91,238.06,8.76;1,306.14,657.39,238.07,8.76;1,306.14,669.80,56.16,8.76;1,397.36,669.80,146.82,8.76;1,306.14,682.27,238.09,8.76;1,341.15,694.75,94.71,8.76;1,478.25,694.75,65.96,8.76;1,306.14,707.16,33.38,8.76;1,372.46,707.16,171.75,8.76;2,66.33,59.68,222.76,8.76;2,51.02,72.15,111.56,8.76;2,180.90,72.15,108.18,8.76;2,51.02,84.57,145.36,8.76">The SRC family of p160 proteins consists of SRC1, SRC2, and SRC3. These coactivators physically interact with steroid receptors, including androgen, progesterone, and estrogen receptors as well as receptors for glucocorticoids, in a ligand-dependent manner <ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref>. SRC1 and SRC2 are widely expressed in several brain regions such as the cortex, hippocampus, amygdala, cerebellum, and hypothalamus <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b15">16]</ref>; they have been shown to regulate a variety of brain functions such as sexual behaviors <ref type="bibr" target="#b16">[17,</ref><ref type="bibr" target="#b17">18]</ref>, energy homeostasis <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b19">20]</ref>, learning and memory <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b21">22]</ref>, and the motor function of the cerebellum <ref type="bibr" target="#b14">[15]</ref>. Compared to SRC-1 and SRC-2 whose functions in the brain have been studied <ref type="bibr" target="#b22">[23]</ref>, the functions of SRC3 in the brain remains largely unknown.</p><p coords="2,62.36,97.04,226.77,8.76;2,51.02,109.51,238.10,8.76;2,51.02,121.93,106.92,8.76;2,176.99,121.93,112.11,8.76;2,51.02,134.40,238.01,8.76;2,51.02,146.87,238.05,8.76;2,51.02,159.29,238.11,8.76;2,51.02,171.76,238.07,8.76;2,51.02,184.17,238.08,8.76;2,51.02,196.65,238.10,8.76;2,51.02,209.12,238.10,8.76;2,51.02,221.53,56.16,8.76;2,141.10,221.53,148.02,8.76;2,51.02,234.01,238.01,8.76;2,51.02,246.48,166.67,8.76;2,217.76,244.26,13.77,5.84;2,234.88,246.48,21.98,8.76">SRC3 (also known as p/CIP, RAC3, AIB1, ACTR, TRAM1, and NCOA3) has been implicated in regulating steroid hormone signaling <ref type="bibr" target="#b23">[24]</ref>. Its N-terminus contains a basic helix-loop-helix domain that is required for interaction with transcription factors. The central region of SRC3 contains a nuclear receptor interaction domain (RID) that is responsible for the interaction with nuclear receptors. The C-terminus of SRC3 contains the acetyltransferase (KAT) domain. Unlike SRC1 and SRC2, SRC3 is expressed predominantly in the hippocampus and very sparsely in the hypothalamus <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b14">15]</ref>. In this study, we addressed the function of SRC3 in synaptic plasticity and hippocampusdependent memory by virtue of the Src3 ?/-mice.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,51.02,283.03,110.74,9.65">Materials and Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,51.02,308.59,35.47,8.78">Animals</head><p coords="2,51.02,333.62,238.06,8.76;2,51.02,346.09,238.04,8.76;2,51.02,358.45,238.10,8.96;2,51.02,370.98,238.10,8.76;2,51.02,383.45,238.07,8.76;2,51.02,395.92,238.07,8.76;2,51.02,408.34,147.68,8.76;2,198.77,406.12,13.77,5.84;2,215.77,408.34,73.29,8.76;2,51.02,420.81,125.15,8.76;2,197.12,420.81,91.96,8.76;2,51.02,432.88,238.04,9.17;2,51.02,445.70,51.44,8.76">C57BL/6N male mice 7-8 weeks old were used in experiments unless otherwise described. Animals were housed in rooms at 23 °C and 50% humidity under a 12 h light/dark cycle and with food and water available ad libitum. All experimental procedures were approved by the Institutional Animal Care and Use Committees of East China Normal University. Src3 ?/-mutant mice were described in a previous study <ref type="bibr" target="#b5">[6]</ref> and were backcrossed with C57BL/6N mice for [10 generations before experiments.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,51.02,470.50,92.65,8.78">Subcellular Fractions</head><p coords="2,51.02,495.53,238.08,8.76;2,71.89,508.00,217.20,8.76;2,51.02,520.42,238.11,9.74;2,51.02,532.89,238.10,8.76;2,51.02,545.37,238.04,8.76;2,51.02,557.78,238.07,8.76;2,51.02,570.25,238.10,8.76;2,51.02,582.73,238.09,8.76;2,51.02,595.14,238.03,9.74;2,51.02,607.62,238.04,8.76;2,51.02,620.09,238.05,8.76;2,51.02,632.50,238.04,9.74;2,51.02,644.98,238.09,8.76;2,51.02,657.45,238.06,8.76;2,51.02,669.75,238.08,8.96;2,51.02,682.34,238.05,8.76;2,51.02,694.81,238.10,8.76;2,51.02,707.22,238.06,8.76;2,306.14,59.68,238.10,8.76;2,306.14,72.15,238.03,8.76;2,306.14,84.57,238.04,8.76;2,306.14,97.04,238.05,8.76;2,306.14,109.51,238.09,8.76;2,306.14,121.93,238.07,8.76;2,306.14,134.40,238.10,8.76;2,306.14,146.87,238.08,8.76;2,306.14,159.29,238.10,8.76;2,306.14,171.76,238.06,8.76;2,306.14,184.17,238.09,8.76;2,306.14,196.65,238.07,8.76;2,306.14,209.12,58.62,8.76">Subcellular fractions were obtained as described previously <ref type="bibr" target="#b24">[25]</ref> with modifications. Mouse brain tissue was homogenized in Buffer A (0.32 mol/L sucrose, 1 mmol/L MgCl 2 , 1 mmol/L PMSF, and a protease inhibitor cocktail). Homogenates were passed through a filter to remove cell debris and centrifuged at 5009g for 5 min in a fixed angle rotor to yield the P1 (nuclear) and S1 (cytosolic) fractions. The P1 fraction was washed in Buffer B containing 10 mmol/L KCl, 1.5 mmol/L MgCl 2 , 10 mmol/L Tris-HCl (pH 7.4) and centrifuged at 5009g for 5 min. The pellets were dissolved in Buffer C containing 20 mmol/L HEPES (pH 7.9), 25% glycerol, 1.5 mmol/L MgCl 2 , 1.4 mol/L KCl, 0.2 mmol/L EDTA, 0.2 mmol/L PMSF (phenylmethanesulfonyl fluoride), 0.5 mmol/L DTT (1, 4 dithiothreitol) and incubated on a shaker at 4 °C for 30 min. After centrifugation at 12,0009g for 10 min, the supernatant of P1 was collected as nuclear proteins. The S1 fraction was centrifuged at 10,0009g for 10 min to yield P2 that contained membranes and synaptosomes, and the cytoplasmic S2. To further purify the postsynaptic fractions, synaptosomes in 0.8 mol/L sucrose were mixed with 1/19 volume of Buffer D containing 200 mmol/L HEPES (pH 7.0), 20% Triton X-100, and 1.5 mol/L KCl. Samples were centrifuged at 20,8009g for 45 min using a fixed angle rotor. The pellets were re-suspended in Buffer E containing 1% Triton X-100 and 75 mmol/L KCl using a Dounce mini-homogenizer and centrifuged again at 20,8009g for 30 min to yield a final pellet-the PSD (postsynaptic density) fraction, which was washed with 20 mmol/L HEPES (pH 7.9) and dissolved in 1 9 SDS-PAGE sample buffer.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,306.14,233.87,57.13,8.78">Western Blot</head><p coords="2,306.14,258.89,238.03,8.76;2,306.14,271.37,27.69,8.76;2,366.79,271.37,177.39,8.76;2,306.14,283.84,238.04,8.76;2,306.14,296.25,238.04,8.76;2,306.14,308.73,238.03,8.76;2,306.14,321.20,238.04,8.76;2,306.14,333.61,238.03,8.76;2,306.14,346.09,238.04,8.76;2,306.14,358.45,238.06,8.96;2,306.14,370.97,238.03,8.76;2,306.14,383.44,238.10,8.76;2,306.14,395.92,238.04,8.76;2,306.14,408.33,238.04,8.76;2,306.14,420.80,238.03,8.76;2,306.14,433.28,238.02,8.76;2,306.14,445.69,238.07,8.76;2,306.14,458.16,238.03,8.76;2,306.14,470.64,238.05,8.76;2,306.14,483.05,238.06,8.76;2,306.14,495.52,238.11,8.76;2,306.14,508.00,223.52,8.76;2,529.68,505.78,11.21,5.84;2,540.91,508.01,3.32,8.76;2,306.14,520.42,238.08,8.76;2,306.14,532.89,238.09,8.76;2,306.14,545.37,238.10,8.76;2,306.14,557.78,92.63,8.76">Western blotting was performed as described in previous studies <ref type="bibr" target="#b24">[25,</ref><ref type="bibr" target="#b25">26]</ref>. Nuclear and S2 solutions were mixed with 6 9 SDS-PAGE sample buffer. P2 and PSD fractions were directly dissolved in 1 9 SDS-PAGE sample buffer. Respective subcellular fractions were resolved on SDS-PAGE and transferred to nitrocellulose membranes, which were incubated in Tris-HCl buffer containing 0.1% Tween-20 and 5% milk for 1 h at room temperature before incubation with a primary antibody overnight at 4 °C. After washing, the membranes were incubated with an HRPconjugated secondary antibody in the same TBS buffer for 1 h at room temperature. Immunoreactive bands were visualized by the ChemiDocTM XRS? Imaging System (BIO-RAD) using enhanced chemiluminescence (Pierce) and analyzed with ImageJ (NIH). The primary antibodies used were as follows: anti-SRC3 (5765, Cell Signaling, Boston, USA); anti-a-tubulin (3873, Cell Signaling); anti-Synapsin1 (2312, Cell Signaling); anti-Histone H3 (9715, Cell Signaling); anti-Calmodulin (05-173, Millipore, Merck KGaA, Darmstadt, Germany); anti-CaMKIIa (11945, Cell Signaling); anti-phospho-CaMKIIa (pThr 286 ) (SAB4300228, Sigma, Merck KGaA); anti-NR2A (04-901, Millipore); anti-NR2B (MAB5778, Millipore); anti-GluR1 (ab109450, Abcam, Cambridge, UK); anti-GluR2 (MABN71, Millipore).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,306.14,582.59,88.62,8.78">Immunofluorescence</head><p coords="2,306.14,607.61,238.04,8.76;2,306.14,620.09,238.06,8.76;2,306.14,632.39,238.10,8.96;2,306.14,644.97,238.06,8.76;2,306.14,657.45,238.07,8.76;2,306.14,669.86,238.03,8.76;2,306.14,682.33,238.10,8.76;2,306.14,694.81,238.08,8.76;2,306.14,707.22,238.05,8.76;3,51.02,59.68,238.07,8.76;3,51.02,72.15,238.08,8.76;3,51.02,84.57,238.07,8.76;3,51.02,97.04,238.10,8.76;3,51.02,109.51,238.03,8.76;3,51.02,121.93,143.26,8.76">Brain slices were fixed in 4% PFA, permeabilized with 0.3% Triton-X 100 and 5% BSA in PBS and incubated with primary antibodies at 4 °C overnight. After washing 3 times with PBS, samples were incubated with Alexa Fluor-594-conjugated secondary antibodies (1:500; A-11032, Thermo Fisher, Waltham, USA) for 1 h at room temperature. The samples were mounted with Vectashield mounting medium (Vector) and images were captured using a Leica TCS SP8 confocal microscope or by Leica stimulated emission depletion (STED) microscopy. The following primary antibody were used: rabbit anti-NeuN (Abcam, ab177487); rabbit anti-SRC3 (Cell Signaling, 5765); mouse anti-PSD95 (Millipore, MAB1596); Biocytin (Sigma, B4261); and Alexa Fluor-488-conjugated anti-Biocytin (Thermo Fisher, S32354).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,51.02,146.67,67.74,8.88">b-Gal Detection</head><p coords="3,51.02,171.85,18.25,8.55;3,69.34,169.54,13.77,5.84;3,86.40,171.76,202.66,8.76;3,51.02,184.18,238.08,8.76;3,51.02,196.45,238.11,8.96;3,51.02,208.92,238.08,8.96;3,51.02,221.54,238.03,8.76;3,51.02,234.01,238.03,8.76;3,51.02,246.48,238.07,8.76;3,51.02,258.90,238.09,8.76;3,51.02,271.37,238.02,8.76;3,51.02,283.84,103.49,8.76">Src3 ?/-mice were killed and perfused with ice-cold saline. Brain slices embedded in 3% agar were cut into 100 lm slices on a Vibratome (VT 1000S, Leica). b-Gal activity was assessed using an in situ b-galactosidase staining kit (Beyotime, RG0039, Shanghai, China) following the manufacturer's protocol. The slices were washed, mounted in Permount (Thermo Fisher Scientific), and imaged using a microscope with a high-sensitivity camera and equipped with a Plan-Neofluar 59/0.30 NA objective lens (Leica DMI3000 B).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,51.02,308.59,178.21,8.78">Chemical Long-Term Potentiation (LTP)</head><p coords="3,51.02,333.62,238.07,8.76;3,51.02,346.09,141.48,8.76;3,211.46,346.09,77.67,8.76;3,51.02,358.56,238.06,8.76;3,51.02,370.97,238.07,9.74;3,51.02,383.25,238.09,9.88;3,51.02,395.72,238.05,8.96;3,51.02,408.34,238.09,8.76;3,51.02,420.81,145.35,8.76">Chemical LTP stimulation in hippocampal slices was performed as previously described <ref type="bibr" target="#b26">[27]</ref>. Briefly, chemical LTP was induced by incubating slices for 15 min in artificial cerebrospinal fluid (aCSF) lacking MgCl 2 and containing 4 mmol/L CaCl 2 , 100 lmol/L picrotoxin, 50 lmol/L forskolin, and 100 nmol/L rolipram. After stimulation, the slices were homogenized and the total lysates were subjected to Western blotting.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,51.02,445.56,76.58,8.78">Electrophysiology</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,51.02,470.73,71.68,8.55">Slice Preparation</head><p coords="3,51.02,495.53,238.04,8.76;3,51.02,508.00,238.04,8.76;3,51.02,520.42,238.08,8.76;3,51.02,532.69,238.10,8.96;3,51.02,545.36,238.04,8.76;3,51.02,557.78,238.09,8.76;3,51.02,570.25,238.08,8.76;3,51.02,582.72,238.09,9.68;3,51.02,595.03,238.10,9.85;3,51.02,607.51,238.08,8.96;3,51.02,620.09,238.02,8.76;3,51.02,632.50,238.09,8.76;3,51.02,644.98,238.08,8.76;3,51.02,657.45,238.10,9.68;3,51.02,669.86,238.09,8.76;3,51.02,682.34,238.01,8.76;3,51.02,694.81,131.47,9.68">Male mice (7-8 weeks old) were anesthetized with pentobarbital sodium, decapitated, and the brains were quickly removed and chilled in ice-cold aCSF for an additional 1 min. Transverse hippocampus slices (350 lm) were prepared using a Vibroslice (VT 1000S; Leica, Nussloch, Germany) in ice-cold aCSF. The slices were then incubated in regular aCSF containing (in mmol/L): 126 NaCl, 3 KCl, 1.25 NaH 2 PO 4 , 1.0 MgSO 4 , 2.0 CaCl 2 , 26 NaHCO 3 , and 10 glucose for 30 min at 34 °C for recovery, and then at room temperature (25 ± 1 °C) for an additional 2-8 h. For whole-cell recording, mice were perfused transcardially for 1 min with ice-cold modified solution (in mmol/L): 110 NMDG (N-Methyl-D-glucamine), 2.5 KCl, 10 MgSO 4 , 0.5 CaCl 2 , 1.2 NaH 2 PO 4 , 25 NaHCO 3 , and 25 glucose, to protect neurons and maintain the functional connectivity of brain slices. All solutions were saturated with 95% O 2 /5% CO 2 (vol/vol).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,306.14,59.49,142.93,8.55">Whole-cell Patch-clamp Recording</head><p coords="3,306.14,84.34,238.07,8.76;3,306.14,96.76,238.10,8.76;3,306.14,109.23,238.01,8.76;3,306.14,121.70,238.10,8.76;3,306.14,134.12,238.09,8.76;3,306.14,146.59,238.09,8.76;3,306.14,159.06,238.10,8.76;3,306.14,171.48,238.03,8.76;3,306.14,183.95,238.08,8.76;3,306.14,196.42,238.01,8.76;3,306.14,208.84,238.07,8.76;3,306.14,221.31,238.02,8.76;3,306.14,233.78,238.13,8.76;3,306.14,246.20,238.05,8.76;3,306.14,258.67,238.03,8.76;3,306.14,271.14,238.10,8.76;3,306.14,283.56,238.04,8.76;3,306.14,296.03,238.10,8.76;3,306.14,308.50,238.04,8.76;3,306.14,320.92,218.63,8.76;3,306.14,84.34,238.07,8.76;3,306.14,96.76,238.10,8.76;3,306.14,109.23,238.01,8.76;3,306.14,121.70,238.10,8.76;3,306.14,134.12,238.09,8.76;3,306.14,146.59,238.09,8.76;3,306.14,159.06,238.10,8.76;3,306.14,171.48,238.03,8.76;3,306.14,183.95,238.08,8.76;3,306.14,196.42,238.01,8.76;3,306.14,208.84,238.07,8.76;3,306.14,221.31,238.02,8.76;3,306.14,233.78,238.13,8.76;3,306.14,246.20,238.05,8.76;3,306.14,258.67,238.03,8.76;3,306.14,271.14,238.10,8.76;3,306.14,283.56,238.04,8.76;3,306.14,296.03,168.32,8.76;3,399.92,308.50,144.27,8.76;3,306.14,320.92,218.63,8.76">CA1 neurons were visualized with infrared optics using an upright microscope equipped with a 409 water-immersion lens (BX51WI; Olympus, Monolith, Japan) and infraredsensitive CCD camera. The pipettes were filled with the solution (in mmol/L): 105 K-gluconate, 30 KCl, 10 HEPES, 0.3 EGTA, 4 Mg-ATP, 0.3 Na-GTP, and 10 phosphocreatine sodium (pH 7.3, 280 mOsm). For the spontaneous excitatory postsynaptic current (sEPSC) recording, the membrane potential was held at -70 mV under voltage-clamp. The action potential was recorded under current-clamp. Neurons were held at -70 mV, and injected with different currents (duration, 500 ms; increments, ±20 pA from -200 to 580 pA; interval, 10 s). All data were obtained with an EPC10 double patch-clamp amplifier (HEKA Elektronik, Reutlingen, Germany). Data were low-pass filtered at 10 kHz and digitally sampled at 10 kHz with PatchMaster version 2x90.1. Data were analyzed with Neuromatic version 3.0 (<ref type="url" target="http://www.neuromatic.thinkrandom.com">http://www.neuro  matic.thinkrandom.com</ref>, London, England) which runs within Igor pro 6.7.3.2 (WaveMetrics, Poland, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,306.14,345.95,141.53,8.55">LTP Recording and Quantification</head><p coords="3,306.14,370.75,238.04,8.76;3,306.14,383.22,238.08,8.76;3,306.14,395.53,238.06,8.96;3,306.14,408.11,238.03,8.76;3,306.14,420.58,238.03,8.76;3,306.14,433.00,238.08,8.76;3,306.14,445.47,238.10,8.76;3,306.14,457.94,238.09,8.76;3,306.14,470.36,238.06,8.76;3,306.14,482.83,238.10,8.76;3,306.14,495.30,238.09,8.76;3,306.14,507.71,199.14,8.76;3,540.27,507.71,3.95,8.76;3,306.14,520.19,238.09,8.76;3,306.14,532.66,238.09,8.76;3,306.14,545.07,238.04,8.76;3,306.14,557.55,110.00,8.76;3,339.85,570.02,204.38,8.76;3,306.14,582.43,238.08,8.76;3,306.14,594.91,238.01,8.76;3,306.14,607.38,238.04,8.76;3,306.14,619.79,238.05,8.76;3,306.14,632.27,114.11,8.76">Hippocampal slices from 7-8-week-old male mice were placed in a recording chamber and continuously superfused with pre-warmed (32 ± 1 °C) aCSF at 3 mL/min. Field excitatory postsynaptic potentials (fEPSP) were evoked (0.1-ms current pulses at 0.033 Hz) in the CA1 stratum radiatum by stimulating Schaffer collaterals (SCs) with a concentric bipolar stimulating electrode (FHC, Bowdoin, USA) and recorded in current-clamp using an EPC 10 amplifier (HEKA Elektronik) with aCSF-filled glass pipettes (1-5 MX). LTP was induced using three trains of theta burst stimulation (10 bursts at 5 Hz, each of 50 pulses at 100 Hz) at inter-train intervals of 30 s <ref type="bibr" target="#b27">[28,</ref><ref type="bibr" target="#b28">29]</ref>. All data were acquired at a 10 kHz sampling rate using Patchmaster version 2x90.1 software (HEKA Elektronik) and filtered off-line at 2 kHz. Analysis was performed with Neuromatic version 3.0 (<ref type="url" target="http://www.neuromatic.thinkrandom.com">http://www.neuromatic.thinkran  dom.com</ref>). Each EPSP trace was normalized to baseline. Two consecutive EPSP traces were averaged to generate a 1-min bin, which generated LTP summary time-course graphs. For LTP of field potentials, the magnitude of LTP was calculated as an average of normalized EPSP amplitudes 50-60 min after TBS.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,306.14,657.01,207.88,8.78;3,306.14,669.49,28.09,8.78">Stereotaxic Injection of Adeno-Associated Virus (AAV)</head><p coords="3,306.14,694.51,238.10,8.76;3,306.14,706.99,238.04,8.76;4,51.02,59.68,238.08,8.76;4,51.02,72.15,238.04,8.76;4,51.02,84.57,238.08,8.76;4,51.02,97.04,44.68,8.76">To generate AAVs that express the KAT and RID domains of SRC3, we first subcloned the cDNA of the KAT or RID domain from human SRC3 into the pAAV-Syn1 promoter-EGFP-p2A-MCS-3Flag vector before packaging the AAVs. All the AAVs were generated by OBiO Technology Corp., Ltd.</p><p coords="4,62.36,109.51,161.06,8.76;4,223.43,107.23,13.83,5.84;4,243.67,109.51,45.40,8.76;4,51.02,121.93,238.06,8.76;4,51.02,134.40,238.07,8.76;4,51.02,146.87,238.08,8.76;4,51.02,159.29,238.10,8.76;4,51.02,171.76,238.08,8.76;4,51.03,184.17,238.09,8.76;4,51.03,196.45,238.10,8.96;4,51.03,209.12,238.06,8.76;4,51.03,221.53,238.10,8.76;4,51.03,234.01,238.10,8.76;4,51.03,246.48,238.09,8.76;4,51.03,258.89,238.06,8.76;4,51.03,271.37,238.10,8.76;4,51.03,283.84,45.30,8.76">For virus injection, 5-week-old Src3 ?/-mice were anesthetized with 1% pentobarbital sodium (100 mg/kg, i.p.) and placed in a stereotaxic apparatus (RWD Life Science, Shenzhen, China). Viruses were injected bilaterally into the CA1 regions of hippocampus at the coordinates: anteroposterior -2.7 mm, mediolateral ±2.25 mm, dorsoventral -1.625 mm relative to bregma. Each injection used 0.5 lL AAV and took 5 min. After the injection, the glass pipette was left in place for 5 min to facilitate diffusion of the virus. The injection sites were examined at the end of the experiments, and animals with incorrect injection sites were excluded from the data analysis. Three weeks after AAV injection, mice were subjected to experiments. All surgery was conducted using aseptic techniques.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,51.03,308.59,111.01,8.78">Novel Object Recognition</head><p coords="4,51.03,333.61,238.04,8.76;4,51.03,346.09,238.07,8.76;4,51.02,358.56,238.07,8.76;4,51.02,370.97,238.04,8.76;4,51.02,383.45,238.00,8.76;4,51.02,395.92,238.03,8.76;4,51.02,408.33,238.02,8.76;4,51.02,420.81,238.04,8.76;4,51.02,433.28,238.07,8.76;4,51.02,445.69,238.10,8.76;4,51.02,458.17,238.07,8.76;4,51.02,470.64,238.01,8.76;4,51.02,483.05,238.07,8.76;4,51.02,495.52,238.08,8.76;4,51.02,508.00,238.08,8.76;4,51.02,520.41,234.61,8.76">In the habituation phase, individual adult male mice were placed in a chamber (50 cm 9 50 cm 9 40 cm) and allowed to freely explore the context for 10 min while being recorded by an overhead camera. In the sampling phase, the animal was placed in the same chamber containing two different objects and allowed to explore them for 5 min. To saturate the odor left by the previous mice and to make the mice more relaxed, we placed standard animal bedding in the chamber. Each mouse was tested 1 h after training. In the testing phase, one of the objects was replaced by a new one, and the time spent exploring each of the two objects was separately recorded using ANY-MAZE software. The discrimination index was calculated using the following formula: (time exploring novel object -time exploring familiar object)/(time exploring novel object ? time exploring familiar object).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,51.02,545.22,87.27,8.78">Morris Water Maze</head><p coords="4,51.02,570.25,238.05,8.76;4,51.02,582.72,238.01,8.76;4,51.02,595.02,238.06,8.96;4,51.02,607.61,238.10,8.76;4,51.02,620.08,238.10,8.76;4,51.02,632.49,238.10,8.76;4,51.02,644.96,238.08,8.76;4,51.02,657.44,238.04,8.76;4,51.02,669.85,238.08,8.76;4,51.02,682.32,175.20,8.76">The Morris water tank consisted of a circular pool (diameter 120 cm, height 50 cm) filled with water maintained at room temperature (25 ± 1 °C) and made opaque with nontoxic white paint. Mice were trained for 5 days with 4 trials per day and 120 s per trial. We used 3 extra-maze visual cues to ensure that visual spatial memory was used by the mouse to find the location of the hidden platform. Twenty-four hours after the last training trial (day 6), the platform was removed and each mouse were given one trial for 60 s of searching (probe test).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,306.14,59.25,38.24,8.78">Statistics</head><p coords="4,306.14,84.33,238.05,8.76;4,306.14,96.75,238.05,8.76;4,306.14,109.22,238.06,8.76;4,306.14,121.69,238.10,8.76;4,306.14,134.11,238.10,8.76;4,306.14,146.58,238.10,8.76;4,306.14,159.05,238.05,8.76;4,306.14,171.47,238.07,8.76;4,306.14,183.53,235.21,9.17;4,306.14,196.00,238.02,9.17;4,306.14,208.83,34.06,8.76">All data are shown as the mean ± SEM. Comparisons between two groups were made using the two-sided t-test. Comparisons between three or more groups were made using one-way ANOVA analysis followed by Tukey's post hoc test. Data from Sholl analysis, paired-pulse facilitation, I/O curves of action potentials, LTP, locomotion, and the learning curve in Morris water maze were analyzed by twoway ANOVA. Statistically significant difference was indicated as follows: ***P \0.001, **P \0.01, and *P \0.05. The statistical analysis was performed in GraphPad Prism 8.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,306.14,245.39,33.98,9.65">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,306.14,271.00,187.28,8.78;4,306.14,283.42,59.21,8.78">Subcellular Distribution of SRC3 in Mouse Hippocampus</head><p coords="4,306.14,308.50,238.09,8.76;4,306.14,320.92,238.06,8.76;4,306.14,333.39,238.07,8.76;4,306.14,345.86,238.07,8.76;4,306.14,358.08,238.06,8.96;4,306.14,370.75,205.22,8.76;4,523.63,370.75,20.58,8.76;4,306.14,383.22,238.10,8.76;4,306.14,395.64,132.53,8.76;4,450.73,395.64,93.51,8.76;4,306.14,408.11,238.10,8.76;4,306.14,420.58,238.03,8.76;4,306.14,433.00,238.01,8.76;4,306.14,445.47,238.05,8.76;4,306.14,457.94,113.20,8.76;4,430.71,457.94,113.51,8.76;4,306.14,470.36,238.06,8.76;4,306.14,482.83,93.41,8.76;4,411.63,482.83,8.72,8.76">To investigate the subcellular distribution of SRC3, we separated adult mouse hippocampal cells into nuclear (N), cytosolic (S2), and membrane (P2) fractions. The purity of these fractions was confirmed by the enrichment of different markers: histone protein H3 in the N, a-tubulin in the S2, and synapsin 1 in the P2 fractions (Fig. <ref type="figure" target="#fig_0">1A</ref>). In addition to the nucleus, SRC3 was also expressed in the cytoplasm and P2 fractions (Fig. <ref type="figure" target="#fig_0">1A</ref>). To further study the distribution of SRC3 in the synapse, we purified the synaptosomal presynaptic (Pre) and postsynaptic density (PSD) fractions. The purity of the Pre and PSD fractions was evidenced by the enrichment of synapsin 1 in the Pre, and PSD95 in the PSD (Fig. <ref type="figure" target="#fig_0">1B</ref>). We found that SRC3 was expressed in the synaptosomes and was more enriched in the PSD than Pre (Fig. <ref type="figure" target="#fig_0">1B</ref>).</p><p coords="4,317.48,495.30,226.73,8.76;4,306.14,507.72,238.10,8.76;4,306.14,520.19,238.10,8.76;4,306.14,532.66,173.36,8.76;4,491.85,532.66,52.39,8.76;4,306.14,545.08,164.90,8.76;4,482.87,545.08,61.28,8.76;4,306.14,557.55,238.02,8.76;4,306.14,570.02,238.09,8.76;4,306.14,582.44,238.10,8.76;4,306.14,594.91,74.19,8.76;4,395.00,594.91,149.16,8.76;4,306.14,607.38,72.55,8.76">To examine the distribution of SRC3 in a more direct way, we performed immunofluorescent (IF) assay in the mouse CA1 region. SRC3 was strongly expressed in the cytoplasm in addition to the nucleus (Fig. <ref type="figure" target="#fig_0">1C</ref>), consistent with the results of Western blotting (Fig. <ref type="figure" target="#fig_0">1A</ref>). To visualize the expression of SRC3 in the Pre and PSD, we performed IF assays using STED microscopy. In agreement with the results from subcellular fractionation, SRC3 was expressed in the PSD (Fig. <ref type="figure" target="#fig_0">1D</ref>), suggesting that SRC3 regulates synaptic function.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,306.14,632.13,223.85,8.78;4,306.14,644.60,160.05,8.78;4,466.24,642.19,14.56,6.03;4,484.16,644.61,21.14,8.78">Normal Glutamatergic Transmission at the Schaffer Collateral (SC)-CA1 Synapse in Src3 1/2 Mice</head><p coords="4,306.14,669.64,238.09,8.76;4,306.14,682.11,238.01,8.76;4,306.14,694.52,184.59,8.76;4,504.35,694.52,39.86,8.76;4,306.14,707.00,238.06,8.76;5,51.02,59.68,80.08,8.76;5,145.19,59.68,88.49,8.76;5,233.74,57.46,13.77,5.84;5,251.04,59.68,38.05,8.76;5,51.02,72.15,238.10,8.76;5,51.02,84.57,238.04,8.76;5,51.02,97.04,19.09,8.76;5,96.32,97.04,192.74,8.76;5,51.02,109.51,201.71,8.76;5,252.74,107.23,13.77,5.84;5,269.57,109.51,19.49,8.76;5,51.02,121.93,202.95,8.76;5,267.09,121.73,22.02,8.96;5,51.02,134.40,238.05,8.76;5,51.02,146.87,238.10,8.76;5,51.02,159.29,238.09,8.76;5,51.02,171.76,56.28,8.76;5,118.13,171.76,154.14,8.76;5,285.58,171.76,3.52,8.76">To investigate the function of SRC3 in the synapse, we characterized Src3 mutant mice in which a cassette containing lacZ is inserted into the Src3 gene <ref type="bibr" target="#b5">[6]</ref>. Because the Src3-null mutation causes overall growth retardation and partial lethality <ref type="bibr" target="#b5">[6]</ref>, we focused on Src3 ?/-mice that were normal in body and brain weights and did not display global morphological deficits in the hippocampus (Fig. <ref type="figure" target="#fig_1">2A-D</ref>). However, the SRC3 protein levels were reduced to about half in the hippocampus of Src3 ?/-mice compared with wild-type (WT) littermates (Fig. <ref type="figure" target="#fig_1">2E</ref>). b-Gal, which is expressed under the promoter of the Src3 gene, was high in the stratum pyramidale layer of the hippocampus where the somata of pyramidal neurons are enriched (Fig. <ref type="figure" target="#fig_1">2F</ref>), in agreement with a previous report <ref type="bibr" target="#b5">[6]</ref>.</p><p coords="5,62.36,184.17,136.63,8.76;5,199.05,181.95,13.77,5.84;5,219.80,184.18,69.26,8.76;5,51.02,196.65,238.10,8.76;5,51.02,209.12,238.08,8.76;5,51.02,221.54,238.06,8.76;5,51.02,234.01,215.47,8.76;5,280.14,234.01,8.98,8.76;5,51.02,246.48,238.08,8.76;5,51.02,258.90,56.05,8.76;5,120.57,258.90,168.56,8.76;5,51.03,271.37,238.07,8.76;5,306.14,59.68,35.37,8.76;5,341.57,57.46,13.77,5.84;5,358.07,59.68,41.38,8.76;5,423.28,59.68,107.13,8.76;5,530.48,57.46,13.77,5.84;5,306.14,72.15,196.14,8.76">We first studied whether Src3 ?/-mutation affects dendritic arborization in hippocampal CA1 pyramidal neurons. To this end, we filled the neurons with biocytin during electrophysiological recording and used immunofluorescence to reveal the dendritic morphology (Fig. <ref type="figure" target="#fig_2">3A</ref>). The extent of dendrite arborization was quantified by Sholl analysis (Fig. <ref type="figure" target="#fig_2">3B</ref>). The arborization of basal and apical dendrites of CA1 pyramidal neurons was similar in the WT and Src3 ?/-mice (Fig. <ref type="figure" target="#fig_2">3C</ref>, <ref type="figure">D</ref>), which suggest that Src3 ?/- mutation does not affect dendritic development.</p><p coords="5,317.48,84.57,91.78,8.76;5,409.32,82.34,13.77,5.84;5,425.93,84.57,118.25,8.76;5,306.14,97.04,238.04,8.76;5,306.14,109.51,238.08,8.76;5,306.14,121.93,78.42,8.76;5,407.57,121.93,136.64,8.76;5,306.14,134.40,238.07,8.76;5,306.14,146.96,18.25,8.55;5,324.45,144.59,13.77,5.84;5,340.95,146.87,203.30,8.76;5,306.14,159.29,63.49,8.76;5,369.69,157.07,13.77,5.84;5,388.06,159.29,156.17,8.76;5,306.14,171.76,238.07,8.76;5,306.14,184.18,224.27,8.76;5,530.48,181.95,13.77,5.84;5,306.14,196.65,41.88,8.76;5,360.28,196.65,183.91,8.76;5,306.14,209.12,149.04,8.76;5,455.24,206.90,13.77,5.84;5,472.20,209.12,41.89,8.76;5,538.17,209.12,6.08,8.76;5,306.14,221.54,238.04,8.76;5,306.14,234.01,142.18,8.76;5,448.33,231.79,13.83,5.84;5,465.45,234.01,38.16,8.76;5,306.14,638.25,238.10,7.56;5,306.14,648.35,238.08,7.44;5,306.14,658.16,238.06,7.61;5,306.14,668.30,238.08,7.44;5,306.14,678.06,238.07,7.61;5,306.14,688.20,238.12,7.44;5,306.14,698.18,186.66,7.44">To study whether Src3 ?/-mutation alters glutamatergic transmission, we used whole-cell patch clamp to record spontaneous EPSCs (sEPSCs) in CA1 pyramidal neurons. As shown in Fig. <ref type="figure" target="#fig_2">3E</ref> and F, both the frequency and amplitude of sEPSCs were comparable in the WT and Src3 ?/-mice, indicating that glutamatergic transmission is normal in Src3 ?/-mice. Consistent with this result, the probability of glutamate release indicated by paired-pulse facilitation at SC-CA1 synapses was not altered in Src3 ?/- mice (Fig. <ref type="figure" target="#fig_2">3G</ref>). Likewise, the excitability of CA1 pyramidal neurons was also normal in Src3 ?/-mice (Fig. <ref type="figure" target="#fig_2">3H</ref>, <ref type="figure">I</ref>). Taken together, these results indicate that glutamatergic transmission is not altered by Src3 ?/-mutation. panel, Ponceau staining to show equal protein loading. C Confocal microscopic, immunofluorescence images of SRC3 in the mouse CA1 hippocampal region (scale bar, 50 lm). D Upper panel, STED microscopic immunofluorescence image of SRC3 and PSD95 in the mouse CA1 hippocampal region (scale bar, 1 lm). Lower panel, enlargement of the rectangle in the upper panel; arrows indicate colocalization of SRC3 and PSD95; scale bar, 200 nm).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,51.02,59.26,217.70,8.78">An Important Role of SRC3 in Synaptic Plasticity</head><p coords="6,51.02,84.34,152.10,8.76;6,203.19,82.12,13.77,5.84;6,221.84,84.34,67.22,8.76;6,51.02,96.76,238.09,8.76;6,51.02,109.23,238.07,8.76;6,51.02,121.70,200.57,8.76;6,284.84,121.70,4.26,8.76;6,51.02,134.12,238.10,8.76;6,51.02,146.59,168.71,8.76;6,219.74,144.37,13.83,5.84;6,237.37,146.59,51.75,8.76;6,51.02,159.06,43.76,8.76;6,106.15,159.06,182.91,8.76;6,51.02,171.48,122.23,8.76;6,173.31,169.25,13.77,5.84;6,189.52,171.48,99.57,8.76;6,51.02,183.95,66.20,8.76;6,144.92,183.95,144.18,8.76;6,51.03,196.42,238.04,8.76;6,51.03,208.84,238.06,8.76;6,51.03,221.31,166.89,8.76;6,237.77,221.31,51.27,8.76;6,51.03,233.78,238.05,8.76;6,51.03,246.20,134.76,8.76;6,185.84,243.98,13.77,5.84;6,205.23,246.20,83.87,8.76;6,51.02,258.67,238.03,8.76;6,306.14,59.68,122.55,8.76;6,440.22,59.68,103.95,8.76;6,306.14,72.15,238.08,8.76;6,306.14,84.57,34.69,8.76;6,340.89,82.34,13.77,5.84;6,358.36,84.57,185.86,8.76;6,306.14,97.04,221.93,8.76;6,309.91,109.51,234.30,8.76;6,306.14,121.93,78.01,8.76;6,384.15,119.70,13.77,5.84;6,400.59,121.93,143.62,8.76;6,306.14,134.40,44.88,8.76;6,364.33,134.40,166.09,8.76;6,530.48,132.18,13.77,5.84;6,306.14,146.87,238.06,8.76;6,306.14,159.29,107.19,8.76;6,436.57,159.29,107.63,8.76;6,306.14,171.76,227.89,8.76">Next, we investigated whether Src3 ?/-mutation affects synaptic plasticity. The N-methyl-D-aspartate receptor (NMDAR)-dependent LTP at the SC-CA1 synapse is one of the most common forms of synaptic plasticity <ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref>. We recorded theta burst stimulation (TBS)-induced LTP at the SC-CA1 synapse from WT and Src3 ?/-hippocampal slices (Fig. <ref type="figure" target="#fig_3">4A</ref>). Remarkably, TBS-elicited LTP at SC-CA1 synapses was impaired in Src3 ?/-mice compared with WT littermates (Fig. <ref type="figure" target="#fig_3">4B</ref>, <ref type="figure">C</ref>), indicating an important role of SRC3 for LTP. SRC3 has a RID domain that interacts with the steroid hormone receptor and a KAT domain that exhibits lysine acetyltransferase activity <ref type="bibr" target="#b23">[24]</ref>. To further determine whether the RID or KAT domain of SRC3 can rescue the LTP deficit in Src3 ?/-mice, we generated AAVs that expressed GFP or GFP plus a Flag-tagged RID or KAT domain of SRC3 (Fig. <ref type="figure" target="#fig_3">4D</ref>). We delivered the AAV by stereotaxic injection into the hippocampus of 5-weekold Src3 ?/-mice, and 3 weeks later the EGFP and Flagtagged proteins were detected in the hippocampus (Fig. <ref type="figure" target="#fig_3">4E</ref>, <ref type="figure">F</ref>). The TBS-induced LTP at the SC-CA1 synapse was recorded from Src3 ?/-mice after hippocampal injection of AAV (Fig. <ref type="figure" target="#fig_3">4G</ref>). Intriguingly, the LTP deficit in Src3 ?/- hippocampal slices was rescued by the KAT domain, but not the RID of SRC3 (Fig. <ref type="figure" target="#fig_3">4H</ref>, <ref type="figure">I</ref>), suggesting that the KAT domain but not the RID of SRC3 is important for LTP.</p><p coords="6,306.14,196.51,223.92,8.78;6,306.14,208.98,30.39,8.78;6,336.59,206.62,14.56,6.03;6,354.50,208.98,21.14,8.78;6,306.14,234.01,238.09,8.76;6,306.14,246.48,126.65,8.76;6,432.85,244.26,13.77,5.84;6,453.20,246.48,90.99,8.76;6,306.14,258.90,238.05,8.76;6,306.14,625.46,15.51,7.27;6,321.68,623.51,11.71,4.96;6,337.21,625.39,207.02,7.44;6,306.14,635.36,150.16,7.44;6,456.32,633.43,11.71,4.96;6,471.57,635.36,72.68,7.44;6,306.14,645.12,238.12,7.61;6,306.14,655.26,168.07,7.44;6,474.24,653.39,11.71,4.96;6,488.24,655.26,55.99,7.44;6,306.14,664.89,238.07,7.79;6,306.14,675.05,238.06,7.61;6,306.14,685.22,15.51,7.27;6,321.68,683.27,11.71,4.96;6,336.19,684.97,118.30,7.61;7,306.14,553.50,204.58,7.44;7,510.75,551.63,11.71,4.96;7,527.64,553.50,16.56,7.44;7,306.14,563.48,238.11,7.44;7,306.14,573.40,41.08,7.44;7,347.24,571.53,11.71,4.96;7,361.36,573.40,182.87,7.44;7,306.14,583.26,238.10,7.56;7,306.14,593.35,238.06,7.44;7,306.14,603.33,54.40,7.44;7,360.57,601.40,11.71,4.96;7,374.57,603.33,169.65,7.44;7,306.14,613.25,41.76,7.44;7,347.92,611.38,11.71,4.96;7,362.38,613.25,181.88,8.25;7,306.14,623.11,238.09,7.56;7,306.14,633.21,177.60,7.44;7,483.76,631.28,11.71,4.96;7,498.05,633.21,46.18,7.44;7,306.14,643.07,238.08,7.56;7,306.14,653.11,196.25,7.44;7,502.41,651.24,11.71,4.96;7,517.38,653.11,26.85,7.44;7,306.14,663.09,184.17,7.44;7,490.34,661.21,11.71,4.96;7,504.45,663.09,39.79,7.44;7,306.14,673.06,238.09,8.25">Alteration of NMDAR Subunits in the Hippocampus of Src3 1/2 Mice Next, we investigated the molecular mechanisms underlying the LTP deficit in Src3 ?/-mice. The NMDARdependent AMPAR (a-amino-3-hydroxy-5-methyl-4- Src3 ?/-mice (D) stained with anti-NeuN (pink) and DAPI (blue) showing intact global morphology in Src3 ?/-mice (scale bar, 400 lm). E, Representative blots (left) and quantification (right) of SRC3 protein/a-tubulin levels in hippocampi from Src3 ?/-and WT mice (n = 6/group; mean ± SEM normalized to WT; ***P \0.001, two-sided t-test). F Representative image of b-gal activity in a 2-month-old Src3 ?/-hippocampus (scale bar, 400 lm). (right) in CA1 pyramidal neurons from WT and Src3 ?/-mice (quantification in inserts; n = 16 cells from 4 WT mice, n = 18 cells from 4 Src3 ?/-mice; mean ± SEM; NS, not significant, two-sided ttest. G Representative traces (upper) and quantification (lower) showing similar paired-pulse facilitation (PPF) at SC-CA1 synapses in WT and Src3 ?/-mice (n = 12 slices from 4 WT mice, n = 9 slices from 4 Src3 ?/-mice; mean ± SEM; Genotype F (1, 95) = 3.271, P = 0.0737, two-way ANOVA). H Representative action potentials in CA1 pyramidal neurons from WT (upper) and Src3 ?/-(lower) mice. I I/O curves of CA1 pyramidal neurons showing comparable excitability of CA1 pyramidal neurons in WT and Src3 ?/-mice (n = 15 cells from 4 WT mice, n = 19 cells from 4 Src3 ?/-mice; mean ± SEM; Genotype F (1, 32) = 0.1999, P = 0.6578, two-way ANOVA.</p><p coords="8,51.02,587.21,238.08,8.76;8,51.02,599.68,173.81,8.76;8,245.77,599.68,43.32,8.76;8,51.02,612.09,238.07,8.76;8,51.02,624.57,178.35,8.76;8,229.38,622.34,13.83,5.84;8,248.20,624.57,40.87,8.76;8,51.02,637.04,202.22,8.76;8,253.25,634.76,13.83,5.84;8,273.03,637.04,16.08,8.76;8,51.02,649.45,238.10,8.76;8,51.02,661.93,54.55,8.76;8,144.26,661.93,144.84,8.76;8,51.02,674.40,202.84,8.76;8,253.93,672.12,13.77,5.84;8,273.03,674.40,16.08,8.76;8,51.02,686.82,238.04,8.76;8,51.02,699.29,238.10,8.76;8,306.14,587.30,18.25,8.55;8,324.45,584.98,13.77,5.84;8,341.12,587.21,170.12,8.76;8,535.93,587.21,8.30,8.76;8,306.14,599.68,238.07,8.76;8,306.14,612.09,238.07,8.76;8,306.14,624.57,38.15,8.76;8,344.30,622.34,13.83,5.84;8,363.51,624.57,77.88,8.76;8,486.03,624.57,58.16,8.76;8,306.14,637.04,238.07,8.76;8,306.14,649.54,18.25,8.55;8,324.45,647.23,13.77,5.84;8,341.46,649.46,170.30,8.76;8,536.68,649.46,7.54,8.76;8,306.14,661.93,238.10,8.76;8,306.14,674.40,197.05,8.76;8,522.82,674.40,21.39,8.76;8,306.14,686.81,238.06,8.76;8,306.14,699.29,238.10,8.76;8,306.14,434.11,238.10,7.61;8,306.14,444.13,238.08,7.56;8,306.14,454.25,15.51,7.27;8,321.68,452.30,11.71,4.96;8,335.79,454.06,208.42,7.56;8,306.14,464.15,238.08,7.44;8,306.14,474.01,238.09,7.56;8,306.14,483.99,238.08,7.56;8,306.14,494.03,70.11,7.44;8,376.27,492.16,11.71,4.96;8,391.86,494.03,120.17,7.44;8,512.05,492.16,11.71,4.96;8,527.64,494.03,16.56,7.44;8,306.14,504.01,175.56,7.44;8,481.72,502.13,11.71,4.96;8,497.59,504.01,46.61,7.44;8,306.14,513.98,161.21,7.44;8,467.38,512.06,11.71,4.96;8,481.72,513.98,62.49,7.44;8,306.14,523.96,238.12,7.44;8,306.14,533.88,118.12,7.44">isoxazolepropionic acid receptor) trafficking is considered the most important mechanism for LTP <ref type="bibr" target="#b32">[33]</ref>. For this reason, we investigated whether the synaptic distribution of NMDARs or AMPARs is altered in Src3 ?/-mice. We purified the PSD fraction from WT and Src3 ?/-hippocampi and performed Western blots on their lysates. As shown in Fig. <ref type="figure" target="#fig_4">5A</ref> and <ref type="figure">B</ref>, the NR2A subunit of the NMDAR was higher in the PSD fraction from the Src3 ?/-hippocampus than in controls. In contrast, the NR2B subunit of the NMDAR was lower in the PSD fraction from the Src3 ?/-hippocampus than in WT littermates (Fig. <ref type="figure" target="#fig_4">5A</ref>, <ref type="figure">C</ref>). We did not find any difference in the PSD distribution of the AMPAR subunits GluR1 and GluR2 between the WT and Src3 ?/-hippocampus (Fig. <ref type="figure" target="#fig_4">5A</ref>, <ref type="figure">D</ref>, <ref type="figure">E</ref>). The SRC3 protein levels were reduced by half in the hippocampus of Src3 ?/-mice compared with WT littermates (Fig. <ref type="figure" target="#fig_4">5A</ref>, <ref type="figure">F</ref>). Given that the NR2B subunit of the NMDAR is required for LTP while the NR2A subunit inhibits LTP <ref type="bibr" target="#b33">[34]</ref>, our results suggest that the alteration of NMDAR subunits in the PSD fraction are responsible for the LTP deficits in the SRC3, and a-tubulin in the hippocampus 3 weeks after AAV injection. G Diagram of fEPSP recording at SC-CA1 synapses in the Src3 ?/-hippocampus infected by AAV as in panel D. H Normalized fEPSP amplitude versus time (1-min intervals) in hippocampal slices infected by the indicated AAV. I Quantification of data as in H showing that the KAT domain but not the RID of SRC3 rescues the LTP deficit in Src3 ?/-mice (n = 11 slices from 5 Src3 ?/-mice overexpressing GFP, n = 12 slices from 6 Src3 ?/-mice overexpressing SRC3-KAT, n = 9 slices from 5 Src3 ?/-mice overexpressing SRC3-RID; mean ± SEM; NS, not significant, ***P = 0.0007, one-way ANOVA vs GFP group).</p><p coords="9,51.02,407.01,18.25,8.55;9,69.34,404.70,13.77,5.84;9,85.44,406.92,203.68,8.76;9,51.02,419.39,238.13,8.76;9,51.02,431.81,238.02,8.76;9,51.02,444.28,141.90,8.76;9,192.98,442.06,13.77,5.84;9,210.95,444.28,78.13,8.76;9,51.02,456.76,148.81,8.76;9,229.68,456.76,59.39,8.76;9,51.02,469.17,238.07,8.76;9,51.02,481.64,238.06,8.76;9,51.02,494.12,102.16,8.76;9,153.24,491.84,13.77,5.84;9,170.31,494.12,21.98,8.76">Src3 ?/-hippocampus. In support of this hypothesis was the finding that activation of CaMKIIa, a protein kinase critical for LTP and downstream of NMDARs, was impaired after chemical LTP stimulation in Src3 ?/-hippocampal slices compared with control slices (Fig. <ref type="figure" target="#fig_4">5G</ref>, <ref type="figure">H</ref>). Altogether, these data suggest that abnormal composition of NMDAR subunits in the PSD region accounts for the LTP deficit in the hippocampus of Src3 ?/-mice.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,51.02,518.86,211.52,8.78;9,51.02,531.28,98.68,8.78">Importance of SRC3 in Hippocampus-dependent Learning and Memory</head><p coords="9,51.02,556.36,238.01,8.76;9,51.02,568.78,130.89,8.76;9,230.11,568.78,59.00,8.76;9,51.02,581.25,238.10,8.76;9,51.02,593.72,224.27,8.76;9,275.36,591.50,13.77,5.84;9,51.02,606.14,215.07,8.76;9,280.14,606.14,8.98,8.76;9,51.02,618.61,238.07,8.76;9,51.02,631.09,238.07,8.76;9,51.02,643.50,114.12,8.76;9,165.20,641.28,13.77,5.84;9,181.81,643.50,41.50,8.76;9,234.84,643.50,54.27,8.76;9,51.02,655.97,159.91,8.76">LTP at SC-CA1 synapses is coupled to hippocampusdependent learning and memory <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b34">[35]</ref><ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref><ref type="bibr" target="#b37">[38]</ref>, thus we next investigated whether SRC3 is important for these processes. No difference was found between WT and Src3 ?/- mice in locomotor activity in the open field (Fig. <ref type="figure" target="#fig_5">6A</ref>), indicating no deficits in the locomotion of these mice. The time spent in the center and margin of the open field was also similar in WT and Src3 ?/-mice (Fig. <ref type="figure" target="#fig_5">6B</ref>), suggesting no anxiety-like behavior in these mice.</p><p coords="9,62.36,668.45,226.75,8.76;9,51.02,680.86,238.09,8.76;9,51.02,693.33,97.76,8.76;9,164.24,693.33,41.68,8.76;9,221.27,693.33,33.38,8.76;9,285.27,693.33,3.83,8.76;9,51.02,705.81,238.07,8.76;9,306.14,406.92,201.48,8.76;9,507.68,404.70,13.77,5.84;9,524.69,406.92,19.49,8.76;9,306.14,419.39,19.09,8.76;9,353.57,419.39,190.65,8.76;9,306.14,431.81,69.27,8.76;9,375.48,429.59,13.77,5.84;9,391.97,431.81,135.36,8.76;9,310.12,444.28,234.09,8.76;9,306.14,456.76,238.11,8.76;9,306.14,469.17,238.06,8.76;9,306.14,481.64,238.10,8.76;9,306.14,494.12,140.08,8.76;9,446.29,491.84,13.77,5.84;9,464.94,494.12,79.30,8.76;9,306.14,506.53,149.04,8.76;9,455.19,504.31,13.77,5.84;9,472.20,506.53,71.97,8.76;9,306.14,519.00,238.04,8.76;9,306.14,531.42,19.09,8.76;9,349.30,531.42,163.59,8.76;9,535.45,531.42,8.75,8.76;9,306.14,543.89,238.09,8.76;9,306.14,556.36,56.28,8.76">Next, we studied whether SRC3 is important for novel object recognition (NOR), a paradigm for investigating hippocampus-dependent short-term memory <ref type="bibr" target="#b38">[39]</ref>. Although the total exploration time around novel and familiar subjects was similar in the WT and Src3 ?/-mice (Fig. <ref type="figure" target="#fig_5">6C</ref>, <ref type="figure">D</ref>), the discrimination index was significantly lower in the Src3 ?/-mice than in WT littermates (Fig. <ref type="figure" target="#fig_5">6C</ref>, <ref type="figure">E</ref>). These results suggest that SRC3 is important for NOR. To address whether the KAT or RID domain of SRC3 is critical for NOR, we delivered AAVs expressing GFP, KAT, or RID of SRC3 by stereotaxic injection into the hippocampus of 5-week-old Src3 ?/-mice. Strikingly, 3 weeks later, the NOR deficit in Src3 ?/-mice was rescued by the AAV expressing KAT but not that expressing RID (Fig. <ref type="figure" target="#fig_5">6F-H</ref>), similar to the rescue of LTP (Fig. <ref type="figure" target="#fig_3">4G-I</ref>). These data indicate that SRC3 regulates NOR through the KAT domain.</p><p coords="9,317.48,568.78,226.76,8.76;9,306.14,581.25,238.02,8.76;9,306.14,593.72,47.54,8.76;9,389.47,593.72,154.74,8.76;9,306.14,606.14,101.08,8.76;9,407.28,603.92,13.77,5.84;9,425.37,606.14,42.90,8.76;9,481.57,606.14,62.65,8.76;9,306.14,618.61,108.56,8.76;9,414.77,616.39,13.77,5.84;9,431.15,618.61,113.08,8.76;9,306.14,631.09,19.09,8.76;9,337.59,631.09,206.65,8.76;9,306.14,643.50,238.10,8.76;9,306.14,655.97,91.44,8.76;9,397.64,653.75,13.77,5.84;9,417.49,655.97,126.74,8.76;9,306.14,668.45,19.09,8.76;9,347.34,668.45,196.90,8.76;9,306.14,680.86,238.05,8.76;9,306.14,693.33,129.37,8.76;9,435.57,691.11,13.77,5.84;9,453.20,693.34,91.03,8.76;9,306.14,705.81,238.06,8.76;9,306.14,275.36,238.10,7.56;9,306.14,285.34,238.08,7.56;9,306.14,295.43,238.10,7.44;9,306.14,305.41,34.85,7.44;9,341.01,303.48,11.71,4.96;9,355.52,305.06,188.71,7.79;9,306.14,315.21,238.03,7.56;9,306.14,325.31,101.63,7.44;9,407.79,323.44,11.71,4.96;9,423.67,325.31,120.58,7.44;9,306.14,335.17,238.08,7.56;9,306.14,345.15,238.13,7.56;9,306.14,354.84,155.26,7.79">Lastly, we investigated whether SRC3 is important for hippocampus-dependent spatial memory in the Morris water maze <ref type="bibr" target="#b39">[40,</ref><ref type="bibr" target="#b40">41]</ref>. Although the swimming speed was similar in WT and Src3 ?/-mice (Fig. <ref type="figure" target="#fig_6">7A</ref>), the learning process was slower in Src3 ?/-mice than in WT littermates (Fig. <ref type="figure" target="#fig_6">7B</ref>). During probe tests, the time spent in the target area and the number of platform crossings were significantly lower in Src3 ?/-mice than in WT littermates (Fig. <ref type="figure" target="#fig_6">7C-E</ref>). These results indicate that SRC3 is important for hippocampus-dependent spatial memory. Remarkably, the water-maze deficits in Src3 ?/-mice were rescued by the hippocampal injection of AAVs expressing the KAT PSD95 as in panel A (n = 6/group; mean ± SEM; NS, not significant, two-sided t-test). F Quantification of SRC3 protein as in panel A s normalized to the WT showing reduced levels in the hippocampus from Src3 ?/-mice (n = 6/group; mean ± SEM; ***P \0.001, twosided t-test). G Western blots showing reduced cLTP-induced CaMKIIa activation in Src3 ?/-slices, compared with WT slices. H Quantification of p-CaMKIIa/CaMKIIa normalized to WT slices under control conditions as in panel G (n = 6; mean ± SEM; NS, not significant, ***P \0.001, one-way ANOVA.</p><p coords="10,51.02,577.91,148.64,8.76;10,220.50,577.91,68.62,8.76;10,51.02,590.32,84.68,8.76;10,158.30,590.32,130.77,8.76;10,51.02,602.80,238.01,8.76;10,51.02,615.27,134.26,8.76">domain but not RID of SRC3 (Fig. <ref type="figure" target="#fig_6">7F-J</ref>), similar to the rescue of NOR (Fig. <ref type="figure" target="#fig_5">6F-H</ref>). Taken together, these results demonstrate that SRC3 is important for hippocampusdependent learning and memory.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,51.02,651.82,49.16,9.65">Discussion</head><p coords="10,51.02,677.52,238.10,8.76;10,51.02,689.99,238.07,8.76;10,51.02,702.41,238.11,8.76;10,306.14,577.91,238.07,8.76;10,306.14,590.32,238.05,8.76;10,306.14,602.80,238.04,8.76;10,306.14,615.27,220.63,8.76;10,306.14,627.68,182.28,8.76;10,363.56,640.16,180.64,8.76;10,306.14,652.63,238.10,8.76;10,306.14,665.04,56.41,8.76;10,380.52,665.04,163.70,8.76;10,306.14,677.52,238.09,8.76;10,306.14,689.99,238.09,8.76;10,306.14,702.40,73.28,8.76;10,397.41,702.40,146.82,8.76;10,306.14,470.67,80.99,7.44;10,387.16,468.80,11.71,4.96;10,402.46,470.67,141.77,7.44;10,306.14,480.53,226.41,7.56;10,532.52,478.78,11.76,4.96;10,306.14,490.63,238.10,7.44;10,306.14,500.43,226.41,7.56;10,532.52,498.68,11.71,4.96;10,306.14,510.53,238.09,7.44;10,306.14,520.39,238.10,7.56;10,306.14,530.48,238.11,7.44;10,306.14,540.40,53.21,7.44;10,359.38,538.53,11.71,4.96;10,375.76,540.40,168.51,7.44;10,306.14,550.38,211.72,7.44">In this study, we demonstrated a previously unknown function of SRC3 in regulating synaptic plasticity and hippocampus-dependent learning and memory. SRC3 is known to be expressed in the brain; however, its function in the brain is largely unknown. We showed here that Src3 mRNA is enriched in the pyramidal neurons of the hippocampus, in agreement with a previous report <ref type="bibr" target="#b5">[6]</ref> and data from the Allen Brain Institute (<ref type="url" target="https://mouse.brain-map.org/">https://mouse.  brain-map.org/</ref>). An early study reported that female but not male Src3 mutant mice show increased anxiety in the open field test <ref type="bibr" target="#b41">[42]</ref>, consistent with our finding. Although a previous study indicated that knockdown of SRC3 by shRNA increases dendritic arborization in cultured hippocampal neurons <ref type="bibr" target="#b42">[43]</ref>, our results suggested that dendritic impaired NOR in Src3 ?/-mice (n = 15/group; mean ± SEM; *P = 0.0218, two-sided t-test. F Occupancy plot of the heads of Src3 ?/- mice receiving different AAV treatment around a novel (N) and a familiar (F) object. G Total exploration time with N and F in Src3 ?/- mice receiving different AAV treatments (n = 15/group; mean ± SEM; NS, not significant, one-way ANOVA. H Discrimination index showing the KAT domain but not the RID of SRC3 rescues the NOR deficit of Src3 ?/-mice (n = 15/group; mean ± SEM; NS, not significant, **P = 0.0017, one-way ANOVA vs GFP group).</p><p coords="11,51.02,666.86,238.07,8.76;11,51.02,679.42,18.25,8.55;11,69.34,677.05,13.77,5.84;11,86.51,679.33,202.59,8.76;11,51.02,691.75,238.07,8.76;11,306.14,666.86,238.08,8.76;11,306.14,679.33,191.56,8.76">arborization is not altered in the CA1 pyramidal neurons of Src3 ?/-mice. The discrepancy between these two studies might be a result of the different approaches to down-regulating SRC3 (shRNA versus heterozygous mutation), or the different conditions in vitro and in vivo.</p><p coords="11,317.48,691.75,226.76,8.76;11,306.14,704.22,126.73,8.76;11,453.27,704.22,90.93,8.76;11,306.14,504.23,238.08,7.56;11,306.14,514.33,183.89,7.44;11,490.05,512.40,11.71,4.96;11,506.15,514.32,38.10,7.44;11,306.14,523.90,238.08,8.60;11,306.14,534.11,171.42,7.56;11,477.58,532.35,11.71,4.96;11,492.66,534.22,51.54,7.44;11,306.14,544.08,238.11,7.56;11,306.14,554.18,238.08,7.44;11,306.14,564.10,153.39,7.44;11,459.55,562.23,11.71,4.96;11,473.90,564.10,70.34,7.44;11,306.14,574.08,238.10,7.44;11,306.14,583.94,238.08,7.56;11,306.14,593.98,238.12,7.44;11,306.14,603.96,121.81,7.44;11,427.97,602.08,11.71,4.96;11,442.54,603.96,101.69,7.44;11,306.14,613.93,238.12,7.44;11,306.14,623.91,24.69,7.44">SRC3 is critically involved in the classical genomic signaling of steroid hormones <ref type="bibr" target="#b23">[24]</ref>. On the other hand, ANOVA). G Time to platform showing the KAT domain but not the RID of SRC3 rescues the learning deficit of Src3 ?/-mice (n = 15/group; mean ± SEM; ***Genotype F (2, 225) = 11.23, P \0.001, two-way ANOVA). H Swimming traces of Src3 ?/-mice receiving different AAV treatment during probe tests. I Time spent in the target quadrant during probe tests showing the KAT domain but not the RID of SRC3 rescues the memory deficit of Src3 ?/-mice (n = 18/group; mean ± SEM; *P = 0.0283, two-way ANOVA followed by Tukey's multiple comparison test). J Numbers of platform-crossings during probe tests showing that the KAT domain but not the RID of SRC3 rescues the memory deficit of Src3 ?/-mice (n = 18/group; mean ± SEM; NS, not significant, *P = 0.0218, one-way ANOVA vs GFP group).</p><p coords="12,51.02,59.68,238.06,8.76;12,51.02,72.15,127.47,8.76;12,196.83,72.15,92.25,8.76;12,51.02,84.57,238.03,8.76;12,51.02,97.04,238.03,8.76;12,51.02,109.51,238.10,8.76;12,51.02,121.93,238.09,8.76;12,51.02,134.40,238.11,8.76;12,51.02,146.87,238.06,8.76;12,51.02,159.38,18.25,8.55;12,69.34,157.07,13.77,5.84;12,87.87,159.29,201.24,8.76;12,51.02,171.76,238.07,8.76;12,51.02,184.18,238.06,8.76;12,51.02,196.65,238.02,8.76;12,51.02,209.12,238.10,8.76;12,51.02,221.54,20.53,8.76;12,104.78,221.54,4.26,8.76">steroid hormones can act in a non-classical manner through receptors on the cell membrane <ref type="bibr" target="#b43">[44]</ref>. We showed here that SRC3 is strongly expressed in the cytoplasm and synapses, in addition to the nucleus in the mouse hippocampus. These findings suggest that SRC3 may regulate both the genomic and non-genomic signaling pathways of steroid hormones. The synaptic distribution of NMDAR subunits and the downstream kinase activation were impaired in Src3 ?/-mice, suggesting crosstalk between steroid hormone signaling and NMDAR expression or function. In support of this hypothesis are previous studies showing that steroid hormones such as estrogen and progesterone regulate the expression or function of NMDARs in the brain <ref type="bibr" target="#b44">[45]</ref><ref type="bibr" target="#b45">[46]</ref><ref type="bibr" target="#b46">[47]</ref>.</p><p coords="12,62.36,234.10,18.25,8.55;12,80.67,231.79,13.77,5.84;12,97.97,234.01,177.33,8.76;12,275.36,231.79,13.77,5.84;12,51.02,246.48,203.26,8.76;12,267.48,246.48,21.61,8.76;12,51.02,258.90,103.97,8.76;12,155.06,256.67,13.77,5.84;12,174.61,258.90,114.49,8.76;12,51.02,271.37,238.07,8.76;12,51.02,283.84,238.10,8.76;12,51.02,296.26,238.07,8.76;12,51.02,308.73,238.10,8.76;12,51.02,321.20,238.04,8.76;12,51.02,333.62,137.25,8.76">Src3 -/-mice exhibit growth retardation while Src3 ?/- mice show the same growth rate as WT littermates <ref type="bibr" target="#b5">[6]</ref>. The exact reasons why Src3 ?/-mice have a normal body weight and length are not clear. The SRC family of proteins (SRC1, SRC2, and SRC3) are all expressed in the nucleus to regulate gene expression. We speculate that half of SRC3 protein level might be sufficient for the regulation of gene expression required for body growth, along with compensation by SRC1 or SRC2.</p><p coords="12,62.36,346.09,226.75,8.76;12,51.02,358.56,238.10,8.76;12,51.02,370.98,238.04,8.76;12,51.02,383.45,238.06,8.76;12,51.02,395.72,238.04,8.96;12,51.02,408.34,68.83,8.76;12,137.82,408.34,151.30,8.76;12,51.02,420.81,238.04,8.76;12,51.02,433.28,30.15,8.76;12,101.36,433.28,187.75,8.76;12,51.02,445.70,71.00,8.76">We also demonstrated that the KAT domain rather than the RID of SRC3 is critical for regulating synaptic plasticity and memory. The RID of SRC3 contains three LXXLL (X represents any amino-acid) motifs, which form amphipathic a-helices and are responsible for binding with nuclear receptors <ref type="bibr" target="#b23">[24]</ref>. The KAT domain is localized in the C terminus of SRC3 and exhibits histone acetyltransferase activity <ref type="bibr" target="#b47">[48]</ref>, although its cellular substrates are incompletely identified.</p><p coords="12,62.36,458.17,226.70,8.76;12,51.02,470.64,238.06,8.76;12,51.02,483.06,238.10,8.76;12,51.02,495.53,238.10,8.76;12,51.02,508.00,238.07,8.76;12,51.02,520.42,238.03,8.76;12,51.02,532.89,238.05,8.76;12,51.02,545.36,238.11,8.76;12,51.02,557.78,198.63,8.76;12,285.15,557.78,3.95,8.76;12,51.02,570.25,238.07,8.76;12,51.02,582.72,119.65,8.76">Our results support the importance of the lysine acetyltransferase activity of SRC3 in regulating brain functions. Apart from histone proteins in the nucleus, the substrates of SRC3 in the brain remain largely unknown. Given that SRC3 is expressed in the cytoplasm and synapses, it is possible that SRC3 may acetylate cytoplasmic or synaptic proteins. Recent studies indicate that Src3 is genetically linked with some neurodegenerative disorders such as multiple sclerosis and hearing loss <ref type="bibr" target="#b48">[49,</ref><ref type="bibr" target="#b49">50]</ref>. Future work is required to address how dysregulation of Src3 leads to brain disorders.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="5,51.02,638.25,238.06,7.56;5,51.02,648.23,238.08,7.56;5,51.02,658.16,238.12,7.61;5,51.02,668.30,238.06,7.44;5,51.02,678.22,238.10,7.44;5,51.02,688.08,238.09,7.56;5,51.02,698.18,238.12,7.44;5,51.02,708.16,238.06,7.44;5,56.30,317.20,482.84,309.60"><head>Fig. 1</head><label>1</label><figDesc>Fig. 1 Subcellular distribution of SRC3 in adult mouse hippocampus. A Upper panels. expression of SRC3 in the nuclear (N), cytoplasmic (S2) and membrane (P2) fractions. Histone H3, a-tubulin, and synapsin 1 are the protein markers for the N, S2 and P2 fractions. Lower panel, Ponceau staining to show equal protein loading. B Upper panels, expression of SRC3 in synaptosome (Syn), presynaptic (Pre), and postsynaptic (PSD) fractions. Synapsin 1 and PSD95 are the protein markers for Pre and PSD fractions. Lower</figDesc><graphic coords="5,56.30,317.20,482.84,309.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="6,51.02,625.27,129.98,7.56;6,181.02,623.51,11.71,4.96;6,196.27,625.27,92.87,7.56;6,51.02,635.36,196.36,7.44;6,247.41,633.43,11.71,4.96;6,261.35,635.36,27.79,7.44;6,51.02,645.29,238.09,7.44;6,51.02,655.14,238.13,7.56;6,51.02,665.24,128.79,7.44;6,179.83,663.31,11.71,4.96;6,197.29,665.24,91.80,7.44;6,51.02,675.22,238.08,7.44;6,51.02,685.02,238.12,7.56;6,84.02,289.42,427.42,324.40"><head>Fig. 2</head><label>2</label><figDesc>Fig. 2 Normal development of Src3 ?/-mice. A Images (left) and quantification (right) of body weight of 2-month-old Src3 ?/-and WT mice (NS, not significant, two-sided t-test; n = 12/group; mean ± SEM; scale bar, 2.5 mm0. B Images (left) and quantification (right) of brain weight of 2-month-old Src3 ?/-and WT mice (NS, not significant, two-sided t-test, n = 6/group; mean ± SEM; scale bar, 5 mm). C, D Hippocampal slices from 2-month-old WT (C) and</figDesc><graphic coords="6,84.02,289.42,427.42,324.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="7,51.02,553.38,238.11,7.56;7,51.02,563.48,66.25,7.44;7,117.30,561.55,11.71,4.96;7,132.72,563.36,156.40,7.56;7,51.02,573.40,238.07,7.44;7,51.02,583.38,238.12,7.44;7,51.02,593.19,238.10,7.61;7,51.02,603.16,238.10,7.61;7,51.02,613.14,238.13,7.56;7,51.02,623.23,50.78,7.44;7,101.82,621.36,11.71,4.96;7,116.28,623.23,172.86,7.44;7,51.02,633.21,40.35,7.44;7,91.39,631.28,11.71,4.96;7,105.17,633.21,183.95,8.25;7,51.02,643.07,238.08,7.56;7,51.02,653.11,136.55,7.44;7,187.60,651.24,11.71,4.96;7,201.54,653.11,87.57,7.44;7,51.02,663.09,119.26,7.44;7,170.31,661.21,11.71,4.96;7,184.14,663.09,104.97,7.44;7,51.02,672.95,238.03,8.37;7,51.02,682.99,203.28,7.44;7,254.32,681.11,11.71,4.96;7,270.43,682.99,18.68,7.44;7,51.02,692.85,238.06,7.56;7,130.39,59.25,337.14,482.68"><head>Fig. 3</head><label>3</label><figDesc>Fig. 3 Intact basal glutamatergic transmission in CA1 pyramidal neurons from Src3 ?/-hippocampus. A Dendritic morphology of a CA1 pyramidal neuron from a 2-month-old WT mouse; the neuron was filled with biocytin during recording and later fixed and immunostained with anti-biocytin antibodies (scale bar, 200 lm). B Diagram for Sholl analysis of the neuron in A (scale bar, 300 lm). C Basal dendritic arborization of CA1 pyramidal neurons is not altered in Src3 ?/-mice (n = 10 cells from 4 WT mice, n = 13 cells from 4 Src3 ?/-mice; mean ± SEM; Genotype F (1, 21) = 0.0000118, P = 0.9973, two-way ANOVA). D Apical dendritic arborization of CA1 pyramidal neurons is not altered in Src3 ?/-mice (n = 10 cells from 4 WT mice, n = 13 cells from 4 Src3 ?/-mice, mean ± SEM; Genotype F (1, 21) = 0.1046, P = 0.7496, two-way ANOVA). E Representative sEPSCs in CA1 pyramidal neurons from WT and Src3 ?/-mice. F Similar cumulative plots of sEPSC frequency (left) and amplitude</figDesc><graphic coords="7,130.39,59.25,337.14,482.68" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="8,51.02,434.16,238.05,7.56;8,51.02,444.13,238.12,7.56;8,51.02,454.25,15.51,7.27;8,66.56,452.30,11.71,4.96;8,82.03,454.06,207.07,7.56;8,51.02,464.15,94.88,7.44;8,145.93,462.28,11.71,4.96;8,160.61,464.03,128.50,7.56;8,51.02,474.01,152.54,7.56;8,203.53,472.20,11.71,4.96;8,217.42,474.13,71.71,7.44;8,51.02,484.11,238.09,7.44;8,51.02,494.11,15.51,7.27;8,66.56,492.16,11.71,4.96;8,83.45,494.03,205.64,7.44;8,51.02,503.89,238.09,7.56;8,51.02,513.98,238.08,7.44;8,51.02,523.96,238.08,7.44;8,51.02,533.88,29.80,7.44;8,80.84,532.01,11.71,4.96;8,96.38,533.77,192.74,7.56;8,51.02,543.69,238.12,7.61;8,84.70,59.24,425.95,363.46"><head>Fig. 4</head><label>4</label><figDesc>Fig. 4 Importance of SRC3 in LTP at the SC-CA1 synapse. A Diagram of fEPSP recording at SC-CA1 synapses from WT and Src3 ?/-mice. B Normalized fEPSP amplitude versus time (1-min intervals) for WT and Src3 ?/-hippocampal slices. C Quantification of data as in B showing reduced LTP in Src3 ?/-slices compared with control slices (n = 9 slices from 5 WT mice, n = 11 slices from 5 Src3 ?/-mice; mean ± SEM; **P = 0.0066, two-sided t-test). D Upper, schematic of AAV construct expressing EGFP-P2A-hSrc3 KAT/RID-3FLAG (SYN, human synapsin 1 promoter. Lower, diagram of stereotaxic injection of AAV into the hippocampus of the Src3 ?/-mouse. E Expression of EGFP in the hippocampus 3 weeks after AAV injection (scale bar, 400 lm). F Expression of Flag,</figDesc><graphic coords="8,84.70,59.24,425.95,363.46" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="9,51.02,275.36,226.41,7.56;9,277.40,273.60,11.71,4.96;9,51.02,285.34,238.13,7.56;9,51.02,295.43,226.41,7.44;9,277.40,293.56,11.71,4.96;9,51.02,305.29,238.09,7.56;9,51.02,315.21,236.34,7.56;9,51.02,324.96,238.09,7.79;9,51.02,335.17,238.08,7.56;9,51.02,345.15,238.07,7.56;9,51.02,355.07,238.11,7.56;9,55.56,59.25,484.25,204.66"><head>Fig. 5</head><label>5</label><figDesc>Fig. 5 Alteration of NMDAR subunits in the PSD of the Src3 ?/- hippocampus. A Western blots showing increased NR2A subunits but decreased NR2B subunits of NMDARs in the PSD of the Src3 ?/- hippocampus, compared with the WT hippocampus. B Quantification of NR2A/PSD95 as in panel A (n = 6/group; mean ± SEM; ***P \0.001, two-sided t-test). C Quantification of NR2B/PSD95 as in panel A (n = 6/group; mean ± SEM; ***P = 0.0003). D Quantification of GluR1/PSD95 as in panel A (n = 6/group; mean ± SEM; NS, not significant, two-sided t-test. E Quantification of GluR2/</figDesc><graphic coords="9,55.56,59.25,484.25,204.66" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5" coords="10,51.02,470.55,238.10,7.56;10,51.02,480.53,238.12,7.56;10,51.02,490.63,30.54,7.44;10,81.58,488.70,11.71,4.96;10,96.04,490.63,193.09,8.25;10,51.02,500.43,238.08,7.56;10,51.02,510.53,184.80,7.44;10,235.84,508.65,11.71,4.96;10,251.66,510.53,37.48,7.44;10,51.02,520.50,238.09,7.44;10,51.02,530.36,172.44,7.56;10,223.48,528.55,11.71,4.96;10,238.51,530.48,50.61,7.44;10,51.02,540.28,238.12,7.56;10,51.02,550.38,75.61,7.44;10,126.65,548.51,11.71,4.96;10,140.54,550.38,148.61,7.44;10,51.02,560.24,238.08,7.56;10,55.56,59.24,484.25,399.86"><head>Fig. 6 A</head><label>6</label><figDesc>Fig. 6 A critical role of SRC3 in novel object recognition (NOR). A Distance travelled during the first 30 min in the open field by WT and Src3 ?/-mice (n = 16/group; mean ± SEM; Genotype F (1, 30) = 0.4119, P = 0.5259). B Time spent in the center and margin of the open field during the first 5 min by WT and Src3 ?/-mice (n = 16/group; mean ± SEM; NS, not significant, two-sided t-test. C Occupancy plot of the heads of WT and Src3 ?/-mice around a novel (N) and a familiar (F) object. D Total exploration time with N and F in WT and Src3 ?/-mice (n = 15/group; mean ± SEM; NS, not significant, two-sided t-test. E Discrimination indexes showing</figDesc><graphic coords="10,55.56,59.24,484.25,399.86" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6" coords="11,51.02,504.23,238.08,7.56;11,51.02,514.21,187.52,7.56;11,238.56,512.40,11.71,4.96;11,253.47,514.32,35.67,7.44;11,51.02,524.25,238.07,7.44;11,51.02,534.11,96.02,7.56;11,147.00,532.35,11.76,4.96;11,162.60,534.22,126.55,7.44;11,51.02,544.20,238.12,8.25;11,51.02,554.18,238.09,7.44;11,51.02,563.98,238.12,7.56;11,51.02,574.16,15.51,7.27;11,66.56,572.21,11.71,4.96;11,80.45,573.96,208.69,7.56;11,51.02,584.06,26.23,7.44;11,77.27,582.13,11.71,4.96;11,91.22,584.06,197.92,7.44;11,51.02,593.98,238.07,7.44;11,51.02,603.84,112.29,7.56;11,163.33,602.08,11.71,4.96;11,177.62,603.96,111.50,7.44;11,51.02,613.93,238.07,7.44;11,51.02,623.79,107.87,7.56;11,158.91,621.98,11.71,4.96;11,175.80,623.91,113.31,7.44;11,51.02,633.83,238.09,7.44;11,55.56,59.24,484.25,433.53"><head>Fig. 7</head><label>7</label><figDesc>Fig. 7 Importance of SRC3 in spatial memory in the Morris water maze (MWM). A Swimming speeds in WT and Src3 ?/-mice (n = 18/group; mean ± SEM; NS, not significant, two-sided t-test). B Learning curves in Src3 ?/-and WT mice during training (n = 18/group; mean ± SEM; **Genotype F (1, 170) = 8.842, P = 0.0041, two-way ANOVA, Tar, target quadrant; Opp, opposite quadrant; Lef, left quadrant; Rig, right quadrant). C Swimming traces of WT and Src3 ?/-mice during probe tests. D Times spent in the target quadrant by Src3 ?/-and WT mice (n = 18/group; mean ± SEM; *P = 0.0216, two-way ANOVA followed by Sidak's multiple comparison test). E Platform crossings in the Src3 ?/-and WT mice during probe tests (n = 18/group; mean ± SEM; **P = 0.0064, two-sided t-test). F Swimming speeds in Src3 ?/-mice receiving indicated AAV treatment (n = 18/group; mean ± SEM; NS, not significant, one-way</figDesc><graphic coords="11,55.56,59.24,484.25,433.53" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,364.25,34.36,179.96,7.44"><p>Neurosci. Bull. December, 2021, 37(12):1645-1657</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p coords="12,51.02,605.94,238.08,7.56;12,51.02,616.03,238.08,7.44;12,51.02,625.95,238.08,7.44;12,51.02,635.93,238.10,7.44;12,51.02,645.91,144.47,7.44">Acknowledgements This work was supported by grants from the <rs type="funder">National Natural Science Foundation of China</rs> (<rs type="grantNumber">31970900</rs>), the <rs type="funder">Fundamental Research Funds for the Central Universities</rs> and the <rs type="programName">Program for Special Appointment Professors (Eastern Scholars) at Shanghai Institutions of Higher Learning</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_SDrnyXd">
+					<idno type="grant-number">31970900</idno>
+				</org>
+				<org type="funding" xml:id="_yJG3jCn">
+					<orgName type="program" subtype="full">Program for Special Appointment Professors (Eastern Scholars) at Shanghai Institutions of Higher Learning</orgName>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,51.02,666.09,68.70,7.46">Conflict of interest</head><p coords="12,123.99,666.21,151.19,7.44">The authors declare no conflicts of interest.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Steroid hormones: Effect on brain development and function</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Mcewen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Horm Res</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Steroid receptors: Elements for modulation of eukaryotic transcription</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Yamamoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Alberts</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Biochem</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="721" to="746" />
+			<date type="published" when="1976">1976</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Nuclear receptors outside the nucleus: Extranuclear signalling by steroid receptors</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Levin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Hammes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Mol Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="783" to="797" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">An essential function of the SRC-3 coactivator in suppression of cytokine mRNA translation and inflammatory response</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>York</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Malley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Cell</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="765" to="778" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">A transcriptional coactivator, steroid receptor coactivator-3, selectively augments steroid receptor transcriptional activity</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Suen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Berrodin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mastroeni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Cheskis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Lyttle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Frail</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">273</biblScope>
+			<biblScope unit="page" from="27645" to="27653" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The steroid receptor coactivator SRC-3 (p/CIP/RAC3/AIB1/ ACTR/TRAM-1) is required for normal growth, puberty, female reproductive function, and mammary gland development</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ning</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yoshida-Komiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Malley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="6379" to="6384" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">ACTR/AIB1 functions as an E2F1 coactivator to promote breast cancer cell proliferation and antiestrogen resistance</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Louie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">X</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rabinovich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="5157" to="5171" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Generation and validation of a mouse line with a floxed SRC-3/AIB1 allele for conditional knockout</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int J Biol Sci</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="202" to="207" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Role of nuclear receptor coactivator 3 (Ncoa3) in pluripotency maintenance</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Cheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">287</biblScope>
+			<biblScope unit="page" from="38295" to="38304" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Steroid receptor coactivator 3 contributes to host defense against enteric bacteria by recruiting neutrophils via upregulation of CXCL2 expression</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Tong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Immunol</title>
+		<imprint>
+			<biblScope unit="volume">198</biblScope>
+			<biblScope unit="page" from="1606" to="1615" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Nuclear receptor coactivators: Regulators of steroid action in brain and behaviour</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Tetel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Acharya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neuroendocrinol</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1209" to="1218" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">The cooperative function of nuclear receptor coactivator 1 (NCOA1) and NCOA3 in placental development and embryo survival</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1917" to="1934" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">SRC-3 is required for prostate cancer cell proliferation and survival</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">P</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ayala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Erdem</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="7976" to="7983" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Identification of SRC3/AIB1 as a preferred coactivator for hormone-activated androgen receptor</title>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">E</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Suino-Powell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Mackeigan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Melcher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">285</biblScope>
+			<biblScope unit="page" from="9161" to="9171" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">SRC-1 null mice exhibit moderate motor dysfunction and delayed development of cerebellar Purkinje cells</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nishihara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yoshida-Komiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Malley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="213" to="222" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Steroid receptor coactivator-2 expression in brain and physical associations with steroid receptors</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Im</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Webb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Chadwick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Molenda-Figueira</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page" from="1017" to="1028" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Steroid receptor coactivator-1 (SRC-1) mediates the development of sex-specific brain morphology and behavior</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Auger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Tetel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Mccarthy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="7551" to="7555" />
+			<date type="published" when="2000">2000</date>
+			<pubPlace>U S A</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Nuclear receptor coactivators function in estrogen receptor-and progestin receptor-dependent aspects of sexual behavior in female rats</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Molenda-Figueira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Griffin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Rutledge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Blaustein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Tetel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Horm Behav</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="383" to="392" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Steroid receptor coactivator-1 modulates the function of Pomc neurons and energy homeostasis</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Van Der Klaauw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Cacciottolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lkj</forename><surname>Stadler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Commun</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">1718</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">SRC-2 is an essential coactivator for orchestrating metabolism and circadian rhythm</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Stashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Lanz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Michailidis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>Kettner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="633" to="645" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Steroid receptor coactivator-1 knockdown decreases synaptic plasticity and impairs spatial memory in the Hippocampus of mice</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">377</biblScope>
+			<biblScope unit="page" from="114" to="125" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Loss of function of NCOR1 and NCOR2 impairs memory through a novel GABAergic hypothalamus-CA3 projection</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>He</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">U</forename><surname>Rehman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ding</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="205" to="217" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Nuclear receptor coactivators (NCOAs) and corepressors (NCORs) in the brain</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">161</biblScope>
+			<biblScope unit="page">83</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Normal and cancer-related functions of the p160 steroid receptor co-activator (SRC) family</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Malley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Cancer</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="615" to="630" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Reversal of behavioral deficits and synaptic dysfunction in mice overexpressing neuregulin 1</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Yin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">J</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Bean</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sathyamurthy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Shen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="644" to="657" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Astrocytic GABAB receptors in mouse Hippocampus control responses to behavioral challenges through astrocytic BDNF</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">D</forename><surname>Chu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">Y</forename><surname>Hu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Bull</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="705" to="718" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Forskolin-induced LTP in the CA1 hippocampal region is NMDA receptor dependent</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Otmakhov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Khibnik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Otmakhova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Carpenter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Riahi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Asrican</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="1955" to="1962" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Antiseizure drugs differentially modulate theta-burst induced long-term potentiation in C57BL/6 mice</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>West</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Saunders</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Remigio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Wilcox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>White</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Epilepsia</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="214" to="223" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Theta burst stimulationinduced LTP: Differences and similarities between the dorsal and ventral CA1 hippocampal synapses</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kouvaros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Papatheodoropoulos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="1542" to="1559" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">A synaptic model of memory: Longterm potentiation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Collingridge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">361</biblScope>
+			<biblScope unit="page" from="31" to="39" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">AMPARs and synaptic plasticity: The last 25 years</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Huganir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Nicoll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">80</biblScope>
+			<biblScope unit="page" from="704" to="717" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">LTP and LTD: An embarrassment of riches</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Malenka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Bear</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="5" to="21" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Rapid spine delivery and redistribution of AMPA receptors after synaptic NMDA receptor activation</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Petralia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Zaman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Wenthold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Svoboda</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">284</biblScope>
+			<biblScope unit="page" from="1811" to="1816" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Distinct roles of NR2A and NR2B cytoplasmic tails in long-term potentiation</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Foster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mclaughlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Edbauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Phillips</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bolton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Constantine-Paton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="2676" to="2685" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Multiple cellular cascades participate in long-term potentiation and in hippocampus-dependent learning</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baudry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Briz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Bi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">1621</biblScope>
+			<biblScope unit="page" from="73" to="81" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Social isolation during adolescence strengthens retention of fear memories and facilitates induction of late-phase long-term potentiation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">L</forename><surname>You</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Wei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">Y</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="1421" to="1429" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Distinct roles of PKCi/k and PKMf in the initiation and maintenance of hippocampal long-term potentiation and memory</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Q</forename><surname>Ren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Lu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="1954" to="1961" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Drebrin A regulates hippocampal LTP and Hippocampusdependent fear learning in adult mice</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kojima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yasuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hanamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ishizuka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sekino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shirao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">324</biblScope>
+			<biblScope unit="page" from="218" to="226" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Role of inhibitory autophosphorylation of calcium/calmodulin-dependent kinase II (aCAMKII) in persistent ([24 h) hippocampal LTP and in LTD facilitated by novel object-place learning and recognition in mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Goh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Manahan-Vaughan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">285</biblScope>
+			<biblScope unit="page" from="79" to="88" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Developments of a water-maze procedure for studying spatial learning in the rat</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Morris</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci Methods</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="47" to="60" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Overexpression of purinergic P2X4 receptors in hippocampus rescues memory impairment in rats with type 2 diabetes</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">C</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">X</forename><surname>Weng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Bull</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="719" to="732" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Research resource: Loss of the steroid receptor coactivators confers neurobehavioral consequences</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Stashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Mani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>York</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Malley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1776" to="1787" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">A large-scale functional screen identifies Nova1 and Ncoa3 as regulators of neuronal miRNA function</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Sto ¨rchel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Thu</forename><surname>¨mmler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Siegel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Aksoy-Aksel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zampa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Sumer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO J</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="2237" to="2254" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Non-genomic actions of sex steroid hormones</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Simoncini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Genazzani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">148</biblScope>
+			<biblScope unit="page" from="281" to="292" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Ovarian steroids and selective estrogen receptor modulators activity on rat brain NMDA and AMPA receptors</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cyr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Ghribi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Thibault</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Morissette</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Landry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Paolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res Brain Res Rev</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="153" to="161" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Role of steroid therapy after ischemic stroke by n-methyl-daspartate receptor gene regulation</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Tameh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Karimian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zare-Dehghanani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Aftabi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Beyer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Stroke Cerebrovasc Dis</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="3066" to="3075" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Effects of estrogen and aging on synaptic morphology and distribution of phosphorylated Tyr1472 NR2B in the female rat hippocampus</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Waters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mazid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dodos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Puri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">G</forename><surname>Janssen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Morrison</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Aging</title>
+		<imprint>
+			<biblScope unit="volume">73</biblScope>
+			<biblScope unit="page" from="200" to="210" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Nuclear receptor coactivator ACTR is a novel histone acetyltransferase and forms a multimeric activation complex with P/CAF and CBP/p300</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Schiltz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chakravarti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nash</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Nagy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="page" from="569" to="580" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Exome sequencing in multiple sclerosis families identifies 12 candidate genes and nominates biological pathways for the genesis of disease</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Vilarin ˜o-Gu ¨ell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zimprich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Martinelli-Boneschi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Herculano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Matesanz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Genet</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">1008180</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">NCOA3 identified as a new candidate to explain autosomal dominant progressive hearing loss</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Da Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Vlg</forename><surname>Dantas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">U</forename><surname>Alves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Batissoco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Oiticica</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Lawrence</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum Mol Genet</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="3691" to="3705" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

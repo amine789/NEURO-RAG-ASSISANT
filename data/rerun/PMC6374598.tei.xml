@@ -1,0 +1,1631 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Phosphodiesterase 1b (PDE1B) Regulates Spatial and Contextual Memory in Hippocampus</title>
+				<funder>
+					<orgName type="full">Dart NeuroScience, LLC</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2019-02-07">07 February 2019</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Marco</forename><surname>Peters</surname></persName>
+							<email>dr.marco.peters@gmail.com</email>
+							<affiliation key="aff1">
+								<orgName type="department">Arjan Blokland</orgName>
+								<orgName type="institution">Ningbo University</orgName>
+								<address>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="institution">Universitätsklinikum Magdeburg</orgName>
+								<address>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">Maastricht University</orgName>
+								<address>
+									<settlement>Netherlands</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Susan</forename><surname>Mcquown</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Dart NeuroScience, LLC</orgName>
+								<address>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shouzhen</forename><surname>Xia</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Dart NeuroScience, LLC</orgName>
+								<address>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Karsten</forename><surname>Baumgärtel</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Dart NeuroScience, LLC</orgName>
+								<address>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Richard</forename><surname>Barido</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Dart NeuroScience, LLC</orgName>
+								<address>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Gary</forename><surname>Anderson</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Dart NeuroScience, LLC</orgName>
+								<address>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Brian</forename><surname>Dyck</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Dart NeuroScience, LLC</orgName>
+								<address>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Roderick</forename><surname>Scott</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Dart NeuroScience, LLC</orgName>
+								<address>
+									<settlement>San Diego</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Phosphodiesterase 1b (PDE1B) Regulates Spatial and Contextual Memory in Hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2019-02-07">07 February 2019</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">3BDAD566674184D525743374CAC00FE5</idno>
+					<idno type="DOI">10.3389/fnmol.2019.00021</idno>
+					<note type="submission">Received: 19 June 2018 Accepted: 21 January 2019</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:29+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>PDE1</term>
+					<term>PDE1B</term>
+					<term>phosphodiesterase (PDE)</term>
+					<term>memory consolidation</term>
+					<term>spatial memory</term>
+					<term>Barnes Maze</term>
+					<term>hippocampus</term>
+					<term>CIAS</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Augmentation of cyclic nucleotide signaling through inhibition of phosphodiesterase (PDE) activity has long been understood to enhance memory. Efforts in this domain have focused predominantly on PDE4, a cAMP-specific phosphodiesterase implicated in consolidation. But less is known about the function of other PDEs expressed in neuroanatomical regions critical to memory. The PDE1 isoforms are the only PDEs to regulate neuronal cAMP and cGMP levels in a Ca 2+ /Calmodulin (CaM) dependent manner. Here, we show that knock-down of PDE1B in hippocampus of adult mice enhances contextual and spatial memory without effect on non-cognitive behaviors. Pharmacological augmentation of memory in rats was observed with a selective inhibitor of PDE1 dosed before and immediately after training, but not with drug dosed either 1 h after training or before recall. Our data clearly demonstrate a role for the PDE1B isoforms as negative regulators of memory, and they implicate PDE1 in an early phase of consolidation, but not retrieval. Inhibition of PDE1B is a promising therapeutic mechanism for treating memory impairment.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>There is great need for therapies for cognitive deficits in patients suffering from schizophrenia, depression, and neurodegenerative conditions including Alzheimer's and Parkinson's disease. Considerable efforts have focused on targets implicated in dopaminergic (DA) signaling, because of the importance of prefrontal D1 receptors (D1-R) in attention and working memory <ref type="bibr" target="#b0">(Arnsten et al., 1994</ref><ref type="bibr" target="#b1">(Arnsten et al., , 2017;;</ref><ref type="bibr" target="#b12">Goldman-Rakic et al., 2004)</ref>, and of hippocampal D1-R in memory consolidation <ref type="bibr" target="#b28">(O'Carroll et al., 2006;</ref><ref type="bibr" target="#b37">Rossato et al., 2009;</ref><ref type="bibr" target="#b4">Bethus et al., 2010)</ref>. The pro-cognitive effects of D1-R are mediated via g-protein regulation of cyclic adenosine-monophosphate (cAMP) signaling, leading to activation of protein kinase A (PKA) to modulate synaptic plasticity and memory. The actions of cAMP are counteracted by phosphodiesterase (PDE) activity that rapidly hydrolyzes the second messenger and terminates the receptor signal. Inhibitors of the cAMP-specific PDE4 enhance memory and DA signaling <ref type="bibr" target="#b22">(Kuroiwa et al., 2012)</ref>, but the target is associated with dose limiting complications including emesis <ref type="bibr" target="#b7">(du Sert et al., 2012)</ref>. More recently, medicinal chemistry efforts have led to the discovery of selective inhibitors of other PDEs, including the dual substrate specific phosphodiesterases PDE1 and PDE2 <ref type="bibr" target="#b41">(Schmidt, 2010;</ref><ref type="bibr" target="#b26">Maurice et al., 2014)</ref>. First isolated almost 50 years ago from bovine and rat brain <ref type="bibr" target="#b5">(Cheung, 1970;</ref><ref type="bibr" target="#b19">Kakiuchi and Yamazaki, 1970)</ref>, the type 1 phosphodiesterases (PDE1) are characterized by Ca 2+ -dependent stimulation via the Ca 2+ -binding protein calmodulin <ref type="bibr">(CaM)</ref> and are as such the only PDE to regulate neuronal cAMP and cGMP levels in a Ca 2+ -dependent manner <ref type="bibr">(Goraya and Cooper, 2005)</ref>. Three isoforms of CaM-PDEs are expressed in CNS: PDE1A -located most prominently to the CA1-4 area of the hippocampal formation and in cerebral cortex, PDE1Bexpressed prominently in regions with strong dopaminergic innervation such as dentate gyrus, striatum, and in prefrontal cortex, PDE1C -located to cerebellum and olfactory epithelium <ref type="bibr">(Polli and</ref><ref type="bibr">Kincaid, 1992, 1994;</ref><ref type="bibr" target="#b49">Yan et al., 1994</ref><ref type="bibr" target="#b50">Yan et al., , 1996))</ref>. The function of these isoforms is poorly understood. Knockout of PDE1B in mice increases D1R mediated PKA activation, phosphorylation of striatal DARPP-32 (dopamine and cAMP regulated phosphoprotein), and it causes exaggerated locomotor responses to methamphetamine administration <ref type="bibr" target="#b34">(Reed et al., 2002;</ref><ref type="bibr" target="#b10">Ehrman et al., 2006;</ref><ref type="bibr" target="#b42">Siuciak et al., 2007)</ref>. This phenotype is overall consistent with coupling of PDE1B to D1R within the direct pathway in striatum <ref type="bibr" target="#b27">(Nishi and Snyder, 2010)</ref>. Initial studies on PDE1B knockout mice reported spatial learning deficits in the Morris Water Maze <ref type="bibr" target="#b34">(Reed et al., 2002)</ref>, but these findings were not corroborated in subsequent studies <ref type="bibr" target="#b10">(Ehrman et al., 2006;</ref><ref type="bibr" target="#b42">Siuciak et al., 2007)</ref> -leaving the role of PDE1B in memory unclear.</p><p>Here, we address the function of PDE1B in spatial and contextual memory. We show that RNA interference knockdown of PDE1B in hippocampus enhances memory, and we provide pharmacological evidence for a specific role for PDE1 in memory consolidation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MATERIALS AND METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experimental Subjects</head><p>All animal work adhered to protocols approved by the IACUC committee of Dart NeuroScience, LLC and followed the guidance of the National Research Council Guide for the Care and Use of Laboratory Animals <ref type="bibr">Studies (2011)</ref>. We used male C57Bl/6 × 129SvTac hybrid mice (Taconic Farms) for Pde1b knockdown and memory studies, and male Long-Evans rats (Envigo, United States) for pharmacology. Mice were housed in groups of four, and rats in groups of two, maintained on a 12 h light/dark schedule, and allowed ad libitum access to food and water. Experiments were conducted on 3-6 month old male mice during the light phase. Rats were 360-430 g (approximately 3 month old) at the initiation of study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Contextual Fear Conditioning Task (cFC)</head><p>Fear conditioning was conducted using conditioning chambers fitted with a stainless-steel grid floor through which footshocks can be delivered (mice: Coulbourn Instruments, PA, United States; rats: Med Associates Inc., VT, United States). Protocols were developed to demonstrate the effect of intrahippocampal manipulations, including post-trial inhibition of PDE4 by Rolipram <ref type="bibr" target="#b25">(Li et al., 2011)</ref> and blocking NMDA receptors prior to training (data not shown). Training consisted of placing an animal in the chamber and after 120 s delivering two (to induce a weak memory) electrical footshocks (2 s duration; 0.4 mA) separated by a 60 s inter-trial interval (ITI).</p><p>Experimental subjects were returned to the home cage 30 s after the final footshock. The percentage of time spent freezing during 3 min of re-exposure to the training context as a measure of memory was recorded automatically using Video Freeze software. Based on prior experiments, sample size was set to detect a 22% difference in freezing in mouse cFC (shRNA) with power = 0.8 in mouse cFC (shRNA), and a 25% difference in freezing in rat cFC (pharmacology) with power = 0.9.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Open Field Exploration</head><p>Mice were allowed to explore square open field chambers (40 cm W × 40 cm D × 35 cm H) filled with cobb bedding under dim light (60 lux) for 10 min each day on two consecutive days. Mice were placed in the arena and motion was recorded automatically using EthoVision 8.5 tracking software (Noldus Information Technology, Netherlands). We calculated the distance moved across the arena as a measure of horizontal activity, and the time spent in the center or perimeter of the arena as a measure of anxiety related behavior.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spatial Memory in the Barnes Maze</head><p>All studies were carried out on a circular platform (36" in diameter) with 20 holes (2" in diameter) around the perimeter (San Diego Instruments, United States). A removable escape box was placed beneath the target hole. Overhead lights provided motivation for the animal to seek the escape box. Several large, salient objects were placed around the maze to provide proximal visual cues. A camera was suspended from the ceiling above the platform to permit automated tracking of experimental subjects. Before the first training trial, mice were familiarized to escape the maze by placing the subject directly in front of the target position and guiding the animal into the escape box in a nocue environment. At the start of each training trial, mice were placed in the center of the platform inside an opaque start tube for 15 s and then released. The trial ended when the subject entered the escape box. If at the end of 300 s the subject had not found the escape box, the mouse was guided to it and a latency of 300 s was scored. Latency to escape and errors were scored as measures of acquisition. Mice remained in the escape box 30 s before returning to the home cage. The maze and escape box were cleaned with 70% ethanol solution to dissipate odor cues and provide a standard olfactory context for each trial. Escape holes were counterbalanced across the experiment. Training was conducted twice a day with an ITI of one min for two days. Twenty-four hour later a probe-test was conducted. The escape box was removed and the mouse's exploration monitored for 120 s. Locomotion during the 120 s probe-trial, time spent in the correct quadrant (TQ), number of errors prior to the first correct escape visit, and search strategy were determined. All trials were tracked and recorded by EthoVision 8.5 (Noldus, Inc.).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In vivo RNA Interference</head><p>All vectors were constructed at Vector Biolabs (Malvern, PA, United States). AAV2 ITR containing plasmids (Vector Biolabs) were packaged with AAV5 capsid. shRNA targeting Pde1b (TRCN0000115001, target sequence: GCCTCCAAGTTTCTAAGCAAT) was expressed from a U6 promoter. eGFP (to monitor in vivo transduction by AAV5) was co-expressed from a CAG promoter (a hybrid of the CMV early enhancer element and chicken beta-actin promoter, Vector Biolabs Cat. No: 7073) contained in the same vector. shRNA targeting eGFP (RHS4459, target sequence: TACAACAGCCACAACGTCTAT) was used to control for non-specific effects of viral transduction and shRNA expression on memory formation. The Efficiency to knock-down Pde1b mRNA was confirmed in cultured mouse hippocampal neurons in vitro using RT-PCR on a StepOnePlus Real-Time PCR System (Thermo Fisher Scientific). Data was normalized to Gapdh and CT values were determined relative to control. For virus injection, mice were anesthetized with a Ketamine/Xylazine anesthetic (100 mg/kg, 10 mg/kg), core body temperature maintained throughout the surgery using a heat blanket, and an ophthalmic ointment applied. Bregma and lambda were leveled to the same plane, as were two points 2 mm of each side of the midline. Holes were drilled at stereotactic coordinates AP = -1.5 mm, Lateral = ±1.5 mm and the injection cannula was lowered 1.75 mm below the surface of the skull. One microliter of virus was injected bilaterally at a rate of 0.5 µl/min, and after 1 min the cannula was pulled up to -1.5 mm and another 1 µl was injected (5 × 10 10 AAV particles). After an additional 1 min the cannula was removed, a thin layer of bone wax applied, the skin closed above the scalp, and post-surgery care provided. Mice were allowed to recover for 14-21 days prior to experimentation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Drug Treatment</head><p>6-(4-Methoxybenzyl)-9-((tetrahydro-2H-pyran-4-yl)methyl)-8, 9,10,11-tetrahydro-pyrido[4' ,3':4,5]thieno[3,2-e][1,2,4]triazolo [1,5-c]pyrimidin-5(6H)-one (compound 16-k, referred to as DNS-0056, ref. 25) was used to test the effects of pharmacological inhibition of PDE1 on contextual memory in rat. The drug was formulated in a vehicle of 10% DMSO, 30% PEG 400 and 60% saline, and administered orally at a dose of 0.3 mg/kg in a volume of 2 ml/kg. The same dose of DNS-0056 was previously shown to enhance object recognition memory in rats. Pharmacokinetic properties and PDE-selectivity of DNS-0056 are described in <ref type="bibr">Dyck et al. (2017a)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunohistochemistry</head><p>Anesthetized mice were transcardially perfused with PBS for 2 min followed by 4% PFA for 5 min, and brains post-fixed overnight in 4% PFA. Free-floating 50 µm coronal sections were prepared using a vibratome. Sections were blocked and permeabilized with 1% Triton X, 10% normal goat serum in PBS (pH7.4) for 1 h at room temperature and stained with anti-PDE1B rabbit polyclonal antibody (Cell signaling; 1:750) over night at 4 • C. Sections were washed in PBS three times for 10 min and then stained with Alexafluor 546 goat anti-rabbit secondary antibody (Molecular probes; 1:1,000) using the same blocking solution for 3 h at room temperature. After a series of washes with PBS sections were mounted using a DAPI containing ProLong mounting agent (Invitrogen; 1:1,000). Slide mounted sections were imaged using a Zeiss LSM 780 confocal microscope using a 10× objective and Zen software (Zeiss, Jena, Germany). Image analysis was performed using the MetaMorph Microscopy Automation and Image Analysis software package (Molecular Devices, Sunnyvale, CA). Total signal intensity in the dentate gyrus was normalized to the superior half of the striatum for each image. At least six images were averaged for each individual mouse. Only images with GFP expression in the dentate gyrus were included in the analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical Analysis</head><p>All experiments and analysis were performed blind to the treatment condition. Behavioral and biochemical data were analyzed by unpaired t-test (where appropriate) or by ANOVA, followed by post-hoc analysis to interrogate differences amongst individual treatment groups. Values greater than three standard deviations from the mean of each group were excluded as statistical outliers. Distribution of search patterns in the Barnes Maze were analyzed by Chi-squared test. Error bars represent s.e.m. in all figures.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head><p>To target PDE1B selectively we designed a short hairpin RNA, packaged it into AAV5, and tested it in cultures of hippocampal neurons (Figure <ref type="figure" target="#fig_0">1A</ref>). When compared to shGFP control transfected neurons, Pde1b mRNA levels were reduced by 75% within 1 week of viral transduction (4d: 45.4%, 7d: 25.0% of control). We then stereotactically injected the AAV5 containing the shRNA constructs into the hippocampus of mice and tested knockdown of PDE1B protein approximately 3 weeks later (Figure <ref type="figure" target="#fig_0">1B</ref>). GFP, co-expressed from AAV5, indicated widespread transduction of neurons in the hippocampal formation with prominent labeling of granule cells in DG in vivo. The ratio of PDE1B protein expressed in DG vs. striatum (STR) was significantly reduced in shPde1b treated mice when compared to shGFP controls (t(25) = 2.93, p &lt; 0.01), indicating knockdown of PDE1B in vivo.</p><p>Constitutive <ref type="bibr" target="#b34">(Reed et al., 2002;</ref><ref type="bibr" target="#b42">Siuciak et al., 2007)</ref> as well as conditional <ref type="bibr" target="#b17">(Hufgard et al., 2017)</ref> PDE1B knockout mice exhibit altered exploratory activity in the open field. We therefore asked if selectively targeting PDE1B in hippocampus of adult mice causes locomotor effects that may confound analysis of a role in memory using the current approach. shPde1b treated mice and controls were allowed to explore an open field environment and activity monitored for 10 min (Figure <ref type="figure" target="#fig_0">1C</ref>). There was no difference in ambulation as a measure of overall activity (effect of trial: F (9,342) = 29.72, p &lt; 0.0001; effect of gene and interaction: not significant; RM-ANOVA), or in the time spent exploring the center zone of the arena as a measure of putative anxiogenic effects. We thus continued to test the effects of hippocampal knockdown on contextual fear conditioning, memory of which is disrupted by hippocampal lesions <ref type="bibr" target="#b31">(Phillips and LeDoux, 1992)</ref>. Mice were trained with 2 CS-US pairings to induce a weak memory in controls, and tested 24 h later. A significant treatment effect on contextual fear was observed (one-way ANOVA: F (2,44) = 4.07, p &lt; 0.05). Post hoc analysis revealed that shPde1b treated mice froze significantly more than sham controls upon re-exposure to the training context (p &lt; 0.05; Dunnett's multiple comparison's test), while no difference was found between shGFP and sham treated mice. We repeated the experiment to compare the AAV-shRNA treated groups only, and significantly more freezing was observed after shPde1b treatment (data not shown). Thus, hippocampal knockdown of PDE1B enhances contextual memory in mice.</p><p>To explore the role of PDE1B in spatial memory, we tested AAV5 treated mice in the Barnes Maze (Figure <ref type="figure" target="#fig_1">2</ref>). We designed a protocol that allowed us to determine treatment effects on acquisition and retention of spatial memory by training our mice for 2 days with 2 trials each day, spaced by a 1 min ITI. This was then followed by a probe test 24 h later to assess long-term retention of spatial information. In the Barnes Maze test of spatial memory, mice tend to first randomly explore the maze but then resort to serial sampling of escape locations, and finally employ spatial strategies to navigate to the correct escape when released from the start location at the center of the maze (Figure <ref type="figure" target="#fig_1">2A</ref>; <ref type="bibr" target="#b2">Bach et al., 1999)</ref>. Our mice quickly learned to escape from the maze with shorter latencies and less errors observed on the second trial of each day when compared to the first, but there was no difference in the latency to escape or in the number of errors made prior to escape between treatment groups -indicating normal acquisition and working memory (effect of trial: latency F (3,297) = 41.13, errors: F (3,297) = 82.99, p &lt; 0.0001 for both; effect of gene and interaction: not significant, RM-ANOVA; Figures <ref type="figure" target="#fig_1">2B</ref>,<ref type="figure">C</ref>). In the probe-trial, both treatment groups explored the maze and traveled an equal distance across the 2 min trial (Figure <ref type="figure" target="#fig_1">2D</ref>). However, Pde1b shRNA treated mice made significantly less errors before the first approach to the correct escape hole indicating enhanced memory (t(99) = 3.50, p &lt; 0.001; Figure <ref type="figure" target="#fig_1">2E</ref>). In addition, knockdown of PDE1B was associated with increased spatial searching, as Pde1b shRNA treated mice spent significantly more time in the quadrant where the escape was during training (target quadrant: t(198) = 2.25, p &lt; 0.5; opposite quadrant: t(198) = 1.42, p = 0.16; Figure <ref type="figure" target="#fig_1">2F</ref>). A Chi-squared analysis of the distribution of search strategies employed in the probe-trial revealed a significant shift toward spatial in PDE1B knockdown mice -consistent with hippocampal enhancement (shGFP: 14 spatial, 18 serial, 19 random; shPde1b: 30 spatial, 11 serial, 9 random; χ 2 = 11.07, p &lt; 0.01; Figure <ref type="figure" target="#fig_1">2G</ref>). Thus, shRNA knockdown of PDE1B enhanced long-term retention of memory and improved spatial navigation in the Barnes Maze test.</p><p>AAV mediated in vivo knockdown indicated to us that PDE1B constrains memory formation in the hippocampus, but -because target expression was reduced prior to learning -the effect of PDE1B on encoding, consolidation, and retrieval cannot be differentiated. Thus, we reverted to pharmacological block to more accurately time PDE1B inhibition (Figure <ref type="figure" target="#fig_2">3</ref>). We used the novel selective PDE1 inhibitor DNS-0056 -previously demonstrated to facilitate object recognition memory in rats when dosed before training (compound 16-k in <ref type="bibr">Dyck et al. (2017a)</ref>. Long-Evans rats were given drug, fear conditioned with 2 CS-US pairings, and contextual long-term memory was then tested on the next day. DNS-0056 dosed 1 h prior to training significantly enhanced memory 24 h later (t(62) = 2.88, p &lt; 0.01), but the drug had no effect on acquisition of contextual fear as evident by similar freezing during the ITI and immediately after the second foot-shock (post-US; Figure <ref type="figure" target="#fig_2">3A</ref>). DNS-0056 did not affect baseline locomotion or perception of foot-shock during conditioning, indicating that the drug did not exert obvious sensory-motor effects, consistent with previous observations (Figure <ref type="figure" target="#fig_2">3B</ref>; <ref type="bibr">Dyck et al., 2017a)</ref>. We then proceeded to test the role of PDE1B in consolidation, and dosed DNS-0056 either immediately or 1 h after learning (Figure <ref type="figure" target="#fig_2">3C</ref>). When DNS-0056 was administered immediately after contextual conditioning, a significant enhancement of 24 h memory was observed (t(62) = 2.12, p &lt; 0.05). However, drug given 1 h after training had no effect. In addition, effects on late consolidation were absent when drug was given 3 h after training (data not shown). Finally, we dosed DNS-0056 1 h prior to the memory test on day two. Here again, there was no effect of PDE1B inhibition, indicating that memory recall was not affected. Thus, pharmacological inhibition of PDE1B enhanced consolidation when dosed shortly after learning, but it had no direct effect on memory retrieval.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head><p>Our results reveal a role for hippocampal PDE1B as a negative regulator of contextual and spatial memory. Intra-hippocampal Freezing during the 24-h retention test is shown (n = 32 per group/time-point). Drug dosed immediately after training significantly enhanced 24-h retention of contextual fear, but no effect was seen when drug was dosed either 60 min after training, or 60 min before the memory test on day two. Mean ± s.e.m. are shown. Significant differences from vehicle control are indicated by an asterisk ( * ).</p><p>knockdown yielded a clear improvement in one-day memory in the contextual fear conditioning task, with no apparent effect on locomotor activity or anxiety related phenotypes. In the Barnes Maze test of spatial memory, memory was enhanced one-day after the end of a two-day training paradigm and this enhancement coincided with a shift toward spatial search strategies in Pde1b shRNA knock-down mice. In addition, pharmacological block of PDE1B at or shortly after training enhanced contextual memory in rats. However, in contrast to inhibitors of PDE2 or PDE4 <ref type="bibr" target="#b40">(Rutten et al., 2007;</ref><ref type="bibr" target="#b30">Peters et al., 2014)</ref>, PDE1 inhibition did not augment memory when dosed 1-3 h after training. The pharmacological data implicate PDE1 in an early phase of consolidation in the hippocampus, a function that appears distinct from other PDEs.</p><p>To our knowledge, the data presented here provide the first clear evidence for a role of PDE1B as a negative regulator of declarative memory. Few suitable compounds exist to interrogate the effects of PDE1 inhibition on memory in animals. Vinpocetine, often cited as a selective PDE1 inhibitor, has only weak activity at this enzyme (PDE1 IC 50 = 14 µM) <ref type="bibr" target="#b15">(Hagiwara et al., 1984)</ref>. Moreover, it has considerable off-target activity, binding several other targets with comparable or greater affinity, including benzodiazepine, adrenergic, dopaminergic and adenosine receptors, several ion channels and the IκB kinase <ref type="bibr" target="#b13">(Gulyás et al., 2005;</ref><ref type="bibr" target="#b18">Jeon et al., 2010;</ref><ref type="bibr" target="#b9">Dyck et al., 2017b)</ref>. While vinpocetine improves spatial memory in rodent models and may increase some measures of cognition in humans, attributing these effects exclusively to PDE1 pharmacology is not possible <ref type="bibr" target="#b6">(DeNoble, 1987;</ref><ref type="bibr" target="#b45">Szatmari and Whitehouse, 2003)</ref>. A better compound was disclosed in 2016 by Intra-Cellular Therapies Inc. (ITI) <ref type="bibr" target="#b24">(Li et al., 2016;</ref><ref type="bibr" target="#b43">Snyder et al., 2016)</ref>. This compound (ITI-214) potently inhibits all three PDE1 isoforms and it shows greater than 100-fold selectivity for PDE1B over all other non-PDE1 isoforms with minimal reported off-target activity. In a test of rat object recognition memory, ITI-214 augmented memory at 1 or 3 mg/kg when dosed before training, 3 h after training, or before testing. Additional studies demonstrated a reversal of MK-801 induced working memory deficits in a T-maze spontaneous alternation task, here again at doses of 1-3 mg/kg <ref type="bibr" target="#b29">(Pekcec et al., 2018)</ref>. In contrast, DNS-0056 only enhanced contextual memory when given either before or immediately after acquisition of contextual fear. While differences in the role of PDE1 in object recognition and contextual memory cannot be entirely excluded, it appears more likely that the discrepancy arises from the much higher exposures of ITI-214 needed for memory enhancement. Total (C p ) and free (C p,free ) plasma levels after 3 mg/kg were estimated at 59 and 0.12 nM, and total brain (C b ) levels of 41 nM based on a B/P of 0.7, respectively <ref type="bibr" target="#b24">(Li et al., 2016;</ref><ref type="bibr" target="#b43">Snyder et al., 2016)</ref>. The free plasma concentration of ITI-214 is close to the PDE1 Ki values (0.034-0.38 nM) and well below that of other PDEs, but C p is close to Ki for inhibition of PDE4D (33 nM, also see discussion by <ref type="bibr" target="#b24">Li et al., 2016)</ref>. PDE4 inhibitors have been demonstrated to facilitate memory at total brain concentrations at or below Ki for PDE4D <ref type="bibr" target="#b30">(Peters et al., 2014;</ref><ref type="bibr" target="#b47">Vanmierlo et al., 2016)</ref>. Notably, effects of low doses of Rolipram on late consolidation have been reported repeatedly (for example, see <ref type="bibr" target="#b39">Rutten et al., 2006</ref><ref type="bibr" target="#b40">Rutten et al., , 2007))</ref>. Thus, while PDE1 pharmacology certainly contributes to the effects of ITI-214, additive effects of PDE4 inhibition cannot be excluded. Such 'off-target' activity is less likely to underlie DNS-0056, effective at total brain concentrations approximately 4× the IC50 to block PDE1B but far below the IC50 for PDE4D (9.3 µM; <ref type="bibr" target="#b2">Bach et al., 1999)</ref>. In support of this, a related PDE1 inhibitor (example 16-j; <ref type="bibr">Dyck et al., 2017a)</ref> also enhanced contextual memory at C b close to the IC50 for PDE1B (unpublished observation). Despite of the long history of PDE research in both academic and drug discovery settings, few studies have examined the role of the individual PDE isoforms in distinct anatomical regions using molecular genetics. The PDE genes are evolutionary conserved and it is unlikely that their function is redundant. Hippocampal and cortical knockdown of the cAMP specific PDE4D enhances both spatial and contextual memory, and it is associated with increased spine formation, neurogenesis and synaptic plasticity <ref type="bibr" target="#b38">(Rutten et al., 2008;</ref><ref type="bibr" target="#b25">Li et al., 2011;</ref><ref type="bibr" target="#b3">Baumgärtel et al., 2018)</ref>. Ectopic expression of PDE4A5 impairs memory <ref type="bibr" target="#b16">(Havekes et al., 2016)</ref>, and induction of the isoform underlies sleep deprivation induced memory impairment <ref type="bibr" target="#b48">(Vecsey et al., 2009)</ref>. PDE2A, another major target for drug-development, is expressed in a conserved manor amongst mammalian species including in human brain <ref type="bibr" target="#b44">(Stephenson et al., 2009)</ref>. But homozygous knockout is lethal and pharmacological assessment of its role in cognition have largely relied on a single tool compound -Bay 60-7550 <ref type="bibr" target="#b41">(Schmidt, 2010)</ref>. PDE1B knockout in mice impairs acquisition in the Morris Water Maze <ref type="bibr" target="#b34">(Reed et al., 2002)</ref>. The phenotype is opposite to what is shown here, a difference likely explained by neurodevelopmental complications or inverted-U shaped effects. Importantly, however, SKF81297 induced PKA phosphorylation of pSer 845 GluR1 and pThr 34 DARPP-32 is augmented in these mice -indicating coupling of PDE1B to D1-R.</p><p>Inhibitors of PDE1B may be particularly suited for the treatment of cognitive impairment associated with schizophrenia (CIAS). Current drugs for treating Schizophrenia exert their antipsychotic action via blocking D2 receptors (e.g., Haloperidol) and 5HT-2A receptors (e.g., Risperidone), but they do not affect memory and attentional deficits in patients which are relatively resistant to standard treatment. Pharmacological activation of D1-R has long been considered a possible path toward treating CIAS. Non-clinical studies recently demonstrated the involvement of hippocampal dopaminergic innervations originating in locus coeruleus in spatial object recognition <ref type="bibr" target="#b20">(Kempadoo et al., 2016)</ref>, as well as in consolidation in a translationally relevant test of 'everyday' spatial memory <ref type="bibr" target="#b46">(Takeuchi et al., 2016)</ref>. This enhancement was blocked by hippocampal D1/5 receptor inhibition, thereby establishing pro-mnemonic effects of D1-R activation. Whether the promnemonic effect of PDE1B inhibition on memory requires D1-R is currently unknown, but knockout mice exhibit increased D1-R signaling <ref type="bibr" target="#b34">(Reed et al., 2002)</ref>. Abnormal dopamine modulation in the prefrontal cortex of patients with schizophrenia might influence the signal-to-noise ratio in this area and so contribute to the clinical symptoms of schizophrenia (for review, see <ref type="bibr" target="#b35">Rolls et al., 2008)</ref>. D1-R activation increases NMDA and GABA conductance, and a recent clinical study of intravenous agonist dihydrexidine showed enhanced verbal working memory in schizotypal personality disorder, albeit with side-effects including sedation and cardio-vascular effects <ref type="bibr" target="#b36">(Rosell et al., 2015;</ref><ref type="bibr" target="#b1">Arnsten et al., 2017)</ref>. To date, no clinical trials testing the effects of PDE1 inhibitors in schizophrenic patients have been reported.</p><p>However, molecules have advanced to phase 1 safety testing in humans <ref type="bibr" target="#b9">(Dyck et al., 2017b)</ref>.</p><p>In addition to Schizophrenia, PDE1 inhibitors may have therapeutic benefits in mild-cognitive impairment associated with Parkinson's disease (Parkinson's MCI), Alzheimer's disease, and cognitive deficits in major depressive disorder (MDD; <ref type="bibr" target="#b17">Hufgard et al., 2017)</ref>. However, additional work will be required to determine the mechanistic and behavioral impact of PDE1 inhibition in the context of disease. A better understanding of the mode of activation of PDE1 by Ca 2+ /CaM and the impact of altered Ca 2+ -homeostasis in neurodegenerative disease <ref type="bibr">(Goraya and Cooper, 2005;</ref><ref type="bibr" target="#b11">Gleichmann and Mattson, 2011)</ref>, of the role of PDE1 in neurogenesis and its contribution to neuropsychiatric conditions and MDD <ref type="bibr" target="#b10">(Ehrman et al., 2006;</ref><ref type="bibr" target="#b25">Li et al., 2011;</ref><ref type="bibr" target="#b21">Kheirbek et al., 2012)</ref>, and PDE1 modulation of synaptic transmission, plasticity, and spine morphology in disease relevant brain areas (also see, <ref type="bibr" target="#b29">Pekcec et al., 2018)</ref> will be paramount. Relevant additional cognitive studies could include evaluating the role of PDE1 in attention and working memory <ref type="bibr" target="#b29">(Pekcec et al., 2018)</ref>, reward circuits, goal directed learning, as well as the impact on the filtering of relevant and interfering information during memory performance (pattern separation)which is impaired in MDD, schizophrenia, and aMCI <ref type="bibr" target="#b23">(Leal and Yassa, 2018)</ref>.</p><p>We have shown here that PDE1B is a key regulator of longterm memory in the hippocampus. PDE1B contributes to an early phase of memory consolidation with possibly additional roles in attention and working memory. Further investigation of this novel target for cognitive enhancement, and translational research to determine its utility for treating patients suffering from cognitive impairment, is clearly warranted.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SIGNIFICANCE STATEMENT</head><p>There is great need for memory augmenting therapies for patients suffering from cognitive impairment. Drug discovery has been focused on the development of phosphodiesterase inhibitors with memory enhancing properties. PDE4 inhibitors are well known to enhance memory, but the target is associated with dose limiting complications such as emesis and gastrointestinal effects. More recently, medicinal chemistry efforts have led to the discovery of selective inhibitors of other PDEs, including PDE1. However, the role of the PDE1 isoforms in memory is poorly understood as knockout mice suffer from memory deficits, and pharmacological proof may be confounded by compound selectivity. Our work clarifies the role of the PDE1B isoforms in hippocampus, and we show that PDE1 regulates early consolidation using a selective inhibitor. This work establishes the enzyme as a target for enhancement of hippocampal memory, and the findings are of relevance for the development of drugs to treat memory deficits in schizophrenia, depression, and neurodegenerative conditions.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1 |</head><label>1</label><figDesc>FIGURE 1 | Effects of intra-hippocampal RNAi knock-down of PDE1B on open field exploration and contextual fear memory. (A) Pde1b mRNA levels measured in hippocampal cultures treated with shGFP control or shPde1b expressing AAV5 (n = 4 per treatment). PDE1B was efficiently targeted by the shRNA. (B) PDE1b protein expression 3 weeks after transfection with shPde1b or control AAV. Left: Box and whisker plots showing the expression of PDE1B in DG normalized to staining intensity in STR of the same animals (shGFP: n = 12; shPde1b: n = 15). A significant reduction in the relative expression of PDE1B protein between DG and STR was observed after shPde1b treatment. Right: Example image showing green fluorescence derived from a GFP marker co-expressed form the AAV5-shRNA vector, and PDE1B protein expression. (C) Open field exploration in mice treated with shPde1b (n = 20) or shGFP control (n = 20) virus. Left: Ambulation over the 10 min trial duration. Right: Time in the center and periphery of the open field. No difference was found between treatment groups. (D) Contextual fear memory was enhanced by PDE1B knockdown. Time spent freezing upon re-exposure to the training context is shown. shPde1b (n = 17), but not shGFP (n = 17), treated mice froze significantly more than sham controls (n = 13) on test. The mean ± s.e.m. is shown for all groups. Significant differences from vehicle control are indicated by an asterisk ( * ).</figDesc><graphic coords="4,101.98,69.02,389.27,366.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>FIGURE 2 |</head><label>2</label><figDesc>FIGURE 2 | Effects of intra-hippocampal shRNA PDE1B knockdown on spatial memory in the Barnes Maze in mice. (A) Search strategies employed in the Barnes Maze test. Mice randomly sample escape holes first, but then quickly revert to serial sampling and finally employ spatial search strategies as training progresses. (B) Escape latencies during the 4 acquisition trials, two each day separated by a 1 min ITI, did not differ between the treatment groups. (C) The number of errors prior to the correct escape did not differ amongst the treatment groups. Both shPde1b (n = 50) and shGFP control (n = 51) virus treated mice improved within each training day, indicating normal working memory. D-G) A 2 min probe-test was conducted 24 h after the 4th acquisition trial. (D) Locomotion during probe-test did not differ between the treatment groups. (E) shPde1b treated mice made significantly less errors before approaching the correct (trained) escape hole. (F) shPde1b mice spent significantly more time in the quadrant that contained the trained escape hole than shGFP controls. (G) Proportion of mice using random, serial, and spatial sampling strategies. A larger proportion of shPde1b treated mice utilized spatial search strategies. Mean ± s.e.m. are shown. Significant differences from vehicle control are indicated by an asterisk ( * ).</figDesc><graphic coords="5,104.28,69.02,384.65,535.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIGURE 3 |</head><label>3</label><figDesc>FIGURE 3 | Effect of the PDE1 inhibitor DNS-0056 on acquisition, consolidation, and retrieval of contextual memory in rats. (A) 2× trial training 60 min after p.o. administration of DNS-0056 (n = 32) or vehicle (n = 32), and subsequent 24-h memory test. DNS-0056 did not affect freezing during the acquisition of contextual fear, but significant enhancement was seen in the long-term memory test. (B) Response to foot-shock during cFC training, 60 min after a p.o. dose of DNS-0056. The drug did not affect baseline motion or shock US perception. (C) Post-trial dosing of DNS-0056 or vehicle.Freezing during the 24-h retention test is shown (n = 32 per group/time-point). Drug dosed immediately after training significantly enhanced 24-h retention of contextual fear, but no effect was seen when drug was dosed either 60 min after training, or 60 min before the memory test on day two. Mean ± s.e.m. are shown. Significant differences from vehicle control are indicated by an asterisk ( * ).</figDesc><graphic coords="6,317.95,69.02,216.00,392.56" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Frontiers in Molecular Neuroscience | www.frontiersin.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>February 2019 | Volume 12 | Article 21</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>ACKNOWLEDGMENTS</head><p>We would like to thank <rs type="person">Andrea Green</rs>, <rs type="person">Karly Maruyama</rs>, and <rs type="person">Robert Johnson</rs> for help with surgeries. <rs type="person">Diana Hornberger</rs> for help with behavioral analysis, and <rs type="person">Damian Wheeler</rs> and <rs type="person">Jennifer Lapira</rs> for characterizing Pde1b mRNA knockdown in cultured hippocampal neurons.</p></div>
+			</div>
+			<div type="funding">
+<div><head>FUNDING</head><p>This study was funded by the <rs type="funder">Dart NeuroScience, LLC</rs>. The funder was not involved in the study design or collection, analysis, or interpretation of the data.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of Interest Statement:</head><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AUTHOR CONTRIBUTIONS</head><p>MP designed the research and wrote the manuscript with input from BD and KB. RS designed the research and edited the manuscript. SX, KB, SM, RB, and GA conducted the research.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Dopamine D1 receptor mechanisms in the cognitive performance of young adult and aged monkeys</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Arnsten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">X</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Goldman-Rakic</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF02245056</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page" from="143" to="151" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Novel dopamine therapeutics for cognitive deficits in schizophrenia</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Arnsten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Girgis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Mailman</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.biopsych.2015.12.028</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="67" to="77" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Agerelated defects in spatial memory are correlated with defects in the late phase of hippocampal long-term potentiation in vitro and are attenuated by drugs that enhance the cAMP signaling pathway</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Bach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Barad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Son</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">F</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Shih</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.96.9.5280</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="5280" to="5285" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">PDE4D regulates spine plasticity and memory in the retrosplenial cortex</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Baumgärtel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hornberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lapira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rex</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Wheeler</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-018-22193-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">3895</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Dopamine and memory: modulation of the persistence of memory for novel hippocampal NMDA receptor-dependent paired associates</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Bethus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.2721-09.2010</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="1610" to="1618" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Cyclic 3&apos; ,5&apos;-nucleotide phosphodiesterase. Demonstration of an activator</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">Y</forename><surname>Cheung</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-291X(70)90747-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Biophys. Res. Commun</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="533" to="538" />
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Vinpocetine enhances retrieval of a step-through passive avoidance response in rats</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">J</forename><surname>Denoble</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0091-3057(87)90552-1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacol. Biochem. Behav</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="90552" to="90553" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Predicting the emetic liability of novel chemical entities: a comparative study</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">P</forename><surname>Du Sert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Holmes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Wallis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Andrews</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1476-5381.2011.01669.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">165</biblScope>
+			<biblScope unit="page" from="1848" to="1867" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Discovery of selective phosphodiesterase 1 inhibitors with memory enhancing properties</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Dyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Branstetter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gharbaoui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Hudson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Breitenbucher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Gomez</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.7b00302</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="3472" to="3483" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">PDE1 inhibition: potential for the treatment of cognitive impairment</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Dyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Peters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Breitenbucher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Med. Chem. Rev</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="25" to="42" />
+			<date type="published" when="2017">2017b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Phosphodiesterase 1B differentially modulates the effects of methamphetamine on locomotor activity and spatial learning through DARPP32-dependent pathways: evidence from PDE1B-DARPP32 double-knockout mice</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Ehrman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Schaefer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Gudelsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Reed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Fienberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1601-183X.2006.00209.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Brain Behav</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="540" to="551" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Neuronal calcium homeostasis and dysregulation</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gleichmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Mattson</surname></persName>
+		</author>
+		<idno type="DOI">10.1089/ars.2010.3386</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Antioxid. Redox Signal</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="1261" to="1273" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Targeting the dopamine D1 receptor in schizophrenia: insights for cognitive dysfunction</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Goldman-Rakic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Castner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Svensson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Siever</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">V</forename><surname>Williams</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cellsig.2004.12.017</idno>
+		<idno>doi: 10.1016/j.cellsig.2004.12.017</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology</title>
+		<editor>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Goraya</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Cooper</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">174</biblScope>
+			<biblScope unit="page" from="789" to="797" />
+			<date type="published" when="2004">2004. 2005</date>
+		</imprint>
+	</monogr>
+	<note>Ca2+-calmodulin-dependent phosphodiesterase (PDE1): current perspectives Cell Signal.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gulyás</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Halldin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Banati</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Shchukin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Finnema</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">vinpocetine: a prospective peripheral benzodiazepine receptor ligand for primate PET studies</title>
+		<idno type="DOI">10.1016/j.jns.2004.11.032</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="219" to="223" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Effects of vinpocetine on cyclic nucleotide metabolism in vascular smooth muscle</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hagiwara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Endo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hidaka</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-2952(84)90240-5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="453" to="457" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Compartmentalized PDE4A5 signaling impairs hippocampal synaptic plasticity and long-term memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Tolentino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Bruinenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Tudor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.0248-16.2016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="8936" to="8946" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Phosphodiesterase-1b deletion confers depression-like behavioral resistance separate from stressrelated effects in mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Hufgard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">V</forename><surname>Vorhees</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/gbb.12391</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Brain Behav</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="756" to="767" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Vinpocetine inhibits NF-kappaB-dependent inflammation via an IKKdependent but PDE-independent mechanism</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Jeon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Aizawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Jono</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Kwon</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0914414107</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="9795" to="9800" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Calcium dependent phosphodiesterase activity and its activating factor (PAF) from brain studies on cyclic 3&apos; ,5&apos;nucleotide phosphodiesterase</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kakiuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Yamazaki</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-291X(70)90199-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem. Biophys. Res. Commun</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="1104" to="1110" />
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Dopamine release from the locus coeruleus to the dorsal hippocampus promotes spatial learning and memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Kempadoo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">V</forename><surname>Mosharov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sulzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1616515114</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="14835" to="14840" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Neurogenesis and generalization: a new approach to stratify and treat anxiety disorders</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Kheirbek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Klemenhagen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sahay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.3262</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="1613" to="1620" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Phosphodiesterase 4 inhibition enhances the dopamine D1 receptor/PKA/DARPP-32 signaling cascade in frontal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kuroiwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shuto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fukuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yanagawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Benavides</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00213-011-2436-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">219</biblScope>
+			<biblScope unit="page" from="1065" to="1079" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Integrating new findings and examining clinical applications of pattern separation</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Leal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41593-017-0065-1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="163" to="173" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Discovery of potent and selective inhibitors of phosphodiesterase 1 for the treatment of cognitive impairment associated with neurodegenerative and neuropsychiatric diseases</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhu</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/acs.jmedchem.5b01751</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="1149" to="1164" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Phosphodiesterase-4D knock-out and RNA interference-mediated knock-down enhance memory and increase hippocampal neurogenesis via increased cAMP signaling</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">F</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">F</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Conti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>O'donnell</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.5236-10.2011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="172" to="183" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Advances in targeting cyclic nucleotide phosphodiesterases</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Maurice</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ahmad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">C</forename><surname>Manganiello</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrd4228</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Drug Discov</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="290" to="314" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Advanced research on dopamine signaling to develop drugs for the treatment of mental disorders: biochemical and behavioral profiles of phosphodiesterase inhibition in dopaminergic neurotransmission</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Snyder</surname></persName>
+		</author>
+		<idno type="DOI">10.1254/jphs.10R01FM</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharmacol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="page" from="6" to="16" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Dopaminergic modulation of the persistence of one-trial hippocampusdependent memory</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>O'carroll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sandin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Frenguelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.321006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="760" to="769" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Targeting the dopamine D1 receptor or its downstream signalling by inhibiting phosphodiesterase-1 improves cognitive performance</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pekcec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Schülert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Stierstorfer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Deiana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Dorner-Ciossek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Rosenbrock</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/bph.14350</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">175</biblScope>
+			<biblScope unit="page" from="3021" to="3033" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">The PDE4 inhibitor HT-0712 improves hippocampus-dependent memory in aged mice</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Peters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bletsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stanley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wheeler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tully</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/npp.2014.154</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="2938" to="2948" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Differential contribution of amygdala and hippocampus to cued and contextual fear conditioning</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Phillips</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Ledoux</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0735-7044.106.2.274</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">106</biblScope>
+			<biblScope unit="page" from="274" to="285" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Molecular cloning of DNA encoding a calmodulin-dependent phosphodiesterase enriched in striatum</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Polli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Kincaid</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.89.22.11079</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="page" from="11079" to="11083" />
+			<date type="published" when="1992">1992. 1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Expression of a calmodulin-dependent phosphodiesterase isoform (PDE1B1) correlates with brain regions having extensive dopaminergic innervation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Polli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Kincaid</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.14-03-01251.1994</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="1251" to="1261" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Phosphodiesterase 1B knock-out mice exhibit exaggerated locomotor hyperactivity and DARPP-32 phosphorylation in response to dopamine agonists and display impaired spatial learning</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Reed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Repaske</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Greengard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">V</forename><surname>Vorhees</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.22-12-05188.2002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="5188" to="5197" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Computational models of schizophrenia and dopamine modulation in the prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">T</forename><surname>Rolls</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Loh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Deco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Winterer</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn2462</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="696" to="709" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Effects of the D1 dopamine receptor agonist dihydrexidine (DAR-0100A) on working memory in schizotypal personality disorder</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Rosell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Zaluda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Mcclure</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Perez-Rodriguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Strike</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Barch</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/npp.2014.192</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="446" to="453" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Dopamine controls persistence of long-term memory storage</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Rossato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Bevilaqua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Izquierdo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Medina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cammarota</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1172545</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">325</biblScope>
+			<biblScope unit="page" from="1017" to="1020" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Enhanced long-term potentiation and impaired learning in phosphodiesterase 4D-knockout (PDE4D) mice</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rutten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Misner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Works</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blokland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Novak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Santarelli</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1460-9568.2008.06349.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="625" to="632" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Rolipram reverses scopolamineinduced and time-dependent memory deficits in object recognition by different mechanisms of action</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rutten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prickaerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blokland</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nlm.2005.09.002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="132" to="138" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Time-dependent involvement of cAMP and cGMP in consolidation of object memory: studies using selective phosphodiesterase type 2, 4 and 5 inhibitors</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Rutten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prickaerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hendrix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blokland</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ejphar.2006.11.041</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">558</biblScope>
+			<biblScope unit="page" from="107" to="112" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Phosphodiesterase inhibitors as potential cognition enhancing agents</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Schmidt</surname></persName>
+		</author>
+		<idno type="DOI">10.2174/156802610790411009</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Top. Med. Chem</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="222" to="230" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Behavioral and neurochemical characterization of mice deficient in the phosphodiesterase-1B (PDE1B) enzyme</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Siuciak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Mccarthy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Chapin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Reed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">V</forename><surname>Vorhees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Repaske</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropharm.2007.04.009</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropharmacology</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="113" to="124" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Preclinical profile of ITI-214, an inhibitor of phosphodiesterase 1, for enhancement of memory performance in rats</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prickaerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Wadenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yao</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00213-016-4346-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">233</biblScope>
+			<biblScope unit="page" from="3113" to="3124" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Immunohistochemical localization of phosphodiesterase 2A in multiple mammalian species</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Stephenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Coskran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Wilhelms</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">O</forename><surname>Adamowicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>O'donnell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">B</forename><surname>Muravnick</surname></persName>
+		</author>
+		<idno type="DOI">10.1369/jhc.2009.953471</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Histochem. Cytochem</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="933" to="949" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Vinpocetine for cognitive impairment and dementia</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Z</forename><surname>Szatmari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Whitehouse</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/14651858.CD003119</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cochrane Database Syst. Rev</title>
+		<imprint>
+			<date type="published" when="2003">2003. 2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Locus coeruleus and dopaminergic consolidation of everyday memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Takeuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Duszkiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sonneborn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Spooner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yamasaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Watanabe</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature19325</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="page" from="357" to="362" />
+			<date type="published" when="2016">2016. 2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">The PDE4 inhibitor roflumilast improves memory in rodents at non-emetic doses</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Vanmierlo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Creemers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Akkerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Van Duinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sambeth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>De Vry</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2016.01.031</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">303</biblScope>
+			<biblScope unit="page" from="26" to="33" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Sleep deprivation impairs cAMP signalling in the hippocampus</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Vecsey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Baillie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Jaganath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Daniels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wimmer</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature08488</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">461</biblScope>
+			<biblScope unit="page" from="1122" to="1125" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Differential expression of the 61 kDa and 63 kDa calmodulin-dependent phosphodiesterases in the mouse brain</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Bentley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">K</forename><surname>Sonnenburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Beavo</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.14-03-00973.1994</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="973" to="984" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">The calmodulindependent phosphodiesterase gene PDE1C encodes several functionally different splice variants in a tissue-specific manner</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Bentley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Beavo</surname></persName>
+		</author>
+		<idno type="DOI">10.1074/jbc.271.41.25699</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">271</biblScope>
+			<biblScope unit="page" from="25699" to="25706" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

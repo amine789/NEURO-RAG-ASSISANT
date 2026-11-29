@@ -1,0 +1,1813 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Increased GHS-R1a expression in the hippocampus impairs memory encoding and contributes to AD-associated memory deficits Check for updates</title>
+				<funder ref="#_zbzAGZA #_Stxw2QU">
+					<orgName type="full">NSFC</orgName>
+				</funder>
+				<funder ref="#_C8PNDVU">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_x5NwFRQ">
+					<orgName type="full">NSF of Qingdao</orgName>
+				</funder>
+				<funder ref="#_eFEfZzM">
+					<orgName type="full">National Science Foundation</orgName>
+					<orgName type="abbreviated">NSF</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Meng</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pathophysiology</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Health and Life Sciences</orgName>
+								<orgName type="institution">University of Health and Rehabilitation Sciences</orgName>
+								<address>
+									<postCode>266000</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Brain Sciences and Related Disorders</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">College of Agriculture and Bioengineering</orgName>
+								<orgName type="institution">Heze University</orgName>
+								<address>
+									<postCode>274000</postCode>
+									<settlement>Heze Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Liu</forename><surname>Yang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pathophysiology</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Brain Sciences and Related Disorders</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jiajia</forename><surname>Jia</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pathophysiology</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Brain Sciences and Related Disorders</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Fenghua</forename><surname>Xu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pathophysiology</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Brain Sciences and Related Disorders</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shanshan</forename><surname>Gao</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pathophysiology</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Brain Sciences and Related Disorders</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Fubing</forename><surname>Han</surname></persName>
+							<idno type="ORCID">0009-0009-3201-7601</idno>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Neurosurgery</orgName>
+								<orgName type="institution">The Affiliated Hospital of Qingdao University</orgName>
+								<address>
+									<postCode>266003</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mingru</forename><surname>Deng</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution" key="instit1">Affiliated Qingdao Central Hospital</orgName>
+								<orgName type="institution" key="instit2">University of Health and Rehabilitation Sciences (Qingdao Central Medical Group)</orgName>
+								<address>
+									<postCode>266042</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jiwei</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pathophysiology</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Brain Sciences and Related Disorders</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Vincent</forename><surname>Li</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="institution">Beverly Hills High School</orgName>
+								<address>
+									<postCode>90212</postCode>
+									<settlement>Beverly Hills</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ming</forename><surname>Yu</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Health and Life Sciences</orgName>
+								<orgName type="institution">University of Health and Rehabilitation Sciences</orgName>
+								<address>
+									<postCode>266000</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yuxiang</forename><surname>Sun</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department">Department of Nutrition</orgName>
+								<orgName type="institution">Texas A&amp;M University</orgName>
+								<address>
+									<postCode>77843</postCode>
+									<settlement>College Station</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Haicheng</forename><surname>Yuan</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Neurology</orgName>
+								<orgName type="institution" key="instit1">Affiliated Qingdao Central Hospital</orgName>
+								<orgName type="institution" key="instit2">University of Health and Rehabilitation Sciences (Qingdao Central Medical Group)</orgName>
+								<address>
+									<postCode>266042</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yu</forename><surname>Zhou</surname></persName>
+							<email>yuzhou@qdu.edu.cn</email>
+							<idno type="ORCID">0000-0002-8193-7561</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pathophysiology</orgName>
+								<orgName type="department" key="dep2">School of Basic Medical Sciences</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Health and Life Sciences</orgName>
+								<orgName type="institution">University of Health and Rehabilitation Sciences</orgName>
+								<address>
+									<postCode>266000</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Institute of Brain Sciences and Related Disorders</orgName>
+								<orgName type="institution">Qingdao University</orgName>
+								<address>
+									<postCode>266071</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nan</forename><surname>Li</surname></persName>
+							<email>linan@uor.edu.cn</email>
+							<idno type="ORCID">0000-0002-5828-6975</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Health and Life Sciences</orgName>
+								<orgName type="institution">University of Health and Rehabilitation Sciences</orgName>
+								<address>
+									<postCode>266000</postCode>
+									<settlement>Qingdao Shandong</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yang</forename><surname>Liu</surname></persName>
+						</author>
+						<title level="a" type="main">Increased GHS-R1a expression in the hippocampus impairs memory encoding and contributes to AD-associated memory deficits Check for updates</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">99C3B8B506452C7732865C0542BBEA88</idno>
+					<idno type="DOI">10.1038/s42003-024-06914-y</idno>
+					<note type="submission">Received: 21 March 2024; Accepted: 17 September 2024;</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:28+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Growth hormone secretagogue receptor 1a (GHS-R1a), also known as the ghrelin receptor, is an important nutrient sensor and metabolic regulator in both humans and rodents. Increased GHS-R1a expression is observed in the hippocampus of both Alzheimer's disease (AD) patients and AD model mice. However, the causal relationship between GHS-R1a elevation in the hippocampus and AD memory deficits remains uncertain. Here, we find that increasing GHS-R1a expression in dCA1 pyramidal neurons impairs hippocampus-dependent memory formation, which is abolished by local administration of the endogenous antagonist LEAP2. GHS-R1a elevation in dCA1 pyramidal neurons suppresses excitability and blocks memory allocation in these neurons. Chemogenetic activation of those high GHS-R1a neurons during training rescues GHS-R1a overexpression-induced memory impairment. Moreover, we demonstrate that increasing GHS-R1a expression in dCA1 pyramidal neurons hampers these neurons' ability to encode spatial memory and reduces engram size in the dCA1 region. Finally, we show that GHS-R1a deletion mitigates spatial memory deficits in APP/PS1 mice with increased GHS-R1a expression in the hippocampus. Our findings reveal a negative, causal relationship between hippocampal GHS-R1a expression and memory encoding, and suggest that blocking the abnormal increase in GHS-R1a activity/expression may be a promising approach to improve memory and treat cognitive decline in AD.</p><p>Ghrelin is an orexigenic brain-gut hormone predominantly synthesized in the stomach and is critical for feeding, glucose metabolism, and energy homeostasis 1 . Circulating ghrelin is capable of crossing the blood-brain barrier (BBB) and binds to its receptor, the growth hormone secretagogue receptor 1a (GHS-R1a) in different brain regions including the hypothalamus and the hippocampus 2 . Studies, especially pharmacological studies, have highlighted intriguing yet conflicting roles for the ghrelin/GHS-R1a system in regulating multiple neuronal functions besides nutrient sensing and metabolic control, including learning and memory, reward and motivation, stress responses, anxiety, depression, among others <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b3">4</ref> . Noticeably, increased GHS-R1a expression has been found in the hippocampus of patients with Alzheimer's disease (AD) and mice that mimic AD amyloidopathy 5 . However, the causal relationship between GHS-R1a elevation in the hippocampus and AD memory deficits remains uncertain. So far, few studies have reported a direct impact of increasing GHS-R1a expression on neuronal function and memory performance under physiological or pathological conditions.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>It is important to note that while ghrelin action requires binding to GHS-R1a, GHS-R1a itself displays high constitutive activity in the absence of ligands such as ghrelin <ref type="bibr" target="#b5">6,</ref><ref type="bibr" target="#b6">7</ref> . The ligand-independent activity of GHS-R1a has also been shown to be functionally relevant in controlling food intake, regulating growth hormone release and body length, and affecting memory processes <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b8">9</ref> . Furthermore, the fact that GHS-R1a can form heterodimers with various other receptors, including dopamine receptors, serotonin receptors and oxytocin receptors, to affect downstream signaling and receptor trafficking <ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref> , weights complexity and diversity of GHS-R1a function. The liver-expressed antimicrobial peptide 2 (LEAP2) was recently identified to act as an endogenous antagonist/inverse agonist of GHS-R1a to control both its liganddependent and ligand-independent activity in response to the feeding status <ref type="bibr" target="#b12">13</ref> . Thus, the neuronal function of GHS-R1a may not be solely dependent on the binding of ghrelin, and changes in overall GHS-R1a expression/activity might have distinct biological outcomes from that of ghrelin-dependent activation, under both physiological and pathological conditions like AD.</p><p>In this study, we sought to determine how a direct increase of GHS-R1a expression in dorsal hippocampus modulates hippocampus-dependent memory, and how GHS-R1a deletion affects memory deficit in APP/PS1 mice showing elevated GHS-R1a expression in the hippocampus. Our findings reveal a negative, causal relationship between hippocampal GHS-R1a expression and memory encoding, and suggest that blocking the abnormal increase in GHS-R1a expression/activity in the hippocampus may be a promising approach to treat disease-associated cognitive decline, such as in AD.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Result Increasing GHS-R1a expression in dCA1 pyramidal neurons impairs memory</head><p>We delivered aav-hSyn-DIO-Ghsr1a-2A-eGFP virus to hippocampal dCA1 of Camk2a-Cre mice (Fig. <ref type="figure" target="#fig_0">1a</ref>, <ref type="figure">b-d</ref>), as well as aav-Camk2a-Ghsr1a-2A-eGFP virus to dCA1 of wild-type (WT) C57BL/6 mice (Fig. <ref type="figure" target="#fig_0">1a</ref>, e-g) in order to increase GHS-R1a expression selectively in pyramidal neurons of dorsal hippocampus, mainly the dCA1 region. Predominant GFP fluorescence in dCA1 pyramidal neurons indicated successful viral transfection and GHS-R1a expression (Fig. <ref type="figure" target="#fig_0">1b</ref>, <ref type="figure">e</ref>). First, we compared the performance of GHS-R1a-overexpressing mice and control mice in an object-location recognition (OLR) task. Our results demonstrated that both GHS-R1a-overexpressing Camk2a-Cre mice (Fig. <ref type="figure" target="#fig_0">1c</ref>) and GHS-R1a-overexpressing WT mice (Fig. <ref type="figure" target="#fig_0">1f</ref>) spent significantly less time than controls receiving aav-DIO-eGFP or aav-eGFP viral transfection, exploring the new-location object, indicating that elevating GHS-R1a expression impairs object-location memory (Fig. <ref type="figure" target="#fig_0">1c</ref> Left; Unpaired t test, aav-DIO-eGFP vs. aav-DIO-Ghsr1a-eGFP, t = 3.64, P &lt; 0.01. Figure <ref type="figure" target="#fig_0">1f</ref> Left; Unpaired t test, aav-eGFP vs. aav-Ghsr1a-eGFP, t = 3.09, P &lt; 0.01). In addition, our results showed that control mice spent significantly more percentage of time than random (50%) exploring newlocation object (Fig. <ref type="figure" target="#fig_0">1c</ref>, f Left; One sample t test, aav-DIO-eGFP: t = 7.05, P &lt; 0.001; aav-eGFP: t = 3.82, P &lt; 0.01), while the GHS-R1a-overexpressing mice did not (Fig. <ref type="figure" target="#fig_0">1c</ref>, f Left; One sample t test, aav-DIO-Ghsr1a-eGFP: t = 0.69, P &gt; 0.05; aav-Ghsr1a-eGFP: t = 0.51, P &gt; 0.05), supporting impaired object-location memory caused by GHS-R1a elevation in dCA1 pyramidal neurons. Morris water maze (MWM) probe tests also revealed that GHS-R1a upregulation impaired spatial memory <ref type="url" target="https://doi.org/10.1038/s42003-024-06914-y">https://doi.org/10.1038/s42003-024-06914-y</ref> (Fig. <ref type="figure" target="#fig_0">1d</ref> Left; Unpaired t test, aav-DIO-Ghsr1a-eGFP vs. aav-DIO-eGFP, t = 2.69, P &lt; 0.05. Figure <ref type="figure" target="#fig_0">1g</ref> Left; Unpaired t test, aav-Ghsr1a-eGFP vs. aav-eGFP, t = 2.14, P &lt; 0.05). Clearly, control mice spent significantly more percentage of time than random (25%) navigating the target quadrant during the probe test (Fig. <ref type="figure" target="#fig_0">1d</ref>, g Left; One sample t test, aav-DIO-eGFP: t = 5.82, P &lt; 0.001; aav-eGFP: t = 4.51, P &lt; 0.001), while the GHS-R1a-overexpressing mice did not (Fig. <ref type="figure" target="#fig_0">1d</ref>, g Left; One sample t test, aav-DIO-Ghsr1a-eGFP: t = 2.11, P &gt; 0.05; aav-Ghsr1a-eGFP: t = 1.80, P &gt; 0.05). There was no difference between GHS-R1a-overexpressing mice and controls as for the total objects exploration time during the OLR test (Fig. <ref type="figure" target="#fig_0">1c</ref>, f Right; Unpaired t test, aav-DIO-eGFP vs. aav-DIO-Ghsr1a-eGFP: t = 0.55, P &gt; 0.05; aav-eGFP vs. aav-Ghsr1a-eGFP: t = 0.40, P &gt; 0.05) and the swimming speed during the MWM probe test (Fig. <ref type="figure" target="#fig_0">1d</ref>, g Right; Unpaired t test, aav-DIO-eGFP vs. aav-DIO-Ghsr1a-eGFP: t = 0.40, P &gt; 0.05; aav-eGFP vs. aav-Ghsr1a-eGFP: t = 0.28, P &gt; 0.05). In addition, we did not find significant difference between GHS-R1a-overexpressing mice and controls regarding to objects exploration time and latency to platform during training sessions (Supplementary Fig. <ref type="figure" target="#fig_0">1a-d</ref>). We confirmed virus-mediated GHS-R1a overexpression in dCA1 pyramidal neurons through fluorescent in situ hybridization (FISH) images (Supplementary Fig. <ref type="figure" target="#fig_0">1e</ref>, <ref type="figure">f</ref>). Taken together, our findings indicate that increasing GHS-R1a expression in dCA1 pyramidal neurons impairs hippocampus-dependent memory.</p><p>LEAP2 administration during learning rescues memory impairment caused by GHS-R1a overexpression in dCA1 pyramidal neurons LEAP2 was recently reported to be an endogenous antagonist of GHS-R1a, which also exhibited inverse agonist activity <ref type="bibr" target="#b13">14</ref> . To determine whether memory impairment caused by elevated GHS-R1a expression in dCA1 pyramidal neurons could be blocked by antagonizing GHS-R1a activity, we micro-infused LEAP2 (10 ng, 0.5ul/side) or saline vehicle (SAL) in dorsal hippocampus of GHS-R1a-overexpressing mice (LEAP2/ aav-Ghsr1a or SAL/aav-Ghsr1a) and control mice (LEAP2/aav-con or SAL/aav-con) respectively, at 20 min before the start of OLR training. Specifically, the mice were previously transfected with aav-Camk2a-Ghsr1a-2A-eGFP virus or control aav-Camk2a-eGFP virus in the dCA1 region (Fig. <ref type="figure" target="#fig_1">2a</ref>). Our results consistently demonstrated that elevated GHS-R1a expression in dCA1 pyramidal neurons led to memory deficit in OLR (Fig. <ref type="figure" target="#fig_1">2b</ref>; Two-way ANOVA, viral infection F (1, 50) = 3.54, P = 0.07; drug treatment F (1, 50) = 3.70, P = 0.06; interaction F (1, 50) = 4.11, P &lt; 0.05; Tukey's multiple comparisons test, SAL/aav-Ghsr1a vs. SAL/ aav-con, P &lt; 0.05). Importantly, we found that acute LEAP2 administration during the OLR training rescued memory impairment caused by GHS-R1a overexpression (Fig. <ref type="figure" target="#fig_1">2b</ref>; LEAP2/aav-Ghsr1a vs. SAL/aav-Ghsr1a, P &lt; 0.05). The dosage of LEAP2 was chosen based on both pilot studies and previous report <ref type="bibr" target="#b13">14</ref> . There was no difference among the four groups of mice as for the total objects exploration time during the OLR test (Fig. <ref type="figure" target="#fig_1">2c</ref>; Two-way ANOVA, viral infection F (1, 50) = 0.12, P &gt; 0.05; drug treatment F (1, 50) = 0.08, P &gt; 0.05; interaction F (1, 50) = 0.06, P &gt; 0.05).</p><p>Next, we investigate whether memory impairment caused by elevating GHS-R1a expression could be improved by antagonizing GHS-R1a activity during memory retrieval.</p><p>To this end, we micro-infused LEAP2 or SAL in the dorsal hippocampus of GHS-R1a-overexpressing mice and controls at 20 min before the test (Fig. <ref type="figure" target="#fig_1">2d</ref>, <ref type="figure">g</ref>). Our results demonstrated that LEAP2 treatment was not able to rescue GHS-R1a overexpression-induced memory impairment (Fig. <ref type="figure" target="#fig_1">2e</ref>; Two-way ANOVA, viral infection F (1, 20) = 20.13, P &lt; 0.001; drug treatment F (1, 20) = 0.02, P &gt; 0.05; interaction F (1, 20) = 0.12, P &gt; 0.05; Tukey's multiple comparisons test, LEAP2/aav-Ghsr1a vs. SAL/aav-Ghsr1a, P &gt; 0.05). There is no difference in total objects exploration time among four groups of mice (Fig. <ref type="figure" target="#fig_1">2f</ref>; Two-way ANOVA, P &gt; 0.05). Consistently, we also found that acute LEAP2 treatment during the spatial memory recall failed to rescue GHS-R1a overexpression-induced spatial memory impairment (Fig. <ref type="figure" target="#fig_1">2h</ref>; Two-way ANOVA, viral infection F (1, 27) = 32.36, P &lt; 0.0001; drug treatment F (1, 27) = 0.60, P &gt; 0.05; interaction F (1, 27) = 0.68, P &gt; 0.05; Tukey's multiple comparisons test, LEAP2/aav-Ghsr1a vs. SAL/aav-Ghsr1a, P &gt; 0.05). Clearly, control mice spent significantly more percentage of time than random (25%) navigating the target quadrant during the probe test (Fig. <ref type="figure" target="#fig_1">2h</ref>; One sample t test, SAL/ aav-con, t = 5.733, P &lt; 0.01; LEAP2/ aavcon, t = 8.219, P &lt; 0.01); while GHS-R1a-overexpressing mice did not regardless of LEAP2 treatment or not (Fig. <ref type="figure" target="#fig_1">2h</ref>; One sample t test, SAL/ aav-Ghsr1a, t = 0.1468, P &gt; 0.05; LEAP2/ aav-Ghsr1a, t = 2.026, P &gt; 0.05). Four groups of mice exhibited similar swimming speed during the probe test (Fig. <ref type="figure" target="#fig_1">2i</ref>), and similar latencies to the platform across 6 training days (Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>). Altogether, our findings demonstrate that antagonizing GHS-R1a activity during training, but not during the test, improves memory impairment caused by virus-mediated GHS-R1a overexpression in dorsal CA1 hippocampus. Previously, we have reported that local infusion of ghrelin blocks memory acquisition, while it has no significant effect on consolidation or retrieval processes <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16</ref> . Therefore, we propose that increasing GHS-R1a expression in dCA1 pyramidal neurons may disrupts memory encoding and initial consolidation, leading to hippocampusdependent memory formation deficit.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Increasing GHS-R1a expression suppresses excitability of dCA1 pyramidal neurons</head><p>To explore the physiological mechanism mediating the inhibitory effect of GHS-R1a on memory, we tested whether increasing GHS-R1a expression in dCA1 pyramidal neurons affected neuronal excitability, synaptic transmission, and plasticity. Acute dorsal hippocampal slices were prepared four weeks after delivery of aav-Camk2a-Ghsr1a-2A-eGFP virus or control aav-Camk2a-eGFP virus. We found that an increase in GHS-R1a expression caused a significant decrease in the excitability of dCA1 pyramidal neurons. Specifically, the number of action potentials (APs) triggered by depolarizing current injections (≥150 pA, 600 ms in duration) was significantly less in GHS-R1a-overexpressing neurons than in controls (Fig. <ref type="figure" target="#fig_2">3a</ref>; Two-way repeated measure ANOVA, viral infection F (1, 32) = 20.17, P &lt; 0.0001; stimulus intensity F (12, 384) = 76.02, P &lt; 0.0001; interaction F (12, 384) = 8.71, P &lt; 0.0001. Sidak's multiple comparisons test, aav-eGFP vs. aav-Ghsr1a-eGFP, P &lt; 0.01 to P &lt; 0.0001). Further analyses showed that a strong depolarizing current (700pA, 50 ms in duration) triggered high GHS-R1a neurons to fire with a larger inter-spike interval (ISI), a bigger AP half-width and a larger fast afterhyperpolarization potential (fAHP) than control neurons, indicating reduced excitability (Fig. <ref type="figure" target="#fig_2">3b-e</ref>; Unpaired t test, aav-Ghsr1a-eGFP vs. aav-eGFP, ISI: t = 2.55, P &lt; 0.05; AP half-width: t = 3.38, P &lt; 0.01; fAHP: t = 2.27, P &lt; 0.05). Two groups of neurons exhibited similar input resistances, resting membrane potentials (RMPs), AP thresholds, and rheobase (Fig. <ref type="figure" target="#fig_2">3f-i</ref>). Moreover, high GHS-R1a-induced inhibition of neuronal firing was simulated by acute application of acylated ghrelin, the endogenous ligand for GHS-R1a, to dCA1 pyramidal neurons (Fig. <ref type="figure" target="#fig_2">3j</ref>; Twoway repeated measure ANOVA, drug treatment F (1, 34) = 13.17, P &lt; 0.001; stimulus intensity F (15, 510) = 177.7, P &lt; 0.0001; interaction F (15, 510) = 3.70, P &lt; 0.0001. Sidak's multiple comparisons test, ACSF vs. ghrelin, P &lt; 0.05 to P &lt; 0.0001). We also confirmed ex vivo that chemogenetic activation of dCA1 pyramidal neurons by bath application of CNO (20 µM) could abolish the suppressive effect of high GHS-R1a expression on neuronal excitability (Fig. <ref type="figure" target="#fig_2">3k-n</ref>). A hM3Dq-DREADD virus with concurrent GHS-R1a expression (aav-Camk2a-hM3D(Gq)-2A-Ghsr1a-sfGFP) was predelivered in mice dCA1 area to selectively express both hM3Dq and GHS-R1a in a population of pyramidal neurons (Fig. <ref type="figure" target="#fig_2">3k</ref>). Our results demonstrated that CNO administration increased firing of high GHS-R1a neurons (Fig. <ref type="figure" target="#fig_2">3l</ref>; Two-way repeated measure ANOVA, drug treatments F (1, 156) = 115.7, P &lt; 0.0001; stimulus intensity F (12, 156) = 38.65, P &lt; 0.0001; interaction F (12, 156) = 2.36, P &lt; 0.001. Sidak's multiple comparisons test, aav-hM3D(Gq)-Ghsr1a/CNO vs. aav-hM3D(Gq)-Ghsr1a/SAL, P &lt; 0.05 to P &lt; 0.001). In particular, CNO administration triggered high GHS-R1a neurons to fire with a shorter AP half-with (Fig. <ref type="figure" target="#fig_2">3m</ref>; Unpaired t test, t = 2.81, P &lt; 0.05) and a smaller fAHP amplitude (Fig. <ref type="figure" target="#fig_2">3n</ref>; Unpaired t test, t = 2.239, P &lt; 0.05). We thus concluded that elevating GHS-R1a expression decreases intrinsic excitability of dCA1 pyramidal neurons.</p><p>In addition, we found that elevating GHS-R1a expression did not affect miniature or spontaneous excitatory postsynaptic currents (mEPSCs or sEPSCs) (Supplementary Fig. <ref type="figure" target="#fig_2">3a</ref>, <ref type="figure">b</ref>). Ex vivo field EPSPs (fEPSPs) recording in the Schaffer collaterals (SC)-CA1 synapses of aav-Ghsr1a virustransduced dCA1 pyramidal neurons also revealed a normal synaptic input/output relationship, normal paired-pulse ratio (PPR), and normal LTP (Supplementary Fig. <ref type="figure" target="#fig_2">3c-e</ref>). These findings indicate that increasing GHS-R1a expression in dCA1 pyramidal neurons had no significant impact on synaptic transmission or plasticity of SC-CA1 synapses. Therefore, we conclude that a decrease in intrinsic excitability of dCA1 pyramidal neurons, rather than synaptic modification, could be a key mechanism mediating high GHS-R1a-induced memory impairment in adult mice.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Chemogenetic activation of dCA1 pyramidal neurons with high GHS-R1a expression rescues memory impairment in those mice</head><p>Next, we tested whether memory impairment caused by increased GHS-R1a expression in dCA1 pyramidal neurons could be rescued by chemogenetic activation of those neurons during the learning phase. The aav-Camk2a-hM3D(Gq)-2A-Ghsr1a-sfGFP or aav-Camk2a-hM3D(Gq)-2A-sfGFP virus, as well as the control virus lacking the hM3Dq construct (aav-Camk2a-Ghsr1a-eGFP or aav-Camk2a-eGFP) were injected into the dCA1 area to selectively express both hM3Dq and GHS-R1a, either hM3Dq or GHS-R1a, or GFP only in a population of pyramidal neurons. All eight groups of mice were trained in a MWM task (4 trails/day for 6 days) and CNO (1 mg/kg) or saline vehicle (SAL) was applied by intraperitoneal (i.p.) injection 45 min before the start of daily training (Fig. <ref type="figure" target="#fig_3">4a</ref>). Ex vivo slice recording confirmed that CNO (20 µM) administration selectively promoted depolarizationevoked firing in pyramidal neurons expressing hM3Dq, not in control neurons lack of hM3Dq (Fig. <ref type="figure" target="#fig_3">4b</ref>). MWM probe tests consistently revealed that increasing GHS-R1a expression impaired spatial memory. Both aav-hM3D(Gq)-Ghsr1a/SAL and aav-Ghsr1a/SAL mice spent random time (25%) searching the target quadrant (Fig. <ref type="figure" target="#fig_3">4c</ref>,<ref type="figure">d</ref>; One sample t test, aav-hM3D(Gq)-Ghsr1a/SAL, t = 1.563, P &gt; 0.05; aav-Ghsr1a/SAL, t = 2.038, P &gt; 0.05), which is significantly less than control aav-hM3D(Gq)/SAL mice (Fig. <ref type="figure" target="#fig_3">4c</ref>; Two-way ANOVA, viral infection F (1, 24) = 4.58, P &lt; 0.05; drug treatment F (1, 24) = 6.97, P &lt; 0.05; interaction F (1, 24) = 3.25, P = 0.08. Tukey's multiple comparisons test, aav-hM3D(Gq)-Ghsr1a/SAL vs. aav-hM3D(Gq)/SAL, P &lt; 0.05), and control aav-eGFP/SAL mice without GHS-R1a overexpression (Fig. <ref type="figure" target="#fig_3">4d</ref>; viral infection F (1, 24) = 17.26, P &lt; 0.001; drug treatment F (1, 24) = 0.004, P &gt; 0.05; interaction, F (1, 24) = 0.07, P &gt; 0.05. Tukey's multiple comparisons test, aav-Ghsr1a/SAL vs. aav-eGFP/SAL, P &lt; 0.05). Noticeably, aav-hM3D(Gq)-Ghsr1a/CNO mice spent significantly more time than random (25%) navigating the target quadrant (Fig. <ref type="figure" target="#fig_3">4c</ref>; One sample t test, t = 6.63, P &lt; 0.0001), indicating normal spatial memory. The higher target quadrant searching time in aav-hM3D(Gq)-Ghsr1a/CNO mice than that in aav-hM3D(Gq)-Ghsr1a/SAL mice (Fig. <ref type="figure" target="#fig_3">4c</ref>; P &lt; 0.05) confirm that CNO-mediated activation of the hM3Dq-DREADD during MWM training rescues spatial memory impairment caused by increased GHS-R1a expression in dCA1 pyramidal neurons. Importantly, CNO administration had no effect on spatial memory performance of either aav-Ghsr1a-eGFP mice or aav-eGFP mice, in comparison to SAL-treated groups (Fig. <ref type="figure" target="#fig_3">4d</ref>; aav-Ghsr1a-eGFP/CNO vs. aav-Ghsr1a-eGFP/SAL, P &gt; 0.05; aav-eGFP/CNO vs. aav-eGFP/SAL, P &gt; 0.05), indicating that the rescue effect of CNO on aav-hM3D(Gq)-Ghsr1a mice is specific.</p><p>Consistently, we found that chemogenetic activation of those dCA1 neurons also rescued OLR memory impairment in high GHS-R1aexpressing mice (Fig. <ref type="figure" target="#fig_3">4e</ref>, <ref type="figure">f</ref>). CNO administration during training did not affect total objects exploration time (Fig. <ref type="figure" target="#fig_3">4e</ref>), however, it significantly increased exploration time in new-location object in aav-hM3D(Gq)-Ghsr1a mice (Fig. <ref type="figure" target="#fig_3">4f</ref>; Two-way ANOVA, viral infection F (1, 50) = 4.57, <ref type="url" target="https://doi.org/10.1038/s42003-024-06914-y">https://doi.org/10.1038/s42003-024-06914-y</ref>   <ref type="figure" target="#fig_3">4f</ref>; One sample t test, t = 6.043, P &lt; 0.0001), while the aav-hM3D(Gq)-Ghsr1a/SAL mice did not (Fig. <ref type="figure" target="#fig_3">4f</ref>; One sample t test, t = 0.42, P &gt; 0.05). Altogether, our findings demonstrate that increasing excitability of dCA1 pyramidal neurons with high GHS-R1a expression during training improves both the OLR memory and the spatial memory. We thus reach a conclusion that reduced excitability of dCA1 pyramidal neurons contributes to high GHS-R1a-induced memory impairment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Increasing GHS-R1a expression excludes those dCA1 pyramidal neurons from memory encoding</head><p>Previous studies, including our own work, have highlighted the importance of neuronal excitability in determining cellular allocation of engrams in neural circuits <ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref> . To explore the network mechanism underlying GHS-R1a-induced memory impairment, we tested whether increasing GHS-R1a expression in a population of dCA1 pyramidal neurons affects memory allocation in the hippocampus. First, we injected a hM4Di-DREADD virus with or without concurrent GHS-R1a expression (aav-Camk2a-hM4D(Gi)-2A-Ghsr1a-sfGFP or aav-Camk2a-hM4D(Gi)-2A-sfGFP), as well as control viruses lacking the hM4Di construct (aav-Camk2a-Ghsr1a-eGFP or aav-Camk2a-eGFP) into the <ref type="url" target="https://doi.org/10.1038/s42003-024-06914-y">https://doi.org/10.1038/s42003-024-06914-y</ref> </p><p>dCA1 area to selectively express both hM4Di and GHS-R1a, either hM4Di or GHS-R1a, or GFP only in pyramidal neurons. A strong OPR training protocol (2 trials with ITI of 20 min) or MWM training protocol (4 trials/2 blocks/day for 10 days) was adopted 4 weeks after virus injection to ensure that all groups of mice acquired good, comparable long-term memory. CNO (1 mg/kg) or normal saline (SAL) was i.p. injected 45 min before memory recall. Ex vivo slice recording confirmed that CNO (20 µM) administration selectively suppressed depolarizationevoked firing of pyramidal neurons expressing hM4Di, while had no effect on control neurons without hM4Di expression (Fig. <ref type="figure" target="#fig_5">5a</ref>). As shown in Figs. <ref type="figure" target="#fig_5">5b</ref> and <ref type="figure" target="#fig_5">5c</ref>, after an intensive training, GHS-R1a-overexpressing mice exhibited similar OLR memory as controls (Fig. <ref type="figure" target="#fig_5">5c</ref> Left; Two-way repeat-measure ANOVA, viral infection F (1, 19) = 18.31, P &lt; 0.001; drug treatment F (1, 19) = 3.04, P &gt; 0.05; interaction F (1, 19) = 8.62, P &lt; 0.01. Sidak's multiple comparisons test, aav-hM4D(Gi)-Ghsr1a/SAL mice vs. aav-hM4D(Gi)/SAL mice, P &gt; 0.05.  overexpressing mice obtained similar spatial memory as controls after an intensive MWM training (Fig. <ref type="figure" target="#fig_5">5e</ref> Left; aav-hM4D(Gi)-Ghsr1a mice vs. aav-hM4D(Gi) mice, P &gt; 0.05. Figure 5e Right; aav-Ghsr1a mice vs. aav-eGFP mice, P &gt; 0.05), the dCA1 pyramidal neurons with high GHS-R1a expression may not participate in encoding a spatial memory in the hippocampus.</p><p>We used Tet-Off aav-RAM-mKate2 viral system <ref type="bibr" target="#b19">20</ref> to label the dCA1 neurons activated during memory retrieval, including engram cells. To this end, we first confirmed that feeding mice with Dox diet (on Dox) dramatically suppressed mKate2 expression, and following off Dox for 2 days was sufficient to permit robust mKate2-labeling of dCA1 neurons activated by spatial memory recall (Supplementary Fig. <ref type="figure" target="#fig_3">4a-c</ref>). Also, we demonstrated that the majority of dCA1 neurons were labeled by mKate2 fluorescence following pentylenetetrazole (PTZ)-induced seizures with off Dox for 2 days (Supplementary Fig. <ref type="figure" target="#fig_3">4d</ref>, <ref type="figure">e</ref>). We then injected Tet-Off aav-RAM-mKate2 virus together with aav-Camk2a-hM3D(Gq)-2A-Ghsr1a-sfGFP virus or control aav-Camk2a-hM3D(Gq)-2A-sfGFP virus (mixture ratio 1:1) into mice dCA1 region. Dox diet was off 2 days before the probe test to permit labeling of dCA1 neurons that were activated during spatial memory retrieval (Fig. <ref type="figure" target="#fig_6">6a</ref>, <ref type="figure">b</ref>). Our immunostaining analyses demonstrated that increasing GHS-R1a expression in pyramidal neurons dramatically reduced the total number of mKate2 + cells (Fig. <ref type="figure" target="#fig_6">6c</ref>, <ref type="figure">d</ref>; Two-way ANOVA, viral infection F (1, 18) = 79.35, P &lt; 0.0001; drug treatment F (1, 18) = 34.92, P &lt; 0.0001; interaction F (1, 18) = 2.10, P &gt; 0.05. Tukey's multiple comparisons test, aav-hM3D(Gq)-Ghsr1a::RAM /SAL group vs. control aav-hM3D(Gq)::RAM /SAL group, P &lt; 0.001). CNO treatment during training increased the number of mKate2 + cells in the dCA1 of GHS-R1aoverexpressing mice (Fig. <ref type="figure" target="#fig_6">6d</ref>; aav-hM3D(Gq)-Ghsr1a::RAM /CNO group vs. aav-hM3D(Gq)-Ghsr1a::RAM /SAL group, P &lt; 0.05). Notably, increasing GHS-R1a expression in dCA1 pyramidal neurons significantly reduced the portion of GFP + mKate2 + in total mKate2 + cells (Fig. <ref type="figure" target="#fig_6">6c</ref>, e; Two-way ANOVA, viral infection F (1, 18) = 66.44, P &lt; 0.0001; drug treatment F (1, 18) = 62.21, P &lt; 0.0001; interaction F (1, 18) = 0.47, P &gt; 0.05. Tukey's multiple comparisons test, aav-hM3D(Gq)-Ghsr1a::RAM /SAL group vs. aav-hM3D(Gq)::RAM /SAL group, P &lt; 0.0001), and CNO administration during training antagonized such reduction caused by GHS-R1a overexpression (Fig. <ref type="figure" target="#fig_6">6e</ref>; aav-hM3D(Gq)-Ghsr1a::RAM /CNO group vs. aav-hM3D(Gq)-Ghsr1a::RAM /SAL group, P &lt; 0.0001). To further explore whether increasing GHS-R1a expression in dCA1 pyramidal neurons affects the engram size, we visualized neurons that were activated during the MWM training and reactivated during the probe test in combination of RAM system and c-Fos immunohistochemistry (Fig. <ref type="figure" target="#fig_6">6f</ref>). Our results demonstrated that increasing GHS-R1a expression reduced both the number of mKate2 + cells activated during memory encoding (Fig. <ref type="figure" target="#fig_6">6g</ref>, <ref type="figure">h</ref>; Unpaired t test, t = 4.52, P &lt; 0.01), and the number of mKate2 + c-Fos + engram cells that were activated during memory encoding and reactivated during memory recall (Fig. <ref type="figure" target="#fig_6">6g</ref>, i; Unpaired t test, t = 8.06, P &lt; 0.001), in dCA1 region of the hippocampus. These findings provide further evidence that high GHS-R1a expression in a relatively large population of dCA1 pyramidal neurons inhibits those neurons to participate in encoding spatial memory, and reduces engram size in the dCA1 region. Based on all these findings, we propose that an increase in GHS-R1a expression prevents targeted dCA1 pyramidal neurons from being recruited, resulting in reduced engram size in hippocampal dCA1 region, which is no longer sufficient to support a spatial memory. GHS-R1a-mediated suppression of neuronal excitability may play a key role in this process.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>GHS-R1a deficiency rescues spatial memory deficit in APP/PS1 mice showing increased GHS-R1a expression</head><p>Previous studies reported increased GHS-R1a expression in the hippocampus of both AD patients and 5xFAD model mice <ref type="bibr" target="#b4">5</ref> . We first confirmed increasing GHS-R1a expression in the whole hippocampus (Fig. <ref type="figure" target="#fig_7">7a</ref>; Unpaired t test, APP/PS1 vs. WT mice, t = 5.51, P &lt; 0.001), and the dCA1 region (Fig. <ref type="figure" target="#fig_7">7b</ref>) of APP/PS1 mice. By use of the same Tet-Off RAM system, we compared the number of dCA1 neurons activated during the spatial memory recall among APP/PS1 mice, APP/PS1 mice with GHS-R1a deficiency (APP/PS1; GHS-R1a KO mice), and control WT mice (Fig. <ref type="figure" target="#fig_7">7c</ref>). Our results demonstrated spatial memory deficit (Fig. <ref type="figure" target="#fig_7">7d</ref>; One-way ANOVA, F (2, 15) = 5.20, P &lt; 0.05; Tukey's multiple comparisons test, target quadrant exploration: APP/PS1 vs. WT, P &lt; 0.05), as well as reduced number of mKate2 + neurons in the dCA1 of APP/PS1 mice (Fig. <ref type="figure" target="#fig_7">7f</ref>, g; One-way ANOVA, F (2, 15) = 18.40, P &lt; 0.0001; Tukey's multiple comparisons test, APP/PS1 vs. WT, P &lt; 0.01). Interestingly, we revealed that GHS-R1a deficiency rescued spatial memory deficit in APP/PS1 mice (Fig. <ref type="figure" target="#fig_7">7d</ref>; APP/PS1; GHS-R1a KO mice vs. APP/PS1 mice, P &lt; 0.05), meanwhile it restored the number of mKate2 + neurons in the dCA1 of APP/PS1 mice (Fig. <ref type="figure" target="#fig_7">7f</ref>, g; APP/ PS1; GHS-R1a KO vs. APP/PS1 mice, P &lt; 0.0001). Clearly, both WT mice and APP/PS1; GHS-R1a KO mice spent significantly more percentage of time than random (25%) navigating the training quadrant during the probe test (One sample t test, WT mice: t = 3.63, P &lt; 0.05. APP/PS1; GHS-R1a KO mice: t = 4.52, P &lt; 0.05), while the APP/PS1 mice did not (One sample t test, t = 1.06, P &gt; 0.05). There were no group differences in swimming speed during the probe test (Fig. <ref type="figure" target="#fig_7">7e</ref>; one-way ANOVA, F (2, 15) = 1.39, P &gt; 0.05). Hence, we concluded that the abnormal increase in GHS-R1a expression in the hippocampus contributes to impaired spatial memory encoding in APP/ PS1 mice.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>GHS-R1a is a member of the class A G protein-coupled receptor (GPCR) that is widely distributed in the brain and in various immune cells <ref type="bibr" target="#b20">21</ref> . It is the only receptor capable of interacting with acylated ghrelin to mediate neuronal functions of ghrelin/GHS-R1a signaling in the CNS, such as stimulating appetite in the hypothalamus and regulating memory processes in the hippocampus <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b21">22</ref> . Besides ligand-dependent activity, the high constitutive/ ligand-independent activity of GHS-R1a is speculated to contribute to the physiological importance of GHS-R1a signaling as well <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b22">23</ref> .</p><p>Although many studies have investigated the pharmacological effects of GHS-R1a activation on learning and memory by either systemic or local administration of ghrelin and GHS-R1a agonists, few studies have tested the importance of increasing GHS-R1a expression itself, regardless its elevation observed in the hippocampus of both AD patients and AD model mice <ref type="bibr" target="#b4">5</ref> . In this study, we directly increased GHS-R1a expression in the hippocampus to test its effect on memory and associated engram as opposed to activating GHS-R1a by application of ghrelin or GHS-R1a agonists. One the other hand, we checked memory and the engram of APP/PS1 mice, a wellaccepted AD model mice showing increased GHS-R1a expression in the hippocampus. Furthermore, we directly deleted GHS-R1a expression in APP/PS1 mice to examine its effect on memory and the engram. We found that virus-mediated GHS-R1a overexpression in dCA1 pyramidal neurons suppressed intrinsic excitability, blocked the recruitment of those neurons and hence reduced engram size in dCA1 region, leading to memory impairment. We also found that APP/PS1 mice exhibited increasing GHS-R1a expression in the hippocampus, reduced the number of dCA1 neurons activated during memory retrieval, and impaired spatial memory. Moreover, we demonstrated that GHS-R1a deletion restored the number of retrieval-activated neurons and rescued spatial memory deficit in APP/PS1 mice. In addition, our preliminary data shows that an increase in hippocampal GHS-R1a expression occurs as early as in 3-month-old APP/PS1 mice without significant memory impairments and Aβ pathologies. Altogether, our study thus provides several lines of evidence to support a causal and negative association between GHS-R1a expression in the hippocampus and memory. In addition, our findings, for the first time, reveal that GHS-R1a expression/activity regulates engram size, which may underlie its adverse effect on memory encoding.</p><p>In previous studies, we have demonstrated that ghrelin administration impairs multiple forms of learning and memory <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b24">25</ref> . In particular, we reported recently that micro-infusion of ghrelin or non-peptide GHS-R1a agonist L-692,588 in dCA1 blocks the acquisition, not the consolidation of hippocampus-dependent memories by activating GHS-R1a and downstream PI3K/Akt signaling <ref type="bibr" target="#b15">16</ref> . Present findings further strengthen our statement that ghrelin/GHS-R1a signaling negatively regulates memory process by demonstrating that increasing GHS-R1a expression in dCA1 pyramidal neurons impairs memory encoding for both space and place. Our results apparently conflict with previous studies showing that ghrelin and ghrelin agonists facilitate learning and memory through activating GHS-R1a signaling in the hippocampus <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b25">26,</ref><ref type="bibr" target="#b26">27</ref> . The reason for this discrepancy is unclear. It may result from different doses and duration of ghrelin treatment inducing distinct receptor kinetics. A previous study showed that transient and intensive GHS-R1a stimulation leads to rapid desensitization and internalization of the receptor that is slow to recover <ref type="bibr" target="#b27">28</ref> , while GHS-R1a  internalization may habituate following either chronic administration of GHS-R1a agonist or chronic stress exposure <ref type="bibr" target="#b28">29</ref> . Alternatively, different ghrelin treatment may trigger biased GHS-R1a signaling, such as G proteinor β-arrestin-dependent downstream pathways, leading to distinctive outcomes <ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b30">31</ref> . In previous studies <ref type="bibr" target="#b15">16</ref> , we locally applied a low dosage (8 ng) of ghrelin in the dCA1 and found similar results as selectively increasing GHS-R1a expression in dCA1 pyramidal neurons. Our findings are consistent with limited human data showing that serum ghrelin is inversely associated with cognitive function in both healthy individuals and patients with mild cognitive impairment (MCI) <ref type="bibr" target="#b31">[32]</ref><ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref> . In addition, there are other animal studies showing that GHS-R1a knockout improved spatial memory <ref type="bibr" target="#b34">35</ref> . Consistently, we recently reported that GHS-R1a global knockout mice displayed better hippocampus-dependent learning and memory than littermate controls <ref type="bibr" target="#b35">36</ref> .</p><p>Studies have highlighted the importance of ghrelin/GHS-R1a signaling in hippocampal synaptic physiology. For example, ghrelin has been reported to increase spine density and facilitate LTP induction in acute hippocampal slices <ref type="bibr" target="#b25">26</ref> , and to trigger synaptic incorporation of AMPA receptors in hippocampal cultures <ref type="bibr" target="#b26">27</ref> . These findings provide possible synaptic mechanisms underlie ghrelin's promoting effect on memory consolidation or retention being reported previously <ref type="bibr" target="#b25">26,</ref><ref type="bibr" target="#b36">[37]</ref><ref type="bibr" target="#b37">[38]</ref><ref type="bibr" target="#b38">[39]</ref> . In contrast, we found in previous studies that acute administration of ghrelin inhibited LTP in hippocampal SC-CA1 synapses, which may work together with reduced intrinsic excitability to contribute to ghrelin/GHS-R1a-induced impairment in memory acquisition <ref type="bibr" target="#b15">16</ref> . In this study, we did not observe an effect of increased GHS-R1a expression on either synaptic transmission or plasticity at SC-CA1 excitatory synapses in acute hippocampal slices. The lack of synaptic modulation by virus-mediated GHS-R1a expression in dCA1 pyramidal neurons may be due to limited transfection efficiency or insufficient protein expression of the receptor in vivo. We thus presume that if increasing GHS-R1a expression in dCA1 pyramidal neurons does affect synaptic plasticity, it would be more likely to be an inhibition rather than a facilitation of excitatory synaptic activity. To support this notion, we did show, in a very recent study, that GHS-R1a knockout facilitates LTP at SC-CA1 excitatory synapses <ref type="bibr" target="#b35">36</ref> .</p><p>In addition to synaptic plasticity, the modulation of intrinsic excitability is considered another critical cellular mechanism underlying learning and memory <ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref><ref type="bibr" target="#b43">[44]</ref><ref type="bibr" target="#b44">[45]</ref><ref type="bibr" target="#b45">[46]</ref><ref type="bibr" target="#b46">[47]</ref> .; In particular, conditioning induces a reduction of fAHP via downregulation of BK currents in hippocampal CA1 neurons, leading to increased excitability <ref type="bibr" target="#b39">40,</ref><ref type="bibr" target="#b43">44,</ref><ref type="bibr" target="#b44">45</ref> . Memory recall induces a transient increase in the membrane resistance of DG engram cell by downregulation of Kir2.1 channels, resulting in high engram excitability that is associated with enhanced context recognition <ref type="bibr" target="#b46">47</ref> . LTP, the prevalent cellular model for memory formation, induces an increase in dendritic excitability in CA1 cells, based on a hyperpolarized shift in the inactivation curve of A-type K + channels <ref type="bibr" target="#b41">42</ref> . Conversely, hippocampal LTP induces a decrease in the excitability of CA1 neurons through the upregulation of I h currents <ref type="bibr" target="#b42">43</ref> . We have previously demonstrated that acute administration of ghrelin suppresses the intrinsic excitability of dCA1 pyramidal neurons by activating GHS-R1a and increasing fAHP amplitude <ref type="bibr" target="#b15">16</ref> . Consistently, we found in the current study that selectively increasing GHS-R1a expression in dCA1 pyramidal neurons resulted in larger fAHP, longer ISI, wider AP half-width, and reduced firing rate, supporting reduced intrinsic excitability in these neurons. Additionally, we showed that chemogenetic activation of dCA1 pyramidal neurons with high GHS-R1a expression increases the firing rate while abolishing the upregulation of fAHP and AP half-width in these neurons. More importantly, we confirmed that memory impairment caused by GHS-R1a expression in dCA1 pyramidal neurons could be rescued either by blocking GHS-R1a activity during training with LEAP2, or by CNOmediated activation of hM3Dq-DREADD resulting in an increase in the excitability of the same group of neurons. Therefore, based on the abovementioned studies and our own findings, we propose that increasing GHS-R1a expression suppresses excitability by downregulating the BK currents, a key determinant of fAHP, in dCA1 pyramidal neurons, which may be a potential physiological mechanism underlying the negative impact of GHS-R1a on memory encoding. Since increasing GHS-R1a expression does not affect memory recall or LTP, it may have little effect on Kir2.1 channels 47 , I h currents <ref type="bibr" target="#b42">43</ref> , and A-type K + channels <ref type="bibr" target="#b41">42</ref> , the other key determinant of fAHP.</p><p>Unfortunately, our LEAP2 study cannot tell whether the effect of increasing GHS-R1a on memory formation depends on its constitutive activity, ligand binding, or both, given that LEAP2 acts as both an endogenous antagonist and inverse agonist of GHS-R1a, which may affect both ligand-dependent and ligand-independent activity of GHS-R1a <ref type="bibr" target="#b13">14</ref> . Further studies using either ghrelin KO mice or GHS-R1a antagonists that selectively block ligand-dependent or constitutive activity are needed to answer this question. It also has to be mentioned that dCA1 pyramidal neurons show normal excitability in global GHS-R1a KO mice, perhaps due to compensation or circuit mechanisms that offsets the direct effect of GHS-R1a on excitability. GHS-R1a is reported to be highly localized in the hippocampus <ref type="bibr" target="#b47">48,</ref><ref type="bibr" target="#b48">49</ref> , with CA1 showing strong binding of biotinylated ghrelin <ref type="bibr" target="#b25">26</ref> and the expression of GHS-R1a <ref type="bibr" target="#b49">50,</ref><ref type="bibr" target="#b50">51</ref> . Previous studies have reported that GHS-R1a is mainly expressed in neurons <ref type="bibr" target="#b47">48,</ref><ref type="bibr" target="#b51">52</ref> . Astrocytes also express GHS-R1a but not microglia <ref type="bibr" target="#b52">53</ref> . Our FISH study demonstrated that GHS-R1a is expressed in both αCaMKII + pyramidal neurons and GAD65 + interneurons in dCA1 <ref type="bibr" target="#b35">36</ref> . Based on these findings, we propose that suppressing the excitability of dCA1 pyramidal neurons is an important cellular mechanism mediating GHS-R1a-induced malfunction in hippocampal memory encoding.</p><p>Neuronal intrinsic excitability was reported to be involved in three different memory phases, including allocation, consolidation and updating <ref type="bibr" target="#b53">54</ref> . Since ghrelin-dependent GHS-R1a activation disrupts acquisition, not the consolidation phase of memory processes <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16</ref> , we hypothesized that increasing GHS-R1a expression and consequently decreasing excitability in a portion of dCA1 pyramidal neurons might affect cellular allocation of memories in the hippocampal network. Indeed, we found that hyperpolarizing high GHS-R1a neurons by CNO-mediated hM4Di-DREADD activation did not affect memory recall, suggesting that the ensembles of dCA1 pyramidal neurons with high level of GHS-R1a expression may no longer participate in memory encoding. Using a virusbased Tet-Off system to mark engram cells responsible for memory encoding, we further confirmed that increasing GHS-R1a expression reduced spatial engram size in dCA1region. Moreover, we demonstrated that increasing activity of high GHS-R1a neurons during the spatial training by CNO-mediated hM3Dq-DREADD promoted the participation of those neurons in memory encoding; meanwhile rescued memory impairment induced by GHS-R1a overexpression.</p><p>AD is the most common neurodegenerative disorder that is characterized by the accumulation of misfolded proteins resulting in irreversible memory decline and dementia over time <ref type="bibr" target="#b54">55</ref> . Many studies have reported that ghrelin and GHS-R1a agonists improve AD-related pathogenesis, such as Aβ burden and Tau hyperphosphorylation in AD animal models, suggesting a therapeutic potential of ghrelin for AD treatment <ref type="bibr" target="#b55">[56]</ref><ref type="bibr" target="#b56">[57]</ref><ref type="bibr" target="#b57">[58]</ref> . However, the mechanisms of ghrelin involvement in AD are unclear <ref type="bibr" target="#b58">59,</ref><ref type="bibr" target="#b59">60</ref> . Given that plasma ghrelin is increased and negatively associated with cognitive deficits in AD patients <ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b60">61</ref> , and GHSR-1a are significantly elevated in the hippocampi of both AD patients and AD mouse models <ref type="bibr" target="#b4">5</ref> , it is necessary to elucidate the effect and mechanism of ghrelin and GHS-R1a on AD pathology. Interestingly, here we discover that GHS-R1a deficiency restores the reduced number of dCA1 neurons activated during memory retrieval and rescues memory deficit in APP/ PS1 mice showing increased GHS-R1a expression in the hippocampus. Engram is defined by cells activated at the time of memory encoding and reactivated at the time of memory retrieval. Studies have stated that the engram is essential to support a specific memory, and engram size is closely associated with memory performance <ref type="bibr" target="#b61">62,</ref><ref type="bibr" target="#b62">63</ref> . Supportively, very recent studies demonstrate that the absence of a competitive neuronal engram allocation process in dCA1 of the immature hippocampus precludes the formation of sparse engrams and precise memories <ref type="bibr" target="#b63">64</ref> . However, too large or too small engram size may both cause memory impairment, given that the absolute number of neurons used to encode an episodic memory is relatively stable between nonhuman primates and rodents <ref type="bibr" target="#b64">65</ref> . In particular, poor memory is associated with a reduced engram size in dCA1 region of the 9-month-old AD model mice <ref type="bibr" target="#b65">66</ref> . Nevertheless, artificially increasing engram size causes fear memory deficits in mice <ref type="bibr" target="#b63">64</ref> . Interestingly, other studies have reported no change of initial engram size in dCA1 of AD model mice <ref type="bibr" target="#b65">[66]</ref><ref type="bibr" target="#b66">[67]</ref><ref type="bibr" target="#b67">[68]</ref> . In our study, we only labeled neurons activated during spatial memory retrieval, therefore, it is too early to tell whether spatial engram size in dCA1 is reduced in APP/ PS1 mice due to increased GHS-R1a expression. Further experiments are needed to explore the causal relationship between GHS-R1a, engram size and AD-associated memory decline.</p><p>Current findings together with our previous studies <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b23">24,</ref><ref type="bibr" target="#b24">25</ref> reveal that GHS-R1a negatively regulates memory under both physiological conditions and AD-associated pathological conditions. Consistently, a very recent study reported that neuronal ablation of GHS-R1a mitigates high-fat dietinduced memory impairment <ref type="bibr" target="#b68">69</ref> . Although it is well reported that obesity is closely associated with cognitive dysfunction, including spatial memory deficits <ref type="bibr" target="#b69">70,</ref><ref type="bibr" target="#b70">71</ref> , it is unclear whether and how GHS-R1a contributes to obesityrelated cognitive dysfunction. It should be interesting to test whether GHS-R1a expression in the hippocampus is increased in diet-induced obesity mice and how engram size changes accordingly. Furthermore, brain regionspecific or cell type-specific regulation of GHS-R1a expression is much helpful to disclose the role and mechanism of GHS-R1a in both AD-and obesity-associated memory impairment.</p><p>In conclusion, our findings reveal, for the first time, a negative causal relationship between hippocampal GHS-R1a expression and memory encoding. Our findings suggest that reducing GHS-R1a expression or antagonizing GHS-R1a activity may be a promising approach to treat cognitive decline in pathophysiological conditions with GHS-R1a abnormality, such as AD. Virus injection in dCA1 region of the hippocampus Mice were anaesthetized with 2.5% isoflurane and head-fixed on a stereotaxic frame. High titer AAV virus (10^13 GC/mL) were delivered bilaterally into dCA1 region through a glass needle connected to a WPI Nanoliter 2000 at a flow rate of 0.03 µl/min. GHS-R1a-overexpression virus (aav-hSyn-DIO-Ghsr1a-eGFP, aav-Camk2a-Ghsr1a-eGFP, aav-Camk2a-hM3D(Gq)-2A-Ghsr1a-sfGFP, aav-Camk2a-hM4D(Gi)-2A-Ghsr1a-sfGFP) and control virus (aav-Camk2a-hM3D(Gq)-2A-sfGFP, aav-Camk2a-hM4D(Gi)-2A-sfGFP and aav-Camk2a-eGFP) were prepared by Shanghai Obio Technology (China). The four injection coordinates were AP -1.8 mm, ML ± 1 mm, DV -1.5 mm and AP -2.5 mm, ML ± 2 mm, DV -1.6 mm relative to bregma. A volume of 0.15 µl virus was delivered to each injection site and the glass needle was left in the original position for an additional 10 min after injection to ensure optimal diffusion. Viral infection in dCA1 was confirmed by checking GFP fluorescence under an Olympus VS120 virtual slide microscope. Relative expression of Ghsr1a in the hippocampus was measured by qRT-PCR analysis. Experiments were performed 4 weeks after virus injection.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Mice</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Local infusion of drugs in dCA1 region of the hippocampus</head><p>Stainless steel guide cannulas (OD 0.48 mm, ID 0.34 mm, RWD) were bilaterally implanted in the dCA1 according to the following coordinates: AP -2.0 mm, ML ± 1.5 mm and DV -1.0 mm relative to bregma. The cannulas were secured to the skull with stainless steel screws and dental cement. Mice were allowed to recover for 1 week before starting the experiment. Drugs were delivered in dCA1 through an injector cannula (OD 0.30 mm, ID 0.14 mm, RWD) pre-connected to a PE20 tubing (RWD) that was connected with a Hamilton syringe driven by a micro-infusion pump (Stoelting, USA) on the other end <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b23">24</ref> . LEAP2 (4.3 μM, Phoenix Pharmaceuticals) were prepared in stock and freshly diluted with saline (SAL) to generate the final infusion solution. Drug dosage used for micro-infusion were chosen according to the literature and our previous studies <ref type="bibr" target="#b7">8,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b14">15</ref> . The same volume of drug or saline vehicle (0.5 μl/side) were bilaterally delivered in dCA1 at 20 min before the experiment and with an interinfusion-interval of 20 min. The cannula was then left in position for an additional 5 min before withdrawal to prevent back-flow. Mice were kept conscious and were able to move freely during drug infusion.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral training and testing</head><p>All behavioral experiments were carried out during light cycle (9:00 am to 6:00 pm) in rooms with dim light. Mice were habituated in the experimental environment for at least 2 h before experiments. Animal behaviors were video-tracked and analyzed with Noldus EthoVision XT software except for fear memory assay.</p><p>Morris water maze (MWM). MWM is a typical behavior paradigm used to measure spatial learning and memory. A circular water pool (120 cm in diameter, 30 cm in depth) was divided evenly into four quadrants. During MWM training, an invisible escape platform (10 cm in diameter) was erected 0.5 cm underneath water surface. Mice were consecutively trained for 4 trials/2 blocks per day for 6 days, with an interblock interval (IBI) of 1 h. A training trial ended whenever mice climbed onto the hidden platform or a cut-off time of 60 s, whichever was reached earlier. A probe test to evaluate spatial memory was carried out 1 h after same-day training at day 3 and day 5 respectively, and 24 h after the final day training. In probe tests, the hidden platform was removed and mice were allowed to navigate the pool for 60 s. The intensive training protocol consisted of 4 trials per day for 10 days.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Object-location recognition (OLR).</head><p>OLR training and test were carried out in a non-transparent chamber ( <ref type="formula">27.3 × 27.3 × 20.3 cm)</ref> Histology and immunostaining Mice were anesthetized with isoflurane and transcardial perfusion was done first with 0.9% saline then with 4% paraformaldehyde (PFA). Whole brains were post-fixed in 4% PFA for additional 4 ~6 h, and then dehydrated in 30% sucrose for 48 h. Frozen brains were sectioned into 40 μm coronal slices with a Leica cryostat. The location of cannulas was checked with methylene blue staining. Only mice with proper cannula placement in the dCA1 were included in further analyses. Images were collected with virtual slide microscope (VS120, Olympus) with 10x or 20x objective lens.</p><p>Coronal slices were first blocked with 10% normal donkey serum (Jackson Immuno Research) for at least 1 h, and then incubated with primary antibodies for overnight, and secondary antibodies for additional 1 h. Cells were counterstained with 4′,6-diamidino-2-Phenylindole (DAPI, 1:2000). Primary antibodies used were mouse anti-GFP (1:500, Millipore), rabbit anti-c-Fos (1:500, CST). Secondary antibodies were Alexa Fluor 488 goat anti-mouse IgG (1:1000, Invitrogen), Alexa Fluor 405 goat antirabbit IgG (1:1000, Invitrogen).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Fluorescence in situ hybridization (FISH)</head><p>Fluorescence in situ hybridization was performed with RNAscope Multiplex Fluorescent Reagent Kit V2 (ACD, 323100) following the manufacturer's instruction. Fresh brains were instantly frozen in isopentane, and coronal slices (14 μm in thickness) were mounted on SuperFrost Plus Gold slides (Fisher Scientific). After fixation in 4% PFA for 15 min at 4 ˚C, brain slices were dehydrated in 50%, 70%, and 100% ethanol in sequence, and finally air-dried at room temperature. RNA probes for Camk2a, Gad1 and Ghsr1a mRNA were purchased from ACD. TSA Plus fluorescein, TSA Plus Cyanine 3 and TSA Plus Cyanine 5 were used to develop fluorescent signals visualized and captured by a Leica LAS-X confocal microscope with a 63x oil-immersion objective lens. Gain, threshold, and black levels remained unchanged during individual experiment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ex vivo slice electrophysiology</head><p>Fresh coronal slices were prepared with a Leica VT-1000 vibratome in an ice-cold cutting solution containing (in mM): 7 MgSO 4 , 1 CaCl 2 , 2.5 KCl, 26 NaHCO 3 , 1 NaH 2 PO 4 , 30 Glucose, 1.3 sodium L-ascorbate, 1 kynurenic acid, 3 sodium pyruvate, and 119 choline chloride. Hippocampal slices (350 µm in thickness) were recovered in a submerged chamber containing a recovery solution containing (in mM): 85 NaCl, 2.5 KCl, 4 MgCl 2 , 0.5 CaCl 2 , 1.25 NaH 2 PO 4 , 24 NaHCO 3 , 25 glucose, and 50 sucrose for at least 1 h at room temperature. Slices were then continuously perfused in a recording chamber with artificial cerebrospinal fluid (ACSF) at a rate of ~2 mL/min at 32 °C. All solutions (PH 7.2 ~7.4, Osmo 290 ~310) were oxygenated with 95% O 2 / 5% CO 2 .</p><p>Whole-cell patch clamp recording in dCA1 pyramidal neurons was performed as previously described <ref type="bibr" target="#b46">47</ref> . For current-clamp recording, glass electrodes (3 ~5 MΩ) were filled with an internal solution containing (in mM): 120 KMeSO 4 , 10 KCl, 2 MgCl 2 , 0.2 EGTA, 10 Hepes, 0.3 Na 3 GTP, 4 Na 2 ATP, 5 phosphocreatine. Step-current injections (600 ms or 50 ms in duration) were delivered from -50 pA in 25 pA increments. Resting membrane potential (RMP) was measured in current mode without current injection. The number of action potentials, input resistance, action potential threshold, AP half-width, inter-spike interval (ISI) between 1 st and 2 nd firings were measured in current mode with holding the cell at -70 mV and were analyzed with a custom Matlab program (R2018b). Only neurons that shows smaller RMP than -55 mV without spontaneous firing were used for analyses. Whole-cell voltage-clamp recordings were performed with electrodes filled with internal solution containing (in mM): 125 CsCl 2 , 5 NaCl, 2 MgCl 2 , 0.2 EGTA, 4 Hepes, 0.2 Na 3 GTP, 2 MgATP, 7 phosphocreatine and 4 QX-314. Postsynaptic currents (PSCs) were detected at a holding potential of -60 mV, with 50 µM AP-5 and 50 µM picrotoxin in ACSF to isolate spontaneous excitatory postsynaptic currents (sEPSCs). Miniature excitatory postsynaptic currents (mEPSCs) were recorded separately with 1 µM TTX in ACSF. PSCs were analyzed by Mini Analysis Program.</p><p>Field excitatory postsynaptic potentials (fEPSPs) at the hippocampal Schaffer collateral-CA1 (SC-CA1) pathway were evoked every 30 s with a FHC bipolar platinum microelectrode <ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b39">40</ref> . The input-output (I/O) curve of basal synaptic transmission was constructed by varying stimulus intensity from 10 to 100 µA and measuring the pre-synaptic volley and the initial slope of corresponding fEPSPs. The paired-pulse ratio (PPR) was calculated by fEPSP2/fEPSP1 with variable inter-stimulus interval of 10, 25, 50, 100, 200, and 400 ms, respectively. Long-term potential (LTP) at SC-CA1 synapses was triggered by theta burst stimulation. All stimulating pulses were 100 μs in duration and 1/3-1/2 stimulation intensity that induces maximal fEPSP response. Recording was filtered at 2 kHz and digitized at 10 kHz. Data were acquired with MultiClamp 700B amplifier and pCLAMP 10.0 software (Molecular Devices). All chemicals used in electrophysiological recording were purchased from Sigma.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DREADDs and CNO injection</head><p>The chemogenetic technology DREADD (designer receptors exclusively activated by designer drugs), exclusively activated by the "designer drug" clozapine-N-oxide (CNO), is a powerful approach for transient manipulation of cellular activity both in vivo and ex vivo <ref type="bibr" target="#b71">72</ref> . The hM4Di-DREADD is activated by CNO to inhibit neuronal activity and the hM3Dq-DREADD is activated by CNO to promote neuronal activity. CNO (Tocris) was initially dissolved in DMSO as 5 mg/ml stock solution, which was then diluted 500 times with normal saline (SAL) for in vivo experiment, and 1500 time with ACSF for ex vivo experiment. Animals received intraperitoneal (i.p.) injection of CNO (1 mg/kg) or same amount of saline 45 min before behavioral training or test. Slice physiology was done 10-15 min after CNO perfusion <ref type="bibr" target="#b35">36</ref> .</p><p>Quantitative reverse transcription PCR (RT-qPCR) Total RNA was extracted from the hippocampus with the PureLink TM RNA Mini Kit (Thermo Fisher Scientific). RNA quantity and quality were measured using a NanoDrop 2000 Spectrophotometer (Thermo Fisher Scientific). Complementary DNA was synthesized from 1 µg of total RNA with SuperScript TM III Reverse Transcriptase (Invitrogen). PCR-based quantification of Ghsr1a was performed using a MasterCycler® ep realplex PCR system (Eppendorf) and a QuantiFast SYBR Green PCR Kit (Qiagen). The PCR cycling parameters were as follows: 95 °C for 5 min, followed by 40 cycles of PCR reaction at 95 °C for 5 s, 60 °C for 30 s, 72 °C for 30 s. 2 -ΔΔCT method was used to normalize CT values against housekeeping gene Actb and quantify relative expression of Ghsr1a in the Ghsr1a KO mice and Ghsr1a overexpression mice. PCR primer sequences (Thermo Fisher Scientific) used were as follows: Ghsr-F GTATGGGTGTCGAGCGTCTT, Ghsr-R AGCCAGCAGAGGATGAAAGC; Actb-F CATCCGTAAA-GACCTCTATGCCAAC, Actb-R ATGGAGCCACCGATCCACA. Triplicates were done for each sample.</p><p>Activity-dependent cell labeling P-RAM-based Tet-Off system was used to label activity-dependent cells in the hippocampus <ref type="bibr" target="#b19">20</ref> . Mice were bilaterally injected with a virus mixture (150 nL of aav-RAM-mKate2 and 150 nL of the aav-Camk2a-hM3D(Gq)-2A-hGhsr1a-GFP) or a virus mixture (150 nL of aav-RAM-mKate2 and 150 nL aav-Camk2a-hM3D(Gq)-2A-EGFP) into the dorsal CA1. Mice were fed with chow containing doxycycline (Dox, 40 mg/kg) to shut down the system shortly after virus delivery. Either saline or CNO (1 mg g/kg, i.p.) was administrated (i.p.) 30 min before MWM training. Dox was then withdrawn 48 h before the MWM training or the probe test to open a permissive time window for tagging of neurons activated during spatial memory acquisition or retrieval. Dox treatment wasthen resumed immediately after the training or the probe test. Perfusion and brains fixation were done 24 h later. Frozen brains were sectioned into 40 μm coronal slices with a Leica cryostat. Immunostaining images were captured on a laser confocal microscope (LAS-X; Leica) and analyzed using Image J software. For quantitative analyses, 5 ~6 coronal hippocampal sections/mouse were counted and averaged, with 5 ~6 mice/group. The numbers of mKate2 + cells, mKate2 + c-Fos + cells, and the ratios of mKate2 + GFP + cells/ mKate2 + cells in dCA1 were counted and calculated.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Drug-induced seizures</head><p>Pharmacologically induced seizures were used to drive maximal RAM expression in the hippocampus. Mice were given intraperitoneal injections of 50 mg/kg pentylenetetrazole (PTZ, Sigma), and were selected for further analysis only if they exhibited full motor seizures.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics and reproducibility</head><p>Results were expressed as means ± SEM. Data were analyzed using onesample t test, unpaired t test, one-way ANOVA, or two-way ANOVA with appropriate multiple comparisons test, as indicated in the content. P &lt; 0.05 indicates significant difference between groups. Statistical analysis was performed with GraphPad Prism 6.0 (GraphPad Software).</p><p>Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ref type="url" target="http://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by- nc-nd/4.0/</ref>.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | GHS-R1a overexpression in dCA1 pyramidal neurons impairs spatial and open-location memory. a A flow chat illustrating experimental design. b A representative image taken 4 weeks after aav-hSyn-DIO-Ghsr1a-2A-eGFP virus delivery in dCA1 of a Camk2a-Cre mouse. GFP (green), DAPI (blue). Scale bar, 500 μm. c The OLR test in Camk2a-Cre mice. Left, exploration time (%) in the new-location object. Right, the total objects exploration time. d The Morris water maze probe test in Camk2a-Cre mice. Left, searching time (%) in target quadrant at the 7 th day probe test. Right, swimming speed during the probe test. n = 11-12 mice per group. e A representative image showing GFP fluorescence in dCA1 of a C57BL/6 mouse receiving aav-Camk2a-Ghsr1a-2A-eGFP virus injection 4 weeks ago. GFP (green), DAPI (blue). Scale bar, 500 μm. f The OLR memory assays in C57BL/6 mice. n = 12 mice per group. g Spatial memory assays in C57BL/6 mice. All data is shown as means ± SEM. ***P &lt; 0.001, ** P &lt; 0.01 or *P &lt; 0.05 means significant difference.</figDesc><graphic coords="2,60.49,371.00,479.96,276.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | LEAP2 administration during training blocks the suppressive effect of increased GHS-R1a expression on memory. a Diagram illustrating experimental pipeline. LEAP2 or SAL vehicle was delivered in dCA1 at 20 min before OLR training in mice previously transduced with aav-Camk2a-Ghsr1a virus or control aav-Camk2a-eGFP virus. b The OLR memory assays. c Total object exploration time during memory test. SAL/aavcon (n = 13), LEAP2/aav-con (n = 13), SAL/aav-Ghsr1a (n = 14), LEAP2/aav-Ghsr1a (n = 14). d Diagram illustrating experimental pipeline. LEAP2 or SAL were administrated 20 min before the OLR memory test. e The OLR memory assays. f Total objects exploration time during the OLR memory test. n = 6 mice per group g Diagram illustrating experimental pipeline. LEAP2 or SAL vehicle were administrated 20 min before the MWM probe test. h Searching time (%) in target quadrant at the 7 th day probe test. i Swimming speed comparison during the probe test. SAL/aavcon (n = 7), LEAP2/aav-con (n = 5), SAL/aav-Ghsr1a (n = 10), LEAP2/aav-Ghsr1a (n = 9). All data is shown as means ± SEM. **P &lt; 0.01 or *P &lt; 0.05 means significant difference.</figDesc><graphic coords="3,60.49,49.72,479.96,365.27" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | Increasing GHS-R1a expression suppresses excitability of dCA1 pyramidal neurons. a Comparison of firings evoked by current injections. Mice were transduced with control aav-eGFP virus (black) or Ghsr1a-expressing virus (red) in dCA1 4 weeks ahead. Left, representative firing of dCA1 pyramidal neurons in response to a 175 pA current injection. Right, the number of action potentials triggered by a series of depolarizing currents in high GHS-R1a neurons and in control neurons. b-i Comparison of firing properties between two groups of neurons under short-duration (50 ms) injecting currents. Firings triggered by a strong depolarizing current (700pA, 50 ms in duration) in sample neurons (b), inter-spike interval (c), AP half-width (d), fAHP (e), input resistance (f), RMP (g), threshold (h), and rheobase (i). High GHS-R1a neurons, n = 17 from 5 mice; control neurons, n = 17 from 5 mice. (j) Acute application of ghrelin to dCA1 pyramidal neurons inhibited neuronal firing. n = 15 cells from 5 mice per group. (k) Diagram illustrating experimental pipeline. The aav-Camk2a-hM3D(Gq)-2A-Ghsr1a-sfGFP virus was pre-delivered in mice dCA1 area at 4 weeks before the ex vivo recordings. l-n Firing properties of hM3D(Gq)-GHS-R1a neurons evoked by current injection (600 ms) with bath application of SAL or CNO. Firing pattern (l), AP half-width (m), and fAHP (n). n = 7 cells from 3 mice per group. All data is shown as means ± SEM., ****P &lt; 0.0001, ***P &lt; 0.001, **P &lt; 0.01 or *P &lt; 0.05 means significant difference.</figDesc><graphic coords="5,60.49,49.72,479.96,452.47" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 |</head><label>4</label><figDesc>Fig. 4 | Chemogenetic activation of those dCA1 pyramidal neurons with GHS-R1a overexpression rescues memory impairment. (a) Diagram illustrating experimental pipeline. CNO (1 mg/kg) or SAL was applied by i.p. injection at 45 min before the start of daily MWM training (4 trails/day) for 6 days. b Sample Ex vivo slice recordings. CNO, 20 µM. c-d Spatial memory comparison among groups of mice. n = 7 mice per group. e-f Chemogenetic activation of those GHS-R1a-overexpressed neurons rescues the OLR memory deficit. e Total objects exploration time. f Exploration time (%) in the new-location object during the test. n = 12-15 mice per group. All data is shown as means ± SEM. ****P &lt; 0.0001, **P &lt; 0.01 or *P &lt; 0.05 means significant difference, n.s. means no significance.</figDesc><graphic coords="6,60.49,49.72,479.96,475.65" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>Figure 5c Right; aav-Ghsr1a/SAL mice vs. aav-eGFP/SAL mice, P &gt; 0.05). Interestingly, we found that CNO administration impaired OLR memory recall only in control aav-hM4D(Gi) mice (Fig. 5c Left; aav-hM4D(Gi)/CNO vs. aav-hM4D(Gi)/ SAL, P &lt; 0.001), not in aav-hM4D(Gi)-Ghsr1a mice with high GHS-R1a expression (Fig. 5c Left; aav-hM4D(Gi)-Ghsr1a/CNO vs. aav-hM4D(Gi)-Ghsr1a/SAL, P &gt; 0.05). GHS-R1a-overexpressing mice and controls exhibited different OLR memory recall only when receiving CNO injection (Fig. 5c Left; aav-hM4D(Gi)-Ghsr1a/CNO mice vs. aav-hM4D(Gi)/CNO mice, P &lt; 0.01), not SAL injection. As expected, CNO injection did not affect memory recall in other two groups of mice transfected with viruses lacking the hM4Di construct (Fig. 5c Right; aav-Ghsr1a/CNO mice vs. aav-eGFP/CNO mice, P &gt; 0.05). The finding that CNO treatment has no effect on memory recall of aav-hM4D(Gi)-Ghsr1a mice suggests that those dCA1 pyramidal neurons with high GHS-R1a expression may not be recruited to encode the OLR memory in the hippocampus.Consistently, we found the same effect of CNO injection on the spatial memory recall (Fig.5d, e). Specifically, CNO administration impaired spatial memory recall only in control aav-hM4D(Gi) mice (Fig.5eLeft; Two-way repeat-measure ANOVA, viral infection F (1, 12) = 18.28, P &lt; 0.01; drug treatment F (1, 12) = 3.05, P &gt; 0.05; interaction F (1, 12) = 4.596, P &gt; 0.05. Sidak's multiple comparisons test, aav-hM4D(Gi)/CNO vs. aav-hM4D(Gi)/SAL, P &lt; 0.01), not in aav-hM4D(Gi)-Ghsr1a mice with high GHS-R1a expression (Fig.5eLeft; aav-hM4D(Gi)-Ghsr1a/CNO vs. aav-hM4D(Gi)-Ghsr1a/SAL, P &gt; 0.05). Again, our findings demonstrated that, although GHS-R1a-</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 5 |</head><label>5</label><figDesc>Fig. 5 | Chemogenetic inactivation of dCA1 pyramidal neurons with GHS-R1a overexpression impairs memory recall only in control mice. a Sample Ex vivo slice recordings. CNO, 20 µM. b Diagram illustrating experimental design. A strong OLR training protocol was adopted 4 weeks after virus injection in dCA1. CNO or SAL was applied by i.p. injection 45 min before the memory recall. c OLR memory assays for 4 groups of mice. Left, CNO administration impaired OLR memory recall in control aav-hM4D(Gi) mice (n = 10), not in aav-hM4D(Gi)-Ghsr1a mice (n = 11). Right, CNO injection does not affect memory recall in mice transduced with viruses without hM4Di construct (n = 8 mice per group). d Diagram illustrating experimental design. A strong MWM training protocol was applied 4 weeks after virus delivery. CNO or SAL was applied by i.p. injection 45 min before probe tests. e Spatial memory assays. Left, CNO administration impaired spatial memory recall in control aav-hM4D(Gi) mice (n = 6), not in aav-hM4D(Gi)-Ghsr1a mice (n = 8). Right, CNO injection does not affect memory recall in other two groups of mice (n = 6 mice per group). All data is shown as means ± SEM. ***P &lt; 0.001, **P &lt; 0.01 or *P &lt; 0.05 means significant difference.</figDesc><graphic coords="7,60.49,49.72,479.96,355.18" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 6 |</head><label>6</label><figDesc>Fig. 6 | Increasing GHS-R1a expression impairs spatial memory allocation in dCA1 pyramidal neurons. a Schematic outline of the Tet-Off RAM viral system. Dox administration temporally shuts down the system. b A flow chart illustrating experiment design to label neurons activated during the spatial memory retrieval. Mice were bilaterally injected with a virus mixture of aav-RAM-mKate2 and aav-Camk2a-hM3D(Gq)-2A-hGhsr1a-eGFP, or aav-RAM-mKate2 and aav-Camk2a-hM3D(Gq)-2A-eGFP into the dCA1 region. Dox administration started 48 h before virus delivery, and withdrawn 48 h before the probe test, and resumed immediately after the probe test. CNO or SAL was administrated 30 min before training. c Representative images showing co-expression of mKate2 (red) and eGFP (green) in dCA1 pyramidal neurons of different groups of mice. Arrowheads indicate double positive neurons (mKate2 + eGFP + ). Scale bar, 20 μm. d The total number of mKate2 + cells in dCA1 region. e The portion of GFP + mKate2 + cells in mKate2 + cells in dCA1. 25 ~30 slices from 5-6 mice for each group. f A flow chart illustrating experiment design to label engram cells in dCA1 region. Mice were bilaterally injected with a virus mixture of aav-RAM-mKate2 and aav-Camk2a-Ghsr1a-GFP, or aav-RAM-mKate2 and aav-Camk2a-eGFP into the dorsal CA1. Dox was on 48 h before virus delivery, withdrawn 48 h before the MWM training, and resumed immediately after training. Immunostaining for c-Fos was done 90 min after the probe test. g Representative of images showing co-expression of mKate2(red) and c-Fos (blue) in dCA1 pyramidal neurons of different groups of mice. Arrowheads indicate positive neurons (mKate2 + c-Fos + , Purple). Scale bar, 20 μm. h The total number of mKate2 + cells in dCA1. i The total number of mKate2 + c-Fos + engram cells in dCA1. 15 ~20 slices from 3-4 mice for each group. All data are shown as means ± SEM. ****P &lt; 0.0001, ***P &lt; 0.001, **P &lt; 0.001, or *P &lt; 0.05 means significant difference.</figDesc><graphic coords="9,60.49,49.72,479.96,485.63" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 7 |</head><label>7</label><figDesc>Fig. 7 | GHS-R1a deficiency rescues spatial memory deficit in APP/PS1 mice expressing increased GHS-R1a in the hippocampus. a RT-qPCR assays showing increased GHS-R1a expression in the hippocampus of APP/PS1 mice. n = 5-6 mice per group. b Representative of FISH imaging showing increased GHS-R1a expression in the dCA1 pyramidal cell layer. c A flow chart illustrating experiment design. aav-RAM-mKate2 virus were bilaterally delivered into the dorsal CA1 region. Dox was on 48 h before virus delivery and withdrawn 48 h before the probe test, and resumed immediately after the probe test. d Quadrant searching time (%) during the MWM probe test. e Swimming speed during the MWM probe test. n = 5-7 mice per group. (f) Representative images showing memory recall-activated neurons (red) in dCA1 pyramidal cell layer. Scale bar, 20 μm. g Comparison of the total number of mKate2 + cells in dCA1 region. 25 ~35 slices from 5-7 mice for each group. All data are shown as means ± SEM. ***P &lt; 0.001, **P &lt; 0.01, or *P &lt; 0.05 means significant difference.</figDesc><graphic coords="10,60.49,49.72,479.96,574.64" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><figDesc>Male C57BL/6 J mice were purchased from the Vital River Laboratory Animal Technology Co. (Beijing, China). Camk2a-Cre mice (B6.Cg-Tg (Camk2a-cre) T29-1Stl/J, 005359) in C57BL/6 J background and APP/ PS1 mice were from JAX. Ghsr1a KO mice in C57BL/6 J background were obtained from Shanghai Bio-Model Animals Research Center. APP/PS1;GHS-R1aKO mice(6-months old) were generated by intercrossing APP/PS1 mice and Ghsr1a KO mice. All genotypes were confirmed by PCR. Mice were group-housed at 20 ~22 °C on a 12 h:12 h light/dark cycle with free access to food and water. Only adult male mice at age of 12-20 weeks old were used for behavioral experiments. The Chancellor's Animal Research Committee at Qingdao University approved all animal protocols used in this study, in accordance with National Institutes of Health guidelines.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><figDesc>with visual cures on the wall. During training, mice freely explored two identical objects inside the chamber for 10 min. The intensive training protocol consisted of two trials with an inter-trial interval (ITI) of 20 min. OLR memory was tested 24 h after training with one object transferred to a new location. Percentage of time mice exploring object in new location versus in old location was measured during a 5 min testing. Recognition Memory Index (%) was calculated as (exploration time for object in new location/total objects exploration time) x 100%.</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Communications Biology | (2024) 7:1334</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>https://doi.org/10.1038/s42003-024-06914-y</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>© The Author(s) 2024 https://doi.org/10.1038/s42003-024-06914-y</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>This work was supported by <rs type="funder">NSFC</rs> (Grant no. <rs type="grantNumber">32071141</rs> and <rs type="grantNumber">32371211</rs> to YZ), <rs type="funder">NSF</rs> of SD province (no. <rs type="grantNumber">ZR2019ZD34</rs> to YZ, no. <rs type="grantNumber">ZR201911120651</rs> to NL, and no. <rs type="grantNumber">ZR2023MH051</rs> to MY), and <rs type="funder">NSF of Qingdao</rs> (no. 23-2-1-188zyyd-jch to MY). We thank <rs type="person">Mr. Vincent Li</rs> for native language editing.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_zbzAGZA">
+					<idno type="grant-number">32071141</idno>
+				</org>
+				<org type="funding" xml:id="_Stxw2QU">
+					<idno type="grant-number">32371211</idno>
+				</org>
+				<org type="funding" xml:id="_eFEfZzM">
+					<idno type="grant-number">ZR2019ZD34</idno>
+				</org>
+				<org type="funding" xml:id="_C8PNDVU">
+					<idno type="grant-number">ZR201911120651</idno>
+				</org>
+				<org type="funding" xml:id="_x5NwFRQ">
+					<idno type="grant-number">ZR2023MH051</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The data that support the findings of this study are available in the Supplementary Data file. All other data are available from the corresponding author on reasonable request. Source data underlying the graphs in the main and Supplementary Figs. are provided as supplementary data.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>Y.Z., N.L. and H.Y. designed and supervised the experiments. M.Z., L.Y., J.J., F.X., S.G. and M.D. performed behavioral experiments, N.L. and L.Y. performed electrophysiological experiments, M.Z., J.J., F.X. and S.G. performed virus injection, J.J., F.H., M.Y. and J.W. performed biochemical analyses. J.W., V.L. and M.Y. helped with data analysis. Y.S., L.Y. and Y.Z. wrote the manuscript. All authors read and approved the final manuscript.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting summary</head><p>Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s42003-024-06914-y">https://doi.org/10.1038/s42003-024-06914-y</ref>.</p><p>Correspondence and requests for materials should be addressed to Yu Zhou or Nan Li.</p><p>Peer review information Communications Biology thanks the anonymous reviewers for their contribution to the peer review of this work. Primary Handling Editor: Benjamin Bessieres. A peer review file is available.</p><p>Reprints and permissions information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. <ref type="url" target="https://doi.org/10.1038/s42003-024-06914-y">https://doi.org/10.1038/s42003-024-06914-y</ref> Article</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Ghrelin is a growth-hormone-releasing acylated peptide from stomach</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kojima</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">402</biblScope>
+			<biblScope unit="page" from="656" to="660" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Brain accessibility delineates the central effects of circulating ghrelin</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Perello</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neuroendocrinol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page">12677</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">The extra-hypothalamic actions of ghrelin on neuronal function</title>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">B</forename><surname>Andrews</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="31" to="40" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Ghrelin&apos;s Role in the Hypothalamic-Pituitary-Adrenal Axis Stress Response: Implications for Mood Disorders</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Spencer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Emmerzaal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kozicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">B</forename><surname>Andrews</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="19" to="27" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Disrupted hippocampal growth hormone secretagogue receptor 1α interaction with dopamine receptor D1 plays a role in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Transl. Med</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">High constitutive signaling of the ghrelin receptor-identification of a potent inverse agonist</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Holst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cygankiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ankersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Schwartz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="2201" to="2210" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">In vivo characterization of high Basal signaling from the ghrelin receptor</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Petersen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">150</biblScope>
+			<biblScope unit="page" from="4920" to="4930" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Blocking constitutive activity of GHSR1a in the lateral amygdala facilitates acquisition of conditioned taste aversion</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropeptides</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="22" to="27" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Metabolic insights from a GHSR-A203E mutant mouse model</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Torz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Metab</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page">101004</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Promiscuous dimerization of the growth hormone secretagogue receptor (GHS-R1a) attenuates ghrelin-mediated signaling</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Schellekens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Van Oeffelen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">G</forename><surname>Dinan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Cryan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">288</biblScope>
+			<biblScope unit="page" from="181" to="191" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Hippocampal Dopamine/DRD1 Signaling Dependent on the Ghrelin Receptor</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kern</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">163</biblScope>
+			<biblScope unit="page" from="1176" to="1190" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A ghrelin receptor and oxytocin receptor heterocomplex impairs oxytocin mediated signalling</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Wallace Fitzsimons</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropharmacology</title>
+		<imprint>
+			<biblScope unit="volume">152</biblScope>
+			<biblScope unit="page" from="90" to="101" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">LEAP2 Is an Endogenous Antagonist of the Ghrelin Receptor</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Ge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Metab</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="461" to="469" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">LEAP2 changes with body mass and food intake in humans and mice</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Mani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Invest</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="page" from="3909" to="3923" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Ghrelin modulates lateral amygdala neuronal firing and blocks acquisition for conditioned taste aversion</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Song</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">65422</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Ghrelin signaling in dCA1 suppresses neuronal excitability and impairs memory acquisition via PI3K/Akt/GSK-3β cascades</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropharmacology</title>
+		<imprint>
+			<biblScope unit="volume">203</biblScope>
+			<biblScope unit="page">108871</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">CREB regulates excitability and the allocation of memory to subsets of neurons in the amygdala</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1438" to="1443" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Neurons are recruited to a memory trace based on relative neuronal excitability immediately before training</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Yiu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="722" to="735" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Excitability mediates allocation of pre-configured ensembles to a hippocampal engram supporting contextual conditioned threat in mice</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Mocle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="1487" to="1497" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">A robust activity marking system for exploring active neuronal ensembles</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Sørensen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">13918</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Distribution of mRNA encoding the growth hormone secretagogue receptor in brain and peripheral tissues</title>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">M</forename><surname>Guan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res Mol. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="23" to="29" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">The Homeostatic Force of Ghrelin</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yanagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kangawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nakazato</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Metab</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="786" to="804" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Evidence Supporting a Role for Constitutive Ghrelin Receptor Signaling in Fasting-Induced Hyperphagia in Male Mice</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fernandez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">159</biblScope>
+			<biblScope unit="page" from="1021" to="1034" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Ghrelin but not nesfatin-1 affects certain forms of learning and memory in both rats and mice</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">1541</biblScope>
+			<biblScope unit="page" from="42" to="51" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Ghrelin administration enhances neurogenesis but impairs spatial learning and memory in adult mice</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zhao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">257</biblScope>
+			<biblScope unit="page" from="175" to="185" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Ghrelin controls hippocampal spine synapse density and memory performance</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Diano</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="381" to="388" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Ghrelin triggers the synaptic incorporation of AMPA receptors in the hippocampus</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Ribeiro</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page" from="149" to="E158" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Desensitization and endocytosis mechanisms of ghrelin-activated growth hormone secretagogue receptor 1a</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Camiña</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page" from="930" to="940" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">A ghrelin-growth hormone axis drives stress-induced vulnerability to enhanced fear</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Meyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Burgos-Robles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Correia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Goosens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1284" to="1294" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Discovery of a functionally selective ghrelin receptor (GHSR(1a)) ligand for modulating brain dopamine</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Gross</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="page">2112397119</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">The GPCR accessory protein MRAP2 regulates both biased signaling and constitutive activity of the ghrelin receptor GHSR1a</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A J</forename><surname>Rouault</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Signal</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Serum ghrelin is inversely associated with cognitive function in a sample of non-demented elderly</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Spitznagel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychiatry Clin. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="page" from="608" to="611" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Ghrelin cascade changes in the peripheral blood of Japanese patients with Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yoshino</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Psychiatr. Res</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="79" to="85" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Increased Serum Acylated Ghrelin Levels in Patients with Mild Cognitive Impairment</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Cao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Alzheimers Dis</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="545" to="552" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Growth hormone secretagogue receptor (GHS-R1a) knockout mice exhibit improved spatial memory and deficits in contextual memory</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Albarran-Zeckler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Brantley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">232</biblScope>
+			<biblScope unit="page" from="13" to="19" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">GHSR1a deficiency suppresses inhibitory drive on dCA1 pyramidal neurons and contributes to memory reinforcement</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="2612" to="2625" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Ghrelin increases anxiety-like behavior and memory retention in rats</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">P</forename><surname>Carlini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biochem Biophys. Res Commun</title>
+		<imprint>
+			<biblScope unit="volume">299</biblScope>
+			<biblScope unit="page" from="739" to="743" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Local infusion of ghrelin enhanced hippocampal synaptic plasticity and spatial memory through activation of phosphoinositide 3-kinase in the dentate gyrus of adult rats</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="266" to="275" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Ghrelin increases memory consolidation through hippocampal mechanisms dependent on glutamate release and NR2B-subunits of the NMDA receptor</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Ghersi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacol. (Berl.)</title>
+		<imprint>
+			<biblScope unit="volume">232</biblScope>
+			<biblScope unit="page" from="1843" to="1857" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Conditioning-specific membrane changes of rabbit hippocampal neurons measured in vitro</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Disterhoft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Coulter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Alkon</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s42003-024-06914-y</idno>
+		<ptr target="https://doi.org/10.1038/s42003-024-06914-y" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="2733" to="2737" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">The other side of the engram: experiencedriven changes in neuronal intrinsic excitability</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Linden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="885" to="900" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">LTP is accompanied by an enhanced local excitability of pyramidal neuron dendrites</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Frick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Magee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Johnston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="126" to="135" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Activity-dependent decrease of excitability in rat hippocampal neurons through increases in I(h)</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="1542" to="1551" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">The BKmediated fAHP is modulated by learning a hippocampus-dependent task</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Matthews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Weible</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Shah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Disterhoft</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="15154" to="15159" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">The fast and slow afterhyperpolarizations are differentially modulated in hippocampal neurons by aging and learning</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Matthews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Linardakis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Disterhoft</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="4750" to="4755" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Increased Excitability of Both Principal Neurons and Interneurons during Associative Learning</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Oh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Disterhoft</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscientist</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="372" to="384" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Engram Cell Excitability State Determines the Efficacy of Memory Retrieval</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pignatelli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="274" to="284" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Expression of ghrelin receptor mRNA in the rat and the mouse brain</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Zigman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Saper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Elmquist</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">494</biblScope>
+			<biblScope unit="page" from="528" to="548" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Neuroanatomical characterization of a growth hormone secretagogue receptor-green fluorescent protein reporter mouse</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Mani</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">522</biblScope>
+			<biblScope unit="page" from="3644" to="3666" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Ghrelin amplifies dopamine signaling by cross talk involving formation of growth hormone secretagogue receptor/dopamine receptor subtype 1 heterodimers</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Betancourt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="1772" to="1785" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">The stimulating effect of ghrelin on gastric motility and firing activity of gastric-distension-sensitive hippocampal neurons and its underlying regulation by the hypothalamus</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="123" to="135" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Ghrelin receptor activity amplifies hippocampal N-methyl-d-aspartate receptor-mediated postsynaptic currents and increases phosphorylation of the GluN1 subunit at Ser896 and Ser897</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Muniz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Isokawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="3045" to="3053" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Ghrelin Regulates Glucose and Glutamate Transporters in Hypothalamic Astrocytes</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Fuente-Martín</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">23673</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">The role of intrinsic excitability in the evolution of memory: Significance in memory allocation, consolidation, and updating</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">173</biblScope>
+			<biblScope unit="page">107266</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Alzheimer&apos;s disease: genes, proteins, and therapy</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Selkoe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="741" to="766" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Impaired hippocampal neurogenesis and its enhancement with ghrelin in 5XFAD mice</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Cha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Mook-Jung</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Alzheimers Dis</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="233" to="241" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Chronic ghrelin administration restores hippocampal long-term potentiation and ameliorates memory impairment in rat model of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Eslami</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Sadeghi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Goshadrou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="724" to="734" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">MK-0677, a Ghrelin Agonist, Alleviates Amyloid Beta-Related Pathology in 5XFAD Mice, an Animal Model of Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">O</forename><surname>Jeong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Mol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Ghrelin in Alzheimer&apos;s disease: Pathologic roles and therapeutic implications</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Jeon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ageing Res Rev</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page">100945</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<monogr>
+		<title level="m" type="main">Acylated Ghrelin as a Multi-Targeted Therapy for Alzheimer&apos;s and Parkinson&apos;s Disease. Front Neurosci</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Reich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hölscher</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">614828</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Genetic association between ghrelin polymorphisms and Alzheimer&apos;s disease in a Japanese population</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Shibata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ohnuma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kuerban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Komatsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Arai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dement Geriatr. Cogn. Disord</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="178" to="181" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Engram Size Varies with Learning and Reflects Memory Content and Precision</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Leake</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zinn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">H</forename><surname>Corbit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Fanselow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Vissel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="4120" to="4130" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Engram neurons: Encoding, consolidation, retrieval, and forgetting of memory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Guskjolen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Cembrowski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="3207" to="3219" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Hippocampal Somatostatin Interneurons Control the Size of Neuronal Memory Ensembles</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Stefanelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bertollini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lüscher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Muller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mendez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="page" from="1074" to="1085" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Evidence for an Evolutionarily Conserved Memory Coding Scheme in the Mammalian Hippocampus</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Thome</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="2795" to="2801" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Memory retrieval by activating engram cells in mouse models of early Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Roy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">531</biblScope>
+			<biblScope unit="page" from="508" to="512" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of dentate gyrus engrams restores memory in Alzheimer&apos;s disease mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Perusini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1110" to="1122" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Memory trace interference impairs recall in a mouse model of Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Poll</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="952" to="958" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Neuronal ablation of GHSR mitigates diet-induced depression and memory impairment via AMPK-autophagy signalingmediated inflammation</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Immunol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">1339937</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Dietinduced obesity progressively alters cognition, anxiety-like behavior and lipopolysaccharide-induced depressive-like behavior: focus on brain indoleamine 2,3-dioxygenase activation</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>André</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Dinel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ferreira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Layé</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Castanon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Behav. Immun</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="10" to="21" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Huperzine A ameliorates obesity-related cognitive performance impairments involving neuronal insulin signaling pathway in mice</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">Y</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Pharm. Sin</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="145" to="153" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Chemogenetics revealed: DREADD occupancy and activation via converted clozapine</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Gomez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">357</biblScope>
+			<biblScope unit="page" from="503" to="507" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,1814 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Aversive memory formation in humans involves an amygdala-hippocampus phase code</title>
+				<funder ref="#_RMnpqSy">
+					<orgName type="full">European Research Council</orgName>
+					<orgName type="abbreviated">ERC</orgName>
+				</funder>
+				<funder ref="#_pKs9hsJ">
+					<orgName type="full">Comunidad de Madrid, Ayudas para la contratación de investigadores predoctorales e investigadores postdoctorales cofinanciadas por Fondo Social Europeo a través del Programa Operativo de Empleo Juvenil y la Iniciativa de Empleo Juvenil (YEI)</orgName>
+				</funder>
+				<funder ref="#_9qzrw6A">
+					<orgName type="full">German Research Foundation</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Swiss National Science Foundation</orgName>
+				</funder>
+				<funder ref="#_HcxKpdM">
+					<orgName type="full">SNSF</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Manuela</forename><surname>Costa</surname></persName>
+							<email>manuela.costa@ctb.upm.es</email>
+							<idno type="ORCID">0000-0001-6251-7900</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Diego</forename><surname>Lozano-Soldevilla</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Antonio</forename><surname>Gil-Nagel</surname></persName>
+							<idno type="ORCID">0000-0003-4515-0793</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Rafael</forename><surname>Toledano</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Carina</forename><forename type="middle">R</forename><surname>Oehrn</surname></persName>
+							<idno type="ORCID">0000-0001-8451-7960</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Lukas</forename><surname>Kunz</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Costantino</forename><surname>Mendez-Bertolo</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Lennart</forename><surname>Stieglitz</surname></persName>
+							<idno type="ORCID">0000-0002-3744-5105</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Johannes</forename><surname>Sarnthein</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Nikolai</forename><surname>Axmacher</surname></persName>
+							<idno type="ORCID">0000-0002-0475-6492</idno>
+						</author>
+						<author>
+							<persName><forename type="first">Stephan</forename><surname>Moratti</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Bryan</forename><forename type="middle">A</forename><surname>Strange</surname></persName>
+							<email>bryan.strange@upm.es</email>
+							<idno type="ORCID">0000-0001-6476-4091</idno>
+						</author>
+						<title level="a" type="main">Aversive memory formation in humans involves an amygdala-hippocampus phase code</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">BAAE25FAC1B55AB92BD686E76FD68F8F</idno>
+					<idno type="DOI">10.1038/s41467-022-33828-2</idno>
+					<note type="submission">Received: 9 December 2021 Accepted: 5 October 2022</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:42+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract/>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="10" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="11" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="12" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="13" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="14" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="15" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="16" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,217.30,305.27,343.92,9.35;1,217.30,319.22,316.01,9.35;1,217.30,333.16,336.16,9.35;1,217.30,347.11,339.17,9.35;1,217.30,361.06,340.98,9.35;1,217.30,375.00,333.98,9.35;1,217.30,388.95,343.86,9.35;1,217.30,402.65,343.12,9.96;1,217.30,416.84,344.03,9.35;1,217.30,430.79,331.10,9.35;1,217.30,444.73,318.76,9.35;1,217.30,458.68,335.77,9.35;1,217.30,472.63,325.72,9.35;1,217.30,486.57,343.97,9.35;1,217.30,500.52,343.97,9.35;1,217.30,514.47,343.90,9.35;1,217.30,528.41,95.00,9.35">Memory for aversive events is central to survival but can become maladaptive in psychiatric disorders. Memory enhancement for emotional events is thought to depend on amygdala modulation of hippocampal activity. However, the neural dynamics of amygdala-hippocampal communication during emotional memory encoding remain unknown. Using simultaneous intracranial recordings from both structures in human patients, here we show that successful emotional memory encoding depends on the amygdala theta phase to which hippocampal gamma activity and neuronal firing couple. The phase difference between subsequently remembered vs. not-remembered emotional stimuli translates to a time period that enables lagged coherence between amygdala and downstream hippocampal gamma. These results reveal a mechanism whereby amygdala theta phase coordinates transient amygdala -hippocampal gamma coherence to facilitate aversive memory encoding. Pacing of lagged gamma coherence via amygdala theta phase may represent a general mechanism through which the amygdala relays emotional content to distant brain regions to modulate other aspects of cognition, such as attention and decision-making.</p><p coords="1,39.69,574.29,255.10,7.72;1,39.69,585.01,255.11,7.72;1,39.69,595.72,178.66,7.72;1,223.60,595.72,71.20,7.72;1,39.68,606.44,57.31,7.72;1,99.44,606.44,195.36,7.72;1,39.68,617.15,35.31,7.72;1,81.52,617.15,71.36,7.72;1,161.97,617.15,132.82,7.72;1,39.68,627.87,255.10,7.72;1,39.68,638.58,46.41,7.72;1,99.16,638.58,195.65,7.72;1,39.69,649.30,255.12,7.72;1,39.69,660.01,104.42,7.72;1,156.47,660.01,76.23,7.72;1,244.46,660.01,50.33,7.72;1,39.68,670.73,26.23,7.72;1,86.80,670.73,208.00,7.72;1,39.68,681.44,255.11,7.72;1,39.68,692.10,255.12,7.72;1,39.68,702.82,39.91,7.72;1,84.08,702.82,210.81,7.72;1,306.14,574.29,255.10,7.72;1,306.14,585.01,255.21,7.72;1,306.14,595.72,127.07,7.72;1,443.57,595.72,2.14,7.72">We tend to remember emotional events better than neutral ones. Although adaptive to survival, emotional memory enhancement for traumatic experience can contribute to anxiety <ref type="bibr" target="#b0">1</ref> and post-traumatic stress disorders <ref type="bibr" target="#b1">2</ref> . Research in animal models and humans implicate the amygdala <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b3">4</ref> , and hippocampus <ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6</ref> in emotional memory. Patients with selective amygdala lesions show reduced episodic memory for emotional items <ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref> and functional MRI (fMRI) studies have reported increased amygdala responses to emotional, relative to neutral, stimuli during memory encoding <ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref> . However, animal <ref type="bibr" target="#b12">13</ref> and humans studies <ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b13">14</ref> suggest the amygdala is not a site of long-term episodic memory storage, but rather that it influences memory storage processes in the hippocampus. Despite this long-standing modulation hypothesis <ref type="bibr" target="#b12">13</ref> , the circuit-level neurophysiological mechanism underlying amygdalo-hippocampal interactions is not yet understood. One proposal is that the interplay between the two structures occurs via coordinated oscillatory activity <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16</ref> .</p><p coords="1,323.15,606.44,238.10,7.72;1,306.14,617.15,255.12,7.72;1,306.14,627.87,255.12,7.72;1,306.14,638.58,255.13,7.72;1,306.14,649.30,255.10,7.72;1,306.14,659.55,246.44,8.19;1,558.45,660.01,2.80,7.72;1,306.14,670.26,144.11,8.19;1,457.83,670.73,103.54,7.72;1,306.14,681.44,107.04,7.72;1,429.64,681.44,131.61,7.72;1,306.14,692.10,255.10,7.72;1,306.14,702.82,67.87,7.72;1,381.74,702.82,179.48,7.72;2,39.69,49.54,255.16,7.72;2,39.69,60.26,115.01,7.72;2,163.70,60.26,131.20,7.72;2,39.69,70.97,255.03,7.72;2,39.69,81.69,255.08,7.72;2,39.69,92.35,255.10,7.72;2,39.69,103.06,196.25,7.72">In humans, limitations of current non-invasive neuroimaging techniques dictate that the circuit dynamics between amygdala and hippocampus during emotional memory formation be determined using direct electrophysiological recordings from both structures. We therefore recorded intracranially from two cohorts of pharmacoresistant epilepsy patients (Cohort 1: n = 13, Supplementary Table <ref type="table">1</ref>; Cohort 2: n = 6, Supplementary Table <ref type="table">2</ref>) while they performed an emotional memory task (Fig. <ref type="figure" target="#fig_0">1a-c</ref>). In Cohort 1, electrodes had been implanted in the amygdala and in 8 patients also in the ipsilateral hippocampus (Fig. <ref type="figure" target="#fig_0">1c</ref>), allowing simultaneous recordings of oscillatory responses associated with emotional stimulus encoding from both structures (Supplementary Fig. <ref type="figure" target="#fig_0">1a</ref>), and, critically, the assessment of emotional memory formation-dependent amygdala-hippocampal connectivity. Cohort 2 comprised patients with microelectrode recordings implanted in the amygdala and in the ipsilateral hippocampus, permitting analysis of single neuron activity.</p><p coords="2,56.69,113.78,238.10,7.72;2,39.69,124.49,255.10,7.72;2,39.69,135.21,255.09,7.72;2,39.69,145.72,255.12,8.22;2,39.69,156.64,255.10,7.72;2,39.69,167.35,97.21,7.72;2,141.28,167.35,153.49,7.72;2,39.68,178.07,230.40,7.72;2,274.73,178.07,20.07,7.72;2,39.68,188.78,255.12,7.72;2,39.68,199.50,255.10,7.72;2,39.68,210.16,91.35,7.72;2,134.76,210.15,160.13,7.72;2,39.68,220.87,255.21,7.72;2,39.68,231.59,255.11,7.72;2,39.68,242.30,255.22,7.72;2,39.68,253.02,255.21,7.72;2,39.68,263.53,255.11,8.22;2,39.68,274.45,255.11,7.72;2,39.68,285.16,255.22,7.72;2,39.68,295.88,238.22,7.72">Patients viewed neutral and emotional complex scenes and 24 h later performed a recognition memory test, during which these scenes were presented again, intermixed with novel emotional and neutral foils. Patients made "remember", "know", and "new" (R, K, N) responses to distinguish memories accompanied by a sense of recollection (R) rather than familiarity (K) <ref type="bibr" target="#b16">17</ref> . Emotion has been shown to selectively enhance memories accompanied by a sense of recollection <ref type="bibr" target="#b17">18</ref> , and previous fMRI data demonstrate that amygdala encoding-related responses are larger to subsequently recollected vs. familiar or forgotten emotional stimuli <ref type="bibr" target="#b10">11</ref> . By drawing on data from our two cohorts, we found a recollection enhancement for emotional stimuli that was associated with phase-dependent cross-frequency coupling between oscillatory activity in the amygdala and hippocampus. The phase of human amygdala theta to which hippocampal broadband gamma activity and neuronal firing couples was found to determine subsequent remembering of aversive stimuli. The importance of this theta phase difference appears to be in enabling transient lagged coherence between amygdala and hippocampal broadband gamma activity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,39.69,315.50,36.99,10.02">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,39.69,327.60,236.27,8.17">Recollection is enhanced for emotionally aversive pictures</head><p coords="2,39.69,338.68,255.08,7.72;2,39.69,349.39,223.07,7.72;2,270.67,349.39,24.12,7.72;2,39.69,360.11,74.95,7.72;2,119.34,360.11,175.46,7.72;2,39.68,370.82,255.10,7.72;2,39.68,381.07,255.08,8.96;2,39.69,392.25,255.09,7.72;2,39.69,402.97,255.22,7.72;2,39.69,413.68,164.31,7.72;2,215.38,413.68,79.44,7.72;2,306.14,49.54,255.10,7.72;2,306.14,60.26,191.86,7.72;2,509.10,60.26,52.27,7.72;2,306.14,70.97,255.10,7.72;2,306.14,81.22,255.11,8.96;2,306.14,92.35,66.27,7.72;2,379.42,92.35,181.94,7.72;2,306.14,103.06,255.11,7.72;2,306.14,113.78,229.74,7.72;2,539.72,113.78,21.53,7.72;2,306.14,124.49,255.08,7.72;2,306.14,134.74,228.57,8.96;2,547.43,135.21,13.83,7.72;2,306.14,145.92,78.64,7.72;2,390.28,145.92,83.60,7.72;2,479.15,145.92,6.19,7.72">Across both patient cohorts, recollection performance for emotional stimuli (eR) was higher than all other response categories (Fig. <ref type="figure" target="#fig_0">1b</ref>). As is commonly observed <ref type="bibr" target="#b18">19</ref> , the remember false alarm (RFA) rate was higher for emotional (21.94% ± 3.98; mean ± s.e.m.) compared to neutral stimuli (9.51% ± 1.56; t 17 = 3.76, P = 0.002, d = 0.878). This difference may partially be linked to higher perceived relatedness for emotional items compared to neutral ones, which might increase a false sense of recollection due to generalization in memory <ref type="bibr" target="#b19">20,</ref><ref type="bibr" target="#b20">21</ref> . However, it has been shown that relatedness alone is not sufficient to account for all emotion-dependent differences in false recognition <ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b21">22</ref> . Performance for familiar (K) responses was equivalent for emotional (22.77% ± 3.48) and neutral items (20.55% ± 2.65; t 17 = 1.01, P = 0.325, d = 0.170, Supplementary Table <ref type="table">3</ref>). Thus, memory recollection performance was evaluated by comparing the rate of R with K responses for emotional (eR, eK) vs. neutral items (nR, nK), as described previously <ref type="bibr" target="#b10">11</ref> . This confirmed a significant emotion by memory interaction (two-way ANOVA within-subjects F (1,17) = 5.47, P = 0.032, η² = 0.244) (Fig. <ref type="figure" target="#fig_0">1b</ref> and Supplementary Table <ref type="table">4</ref>-5; Supplementary Fig. <ref type="figure" target="#fig_2">3</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,306.14,166.99,253.42,8.17;2,306.14,177.70,77.30,8.17">Amygdala and hippocampal gamma responses during aversive memory formation</head><p coords="2,306.14,188.78,255.08,7.72;2,306.14,199.50,255.11,7.72;2,306.14,210.16,255.08,7.72;2,306.14,220.87,255.11,7.72;2,306.14,231.59,255.12,7.72;2,306.14,242.30,255.12,7.72;2,306.14,253.02,55.48,7.72;2,380.54,253.02,180.83,7.72;2,306.14,263.73,255.10,7.72;2,306.14,274.45,255.08,7.72;2,306.14,284.69,187.41,8.19;2,502.56,285.16,58.66,7.72;2,306.14,295.88,255.21,7.72;2,306.14,306.59,255.09,7.72;2,306.14,316.84,255.11,8.96;2,306.14,327.96,209.35,7.72;2,526.28,327.96,34.96,7.72;2,306.14,338.68,255.23,7.72;2,306.14,348.92,255.23,8.96;2,306.14,359.90,255.10,8.22;2,306.14,370.82,255.12,7.72;2,306.14,381.54,255.11,7.72;2,306.14,392.25,57.34,7.72;2,368.86,392.25,6.43,7.72">All data reported here pertain to encoding-related responses. To determine the oscillatory responses associated with enhanced emotional memory encoding, we employed a subsequent memory approach, categorizing trials according to whether patients later remembered (R) the stimulus presented at encoding or not (known/ forgotten items, KF) to operationalize successful encoding. In the amygdala (Fig. <ref type="figure" target="#fig_1">2a-c</ref>), successful encoding of aversive, but not of neutral scenes, was associated with fast gamma activity (97-125 Hz) starting 0.31 s after stimulus onset (emotion by subsequent memory interaction, summed t-value = 1012.36, P = 0.01, Fig. <ref type="figure" target="#fig_1">2b</ref>). Subsequently remembered aversive scenes induced higher broadband gamma power changes than subsequently known/forgotten aversive items (eR vs. eKF t 15 = 2.12, P = 0.050, d = 0.53, post-hoc t-tests on mean power changes across significant time-frequency clusters, Fig. <ref type="figure" target="#fig_1">2c</ref>, Supplementary note 1). Memory-related responses to neutral stimuli did not show a significant difference (nR vs. nKF, t 15 = -1.90, P = 0.075, d = -0.47). Similar amygdala fast gamma responses (time window 0.41-1.1 s) were observed if the Cohort 1 patient group was restricted to those with electrodes in both amygdala and hippocampus (Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>).</p><p coords="2,323.15,402.97,238.22,7.72;2,306.14,413.68,255.22,7.72;3,39.69,542.20,255.12,7.72;3,39.69,552.92,96.02,7.72;3,153.80,552.92,141.01,7.72;3,39.69,563.11,255.16,8.19;3,39.69,574.29,255.11,7.72;3,39.68,585.01,255.16,7.72;3,39.68,595.72,33.72,7.72;3,81.80,595.72,213.00,7.72;3,39.68,606.44,255.16,7.72;3,39.68,617.15,255.19,7.72;3,39.68,627.87,13.48,7.72;3,59.38,627.87,152.07,7.72;3,216.81,627.87,78.02,7.72;3,39.68,638.59,255.11,7.72;3,39.68,649.30,255.16,7.72;3,39.68,660.02,255.17,7.72;3,39.68,670.73,77.43,7.72;3,121.15,670.73,173.62,7.72;3,39.68,681.44,255.11,7.72;3,39.68,692.10,255.16,7.72;3,39.68,702.82,255.18,7.72;3,39.68,713.53,245.75,7.72;3,291.33,713.53,3.51,7.72;3,39.68,723.78,255.20,8.19;3,39.68,734.96,168.79,7.72">By contrast to the amygdala spectral power changes, hippocampal-induced responses (50-75 Hz from 0.54 s) were associated with subsequent recollection (R vs. KF) of both aversive and neutral pictures (Fig. <ref type="figure" target="#fig_1">2d-f</ref>; main effect of successful encoding, summed t-value = 776.82, P = 0.0035, Supplementary note 1). Regarding lower oscillatory frequencies (1-34 Hz), significant condition differences were not evident in either structure (Supplementary Fig. <ref type="figure" target="#fig_4">5</ref>). Note that the power spectral analysis comparing subsequently remembered with either K or F responses showed analogous time frequency effects in both amygdala (Supplementary Fig. <ref type="figure" target="#fig_5">6</ref>) and hippocampus (Supplementary Fig. <ref type="figure">7</ref>), with no significant power differences for K vs. F in either structure. This supports previous observations showing a selective role of these structures in encoding that leads to subsequent recollection as opposed to familiarity responses <ref type="bibr" target="#b10">11</ref> , and provides a rationale for collapsing K and F trials in these and subsequent analyses. Note also that medial temporal cortical recording from entorhinal and perirhinal cortex showed greater gamma responses (50-67 Hz) following successful encoding of neutral, but not aversive scenes (Supplementary Fig. <ref type="figure">8</ref>, n = 8), suggesting a specific mechanism between amygdala and hippocampus for emotional memory formation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,306.14,541.84,230.68,8.17;3,306.14,552.56,31.08,8.17">Amygdala -hippocampus coupling during aversive scene viewing</head><p coords="3,306.14,563.58,255.21,7.72;3,306.14,574.29,255.08,7.72;3,306.14,585.01,255.21,7.72;3,306.14,595.72,255.11,7.72;3,306.14,606.44,112.14,7.72;3,422.59,606.44,138.68,7.72;3,306.14,617.15,255.10,7.72;3,306.14,627.66,255.23,8.22;3,306.14,638.58,144.99,7.72;3,462.84,638.58,98.41,7.72;3,306.14,649.30,255.12,7.72;3,306.14,659.81,255.11,8.22;3,306.14,670.73,255.10,7.72;3,306.14,681.44,58.73,7.72;3,371.73,681.44,189.54,7.72;3,306.14,692.10,255.11,7.72;3,306.14,702.82,255.20,7.72;3,306.14,713.53,255.23,7.72;3,306.14,724.25,255.11,7.72;3,306.14,734.96,255.10,7.72;4,39.69,49.54,100.00,7.72;4,149.53,49.54,81.87,7.72;4,241.74,49.54,29.79,7.72;4,291.22,49.54,3.56,7.72;4,39.68,59.79,255.22,8.19;4,39.68,70.97,244.10,7.72;4,39.68,81.69,87.39,7.72;4,136.02,81.69,6.77,7.72">Having characterized amygdala and hippocampal broadband gamma power responses during memory formation, we next systematically examined their coupling during emotional memory formation. In rodents, emotional memory retrieval is associated with amygdalohippocampal theta coherence <ref type="bibr" target="#b14">15</ref> . In non-human primates, long-range communication between amygdala and cortical regions during aversive learning is achieved via theta coherence, with directional flow of information from amygdala to cortex <ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24</ref> . We therefore tested for coherence and directional influence (Granger causality) between the amygdala and hippocampus. Unexpectedly, we did not find emotiondependent coherence differences across encoding conditions (Supplementary Fig. <ref type="figure">9</ref>). Directionality analysis using frequency-resolved Granger causality did, however, reveal greater causal influence from amygdala to hippocampus (lag of 0.36 s) during viewing of aversive as compared to neutral scenes. The effect was observed within the theta/ alpha band (3-17 Hz) and a time window (0.43-0.77 s) in which amygdala gamma activity to subsequently remembered emotional stimuli becomes pronounced (Fig. <ref type="figure" target="#fig_1">2b</ref>), Supplementary Fig. <ref type="figure" target="#fig_3">4</ref> and Fig. <ref type="figure" target="#fig_2">3a</ref>, <ref type="figure">b</ref>; main effect of emotion, summed t-value=1103.47, P = 0.0039; main effect of emotion in the opposite direction as not significant (Fig. <ref type="figure" target="#fig_2">3c</ref> and Supplementary Fig. <ref type="figure" target="#fig_0">10</ref>).</p><p coords="4,56.69,92.35,238.08,7.72;4,39.68,103.06,241.59,7.72;4,292.65,103.06,2.14,7.72;4,39.68,113.78,241.54,7.72;4,292.59,113.78,2.22,7.72;4,39.68,124.49,255.12,7.72;4,39.68,135.21,255.04,7.72;4,39.68,145.92,255.06,7.72;4,39.68,156.64,255.12,7.72;4,39.68,167.35,255.12,7.72;4,39.68,178.07,161.49,7.72;4,222.57,178.07,3.62,7.72;4,231.36,178.07,63.44,7.72;4,39.68,188.78,255.13,7.72;4,39.68,199.50,255.13,8.49;4,39.68,209.69,40.74,8.48;4,80.22,209.14,2.67,4.63;4,84.36,210.15,42.95,7.72;4,144.28,210.15,150.53,7.72;4,39.68,220.87,248.40,7.72;4,292.65,220.87,2.14,7.72;4,39.68,231.58,255.08,7.72;4,39.68,242.30,214.40,7.72;4,262.11,242.30,5.92,7.72">The degree to which single neuron spiking phase-locks to human hippocampal theta oscillations is a predictor of memory strength <ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26</ref> . Given that spiking has been shown to correlate with gamma power <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> , we hypothesized that a stronger modulation of hippocampal gamma band activity by amygdala theta oscillations would occur during encoding of aversive scenes leading to remembering. We thus tested the phase-amplitude coupling (PAC) associated with subsequently remembered vs. non-remembered emotional items by calculating the modulation index (MI) (Supplementary Fig. <ref type="figure" target="#fig_0">11</ref><ref type="figure" target="#fig_1">12</ref><ref type="figure" target="#fig_2">13</ref><ref type="figure" target="#fig_3">14</ref>) <ref type="bibr" target="#b28">29</ref> . Amygdala theta phase coupling with hippocampal gamma amplitude was on average stronger for viewing emotional compared to neutral scenes (F (1,8) = 6.73, P = 0.031, η 2 = 0.457, Fig. <ref type="figure" target="#fig_2">3d-e</ref>), similar to previous observations during passive viewing of emotional (fearful) faces vs. neutral landscapes <ref type="bibr" target="#b15">16</ref> . However, PAC was unrelated to memory formation (i.e., MI values did not show a significant emotion by memory interaction, Fig. <ref type="figure" target="#fig_2">3f</ref>).</p><p coords="4,56.69,253.02,238.09,7.72;4,39.68,263.73,255.10,7.72;4,39.68,274.24,255.12,8.22;4,39.68,285.16,255.10,7.72;4,39.68,295.88,255.09,7.72;4,39.68,306.59,255.10,7.72;4,39.68,317.31,185.03,7.72;4,235.08,317.31,59.72,7.72;4,39.68,327.97,150.39,7.72;4,200.46,327.97,94.43,7.72;4,39.68,338.68,255.22,7.72;4,39.68,349.40,16.03,7.72;4,73.29,349.40,221.48,7.72;4,39.68,360.11,83.43,7.72;4,133.04,360.11,77.83,7.72;4,219.53,360.11,75.26,7.72;4,39.68,370.83,255.11,7.72;4,39.68,381.54,255.12,7.72;4,39.68,392.26,255.11,7.72;4,39.68,402.97,41.20,7.72">Using a complementary approach, we isolated hippocampal gamma bursts in each condition and used them to triggered averages in amygdala raw field potentials. The cross-correlogram (CC) obtained from the peak-triggered averages (PTA) resulting from emotional vs. neutral stimuli confirmed that hippocampal gamma peaks locked to ongoing amygdala theta oscillations and did not show phase difference between emotional and neutral stimuli (Fig. <ref type="figure" target="#fig_2">3g</ref>, for one representative patient, and Supplementary Fig. <ref type="figure" target="#fig_4">15</ref> for remaining patients), in keeping with theta-gamma PAC results derived via the MI approach (Fig. <ref type="figure" target="#fig_2">3d</ref>, <ref type="figure">e</ref>). The same relationship was observed between hippocampal theta and gamma (Fig. <ref type="figure" target="#fig_2">3h</ref>, Supplementary Fig. <ref type="figure" target="#fig_0">17</ref>). At zero lag, crosscorrelogram values equal to 1 indicate the same amygdala phase for hippocampal gamma bursts across conditions. By contrast, negative values at zero lag indicate gamma bursts locking to opposing theta phase bins.</p><p coords="4,39.69,424.04,231.85,8.17;4,39.69,434.53,236.77,8.72;4,39.69,445.41,129.69,8.17;4,39.69,456.49,255.10,7.72;4,39.69,467.20,255.23,7.72;4,39.69,477.92,126.46,7.72;4,175.52,477.92,119.26,7.72;4,39.69,488.63,106.22,7.72;4,154.45,488.63,140.35,7.72;4,39.69,499.35,255.21,7.72;4,39.69,510.06,255.11,7.72;4,39.69,520.78,33.24,7.72;4,78.58,520.78,216.20,7.72;4,39.68,531.49,89.29,7.72;4,133.46,531.28,161.34,8.22;4,39.68,542.21,255.10,7.72;4,39.68,552.92,255.06,7.72;4,39.68,563.58,255.11,7.72;4,39.68,574.29,255.13,7.72;4,39.68,585.01,255.21,7.72;4,39.68,595.72,255.07,7.72;4,39.68,606.44,255.20,7.72;4,39.68,617.16,255.13,7.72;4,39.68,627.87,184.23,7.72;4,232.21,627.87,62.60,7.72;4,39.68,638.59,255.11,7.72;4,39.68,649.30,255.12,7.72;4,39.68,660.02,255.12,7.72;4,39.68,670.73,255.23,7.72;4,39.68,680.98,255.13,8.96;4,39.68,691.63,67.17,8.19;4,128.27,692.10,166.60,7.72;4,39.68,702.82,192.61,7.72;4,243.13,702.82,51.83,7.72;4,39.68,713.53,255.21,7.72;4,39.68,724.25,255.11,7.72;4,39.68,734.96,255.05,7.72;4,306.14,49.54,255.12,7.72;4,306.14,60.26,255.22,7.72;4,306.14,70.97,255.09,7.72;4,306.14,81.69,28.27,7.72;4,339.36,81.69,2.14,7.72">The amygdala theta phase to which hippocampal gamma activity and neuronal firing couple determines subsequent remembering of aversive events Notably, peak-triggered averages for successful (eR) vs. unsuccessful encoded (eKF) aversive scenes revealed a theta phase difference between the two conditions (Fig. <ref type="figure" target="#fig_2">3i</ref>), an effect observed across all patients (Supplementary Fig. <ref type="figure" target="#fig_0">17</ref>). The importance of this latter observation is that a potential function of phase-amplitude coupling in supporting memory formation is the facilitation of synaptic plasticity <ref type="bibr" target="#b29">30</ref> , which, in the case of theta-gamma PAC, is thought to depend on theta phase <ref type="bibr" target="#b30">31</ref> . In the context of the current findings, a phase-dependent mechanism underlying emotional memory formation suggests that amygdala theta-hippocampal gamma phaseamplitude coupling is evoked by all emotional stimuli, but that the magnitude of the gamma amplitude is concentrated at different amygdala theta phase bins for subsequently remembered vs. not remembered emotional stimuli. We tested this explicitly, by calculating the Phase-Amplitude Coupling Opposition index (PACOi), which quantifies the strength of phase opposition between two different stimulus types (i.e., eR vs. eKF; Supplementary Fig. <ref type="figure" target="#fig_0">18</ref>). In line with the peak-triggered average results, hippocampal gamma amplitude during successful vs. unsuccessful encoding of aversive scenes concentrated at different theta bins with a consistent phase difference of ~1.67 radians, corresponding to approximately 30-45 ms time difference (permutation test using Watson Williams test, F WW = 187.49, P = 0.00009, Fig. <ref type="figure" target="#fig_3">4a-c</ref>). This was observed for all amygdalahippocampus electrode pairs (Supplementary Fig. <ref type="figure" target="#fig_0">19</ref>). This result established a phase code for amygdala theta-to-hippocampus gamma coupling in determining aversive memory formation in humans. We found that theta rhythm provides a time reference that allows assignment of specific emotional memory encoding contents indexed by the phase difference at which gamma activity locks to theta. These results are in line with a theta/gamma model as a general brain coding scheme <ref type="bibr" target="#b31">32</ref> .</p><p coords="4,323.15,92.35,238.13,7.72;4,306.14,103.06,173.61,7.72;4,491.41,103.06,69.84,7.72;4,306.14,113.78,255.10,7.72;4,306.14,124.29,255.10,8.22;4,306.14,135.21,255.15,7.72;4,306.14,145.92,131.74,7.72;4,459.46,145.92,83.56,7.72;4,554.70,145.92,6.56,7.72;4,306.14,156.17,255.11,8.19;4,306.14,167.35,255.11,7.72;4,306.14,178.07,255.22,7.72;4,306.14,188.32,255.23,8.19;4,306.14,199.29,255.12,8.22;4,306.14,210.16,255.13,7.72;4,306.14,220.87,74.22,7.72;4,392.47,220.87,168.82,7.72;4,306.14,231.12,255.13,8.19;4,306.14,242.30,13.21,7.72;4,335.23,242.30,226.03,7.72;4,306.14,253.02,255.12,7.72;4,306.14,263.73,173.81,7.72">In analyses of data from Cohort 1, we considered broad band gamma activity as an index of spiking activity <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> . For Cohort 2, we directly tested whether amygdala theta (3-12 Hz) organizes hippocampal neuronal firing by performing spike field coherence analyses (SFC) on simultaneous recordings of hippocampal single neurons and amygdala oscillatory activity (Fig. <ref type="figure" target="#fig_3">4d-e</ref>, Supplementary Fig. <ref type="figure" target="#fig_0">1b</ref>). Overall, we observed that hippocampal spikes (from n = 31 neurons) during successful vs. unsuccessful encoding of aversive scenes concentrated at different theta bins with a consistent phase difference of ~1.22 radians (two sample Kolmogorov-Smirnov test, P = 0.00072), corresponding to ~26 ms time lag. At the single-unit level, the firing distribution of 6 neurons differed significantly (circular Kuiper test, Supplementary Fig. <ref type="figure" target="#fig_1">21</ref>) between the two conditions, more than expected by chance (binomial test versus 5% chance, P &lt; 0.01, Fig. <ref type="figure" target="#fig_3">4f-h</ref>). Note that capturing single unit activity is often a challenge in the context of human recordings. Thus, results may be limited by the low number of units captured in the recording.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,306.14,284.80,255.05,8.17;4,306.14,295.51,177.21,8.17">Amygdala theta phase coordinates transient coherence between amygdala and hippocampal gamma activity</head><p coords="4,306.14,306.59,150.10,7.72;4,474.79,306.59,86.49,7.72;4,306.14,317.30,213.77,7.72;4,537.93,317.30,23.32,7.72;4,306.14,327.96,255.10,7.72;4,306.14,338.68,255.12,7.72;4,306.14,349.39,255.11,7.72;4,306.14,360.11,255.12,7.72;4,306.14,370.82,255.21,7.72;4,306.14,381.54,255.12,7.72;4,306.14,392.25,255.11,7.72;4,306.14,402.97,255.10,7.72;4,306.14,413.68,255.10,7.72;4,306.14,424.40,255.11,7.72;4,306.14,435.12,255.11,7.72;4,306.14,445.77,57.81,7.72;4,369.74,445.77,191.51,7.72;4,306.14,456.49,255.12,7.72;4,306.14,467.20,50.23,7.72;4,397.64,467.20,163.58,7.72;4,306.14,477.92,255.12,7.72;4,306.14,488.63,255.10,7.72;4,306.14,499.35,145.18,7.72;4,461.25,499.35,99.99,7.72;4,306.14,510.06,232.20,7.72;4,543.57,510.06,17.69,7.72;4,306.14,520.78,255.08,7.72;4,306.14,531.49,44.83,7.72;4,367.26,531.49,193.99,7.72;4,306.14,542.21,255.14,7.72;4,306.14,552.92,255.13,7.72;4,306.14,563.58,255.10,7.72;4,306.14,574.29,255.23,7.72;4,306.14,585.01,76.29,7.72;4,392.02,585.01,169.23,7.72;4,306.14,595.72,255.08,7.72;4,306.14,606.44,255.11,7.72;4,306.14,617.16,255.21,7.72;4,306.14,627.87,53.90,7.72;4,378.68,627.87,182.58,7.72;4,306.14,638.59,255.23,7.72;4,306.14,649.30,255.12,7.72;4,306.14,660.02,255.10,7.72;4,306.14,670.73,255.21,7.72;4,306.14,681.45,255.20,7.72;4,306.14,691.64,255.12,8.19;4,306.14,702.35,71.61,8.19;4,386.18,702.82,75.56,7.72;4,471.17,702.82,90.10,7.72;4,306.14,713.07,255.11,8.19;4,306.14,723.78,255.13,8.19;4,306.14,734.97,255.14,7.72;5,39.69,627.87,255.22,7.72;5,39.69,638.58,255.10,7.72;5,39.69,649.30,255.23,7.72;5,39.69,660.01,255.08,7.72;5,39.69,670.73,255.11,7.72;5,39.69,681.44,255.12,7.72;5,39.69,692.10,99.54,7.72;5,147.27,692.10,147.52,7.72;5,39.69,702.82,255.22,7.72;5,39.69,713.53,255.14,7.72;5,39.69,724.25,255.09,7.72;5,39.69,734.96,65.28,7.72;5,120.98,734.96,173.82,7.72;5,306.14,627.87,255.10,7.72;5,306.14,638.59,255.08,7.72;5,306.14,649.30,255.10,7.72;5,306.14,660.02,89.45,7.72;5,404.26,660.02,157.00,7.72;5,306.14,670.73,70.34,7.72;5,390.56,670.73,129.86,7.72">Given that amygdala gamma power (Fig. <ref type="figure" target="#fig_1">2a-c</ref>) and phase-dependent amygdala theta-coupled hippocampal gamma activity (Fig. <ref type="figure" target="#fig_3">4a-c</ref>) both tracked successful subsequent remember responses for emotional stimuli, an important question remained: are these two broadband gamma activities related? Although measures of coherence between amygdala and hippocampus did not show significant effects in the 50-150 Hz range, it remained possible that successful encoding of aversive scenes involved transient connectivity between broadband gamma activity bursts in both structures, to which standard measures of coherence would be insensitive. We therefore computed amygdalahippocampus transient connectivity in Cohort 1, taking the time range in which we observed significant amygdala high gamma activity power changes for successful encoding of aversive scenes (0.41-1.1 s; Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>). The frequency ranges of gamma activity differed between effects observed in the amygdala (80-120 Hz) and in the hippocampus (50-75 Hz). This variability most likely reflects differences in signal to noise ratio (SNR) suggesting that we are measuring a broadband gamma activity rather than an oscillatory activity. Moreover, cluster-based permutation tests <ref type="bibr" target="#b32">33</ref> do not provide statistical inference for the exact latency and frequency of the effects <ref type="bibr" target="#b33">34</ref> . We selected time windows around the peaks of broadband gamma activity (60-120 Hz) <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> as frequency range overlapping between the two structures in the hippocampal recordings. In a second step, we cut epochs around identified peaks (±0.03 s) for both hippocampus and amygdala time-courses. Lastly, cross-correlations between these windows were computed for successful and unsuccessful encoding of aversive scenes (Fig. <ref type="figure" target="#fig_4">5a</ref>). The shift in time is important because the observed phase opposition between PAC for two conditions (i.e., eR vs. eKF) implies a condition-dependent phase lead/lag between the high frequency activity in hippocampus relative to the theta phase cycle in amygdala (Fig. <ref type="figure" target="#fig_4">5a</ref>, <ref type="figure">b</ref>). However, we do not know whether broadband gamma activity in amygdala shows a similar lead/lag time difference relative to hippocampal broadband gamma. Using the amplitude envelope as a measure of synchrony strength between the two structures, we found stronger amygdala to hippocampus transient gamma synchronization for subsequently remembered compared to not remembered aversive scenes (lag 0.044-0.056 s, summed t-value = 29.73, P = 0.011, Fig. <ref type="figure" target="#fig_4">5c</ref>, Supplementary Fig. <ref type="figure" target="#fig_1">20</ref>; controlling the number of trials between conditions, lag 0.044-0.06 s, summed t-value = 31.00, P = 0.011). The time period where the difference appears may be prone to edge artifacts, although we note that there is no significant difference between conditions at the corresponding negative lag (indexing stronger hippocampus to amygdala transient gamma synchronization for subsequently remembered compared to not remembered aversive scenes). At shorter lags, there is more variability in amygdala to hippocampus transient gamma synchronization for subsequently remembered compared to not remembered aversive scenes (Supplementary Fig. <ref type="figure" target="#fig_0">19</ref>), but this variability is, in turn, related to the patient-specific amygdala theta-hippocampal gamma phase lag between eR vs. eKF trials, as described next. Three individual patient amygdala-hippocampal gamma cross-correlations for eR vs. eKF trials are shown in Fig. <ref type="figure" target="#fig_5">6b</ref> (inserts). Finally, to verify the role of ongoing amygdala theta in the modulation of the transient gamma synchronization between amygdala and hippocampus, we tested whether the transient connectivity indexed by the amplitude envelope and PACOi results were related (Fig. <ref type="figure" target="#fig_5">6a</ref>). PACOi phase differences were converted to time delays (Fig. <ref type="figure" target="#fig_5">6b</ref> y-axis) using the following formula:</p><formula xml:id="formula_0">delay = angle z f x ,f y eR À angle z f x ,f y eKF = 2π ð Þ* 1=f x c À Á<label>ð1Þ</label></formula><p coords="5,323.15,724.25,238.10,7.72;5,306.14,734.96,52.88,7.72;5,368.41,734.96,192.84,7.72;7,39.69,510.06,255.11,7.72;7,39.69,520.78,255.12,7.72;7,39.69,531.49,255.11,7.72;7,39.69,542.21,241.72,7.72;7,39.69,552.92,255.11,7.72;7,39.69,563.58,255.09,7.72;7,39.69,574.29,255.12,7.72;7,39.69,584.54,123.84,8.96;7,173.62,585.01,121.27,7.72;7,39.68,595.72,255.12,7.72;7,39.68,606.44,255.24,7.72;7,39.68,617.15,255.22,7.72;7,39.68,627.87,255.10,7.72;7,39.68,638.58,255.11,7.72;7,39.68,649.30,255.11,7.72;7,39.68,660.01,180.60,7.72">This formula measures, for each patient, the PACOi angle difference (as in Fig. <ref type="figure" target="#fig_3">4a</ref>) between the eR and eKF conditions weighted by the  frequency centroid resulting from the significant PACOi low frequencies. These estimates were correlated with the peak of the envelope of the cross-correlation computed as the difference between subsequently remembered vs. not remembered aversive trials (Fig. <ref type="figure" target="#fig_5">6b</ref>,  x-axis). In line with the Granger causality results showing theta amygdala to hippocampus directionality effect, we found that amygdala gamma bursts lead hippocampal gamma bursts (Spearman rho = 0.78, P = 0.013; P permuted = 0.0078, Fig. <ref type="figure" target="#fig_5">6b</ref>), with a latency of 37.2 ± 5.9 ms (mean ± s.e.m.). The correlation suggests a monotonic relation between tri-partite activity (hippocampus gamma, amygdala theta, amygdala-hippocampus broadband 60-120 Hz): the PACOi thetagamma time delay is linearly related to the lag obtained in the amplitude envelope cross-correlation in the 60-120 Hz range. This significant correlation indicates a role of amygdala theta in synchronizing amygdala and hippocampal high gamma activity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,39.69,679.64,54.09,10.02">Discussion</head><p coords="7,39.69,692.10,255.12,7.72;7,39.69,702.82,255.09,7.72;7,39.68,713.33,255.11,8.22;7,39.68,724.25,255.11,7.72;7,39.68,734.96,255.12,7.72;7,306.14,510.06,255.12,7.72;7,306.14,520.78,255.10,7.72;7,306.14,531.49,255.09,7.72;7,306.14,542.21,255.14,7.72;7,306.14,552.92,255.11,7.72;7,306.14,563.58,255.08,7.72;7,306.14,574.29,255.10,7.72;7,306.14,584.80,255.12,8.22;7,306.14,595.73,255.12,7.72;7,306.14,606.44,255.14,7.72;7,306.14,617.16,255.13,7.72;7,306.14,627.87,255.23,7.72;7,306.14,638.59,255.11,7.72;7,306.14,649.30,255.06,7.72;7,306.14,660.02,160.64,7.72;7,472.07,660.02,6.22,7.72">Our data show that in response to an aversive visual stimulus, the amygdala influences ongoing hippocampal theta oscillations, which in turn organize the amplitude of local gamma activity and neuronal firing. High gamma activity in the amygdala was enhanced at 310 ms after stimulus presentation with a greater amplitude for emotional aversive scenes that were later remembered (relative to those receiving known responses or forgotten ones). Subsequently, aversive scenes triggered unidirectional transmission of theta oscillations from the amygdala to the hippocampus compared to neutral ones (from 430 to 770 ms). At around 500 ms gamma power increased in the hippocampus for stimuli that were later recalled irrespective of their valence. Considering a time window from 400 to 1000 ms, the alignment of hippocampal broadband gamma activity (60-120 Hz) and neuronal firing to the amygdala's theta phase differed between subsequently remembered vs. not-remembered emotional stimuli. We observed a consistent phase difference between the two conditions of ~1.67 radians, corresponding to approximately 30-45 ms. Crucially, this time difference also led to a transient lagged coherence (latency of around 37 ms) between gamma activity in the two structures that predicts subsequent memory for emotional stimuli (Fig. <ref type="figure">7</ref>).</p><p coords="7,323.15,670.73,238.11,7.72;7,306.14,681.45,255.08,7.72;7,306.14,692.11,18.53,7.72;7,336.30,692.10,224.88,7.72;7,306.14,702.82,255.21,7.72;7,306.14,713.53,36.90,7.72;7,354.73,713.53,206.52,7.72;7,306.14,724.25,255.12,7.72;7,306.14,734.96,222.54,7.72;7,533.99,734.96,27.26,7.72;8,39.69,681.44,255.22,7.72;8,39.69,692.10,241.11,7.72;8,292.65,692.10,2.14,7.72;8,39.68,702.82,255.22,7.72;8,39.68,713.53,255.11,7.72;8,39.68,724.25,255.14,7.72;8,39.68,734.96,41.43,7.72;8,92.86,734.96,201.94,7.72;8,306.14,681.44,255.09,7.72;8,306.14,692.10,255.09,7.72;8,306.14,702.61,249.37,8.22">The BLA has strong connections to the hippocampus and electrical stimulation of the BLA improved performance in memory tasks <ref type="bibr" target="#b34">35,</ref><ref type="bibr" target="#b35">36</ref> . In rodents, theta-modulated gamma stimulation applied to BLA is an efficient protocol to enhance hippocampal CA1 gamma responses <ref type="bibr" target="#b36">37,</ref><ref type="bibr" target="#b37">38</ref> , and directly stimulating the human amygdala at thetamodulated gamma frequency immediately following the presentation of emotionally neutral stimuli leads to memory enhancement <ref type="bibr" target="#b38">39</ref> . Theta- gamma phase-amplitude coupling in the human hippocampus has been shown to be a general mechanism for memory encoding <ref type="bibr" target="#b39">40,</ref><ref type="bibr" target="#b40">41</ref> . Here, we showed that emotional memory enhancement does not simply depend on theta-gamma phase-amplitude coupling. Confirming theoretical positions that memory formation is phase-dependent in humans <ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24</ref> , we showed that the formation of memories for emotional stimuli (later recollected emotional memories relative to familiar or forgotten ones) depends on the amygdala theta phase to which the hippocampal gamma and related neuronal firing couples.</p><p coords="8,323.15,713.53,238.21,7.72;8,306.14,724.25,255.22,7.72;8,306.14,734.96,255.25,7.72;9,39.69,627.87,72.76,7.72;9,131.13,627.87,163.78,7.72;9,39.68,638.58,255.10,7.72;9,39.68,649.30,255.10,7.72;9,39.68,660.01,255.12,7.72;9,39.68,670.73,255.16,7.72;9,39.68,681.44,34.08,7.72;9,79.20,681.44,215.60,7.72;9,39.69,692.10,255.10,7.72;9,39.69,702.82,253.33,7.72">We highlight the importance of theta modulation of gamma activity in encoding of emotional memories and lend support to direct stimulation protocols employing theta-burst stimulation aimed at improving memory <ref type="bibr" target="#b38">39,</ref><ref type="bibr" target="#b41">42,</ref><ref type="bibr" target="#b42">43</ref> . Theta-burst stimulation is the delivery of several stimulation pulses at high frequency (i.e., gamma frequency) that rhythmically alternate (in the theta range) with periods of no stimulation. By contrast, deep brain stimulation of the amygdala applied continuously at high frequency (e.g., 160 Hz), currently being trialed for PTSD <ref type="bibr" target="#b43">44</ref> , may not permit the amygdala-hippocampal phase code mechanism described here to take place in response to emotional events, thereby limiting the formation of novel emotional memories.</p><p coords="9,56.69,713.53,238.11,7.72;9,39.69,724.25,212.84,7.72;9,264.53,724.25,30.26,7.72;9,39.68,734.96,255.22,7.72;9,306.14,627.87,72.62,7.72;9,384.32,627.87,176.93,7.72;9,306.14,638.58,255.11,7.72;9,306.14,649.30,255.22,7.72;9,306.14,660.01,157.00,7.72;9,481.15,659.81,80.23,8.22;9,306.14,670.73,255.23,7.72;9,306.14,681.44,255.11,7.72;9,306.14,692.10,255.22,7.72;9,306.14,702.82,255.11,7.72;9,306.14,713.53,255.12,7.72;9,306.14,724.25,255.12,7.72;9,306.14,734.96,255.12,7.72;9,39.69,473.94,12.20,6.53;9,59.30,473.94,235.41,6.53;9,39.69,483.86,231.66,6.55;9,39.69,493.84,240.06,6.55;9,39.69,503.82,233.17,6.55;9,39.69,513.74,255.10,6.55;9,39.69,523.72,255.13,6.55;9,39.69,533.70,255.20,6.55;9,39.69,543.67,255.14,6.55;9,39.69,553.60,255.10,6.55;9,39.69,563.57,255.12,6.55;9,39.69,573.55,245.65,6.55;9,39.69,583.53,252.57,6.55;9,39.69,593.45,250.56,6.55;9,39.69,603.43,255.08,6.55;9,306.14,473.94,251.57,6.55;9,306.14,483.86,254.79,6.55;9,306.14,493.84,247.28,6.55;9,306.14,503.82,251.67,6.55;9,306.14,513.74,255.11,6.55;9,306.14,523.54,255.11,6.97;9,306.14,533.70,253.32,6.55;9,306.14,543.67,255.20,6.55;9,306.14,553.60,255.21,6.55;9,306.14,563.57,255.12,6.55;9,306.14,573.55,255.24,6.55;9,306.14,583.53,252.96,6.55;9,306.14,593.45,213.40,6.55;10,39.69,49.54,255.08,7.72;10,39.69,60.26,125.14,7.72;10,175.07,60.26,119.72,7.72;10,39.68,70.97,255.10,7.72;10,39.68,81.48,255.12,8.22;10,39.68,92.35,73.67,7.72;10,121.04,92.35,173.71,7.72;10,39.68,103.06,255.20,7.72;10,39.68,113.78,255.10,7.72;10,39.68,124.49,255.08,7.72;10,39.68,135.21,255.23,7.72;10,39.68,145.92,115.23,7.72;10,166.28,145.72,128.62,8.22;10,39.68,156.64,255.10,7.72;10,39.68,167.35,255.22,7.72;10,39.68,178.07,255.08,7.72;10,39.68,188.78,60.20,7.72;10,111.40,188.78,183.40,7.72;10,39.69,199.50,231.52,7.72">Hippocampal long term potentiation (LTP), a form of synaptic plasticity thought to be involved in learning and memory <ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b44">45</ref> , is optimally induced in CA1 when electrical stimulation occurs at the peak of the theta oscillation <ref type="bibr" target="#b45">46</ref> . This has led to a suggestion that inputs arriving during different specific theta phases will generate different synaptic modifications, which in turn will influence the likelihood that these inputs are encoded into long term memory <ref type="bibr" target="#b30">31,</ref><ref type="bibr" target="#b45">46,</ref><ref type="bibr" target="#b46">47</ref> . Our findings support this suggestion, by showing that the precise theta phase at which hippocampal gamma peaks and spikes occurred determined whether aversive scenes were later remembered, or not. Critically, the phase difference between subsequently remembered vs. forgotten or familiar emotional stimuli translates to the time lag required for amygdala and hippocampal gamma bursts to reach transient time-lagged coherence (~25-45 ms). It is possible that this lag is related to the Fig. <ref type="figure">7</ref> | Summary and time course of amygdala hippocampal activity and coupling during emotional memory formation. All data reported pertain to encoding-related responses (gray box). Peri-stimulus time is indicated by the downward arrow (left), with process onsets and durations (solid color bar) observed in the amygdala (pink), in the hippocampus (blue) or implying a dynamic between the two structures (pink and blue). Effects at encoding are divided (from left to right) based on whether we observed a significant effect for aversive scenes (emotion column), for subsequently remembered scenes (memory column), or are significantly discriminative for emotional vs. neutral memory formation (emotional memory column). At earliest latency, amygdala gamma activity increases more for subsequently remembered vs. not remembered emotional vs. neutral pictures. Next, amygdala-hippocampal PAC and Granger causal effects are associated with viewing aversive scenes as compared to neutral ones. The pink horizontal arrow represents the directionality of Granger causal influence from the amygdala to the hippocampus. Gamma activity in the hippocampus increased for stimuli that are later recollected independently of their valence. Hippocampal gamma and singleunit responses aligned to different amygdala theta phases during subsequently remembered vs. not-remembered (known/forgotten) emotional stimuli. The vertical rectangle represents the amygdala theta phase to which hippocampal gamma activity and neuronal firing couple for aversive scenes later remembered. If gamma activity in the hippocampus occurred during a different period of the theta cycle (outside the rectangle), aversive scenes were not subsequently remembered. Thick dashed line represents the transient lagged coherence between gamma activity in the amygdala and the hippocampus that is observed only for aversive scenes later remembered. The latency of around 37 ms is consistent with the phase difference between the two conditions around 25-45 ms. These results together point to an amygdala-hippocampus phase code for aversive memory formation. time required for noradrenergic input, upon which emotional memory formation is critically dependent <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13</ref> , to reach the medial temporal lobe, or that amygdala theta phase-dependent effects in the hippocampus are linked to the optimal conditions required for "emotion tagging" of memory <ref type="bibr" target="#b47">48</ref> to occur. Future studies may explore whether a similar phase offset is present at retrieval or whether a different phase relationship may exist between amygdala and hippocampus. As encoding and retrieval has been shown to rely on complementary processes, the latter may be hippocampus-centered and thus may not rely on amygdala modulation <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b48">49</ref> . Moreover, these findings could represent a general mechanism through which amygdala oscillations influence other brain areas to enable emotion-induced modulation of further aspects of cognition, including perception, attention and decision-making <ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b49">50</ref> , and inform therapeutic approaches of amygdala stimulation to memory dysfunctions and psychiatric disorders.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,39.69,219.06,44.36,10.02">Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,39.69,231.22,48.79,8.17">Participants</head><p coords="10,39.69,242.30,255.11,7.72;10,39.69,253.01,255.11,7.72;10,39.69,263.73,255.09,7.72;10,39.69,274.45,20.41,7.72;10,64.89,274.45,76.09,7.72;10,149.20,274.45,145.56,7.72;10,39.69,285.16,255.10,7.72;10,39.69,295.88,255.10,7.72;10,39.69,306.59,255.22,7.72;10,39.69,317.31,195.00,7.72">Cohort 1: participants were 13 medication-resistant presurgical epilepsy patients with depth electrodes surgically implanted to aid seizure focus localization, age 18-59 years, 7 females (Supplementary Table <ref type="table">1</ref>, Supplementary Fig. <ref type="figure" target="#fig_0">1a</ref>). Implantation sites were chosen solely on the basis of clinical criteria. Patients had normal or corrected-tonormal vision and had no history of head trauma or encephalitis. All patients had electrodes implanted in the amygdala and all amygdalae were radiologically normal on the pre-operative MRI.</p><p coords="10,56.69,327.96,238.22,7.72;10,39.69,338.68,255.09,7.72;10,39.68,349.40,255.11,7.72;10,39.68,360.11,255.12,7.72;10,39.68,370.83,255.12,7.72;10,39.68,381.54,255.12,7.72;10,39.68,392.26,255.12,7.72;10,39.68,402.97,255.11,7.72;10,39.68,413.69,255.11,7.72;10,39.68,424.40,255.11,7.72;10,39.68,435.12,255.12,7.72;10,39.68,445.78,255.12,7.72;10,39.68,456.49,87.45,7.72;10,137.54,456.49,157.26,7.72;10,39.68,467.20,255.15,7.72;10,39.68,477.92,247.18,7.72;10,291.17,477.92,2.14,7.72">We analyzed electrophysiological responses from 17 amygdalae from 13 patients (five had left, 4 right, and 4 bilateral medial temporal electrodes in the amygdala). Eleven patients also had electrodes in the ipsilateral anterior hippocampus. The hippocampal recording of one patient was excluded after hippocampal sclerosis was reported on the same side as the unilateral electrode implantation. For the second patient showing hippocampal sclerosis, only the non-pathological side was included. One further patient did not meet our criteria for spikefree trials (75%). We therefore analyzed electrophysiological responses from 9 hippocampi from 8 patients (1 patient had bilateral hippocampal electrodes). No statistical methods were used to pre-determine sample sizes but our sample sizes are larger or equal to those reported in previous publications <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b50">51</ref> . Intracranial event-related potentials to the emotional and neutral pictures described, independent of subsequent memory, have been reported in 7 of the 13 patients presented here <ref type="bibr" target="#b50">51</ref> .</p><p coords="10,56.69,488.16,238.08,8.19;10,39.68,499.35,255.11,7.72;10,39.68,510.06,255.11,7.72;10,39.68,520.31,255.10,8.19;10,39.68,531.29,255.07,8.22;10,39.68,542.21,80.83,7.72;10,125.04,542.21,75.29,7.72;10,208.33,542.21,86.46,7.72;10,39.68,552.92,255.12,7.72;10,39.68,563.58,58.36,7.72">Cohort 2: This included 6 medication-resistant presurgical epilepsy patients implanted in the medial temporal lobe for diagnostic purposes, age 29-56 years, 3 females. We analyzed neuronal signals from n = 7 electrodes, simultaneously recording single neurons from the hippocampus and local field potentials (LFP) from the amygdala (Supplementary Table <ref type="table">2</ref>, Supplementary Fig. <ref type="figure" target="#fig_0">1b</ref>). Note that patient Z1 is included in both cohorts; right medial temporal lobe in Cohort 1 and left in Cohort 2.</p><p coords="10,56.69,574.09,238.09,8.22;10,39.68,585.01,255.22,7.72;10,39.68,595.73,255.12,7.72;10,39.68,606.44,242.79,7.72">All patients signed informed consent and did not receive financial compensation. The study had full approval from the local ethics committees of the Hospital Ruber Internacional, Madrid, Spain and Kantonale Ethikkommission, Zurich, Switzerland (PB-2016-02055).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,39.69,627.51,144.34,8.17">Stereotactic electrode implantation</head><p coords="10,39.69,638.58,255.19,7.72;10,39.69,649.30,255.11,7.72;10,39.69,660.01,255.12,7.72;10,39.69,670.73,255.14,7.72;10,39.69,681.44,255.10,7.72;10,39.69,692.10,255.22,7.72;10,39.69,702.82,255.22,7.72;10,39.69,713.53,255.11,7.72;10,39.69,724.25,255.22,7.72;10,39.69,734.96,255.13,7.72;10,306.14,49.54,255.10,7.72;10,306.14,60.26,255.08,7.72;10,306.14,70.97,255.23,7.72;10,306.14,81.69,255.10,7.72;10,39.69,638.58,255.19,7.72;10,39.69,649.30,255.11,7.72;10,39.69,660.01,255.12,7.72;10,39.69,670.73,255.14,7.72;10,39.69,681.44,255.10,7.72;10,39.69,692.10,255.22,7.72;10,39.69,702.82,255.22,7.72;10,39.69,713.53,255.11,7.72;10,39.69,724.25,255.22,7.72;10,39.69,734.96,255.13,7.72;10,306.14,49.54,233.45,7.72;10,376.86,60.26,184.37,7.72;10,306.14,70.97,255.23,7.72;10,306.14,81.69,255.10,7.72">For the patients recorded at the Hospital Ruber Internacional (Cohort 1), a contrast enhanced MRI was performed pre-operatively under stereotactic conditions to map vascular structures prior to electrode implantation and to calculate stereotactic coordinates for trajectories using the Neuroplan system (Integra Radionics). DIXI Medical Microdeep depth electrodes (multi-contact, semi rigid, diameter of 0.8 mm, contact length of 2 mm, inter-contact isolator length of 1.5 mm) were implanted based on the stereotactic Leksell method. For the patients recorded in Zurich, Switzerland (Cohort 2 and patient Z1 in Cohort 1), the depth electrodes (1.3 mm diameter, 8 contacts of 1.6 mm length, and spacing between contact centers 5 mm; Ad-Tech, Racine, WI, <ref type="url" target="http://www.adtechmedical.com">www.  adtechmedical.com</ref>) were stereotactically implanted into the amygdala, hippocampus, and entorhinal cortex. Each macroelectrode had nine microelectrodes that protruded approximately 4 mm from its tip.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,306.14,102.70,120.72,8.17">Electrode contact localization</head><p coords="10,306.14,113.78,255.14,7.72;10,306.14,124.49,255.11,7.72;10,306.14,135.21,255.10,7.72;10,306.14,145.72,255.09,8.22;10,306.14,156.43,255.15,8.22;10,306.14,167.15,255.08,8.22;10,306.14,178.07,255.11,7.72;10,306.14,188.78,255.14,7.72;10,306.14,199.50,255.08,7.72;10,306.14,210.16,255.23,7.72;10,306.14,220.87,255.10,7.72;10,306.14,231.38,255.12,8.22;10,306.14,242.30,255.09,7.72;10,306.14,253.02,255.09,7.72;10,306.14,263.73,255.09,7.72;10,306.14,274.45,255.11,7.72;10,306.14,285.16,255.12,7.72;10,306.14,295.88,228.11,7.72;10,306.14,113.78,255.14,7.72;10,306.14,124.49,255.11,7.72;10,306.14,135.21,255.10,7.72;10,306.14,145.72,255.09,8.22;10,306.14,156.43,255.15,8.22;10,306.14,167.15,255.08,8.22;10,306.14,178.07,255.11,7.72;10,306.14,188.78,79.47,7.72;10,499.43,188.78,61.85,7.72;10,306.14,199.50,255.08,7.72;10,306.14,210.16,255.23,7.72;10,306.14,220.87,255.10,7.72;10,306.14,231.38,255.12,8.22;10,306.14,242.30,255.09,7.72;10,306.14,253.02,255.09,7.72;10,306.14,263.73,255.09,7.72;10,306.14,274.45,255.11,7.72;10,306.14,285.16,255.12,7.72;10,306.14,295.88,228.11,7.72;10,554.17,295.88,7.18,7.72;10,306.14,306.59,47.55,7.72">To localize electrodes, for each patient, the post-electrode placement CTs (post-CT) was co-registered to the pre-electrode placement T1weighted magnetic resonance images (pre-MRI). To optimize coregistration, both brain images were first skull-stripped. For CTs this was done by filtering out all voxels with signal intensities between 100 and 1300 HU. Skull stripping of the pre-MRI proceeded by first spatially normalizing the image to MNI space employing the New Segment algorithm in SPM8 (<ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm">http://www.fil.ion.ucl.ac.uk/spm</ref>). The resultant inverse normalization parameters were then applied to the brain mask supplied in SPM8 to transform the brain mask into the native space of the pre-MRI. All voxels in pre-MRI lying outside the brain mask and possessing a signal value in the highest 15th percentile were filtered out. The skull-stripped pre-MRI was then co-registered and re-sliced to the skull-stripped post-CT. Next, the pre-MRI was affine normalized to the post-CT, thus transforming the pre-MRI image into native post-CT space. The two images were then overlaid, with the post-CT thresholded such that only electrode contacts were visible. Electrode contacts for each patient are shown in Supplementary Fig. <ref type="figure" target="#fig_0">1ab</ref> in native space.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,306.14,327.60,124.75,8.17">Electrode contact visualization</head><p coords="10,306.14,338.68,255.21,7.72;10,306.14,349.39,46.54,7.72;10,357.62,349.39,203.63,7.72;10,306.14,360.11,255.10,7.72;10,306.14,370.82,255.12,7.72;10,306.14,381.54,113.51,7.72;10,553.77,381.54,7.47,7.72;10,306.14,392.25,255.12,7.72;10,306.14,402.97,60.31,7.72;10,431.65,402.97,31.57,7.72;10,497.90,402.97,63.32,7.72;10,306.14,413.68,255.13,7.72;10,306.14,424.40,255.10,7.72;10,306.14,435.11,255.11,7.72;10,306.14,445.77,151.48,7.72;10,460.23,445.77,2.14,7.72">Skull-stripped pre-MRI and post-CT were normalized to MNI space, as described in <ref type="bibr" target="#b51">52</ref> . The three-dimensional view of amygdala and hippocampus is an average of the segmented bilateral amygdala and hippocampus from each patient's pre-operative MRI (segmentations done using FreeSurfer v.6 software, <ref type="url" target="https://surfer.nmr.mgh.harvard.edu/">https://surfer.nmr.mgh.harvard.edu/</ref>). Electrode contact locations for both cohorts patients are displayed using Paraview (<ref type="url" target="http://www.paraview.org">www.paraview.org</ref>) in Figs. <ref type="figure" target="#fig_0">1c</ref> and <ref type="figure" target="#fig_3">4b</ref>. In the few cases where patients had electrodes implanted in both anterior and posterior hippocampus, only the anterior electrode contacts were included in our analyses, given the greater anterior vs. posterior hippocampal connectivity with amygdala <ref type="bibr" target="#b5">6</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,306.14,466.84,28.88,8.17">Stimuli</head><p coords="10,306.14,477.92,255.11,7.72;10,306.14,488.63,255.12,7.72;10,306.14,499.35,255.07,7.72;10,306.14,510.06,231.84,7.72;10,542.89,510.06,18.37,7.72;10,306.14,520.78,255.22,7.72;10,306.14,531.49,255.11,7.72;10,306.14,542.21,255.11,7.72;10,306.14,552.92,255.23,7.72;10,306.14,563.58,255.12,7.72;10,306.14,574.29,255.10,7.72;10,306.14,585.01,217.12,7.72;10,525.94,585.01,35.32,7.72;10,306.14,595.72,255.12,7.72;10,306.14,606.44,195.52,7.72;10,506.96,606.44,6.49,7.72">Patients were presented with 40 emotional and 80 neutral color pictures during the encoding session. These were drawn at random from a pool of 80 high-arousing aversive (mutilations and attack) scenes selected from the International Affective Picture System (IAPS) <ref type="bibr" target="#b52">53</ref> , and 160 low-arousing neutral pictures: 149 taken from the IAPS (household scenes and neutral persons) and eleven neutral landscape pictures taken from the world-wide web. Mean normative IAPS picture ratings (s.e.m.) on a nine-point scale for valence were 5.05 (±0.05) for neutral, and 2.04 (±0.05) for aversive pictures, and for arousal were 3.29 (±0.06), and 6.3 (±0.07) for neutral and aversive pictures, respectively. Emotional items are better remembered than neutral ones <ref type="bibr" target="#b7">8</ref> , thus the ratio of aversive to neutral stimuli was 1:2 to promote a balanced number of trials per condition (Supplementary Table <ref type="table">6</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,306.14,627.51,41.96,8.17">Procedure</head><p coords="10,306.14,638.58,255.12,7.72;10,306.14,649.30,255.22,7.72;10,306.14,660.01,255.10,7.72;10,306.14,670.73,255.22,7.72;10,306.14,681.44,255.10,7.72;10,306.14,692.10,255.11,7.72;10,306.14,702.82,255.11,7.72;10,306.14,713.53,108.59,7.72;10,423.42,713.53,137.82,7.72;10,306.14,724.25,255.11,7.72;10,306.14,734.96,255.25,7.72;11,39.69,49.54,255.10,7.72;11,39.69,60.26,255.09,7.72;11,39.69,70.97,255.09,7.72;11,39.69,81.69,255.09,7.72;11,39.69,92.35,255.06,7.72;11,39.69,103.06,255.11,7.72;11,39.69,113.78,255.08,7.72;11,39.69,124.49,255.10,7.72;11,39.69,135.00,255.12,8.22;11,39.69,145.92,26.74,7.72;11,71.55,145.92,223.25,7.72;11,39.69,156.64,255.13,7.72;11,39.69,167.35,82.00,7.72">Prior to signing informed consent, patients were shown one example of an aversive IAPS picture and instructed that they would see similar pictures both on that day and the next. Task instructions were provided both verbally and on-screen in Spanish (Cohort 1) and in German for patients recorded in Switzerland (Cohort 2). Encoding and recognition sessions were conducted during the third and fourth postoperative days, respectively, in Madrid, and second and third postoperative days in Zurich (Fig. <ref type="figure" target="#fig_0">1a</ref>). During the encoding session, emotional and neutral pictures were presented pseudo-randomly (presentation time 0.5 s; interstimulus interval 3.5 s) with a constraint that emotional pictures were separated by at least one neutral picture. Pictures were displayed on a 27 × 20.3 cm video monitor (1024 × 768 pixels) placed at a distance of 50 cm from the subject's eyes (30.2° x 22.9°). Patients were required to make an indoor-outdoor judgment to each picture via button-press. On average they made a button press to 99.07% ± 0.30% (mean ± s.e.m) of the trials. After 24 hours, patients were presented with all stimuli from the encoding session, randomly intermixed with 120 foils (40 emotional and 80 neutral pictures). Patients were required to make a "remember", "know", "new" decision (R-K-N) <ref type="bibr" target="#b53">54</ref> . During both sessions, patients remained as still as possible attending the center of the screen while avoiding verbalisations and minimising eye-blinks.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,39.69,188.42,66.02,8.17">Data acquisition</head><p coords="11,39.69,199.50,255.11,7.72;11,39.69,210.15,255.12,7.72;11,39.69,220.87,255.12,7.72;11,39.69,231.59,255.12,7.72;11,39.69,242.10,255.22,8.22;11,39.69,253.02,255.12,7.72;11,39.69,263.73,255.23,7.72;11,39.69,274.45,255.10,7.72;11,39.69,285.16,255.11,7.72;11,39.69,295.67,255.14,8.22;11,39.69,306.39,255.11,8.22;11,39.68,317.31,75.32,7.72">At the Ruber Hospital Internacional, Madrid (Cohort 1), ongoing intracranial EEG (iEEG) activity was acquired using an XLTEK EMU128FS amplifier (XLTEK, Oakville, Ontario, Canada). Intracranial EEG data were recorded at each electrode contact site at a 500 Hz sampling rate (online bandpass filter 0.1-150 Hz) and referenced to linked mastoid electrodes. Three patients were recorded at 2000 Hz sampling rate and data were down-sampled to 500 Hz. Intracranial data in Zurich (Cohort 2) were recorded against a common intracranial reference with a Neuralynx ATLAS system with sampling rate 32000 Hz for microelectrodes (online band-pass filter 5-8000 Hz) and 4000 Hz for macroelectrodes (online band-pass filter 0.5-1000 Hz, later downsampled to 500 Hz).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,39.69,338.32,93.97,8.17">Pre-processing analysis</head><p coords="11,39.69,349.39,255.22,7.72;11,39.69,360.11,157.71,7.72;11,39.69,349.39,255.22,7.72;11,39.69,360.11,36.11,7.72;11,193.71,360.11,3.68,7.72;11,205.85,360.11,88.94,7.72;11,39.68,370.82,255.23,7.72;11,39.68,381.54,255.11,7.72;11,39.68,392.25,255.11,7.72;11,39.68,402.97,255.11,7.72;11,39.68,413.68,139.60,7.72;11,196.67,413.68,98.12,7.72;11,39.68,424.40,81.51,7.72;11,126.37,424.40,168.53,7.72;11,39.68,434.91,255.11,8.22;11,39.68,445.77,255.10,7.72;11,39.68,456.49,255.13,7.72;11,39.68,467.00,255.10,8.22;11,39.68,477.92,255.21,7.72;11,39.68,488.63,255.03,7.72;11,39.68,499.35,243.81,7.72;11,288.28,499.35,6.49,7.72;11,39.68,510.06,255.11,7.72;11,39.68,520.78,255.11,7.72;11,39.68,531.49,174.72,7.72;11,219.63,531.49,6.15,7.72">Intracranial EEG data analysis was performed using the FieldTrip toolbox (<ref type="url" target="https://www.fieldtriptoolbox.org">https://www.fieldtriptoolbox.org</ref>) <ref type="bibr" target="#b54">55</ref> running on Matlab version R2017b (the Mathworks, Natick, MA, USA). For all patients, recordings were transformed to a bipolar derivation by subtracting signals from adjacent electrode contacts within the hippocampus or amygdala. Previous studies demonstrate that bipolar referencing optimizes estimates of local activity <ref type="bibr" target="#b55">[56]</ref><ref type="bibr" target="#b56">[57]</ref><ref type="bibr" target="#b57">[58]</ref> and connectivity patterns between brain regions <ref type="bibr" target="#b58">59</ref> . For each amygdala and hippocampus bipolar channel, experimental condition, and patient, epochs from -7.5-7.5 s peri-stimulus time with respect to picture onset were extracted from continuous iEEG data. Epochs were then de-trended and no off-line filtering was applied. Trials containing signal artifacts caused by epileptic spikes or electrical noise were detected on visual inspection in the time domain and removed (percentage of trials without epileptic spikes or noise for each patient is reported in Supplementary Table <ref type="table">6</ref>). Note, that when patients had electrodes implanted in the amygdala and the hippocampus, trials were rejected if an artifact was detected in either or both structures (Supplementary Table <ref type="table">7</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,39.69,552.56,67.47,8.17">Spectral analysis</head><p coords="11,39.69,563.58,255.10,7.72;11,39.69,574.29,255.12,7.72;11,39.69,585.01,255.23,7.72;11,39.69,595.72,255.19,7.72;11,39.69,606.44,255.06,7.72;11,39.69,617.15,255.12,7.72;11,39.69,627.87,255.10,7.72;11,39.69,638.58,255.07,7.72;11,39.68,649.30,255.12,7.72;11,39.68,660.02,255.10,7.72;11,39.68,670.73,255.08,7.72;11,39.68,681.45,255.14,7.72;11,39.68,692.10,255.22,7.72;11,39.68,702.82,32.88,7.72;11,78.46,702.82,216.30,7.72;11,39.68,713.53,255.14,7.72;11,39.68,724.04,255.12,8.22;11,306.14,49.54,255.12,7.72;11,306.14,60.26,81.00,7.72">Time-resolved spectral decomposition was computed for each trial using 7 Slepian multi-tapers for high frequencies (&gt;35 Hz) and a single Hanning taper for low frequencies (≤35 Hz). The selected Slepian tapers for the analysis of high frequencies were based on windows of 0.4 s width and a 10 Hz frequency smoothing. The time-resolved spectral estimation was done in 2.5 Hz steps. In contrast to the high frequency analysis where we used a constant time-frequency smoothing, sliding windows were defined by 7 cycles per frequency step for the low frequency analysis. Trial-by-trial visual inspection and artifact rejection was then repeated in the time-frequency domain. Trials with interictal epileptiform activity (such as fast high frequency activity followed by lower frequency power) as well as excessive noise, including broadband noise from hospital equipment were removed <ref type="bibr" target="#b59">60</ref> .Time-frequency estimates were then baseline corrected by calculating the relative percentage change with respect to baseline (-1 to -0.1 s pre-stimulus time). The spectral activity was then averaged over channels within each structure (amygdala and hippocampus) and trials for each patient.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,306.14,81.33,74.09,8.17">Statistical analysis</head><p coords="11,306.14,92.35,255.10,7.72;11,306.14,103.06,255.10,7.72;11,306.14,113.78,255.08,7.72;11,306.14,124.49,255.06,7.72;11,306.14,135.21,255.12,7.72;11,306.14,145.92,255.12,7.72;11,306.14,156.43,165.03,8.22;11,475.48,156.64,85.80,7.72;11,306.14,167.35,255.26,7.72;11,306.14,178.07,255.14,7.72;11,306.14,188.78,255.11,7.72;11,306.14,199.50,255.12,7.72;11,306.14,210.16,255.12,7.72;11,306.14,220.87,255.08,7.72;11,306.14,231.59,255.11,7.72;11,306.14,242.30,255.11,7.72;11,306.14,253.02,255.08,7.72;11,306.14,263.73,255.10,7.72;11,306.14,274.45,124.14,7.72;11,444.51,274.45,116.75,7.72;11,306.14,285.16,255.11,7.72;11,306.14,295.67,255.11,8.22;11,306.14,306.59,255.11,7.72;11,306.14,317.10,255.12,8.22;11,306.14,327.97,255.09,7.72;11,306.14,338.68,255.24,7.72;11,306.14,349.40,255.12,7.72;11,306.14,360.11,255.12,7.72;11,306.14,370.62,255.23,8.22;11,306.14,381.34,227.45,8.22">We analyzed electrophysiological responses from 17 amygdalae from 13 patients (five had left, 4 right, and 4 bilateral medial temporal electrodes in the amygdala) and 9 hippocampi from 8 patients (1 patient had bilateral hippocampal electrodes). All analysis collapsed over contacts (bipolar channels) that were anatomically limited to the amygdala or the hippocampus. Thus, statistical inference was based on a fixed effect approach as previously adopted <ref type="bibr" target="#b50">51</ref> . To test for subsequent memory effects, we specified six effects of interests. The event at encoding corresponding to aversive and neutral pictures separated according to whether they were later remembered, or either received a familiarity judgment or were forgotten (eR, eKF, nR, nKF). Given the low number of aversive forgotten trials compared to aversive remember ones, we merged know and forgotten trials for both emotional and neutral ones and performed the analysis on this set of data. Note, that repeating the spectral power analysis (described below) comparing remember vs. forgotten trials showed analogous frequency effect to the power analysis in which we compared remember vs. known trials (Supplementary Fig. <ref type="figure" target="#fig_5">6</ref><ref type="figure">7</ref>). We focused our analyses on encoding responses to subsequently remembered vs. known/forgotten items. In both amygdala and hippocampus, we first tested for the interaction of emotion by successful encoding (aversive remember (eR)aversive known/forgotten (eKF)) vs. (neutral remember (nR)neutral known/forgotten (nKF)). Power interactions were computed using 8 bipolar channels obtained from 7 patients. One patient was excluded (Patient Z1) because only 2 trials in the neutral remembered condition were obtained. In absence of a significant interaction, we tested for the main effect of emotion (aversiveneutral), and the main effect of successful encoding (rememberknown/forgotten).</p><p coords="11,323.15,392.26,238.11,7.72;11,306.14,402.97,255.11,7.72;11,306.14,413.69,114.85,7.72;11,429.22,413.21,132.17,8.19;11,306.14,424.40,255.22,7.72;11,306.14,434.64,255.24,8.19;11,306.14,445.77,255.14,7.72;11,306.14,456.49,255.11,7.72;11,306.14,467.20,255.08,7.72;11,306.14,477.45,255.22,8.19;11,306.14,488.63,255.11,7.72;11,306.14,499.35,255.23,7.72;11,306.14,510.06,226.24,7.72">To correct the family wise error rate in the context of multiple comparisons across time and frequency dimensions, we applied a cluster-based permutation test <ref type="bibr" target="#b32">33</ref> to the ensuing t-values obtained at each time-frequency bin to determine significant interactions or main effects in the time-frequency domain. We performed a 2-tailed t test using a maximum summation cluster statistic Montecarlo method. At each permutation step, selecting the a-priori time of interest in our data (from 0-1.5 s), clusters were formed by temporal and frequency adjacency with cluster threshold of alpha = 0.05 and a paired t-test was calculated at each time and each frequency bin for high (35-150 Hz) and low frequencies (0-34 Hz) separately using a threshold of alpha = 0.025. Permutation steps were repeated 10000 times.</p><p coords="11,323.15,520.78,238.10,7.72;11,306.14,531.49,255.21,7.72;11,306.14,542.21,60.36,7.72">For every dependent measure (time-frequency power, connectivity measures, etc) we only report the significant results unless explicitly stated.</p><p coords="11,323.15,552.92,238.11,7.72;11,306.14,563.58,255.11,7.72;11,306.14,574.30,255.10,7.72;11,306.14,585.01,255.11,7.72;11,306.14,595.73,255.12,7.72;11,306.14,606.44,125.27,7.72">To control for potential pre-stimulus power effects during the baseline period, we performed cluster-based permutation test during the baseline time window to test for main effects of memory, and emotion, and their interaction, for amygdala and hippocampus recordings (n = 8). None of the contrasts yielded significant condition differences in the baseline period.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,306.14,627.51,87.62,8.17">Connectivity analyses</head><p coords="11,306.14,638.58,255.14,7.72;11,306.14,649.30,255.22,7.72;11,306.14,660.01,255.10,7.72;11,306.14,670.73,255.11,7.72;11,306.14,681.44,255.11,7.72;11,306.14,692.10,255.11,7.72;11,306.14,702.82,255.08,7.72;11,306.14,713.53,255.08,7.72;11,306.14,724.25,255.08,7.72;12,39.69,49.54,255.10,7.72;12,39.69,60.26,160.30,7.72;12,213.35,60.26,7.50,7.72">For all connectivity analyses, only the most lateral electrode contact pairs (bipolar channels) in the amygdala and the hippocampus were included. Given that the depth of electrode implantation (i.e., how medial the electrode tip is placed) varies across patients, taking the most lateral contact pairs promotes homogeneity of contact localization within the same lateral portion of the amygdala and hippocampus sampled across patients. By doing so, it is likely that electrode contacts included in our analyses are placed within (baso)lateral amygdala and CA1 of the hippocampus. Note that we repeated the time-frequency power analysis using the most lateral channels and we found analogous frequency effects (Supplementary Fig. <ref type="figure" target="#fig_5">6</ref><ref type="figure">7</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,39.69,81.33,43.21,8.17">Coherence</head><p coords="12,39.69,92.14,255.11,8.22;12,39.69,103.06,255.12,7.72;12,39.69,113.78,255.11,7.72;12,39.69,124.49,255.11,7.72;12,39.69,135.21,255.12,7.72;12,39.69,145.92,255.11,7.72;12,39.69,156.64,255.08,7.72;12,39.69,167.35,255.11,7.72;12,39.69,178.07,255.10,7.72;12,39.69,188.78,44.36,7.72">To investigate interactions between regions, we first computed spectral coherence using Fieldtrip. We subtracted the event-related potential from each single trial and computed a fast Fourier transform (FFT) using the single taper von Hann method with 7 cycles per time window (-0.2 to 1.5 s in 0.1 s steps) from 2-150 Hz. Entering the magnitude of coherence for the same frequency range, we tested for main effects of emotion, successful encoding and the emotion by memory interaction (eR-eKF vs. nR-nKF) followed by non-parametric cluster-based permutation correction for multiple comparisons (see above).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,39.69,209.79,191.13,8.17">Time and frequency resolved Granger causality</head><p coords="12,39.69,220.87,255.11,7.72;12,39.69,231.58,133.05,7.72;12,39.69,220.87,232.15,7.72;12,118.61,231.58,54.12,7.72;12,177.45,231.58,117.46,7.72;12,39.68,242.30,41.87,7.72;12,86.91,242.30,207.89,7.72;12,39.68,253.01,168.85,7.72;12,216.40,253.01,78.39,7.72;12,39.68,263.73,255.10,7.72;12,39.68,274.24,255.12,8.22;12,39.68,285.16,255.25,7.72;12,39.68,295.88,255.22,7.72;12,39.68,306.39,248.24,8.22;12,292.65,306.59,2.14,7.72;12,39.68,317.30,255.10,7.72;12,39.68,327.96,255.11,7.72;12,39.68,338.68,255.11,7.72;12,39.68,349.39,255.11,7.72;12,39.68,360.11,255.08,7.72;12,39.68,370.82,255.11,7.72;12,39.68,381.54,255.11,7.72;12,39.68,392.25,137.28,7.72;12,182.44,392.25,112.33,7.72;12,39.68,402.97,255.12,7.72;12,39.68,413.68,255.12,7.72;12,39.68,424.40,255.11,7.72;12,39.68,435.11,255.11,7.72;12,39.68,445.77,255.12,7.72;12,39.68,456.49,255.11,7.72;12,39.68,467.20,255.21,7.72;12,39.68,477.92,76.71,7.72;12,127.56,477.92,2.14,7.72">This analysis was computed using the Fieldtrip and BSMART (<ref type="url" target="http://www.brain-smart.org/">http://  www.brain-smart.org/</ref>) toolboxes <ref type="bibr" target="#b60">61</ref> . To ensure covariance stationarity <ref type="bibr" target="#b61">62</ref> , the mean-corrected time series was submitted to a Kwiatkowski-Phillips-Schmidt-Shin (KPSS) test <ref type="bibr" target="#b62">63</ref> for each brain region (amygdala and hippocampus), subject, and condition and it was stationary. The time domain data was first low-pass filtered at 85 Hz and then down-sampled to 250 Hz. We computed time-dependent sets of multivariate autoregressive coefficients in overlapping windows of 0.4 s length (moving forward in 1-time point steps from -0.5 to 1.5 s) <ref type="bibr" target="#b60">61</ref> . The optimal model order was estimated for each patient, most lateral electrode pair and condition by means of the Bayesian Information criterion (BIC). We selected a model order of 9 so to capture Granger causality for all subjects within a sufficiently large time window (corresponding to a time lag of 0.036 s). The order of Granger causality corresponded to a lag of 36 ms, which is in the range of latencies observed for human hippocampal responses to direct electrical stimulation of the amygdala (10-40 ms) <ref type="bibr" target="#b63">64</ref> . Thereafter, Granger causality (2-34 Hz) was calculated based on the transfer matrices computed from the autoregressive coefficients. In order to assess statistically the directionality between the amygdala and the hippocampus, the Granger coefficients were compared using a cluster-based permutation test to quantify main effects of emotion, successful encoding and the interaction between them (eR-eKF vs. nR-nKF) in both directions (amygdala to hippocampus and hippocampus to amygdala), as described previously <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b64">65</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,39.69,498.98,255.14,8.17">Phase to amplitude coupling: Modulation index (MI) and PACOi</head><p coords="12,39.69,510.06,255.12,7.72;12,39.69,520.78,255.10,7.72;12,39.69,531.49,255.12,8.49;12,39.68,542.20,255.21,8.49;12,39.68,552.92,255.14,7.72;12,39.68,563.58,255.09,7.72;12,39.68,574.29,255.12,7.72;12,39.68,585.01,255.12,7.72;12,39.68,595.72,255.10,7.72;12,39.68,606.44,70.50,7.72">As unequal trial numbers can confound phase estimates, we controlled for this as follows. For each patient, contact and experimental condition, the lowest number of trials was determined (N min ). From the other condition, a subset of N min observations was randomly drawn from the observations constituting that particular experimental condition and the index of interest was computed. This procedure was recomputed 20 times by randomly selecting the subset of trials to the rest of the experimental conditions with higher number of trials. The controlled subsampled index was the average taken over the subsampled estimates.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,39.69,627.51,152.66,8.17">Phase to amplitude modulation index</head><p coords="12,39.69,638.58,255.10,7.72;12,39.69,649.30,133.80,7.72;12,185.78,649.30,109.02,7.72;12,39.68,660.01,255.12,7.72;12,39.68,670.73,255.10,7.72;12,39.68,681.44,13.21,7.72;12,62.40,681.44,232.40,7.72;12,39.68,691.90,255.12,8.22;12,39.68,702.82,255.12,8.49;12,39.68,713.53,255.22,8.49;12,39.68,724.25,255.10,7.72;12,39.68,734.76,255.21,8.70;12,306.14,49.54,255.12,8.50;12,306.14,60.05,255.12,8.22;12,306.14,70.77,255.11,8.70;12,306.14,81.69,255.25,7.72;12,306.14,92.14,255.23,8.22;12,306.14,103.06,255.10,7.72;12,306.14,113.31,255.12,8.96;12,306.14,124.49,255.11,7.72;12,306.14,135.21,255.11,7.72;12,306.14,145.92,40.59,7.72;12,354.22,145.92,207.03,7.72;12,306.14,156.64,234.02,7.72">We calculated phase-to-amplitude coupling (PAC) using the Modulation index (MI) as previously defined <ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b65">66</ref> . This was performed over the time period where we found a subsequent memory by emotion interaction within amygdala gamma broadband activity (0.41-1.1 s; Fig. <ref type="figure" target="#fig_1">2b</ref>). First, for each patient and bipolar channel of interest, single trials were bandpass filtered around two sets of frequencies to obtain instantaneous phase (f p ; from 5-20 Hz in steps of 1 Hz) and amplitude (f a ; from 40 to 120 Hz in steps of 5 Hz). The analytic phase (φf p ) was obtained by taking the angle of the Hilbert transform of the bandpass filtered data around f p with a bandwidth of ±2 Hz. For the same trial, the analytic amplitude (af a ) was similarly obtained but by taking the magnitude of the Hilbert transform of the bandpass filtered data around f a with a bandwidth of ±15 Hz. We used FIR filters with the filter order being set to three cycles of the lower bandwidth bound. Before filtering, single trials were z-scored. Second, for a given frequency pair, we constructed the amplitude-phase histograms as follows. The analytic phase signal was divided in n = 20 equal bins (φ n = [-π π]) and the mean analytic amplitude was taken over those specific bins. Third, for each frequency pair, the MI is computed as the Kullback-Leibler divergence <ref type="bibr" target="#b66">67</ref> between the amplitude-phase histogram pooled from all corresponding trials and compared to the uniform distribution.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,306.14,177.71,210.82,8.17">Phase-amplitude coupling opposition index (PACOi)</head><p coords="12,306.14,188.78,255.11,7.72;12,306.14,199.50,255.22,7.72;12,306.14,210.16,255.11,7.72;12,306.14,220.87,255.10,7.72;12,306.14,231.59,255.12,7.72;12,306.14,242.30,255.10,7.72;12,306.14,253.02,255.10,7.72;12,306.14,263.73,255.11,7.72;12,306.14,274.45,255.05,7.72;12,306.14,285.16,255.10,7.72;12,306.14,295.88,187.98,7.72;12,499.75,295.87,61.48,7.72;12,306.14,306.59,13.19,7.72;12,331.54,306.59,229.72,7.72;12,306.14,317.10,255.12,8.22;12,306.14,327.96,255.12,7.72;12,306.14,338.68,102.65,7.72">The MI measures the modulation of the amplitude of high frequencies by the phase of low frequencies independently of the preferred phase angle at which the high frequency amplitude occurs. We derived a metric, the PACOi, to exploit potential differences in the preferred phase angle that two PAC distributions can produce. For example, the maximum at which the amplitude of an oscillation (i.e., gamma) concentrates in a given phase bin (i.e., theta peak) in each experimental condition can be different (or not) from another condition (i.e., theta trough). To formalize this quantification, we tested whether the pairwise phase consistency (PPC) of each trial type exceeded the overall PPC taken over the two groups of trials together <ref type="bibr" target="#b67">68</ref> . Supplementary Fig. <ref type="figure" target="#fig_0">18</ref> provides, schematically, the rationale and quantification of the measure. The calculation of PACOi starts by first transforming the amplitude-phase histograms (see Modulation index above) to the complex domain as follows:</p><formula xml:id="formula_1">z k = 1=N X N b = 1 a b e iϕ b À Á ,<label>ð2Þ</label></formula><p coords="12,306.14,391.78,255.12,8.19;12,306.14,402.50,255.11,9.71;12,306.14,413.21,255.09,8.19;12,306.14,424.40,255.12,7.72;12,306.14,435.11,255.11,7.72;12,306.14,445.83,255.23,8.49;12,306.14,456.54,255.11,8.49;12,306.14,467.26,56.96,7.72;12,371.35,467.26,189.91,7.72;12,306.14,477.97,255.08,7.72;12,306.14,488.63,255.25,7.72;12,306.14,499.35,255.14,7.72;12,306.14,510.06,255.11,7.72;12,306.14,520.78,255.12,7.72;12,306.14,531.49,192.29,7.72;12,503.94,531.49,57.32,7.72;12,306.14,542.21,255.05,7.72;12,306.14,552.92,108.15,7.72;12,426.78,552.92,134.44,7.72;12,306.14,563.64,114.22,7.72;12,431.95,563.64,129.31,7.72;12,306.14,574.35,255.21,7.72;12,306.14,585.07,255.11,7.72;12,306.14,595.78,255.27,7.72;12,306.14,606.23,255.12,8.75;12,306.14,617.15,255.22,7.72;12,306.14,627.66,255.10,8.22;12,306.14,638.58,255.10,7.72;12,306.14,649.09,255.22,8.22;12,306.14,660.01,255.22,7.72;12,306.14,670.73,255.11,7.72;12,306.14,681.24,255.12,8.22;12,306.14,692.16,102.31,7.72;12,323.15,702.88,238.10,7.72;12,306.14,713.59,255.10,7.72;12,306.14,724.25,255.12,7.72;12,306.14,734.96,255.20,7.72;13,39.69,49.54,255.08,7.72;13,39.69,60.26,255.10,7.72;13,39.69,70.97,255.10,7.72;13,39.69,81.69,189.35,7.72;13,234.54,81.69,60.26,7.72;13,39.68,92.35,255.12,7.72;13,39.68,103.06,255.23,7.72;13,39.68,113.78,255.07,7.72;13,39.68,124.49,255.11,7.72;13,39.68,135.21,255.24,7.72;13,39.68,145.92,255.10,7.72;13,39.68,156.64,255.11,7.72;13,39.68,167.35,255.08,7.72;13,39.68,178.07,146.52,7.72">with k being a single trial of a particular experimental condition, N the total number of phase bins, and a b and ϕ b representing the amplitude and the angle of a specific bin b. Therefore, we obtain a complex number per single trial and experimental condition. Once in the complex domain, these indices are normalized to unit length (z/abs(z)) and the PPC is computed for each condition separately (PPC 1, PPC 2 ), and then by combining the trials of the two conditions (PPC all ; Supplementary Fig. <ref type="figure" target="#fig_0">18</ref>). This procedure was carried out, with the rationale that if the gamma amplitude in eR and eKF concentrates systematically at different bins of theta, then the sum of the PPC obtained from each experimental condition separately should be larger than the PPC obtained from all trials pooled. Statistical significance was computed by randomly shuffling (n = 1000) the trial condition assignment (aversive remembered vs. aversive known/forgotten) <ref type="bibr" target="#b67">68</ref> . It is a common observation that the angular bin to which the phase opposition points varies between test subjects <ref type="bibr" target="#b67">68,</ref><ref type="bibr" target="#b68">69</ref> . Each patient's phase distributions were therefore realigned (Fig. <ref type="figure" target="#fig_3">4a</ref>) such that, for each patient, the amygdala theta phase at which the hippocampus broadband gamma coupled was set to a phase angle of zero under the eR condition. The exact number of phase shifts was obtained by computing the angle at which the vector strength was pointing at (angle(〈z eR 〉), being 〈〉 the average over complex single trials). Once the angle was obtained (i.e., π/2) this angle was subtracted from both the eR and eKF conditions. Thus, eR theta-gamma PAC histogram is centered around zero. However, eKF angle preference can fall either [-π 0] or [0 π], which is a nontrivial property confirming our hypothesis that eR and eKF are associated with opposite phase angles. By convention, we mirror flipped the eKF histogram distribution when the vector strength angle falls with the [-π 0] interval. Although PACOi measures phase difference indirectly (see Van-Rullen 2016 for an in-depth discussion about phase opposition measures in general), it provides substantial advantages for dealing with two important problems that need to be considered in the context of phase estimation: (1) the magnitude of the phase concentration by itself is not informative. (2) Relative vs. absolute phase difference. PACOi measures whether the phase opposition (i.e., phase difference) is higher than a null model where trials are permuted <ref type="bibr" target="#b67">68</ref> . Since it is based on differences in the sum of PPCs of two conditions relative to the sum of PPCs of these two conditions with the trials permuted (null model), the PACOi measure is insensitive to the angle where the phase difference occurs. In other words, the advantage of using PACOi method is that PACOi can measure phase difference independently of where it occurs along the 0-2pi interval. This approach is analogous to classical coherence analysis, where consistent phase differences between channel-pairs across trials are clipped between 0 and 1 independently of their location in the Angard diagram.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="13,39.69,199.14,173.60,8.17">Inter-region peak-triggered averages (PTA)</head><p coords="13,39.69,210.15,255.10,7.72;13,39.69,220.87,255.12,7.72;13,39.69,231.59,113.43,7.72;13,168.28,231.38,126.51,8.22;13,39.68,242.09,255.09,8.22;13,39.68,252.81,255.23,8.22;13,39.68,263.73,255.11,7.72;13,39.68,274.24,255.11,8.22;13,39.68,285.16,255.11,7.72;13,39.68,295.88,255.11,7.72;13,39.68,306.59,105.35,7.72;13,154.30,306.59,140.49,7.72;13,39.68,317.31,255.08,7.72;13,39.68,327.97,13.21,7.72;13,72.44,327.97,222.35,7.72;13,39.68,338.48,255.12,8.22;13,39.68,349.39,255.10,8.49;13,39.68,360.11,255.10,7.72;13,39.68,370.82,255.23,7.72;13,39.68,381.54,255.21,7.72;13,39.68,392.25,255.12,7.72;13,39.68,402.76,255.12,8.22;13,39.68,413.68,255.07,7.72;13,39.68,424.40,255.22,7.72;13,39.68,435.11,29.97,8.49">Cross-correlations between the averaged PTAs of two conditions served to illustrate the phase-offset between the PTA of condition A and the PTA of condition B (Fig. <ref type="figure" target="#fig_2">3g-i</ref>). To compute PTAs, first, we bandpass filtered the hippocampal gamma band between 50 and 75 Hz using a two-pass finite impulse response (FIR) filter with a filter order of 3 cycles in the lowest frequency bound. Peaks were detected (0.1 s minimum inter-peak distance) in this filtered signal and time intervals of ±0.12 s around these peaks were used to average the raw traces (zscored) over the same region (hippocampus gamma -hippocampus raw PTA, Supplementary Fig. <ref type="figure" target="#fig_5">16</ref>) or between regions, taking amygdala raw trace (hippocampal gamma -amygdala raw PTA, Supplementary Fig. <ref type="figure" target="#fig_4">15</ref><ref type="figure" target="#fig_5">16</ref><ref type="figure" target="#fig_0">17</ref>). Once averaged, the PTAs were de-trended. Power spectral density (PSD) of the cross-correlated PTAs was computed to find the main spectral component that dominates the PTA (PSD peak; f peak ). For example, a cross-correlation between the averaged PTAs of two conditions with a theta sine wave component with a peak offset at time lag zero would be in line with a phase-opposition resulting from gamma activity peaks aligned at different theta phase bins in condition A and B. Best sinusoidal fit was computed over the cross-correlated PTA with frequency, phase, amplitude and offset as free parameters. The frequency parameter was constrained selecting the frequency range of ±f peak /4.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="13,39.69,456.12,202.69,8.17">Broadband gamma transient connectivity analysis</head><p coords="13,39.69,467.20,255.08,7.72;13,39.69,477.92,255.14,7.72;13,39.69,488.43,255.10,8.22;13,39.69,499.35,158.03,7.72;13,211.80,499.14,83.00,8.22;13,39.68,509.85,255.15,8.22;13,39.68,520.78,255.16,7.72;13,39.68,531.29,255.10,8.22;13,39.68,542.21,191.24,7.72;13,241.29,542.20,53.52,7.72;13,39.68,552.92,255.16,7.72;13,39.68,563.37,255.14,8.22;13,39.68,574.29,255.16,7.72;13,39.68,585.01,176.24,7.72;13,233.21,585.01,61.58,7.72;13,39.68,595.72,255.10,7.72;13,39.68,606.44,255.12,7.72;13,39.68,617.15,183.19,7.72">This analysis measured transient connectivity (envelope cross-correlations) between amygdala and hippocampal broadband gamma activity. First, we band-pass filtered the time series from the amygdala and the hippocampus contacts between 60-120 Hz <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> using a two-pass finite impulse response (FIR) filter with a filter order of 3 cycles of the lower bound. This range was chosen because it encompasses both amygdala and hippocampal gamma ranges. Before bandpass filtering, single trials were demeaned in order to reduce ringing artifacts <ref type="bibr" target="#b69">70,</ref><ref type="bibr" target="#b70">71</ref> . Hippocampal gamma peaks were detected (0.1 s minimum inter-peak distance) in this filtered signal and ±0.03 s epochs were selected. For each epoch, the amplitude envelope of the single-trial cross-correlation between hippocampus and amygdala was computed (see Fig. <ref type="figure" target="#fig_4">5a</ref>, <ref type="figure">b</ref>). The single-trial amplitude envelope was computed by taking the magnitude of the Hilbert transform. Finally, single trial amplitude envelopes were averaged for each contact and experimental condition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="13,39.69,638.22,255.17,8.17;13,39.69,648.94,77.11,8.17">Relationship between within vs. cross-frequency hippocampusamygdala coupling</head><p coords="13,39.69,660.01,114.84,7.72;13,167.92,660.01,126.99,7.72;13,39.68,670.73,255.11,7.72;13,39.68,681.44,255.12,7.72;13,39.68,692.10,255.11,7.72;13,39.68,702.82,255.07,7.72;13,39.68,713.53,255.21,7.72;13,39.68,724.25,255.14,7.72;13,39.68,734.96,255.11,7.72;13,306.14,49.54,255.11,7.72;13,306.14,60.26,219.50,7.72">The correlation reported in Fig. <ref type="figure" target="#fig_5">6b</ref> was computed as follows. For each patient, the peak of the amplitude envelope of the cross-correlation for eR minus eKF was taken. This comparison shows both the magnitude and direction of the transient broadband gamma activity between hippocampus and amygdala relative to each experimental condition. On the other hand, for each patient and bipolar channel, PACOi was computed under the eR vs. eKF contrast. The resulting significant phase differences found between the high frequency hippocampus amplitude as a function of amygdala low frequency (theta) phase for eR vs. eKF were transformed to the time domain as follows:</p><formula xml:id="formula_2">delay = angle z f x ,f y eR À angle z f x ,f y eKF = 2π ð Þ * 1=f x c À Á<label>ð3Þ</label></formula><p coords="13,306.14,102.65,255.10,9.71;13,306.14,113.36,255.08,8.97;13,306.14,124.55,255.08,7.72;13,306.14,135.21,13.19,7.72;13,341.11,135.21,220.15,7.72;13,306.14,145.92,255.11,7.72;13,306.14,156.64,255.08,7.72;13,306.14,167.35,255.12,7.72;13,306.14,178.07,255.09,7.72;13,306.14,188.78,255.22,7.72;13,306.14,199.50,255.14,7.72;13,306.14,210.21,93.65,7.72">with f x c being the center of mass taken over the amygdala low frequencies, z being the PACOi, f x and f y representing the x (gamma) and y (theta) significant PACOi pairs of frequencies (Supplementary Fig. <ref type="figure" target="#fig_0">18</ref>, <ref type="figure" target="#fig_0">19</ref>). Delay was the output time index used in the correlation, representing the time difference (i.e., lead/lag) between hippocampus high frequency amplitude in eR and eKF given a low frequency amygdala phase. To test the strength of the correlation we performed a surrogate analysis in which we permuted the patients delay and peak envelope association and computed the Spearman rho after each shuffling (n = 10000). The observed rho was then compared to the permutation distribution.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="13,306.14,231.28,112.03,8.17">Spike detection and sorting</head><p coords="13,306.14,242.36,255.20,7.72;13,306.14,252.55,255.23,8.19;13,306.14,263.73,73.29,7.72;13,390.11,263.73,171.12,7.72;13,306.14,274.45,255.11,7.72;13,306.14,285.16,255.09,7.72;13,306.14,295.88,87.65,7.72;13,398.78,295.87,162.46,7.72;13,306.14,306.38,255.07,8.22;13,306.14,317.10,255.11,8.22;13,306.14,327.81,255.12,8.22;13,306.14,338.53,255.11,8.22;13,306.14,349.45,255.22,7.72;13,306.14,360.17,255.10,7.72;13,306.14,370.82,255.12,7.72;13,306.14,381.54,102.90,7.72;13,414.09,381.54,147.14,7.72;13,306.14,392.25,255.10,7.72;13,306.14,402.97,29.18,7.72;13,343.22,402.97,218.15,7.72;13,306.14,413.48,255.12,8.22;13,306.14,424.40,255.10,7.72;13,306.14,435.11,255.12,7.72;13,306.14,445.83,255.11,7.72;13,306.14,456.54,255.23,8.49;13,306.14,467.26,255.11,8.49;13,306.14,477.97,255.21,7.72;13,306.14,488.63,255.22,7.72;13,306.14,499.35,255.22,7.72;13,306.14,510.06,255.13,7.72;13,306.14,520.31,255.12,8.48;13,306.14,531.49,255.10,7.72;13,306.14,542.21,29.88,7.72;13,345.36,542.21,3.59,7.72">In 6 patients with microelectrodes placed in the hippocampus (Cohort 2, n = 7 electrodes, one patient had bilateral hippocampal electrodes, Supplementary Fig. <ref type="figure" target="#fig_0">1b</ref>), we recorded broadband neuronal activity (Neuralynx, sampling rate 32 kHz), which we separated into single-or multi neuron activity and LFP. Neuronal spikes were detected and sorted using Wave_Clus <ref type="bibr" target="#b71">72</ref> . We refer here to a putative neuron by the term "neuron." The default settings were employed with the following exceptions: "template_sdnum" was set to 1.5 to assign unsorted spikes to clusters in a more conservative manner; "min_clus" was set to 60 and "max_clus" was set to 10 in order to avoid over-clustering; and "mintemp" was set to 0.05 to avoid under-clustering. All clusters were visually inspected and judged based on the spike shape and its variance, inter-spike interval (ISI) distribution, and the presence of a plausible refractory period <ref type="bibr" target="#b72">73</ref> . If necessary, clusters were manually adjusted or excluded. For recording quality assessment (Supplementary Fig. <ref type="figure" target="#fig_1">21</ref>), we calculated (1) the number of neurons recorded on each wire, (2) the ISI refractoriness for each neuron, (3) the mean firing rate for each neuron, and (4) the waveform peak signal-to-noise ratio (SNR) for each neuron. The ISI refractoriness was assessed as the percentage of ISIs with a duration of &lt;3 ms. The waveform peak SNR was determined as: SNR=A peak /STD noise , where A peak is the absolute amplitude of the peak of the mean waveform, and STD noise is the standard deviation of the raw trace (filtered between 300 and 3000 Hz). We isolated zero, one or two distinct neurons from each microelectrode. In every trial, the number of spikes occurring between 0.41 and 1.1 seconds was calculated and spikes with ISIs &lt;3 ms were removed. We included n = 33 neurons in the hippocampus for further analysis. Mean firing rate for eR and eKF condition separately is reported in Supplementary Fig. <ref type="figure" target="#fig_1">22</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="13,306.14,563.06,86.47,8.72">Spike field coherence</head><p coords="13,306.14,574.35,255.10,7.72;13,306.14,585.07,255.10,7.72;13,306.14,595.78,255.11,7.72;13,306.14,606.44,255.22,7.72;13,306.14,617.15,255.10,7.72;13,306.14,627.87,255.10,7.72;13,306.14,638.58,233.24,7.72;13,547.43,638.58,13.83,7.72;13,306.14,649.09,255.10,8.22;13,306.14,659.81,255.22,8.22;13,306.14,670.73,255.11,7.72;13,306.14,681.24,255.11,8.22;13,306.14,691.95,255.23,8.70;13,306.14,702.87,255.22,7.72;13,306.14,713.59,255.10,7.72;13,306.14,724.25,255.23,7.72;13,306.14,734.96,255.22,7.72;14,39.69,49.54,65.84,7.72;14,110.44,49.54,184.34,7.72;14,39.68,60.26,255.12,7.72;14,39.68,70.97,255.11,7.72;14,39.68,81.69,255.12,7.72;14,39.68,92.35,255.12,7.72;14,39.68,103.06,255.10,7.72;14,39.68,113.78,75.46,7.72;14,124.88,113.78,170.04,7.72;14,39.68,124.49,255.14,7.72;14,39.68,135.21,255.12,7.72;14,39.68,145.92,255.11,7.72;14,39.68,156.64,45.51,7.72;14,94.66,156.64,7.30,7.72">We examined the relationship between the hippocampal neuronal action potentials and the amygdala LFP oscillations. The LFP recordings were taken from the macroelectrode recording from the ipsilateral amygdala, except for two patients in whom the LFP was extracted from an ipsilateral amygdala microelectrode due to a system data acquisition error. Macroelectrode data were recorded at 4 kHz. We down-sampled recordings to 2 kHZ as previously reported <ref type="bibr" target="#b73">74</ref> and then applied a 40 Hz low pass filter. To calculate the amygdala theta phase, we filtered the data from 3 to 12 Hz. The analytic phase was obtained by taking the angle of the Hilbert transform of the bandpass filtered data for each trial in the condition eR and eKF. The analytic phase signal was divided in n = 20 equal bins (φ n = [-π π]) and for each condition separately we extracted the amygdala theta phase at which each hippocampal spike occurred and calculated the number of spikes occurring at each bin in each condition. For each neuron and each condition, we averaged over bins (using circ_mean in the Circular Statistics Toolbox <ref type="bibr" target="#b74">75</ref> ) and obtained the preferential phase in radians to depict spike theta coherence. Since the angular bin to which the SFC points varies between subjects we realigned each patient's phase distributions as explained above (see PACOi method). Thus, we obtained a spike-field coherence histogram for each neuron. For each neuron we performed a circular Kuiper test and compared eR vs eKF distributions (Supplementary Fig. <ref type="figure" target="#fig_1">21</ref>). We further tested whether the number of significant neurons was above chance using a binomial test. For the group level analysis, a two-sample Kolmogorov-Smirnov test on the average results from all observed neurons (n = 31) was performed (Fig. <ref type="figure" target="#fig_3">4b</ref>).</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="2,39.69,685.01,255.09,6.55;2,39.69,694.99,250.76,6.55;2,39.69,704.97,240.05,6.55;2,39.69,714.89,255.23,6.55;2,39.69,724.87,252.23,6.55;2,39.69,734.84,250.03,6.55;2,306.14,685.01,252.57,6.55;2,306.14,694.99,247.00,6.55;2,306.14,704.97,252.18,6.55;2,306.14,714.89,241.87,6.55;2,306.14,724.47,246.09,6.95;2,120.46,441.65,360.05,234.34"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | Task design, behavior and electrode contact localization. a Examples of aversive and neutral scene presented during the experiment. b Recognition performance for emotionally aversive (e) and neutral (n) correctly remembered, remembered false alarms, correctly known and known false alarms (R, RFA, K, KFA, respectively) responses for all patients (n = 18). Individual patient performance is plotted (horizontal/vertical lines indicate the mean/ ± s.e.m). For eR items, 100% indicates correct remember responses to all previously presented emotional pictures and zero false alarms to new emotional pictures. c Summary of electrode contact localization for Cohort 1 in the left and right amygdala (pink) and hippocampus (light blue) for all patients included in the analysis (n = 13 patients; 17 amygdala (A) electrodes; n = 8 patients; 9 electrodes in both structures (A-H)).</figDesc><graphic coords="2,120.46,441.65,360.05,234.34" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="3,39.69,445.60,245.55,6.53;3,39.69,455.57,255.21,6.53;3,39.69,465.55,255.09,6.55;3,39.69,475.47,255.20,6.55;3,39.69,485.45,255.12,6.55;3,39.69,495.43,255.10,6.55;3,39.69,505.01,255.13,6.95;3,39.69,515.33,255.12,6.55;3,306.14,445.60,255.12,6.55;3,306.14,455.57,252.88,6.55;3,306.14,465.55,255.08,6.55;3,306.14,475.08,253.70,6.95;3,306.14,485.45,255.21,6.55;3,306.14,495.43,255.10,6.55;3,306.14,505.23,51.02,6.97;3,84.70,68.84,439.00,358.36"><head>Fig. 2 |</head><label>2</label><figDesc>Fig.2| Fast amygdala gamma activity tracks enhanced emotional memory formation, whereas hippocampal gamma activity increased during emotional and neutral memory formation. a Time-frequency plots of amygdala broadband gamma power change for aversive and neutral subsequently remembered, and not remembered (known/forgotten) trials. b Time frequency resolved test statistics for the comparison between emotion and successful encoding effect, two-sided paired t test (cluster-based permutation test). Black outline indicates the significant cluster. c Mean amygdala gamma power, relative to baseline, in the significant cluster for each amygdala electrode (n = 12 patients, 16 electrodes). d Time-frequency plots of hippocampus power change in the gamma range for aversive and neutral subsequently remembered KF trials. e Time frequency-resolved test statistics showing the main effect of successful encoding (R vs. KF), two-sided paired t test (clusterbased permutation test). f Mean hippocampus gamma power, relative to baseline, in the significant cluster (n = 8 patients, 9 electrodes). Source Data are provided as a Source Data file.</figDesc><graphic coords="3,84.70,68.84,439.00,358.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="5,39.69,479.21,249.13,6.53;5,39.69,489.14,253.70,6.55;5,39.69,498.72,243.47,6.95;5,39.68,509.09,253.70,6.55;5,39.68,519.01,243.48,6.55;5,39.68,528.99,252.68,6.55;5,39.68,538.97,243.63,6.55;5,39.68,548.95,243.91,6.55;5,39.68,558.87,239.76,6.55;5,39.68,568.85,251.94,6.55;5,39.68,578.83,250.97,6.55;5,39.68,588.80,251.21,6.55;5,39.68,598.72,252.13,6.55;5,307.56,478.82,248.96,6.95;5,308.92,488.16,247.85,7.53;5,307.56,499.11,234.46,6.55;5,307.56,509.09,247.24,6.55;5,307.56,519.01,253.55,6.55;5,307.56,528.99,253.70,6.55;5,307.56,538.80,247.12,6.97;5,307.56,548.95,244.93,6.55;5,307.56,558.87,242.54,6.55;5,307.56,568.67,253.10,6.97;5,307.56,578.82,253.78,6.55;5,307.56,588.80,248.44,6.55;5,307.56,598.55,183.80,6.97"><head>Fig. 3 |</head><label>3</label><figDesc>Fig.3| Emotion-dependent amygdala-hippocampus theta-gamma coupling. a Granger causal influence of amygdala on hippocampal oscillations for aversive vs. neutral scenes (main effect of emotion), two-sided paired t test (cluster-based permutation test). b Mean Granger values for the significant cluster is plotted for each amygdala-hippocampus electrode pair (n = 8 patients; 9 electrode pairs). Horizontal/vertical bars represent mean/ ± s.e.m. c As for (a), but in the direction hippocampus to amygdala. d Amygdala phase of theta frequency (3-12 Hz) to hippocampus gamma amplitude (50-75 Hz) coupling is greater in response to viewing emotional vs. neutral stimuli, repeated measure ANOVA. Data points represent each pair of electrode contacts located in amygdala and hippocampus (n = 8 patients; 9 electrode pairs). *P = 0.031. e Inter-regional phase-to-amplitude coupling comodulograms (calculated using the Modulation Index method), with amygdala phase on the x-axis and hippocampus gamma amplitude on the y-axis, showing group level statistics for the main effect of emotion (summed t-value = 104.95, P = 9.99 × 10 -5 ), two-sided paired t test (cluster-based permutation test). f As for (e), but showing the absence of a significant emotion by successful encoding effect (eR-eKF vs. nR-nKF). g Inter-regional cross-correlation between emotional and neutral (dark blue/dark red) peak triggered average (PTA) and the corresponding power spectral density (PSD) of the cross-correlogram for Patient 6. A theta component is evident in the PSD and fitted sine wave (thick black line). h Same representative patient, within-hippocampus cross-correlation between emotional and neutral (blue/red) conditions. PTAs were computed as in e but averaging the raw local field potentials from the hippocampal recordings. i Same representative patient, PTA for aversive remember vs. know/forgotten (red/black) trials using the peaks of hippocampus gamma activity to average amygdala raw recordings. Source Data are provided as a Source Data file.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="6,39.69,547.47,250.04,6.53;6,39.69,557.45,255.19,6.55;6,39.69,567.37,254.40,6.55;6,39.69,577.35,236.70,6.55;6,39.69,587.33,251.43,6.55;6,39.69,597.25,255.12,6.55;6,39.69,607.23,255.09,6.55;6,39.69,617.21,252.01,6.55;6,39.69,627.18,239.57,6.55;6,39.69,636.71,252.58,6.95;6,39.69,647.08,255.21,6.55;6,39.69,657.06,255.23,6.55;6,39.69,667.04,250.65,6.55;6,39.69,676.96,252.77,6.55;6,39.69,686.94,253.89,6.55;6,39.69,696.74,255.13,6.97;6,306.14,547.47,255.20,6.55;6,306.14,557.45,249.38,6.55;6,306.14,567.20,253.61,6.97;6,306.14,577.35,255.09,6.55;6,306.14,587.33,255.09,6.55;6,306.14,597.08,251.80,6.97;6,306.14,607.23,250.14,6.55;6,306.14,616.81,255.12,6.95;6,306.14,627.19,244.98,6.55;6,306.14,637.11,254.00,6.55;6,306.14,647.09,243.61,6.55;6,306.14,657.06,244.09,6.55;6,306.14,667.04,246.46,6.55;6,306.15,676.96,242.67,6.55;6,306.15,686.54,42.85,6.95;6,66.55,93.20,463.48,433.09"><head>Fig. 4 |</head><label>4</label><figDesc>Fig. 4 | Emotional memory-dependent amygdala phase opposition of hippocampal gamma and single neuron activity. a Histogram of amygdala theta phases at which hippocampus broadband gamma amplitude occurs for eR (red) and eKF (black) trials. Inverted triangles represent the angle of preference in radians (eR:0.16 radians; eKF:1.83) after phase realignment. b Circular plot, shaded areas represent PACOi results (n = 8 patients, 9 electrodes) per phase bin (n = 20) for each condition; max is the maximum value of phase-amplitude coupling for eR:1.19 and eKF:1.04. c Histogram displays the permuted values for the Watson Williams test (one-way ANOVA for circular data), red line represents the empirical statistic (FWW = 187.49, P = 0.00009). d Summary of electrode contact localization in the left and right amygdala (pink) and hippocampus (light blue) for patients included in the SFC analysis (Cohort 2: 6 patients;7 electrodes). e Example for a single subject showing a post-operative CT image, thresholded to visualize electrode contacts, co-registered with the corresponding pre-operative MRI scan in native space and superimposed onto the amygdala nuclei and hippocampus subfields. The sagittal view shows that contacts are in the amygdala and anterior hippocampus. The first coronal view shows hippocampal subfields and the white and black arrow point to the putative microelectrode location. The second coronal view shows amygdala nuclei and the two white and black arrows indicate the first two macroelectrodes locations. Subfields/nuclei are color coded. A schematic of the electrode implanted (Ad-Tech, Racine, WI) is provided showing microwires protruding from the tip and macro contacts (the first three contacts are numbered). f As for (a), but showing amygdala theta phases at which hippocampal spikes occur (average spike count over n = 31 neurons). Inverted triangles represent the angle of preference in radians (eR:0.18; eKF:1.40) after phase realignment. g Shaded areas in the circular plot represent spikes per the 20 phase bins for each condition. Maximum spike count for each condition (eR:112; eKF:128) and the total spike counts across neurons (eR:1651, eKF:2030) is indicated. Single-neuron waveform (mean ± std) for one example neuron is reported. h Histogram displays the permuted values for the Watson Williams test, red line represents the empirical statistic (FWW = 40.91, P = 0.00009).</figDesc><graphic coords="6,66.55,93.20,463.48,433.09" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="7,39.69,384.71,255.08,6.53;7,39.69,394.69,250.95,6.55;7,39.69,404.49,240.92,6.97;7,39.69,414.58,244.12,6.55;7,39.69,424.56,254.48,6.55;7,39.69,434.54,254.61,6.55;7,39.69,444.52,255.10,6.55;7,39.69,454.44,247.61,6.55;7,39.69,464.42,253.43,6.55;7,39.69,474.40,255.19,7.18;7,39.69,484.37,251.09,6.55;7,306.14,384.71,255.09,7.24;7,306.14,394.69,255.22,6.55;7,306.14,404.27,255.20,6.95;7,306.14,414.58,243.80,6.55;7,306.14,424.56,255.12,6.55;7,306.14,434.54,247.02,6.55;7,306.14,444.52,242.88,6.55;7,306.14,454.44,255.08,6.55;7,306.14,464.42,242.53,6.55;7,306.14,474.40,63.38,6.55;7,59.80,88.52,481.48,266.32"><head>Fig. 5 |</head><label>5</label><figDesc>Fig. 5 | Lagged coherence between amygdala and hippocampal broadband (60-120 Hz) gamma activity. a, b Schematic depiction of the analysis. a Broadband gamma activity was bandpass filtered (60-120 Hz) and peaks in hippocampal recordings identified (top; two example trials from one patient). Short epochs around identified peaks were cut out (±0.03 s; thin horizontal lines under gamma traces). For each epoch, the amplitude envelope of the cross-correlation between hippocampus (blue) and amygdala (pink) epochs was computed for eR (below, red envelope) and eKF (black) trials. b The amplitude envelopes from all peaks and single trial cross-correlations (thin lines) were averaged (thick lines, left). The difference between the envelope eR ha (emotional subsequent remember CC between hippocampal gamma peaks (h) and amygdala gamma peaks (a)) minus envelope eKF ha (emotional know/forgotten CC between hippocampal gamma peaks (h) and amygdala gamma peaks (a)) was computed (dashed red and black thick line, right). The negative and positive x-axis values of the envelope cross-correlogram indicate that hippocampus gamma leads amygdala gamma (light blue) and the reverse directionality (gray), respectively. c Following the analysis in a and b in all patients in Cohort 1, amplitude envelope cross-correlation shows amygdala leading hippocampus broadband gamma activity. The shaded contours represent ± s.e.m (color indicates directionality of transient coupling). Red bar depicts significant lag window for all trials; light red bar above after controlling the number of trials between conditions.</figDesc><graphic coords="7,59.80,88.52,481.48,266.32" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5" coords="8,39.69,549.51,254.71,6.53;8,39.68,559.49,255.10,6.53;8,39.68,569.47,255.12,6.55;8,39.68,579.45,239.75,6.55;8,39.68,589.37,250.28,6.55;8,39.68,599.35,248.15,6.55;8,39.68,609.33,255.21,6.55;8,39.68,619.25,255.20,6.55;8,39.68,629.23,245.77,6.55;8,39.68,639.20,246.26,6.55;8,39.68,649.18,255.08,6.55;8,39.68,658.93,248.13,6.97;8,306.14,549.52,255.08,6.55;8,306.14,559.49,252.41,6.55;8,306.14,569.47,255.20,6.55;8,306.14,579.45,255.12,6.55;8,306.14,589.37,247.47,6.55;8,306.14,599.35,255.10,6.55;8,306.14,609.33,245.48,6.55;8,306.14,619.25,245.54,6.55;8,306.14,629.23,255.11,6.55;8,306.14,639.20,255.22,6.55;8,306.14,649.01,56.41,6.97;8,60.49,48.76,480.02,491.87"><head>Fig. 6 |</head><label>6</label><figDesc>Fig. 6 | Broadband gamma (60-120 Hz) transient connectivity between amygdala and hippocampus is paced by amygdala theta-hippocampal gamma phase opposition. a Schematic depiction of the correlation analysis displayed in b. Left: example trial of broadband amygdala (pink) and hippocampal (blue) gamma activity. Cross correlation between hippocampal gamma peaks (blue arrow) and amygdala gamma peaks (pink arrow) for eR and eKF conditions was computed. Right: as example, we show hippocampal gamma activities (blue) occurring at two different amygdala theta phase (pink sine wave) for eR (red arrow) and eKF (black) conditions. Individual data for the cross correlation of amygdala hippocampus broadband activity peak lag were correlated with the PACOi frequency-specific phase opposition result translated into a time lag using the formula displayed in the figure. b Correlation between successful vs. unsuccessful emotional memory as measured as hippocampus-amygdala transient broadband gamma activity peak lag (x-axis) and hippocampus gamma delay as a function of amygdala theta cycle (yaxis). The colored dots (red, blue, purple) represent 3 different patients for whom individual data is shown above and right (with corresponding frame and font color). In these 3 plots, left: time corresponds to the hippocampus-amygdala transient broadband gamma activity cross-correlation peak lag for eR vs. eKF trials (colored inverted triangle). The shaded contours represent ± s.e.m.; right: hippocampus gamma delay as a function of amygdala theta cycle (the delay is the difference between black and red triangles). Note the different sign between Patient 15 (green) and Patient 16 (purple) in the two correlated measures. Source Data are provided as a Source Data file.</figDesc><graphic coords="8,60.49,48.76,480.02,491.87" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6" coords="9,90.46,48.74,420.15,416.14"><graphic coords="9,90.46,48.74,420.15,416.14" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,39.69,763.85,147.41,7.63"><p>Nature Communications | (2022) 13:6403</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="15,306.14,711.72,99.38,10.02">Acknowledgements</head><p coords="15,306.14,724.51,254.92,7.22;15,306.14,735.22,255.15,7.22;16,39.69,49.80,255.14,7.22;16,39.69,60.52,255.08,7.22;16,39.69,71.23,251.56,7.22;16,39.69,81.95,255.24,7.22;16,39.69,92.61,255.06,7.22;16,39.69,103.32,255.17,7.22;16,39.69,114.04,255.11,7.22;16,39.69,124.75,245.84,7.22;16,39.69,135.47,250.30,7.22;16,39.69,146.18,252.25,7.22;16,39.69,156.90,250.91,7.22;16,39.69,167.61,106.92,7.22">This project has received funding from the <rs type="funder">European Research Council (ERC)</rs> under the European Union's <rs type="programName">Horizon 2020 research and innovation programme</rs> (<rs type="grantNumber">ERC-2018-COG 819814</rs>) and by the <rs type="funder">Swiss National Science Foundation</rs> (funded by <rs type="funder">SNSF</rs> <rs type="grantNumber">204651</rs> to J.S.). M.C. was supported by the <rs type="funder">Comunidad de Madrid, Ayudas para la contratación de investigadores predoctorales e investigadores postdoctorales cofinanciadas por Fondo Social Europeo a través del Programa Operativo de Empleo Juvenil y la Iniciativa de Empleo Juvenil (YEI)</rs> (<rs type="grantNumber">PEJD-2017-POST/BMD-4763</rs>). L.K. was supported by the <rs type="funder">German Research Foundation</rs> (DFG; <rs type="grantNumber">KU 4060/1-1</rs>). We thank the electroencephalography technicians at the <rs type="affiliation">Hospital Ruber Internacional</rs> and the <rs type="institution">Swiss Epilepsy Center</rs>, as well as <rs type="person">Isabel Montón Quesada</rs> and <rs type="person">Linda Zhang</rs> for technical assistance. We thank <rs type="person">Dr. Rufin VanRullen</rs> for providing helpful comments about the rationale behind the phase opposition metrics.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_RMnpqSy">
+					<idno type="grant-number">ERC-2018-COG 819814</idno>
+					<orgName type="program" subtype="full">Horizon 2020 research and innovation programme</orgName>
+				</org>
+				<org type="funding" xml:id="_HcxKpdM">
+					<idno type="grant-number">204651</idno>
+				</org>
+				<org type="funding" xml:id="_pKs9hsJ">
+					<idno type="grant-number">PEJD-2017-POST/BMD-4763</idno>
+				</org>
+				<org type="funding" xml:id="_9qzrw6A">
+					<idno type="grant-number">KU 4060/1-1</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="14,39.69,219.06,82.83,10.02">Data availability</head><p coords="14,39.69,231.58,255.11,7.72;14,39.69,242.30,255.12,7.72;14,39.69,253.01,255.10,7.72;14,39.69,263.73,255.12,7.72;14,39.69,274.45,255.12,7.72;14,39.69,285.16,184.90,7.72">All data needed to evaluate the conclusions in the paper are present in the paper and/or the supplementary materials. The dataset generated in this study are available on the following GitHub repository Costa-Lozanoetal. The repository contains all data required to reproduce the results. The raw data are available from the authors upon reasonable request. Source data are provided with this paper.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="14,39.69,304.78,84.70,10.02">Code availability</head><p coords="14,39.69,317.30,255.08,7.72;14,39.69,327.96,140.24,7.72;14,39.69,317.30,200.02,7.72;14,175.80,327.96,4.12,7.72">Codes are available in the CostaLozanoetal repository, <ref type="url" target="https://github.com/TheStrangeLab/CostaLozanoetal">https://github.  com/TheStrangeLab/CostaLozanoetal</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="16,39.69,272.64,103.35,10.02">Competing interests</head><p coords="16,39.69,285.42,159.48,7.22">The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="16,39.69,186.98,108.74,10.02">Author contributions</head><p coords="16,39.69,199.76,241.94,7.22;16,39.69,210.42,240.83,7.22;16,39.69,221.13,255.06,7.22;16,39.69,231.85,250.10,7.22;16,39.69,242.56,246.06,7.22;16,39.69,253.28,52.59,7.22">B.A.S. designed the experiment. M.C., C.M.-B., M.Y., J.S. and R.T. collected data. M.C., D.L.-S., S.M., C.O, L.K., N.A. and B.A.S. performed analyses. R.T. and A.G.-N. monitored patients and performed clinical evaluation. L.S. performed surgical electrode implantation. M.C., D.L.-S., and B.A.S. wrote the paper with input from all of the other authors.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="14,39.69,177.71,81.12,8.17">Reporting summary</head><p coords="14,39.69,188.78,255.22,7.72;14,39.69,199.50,187.44,7.72">Further information on research design is available in the Nature Research Reporting Summary linked to this article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="16,39.69,304.78,117.46,10.02">Additional information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="16,39.69,317.56,102.93,7.24">Supplementary information</head><p coords="16,144.74,317.56,98.45,7.22;16,39.69,328.22,128.48,7.22;16,39.69,338.94,161.60,7.22;16,197.53,338.94,3.76,7.22">The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41467-022-33828-2">https://doi.org/10.1038/s41467-022-33828-2</ref>.</p><p coords="16,306.14,49.80,246.26,7.24;16,306.14,60.52,127.76,7.22">Correspondence and requests for materials should be addressed to Manuela Costa or Bryan A. Strange.</p><p coords="16,306.14,81.95,247.65,7.24;16,306.14,92.61,255.12,7.22;16,306.14,103.32,198.85,7.22">Peer review information Nature Communications thanks Cory Inman and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. Peer reviewer reports are available.</p><p coords="16,306.14,124.75,186.75,7.24;16,306.14,135.47,115.66,7.22;16,306.14,156.90,244.90,7.24;16,306.14,167.61,231.51,7.22">Reprints and permission information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p><p coords="16,306.14,189.04,232.03,7.24;16,306.14,199.76,232.77,7.22;16,306.14,210.42,251.86,7.22;16,306.14,221.13,242.06,7.22;16,306.14,231.85,254.98,7.22;16,306.14,242.56,244.18,7.22;16,306.14,253.28,248.74,7.22;16,306.14,263.99,240.95,7.22;16,306.14,274.71,251.63,7.22;16,306.14,285.42,249.45,7.22;16,306.14,296.14,240.20,7.22;16,306.14,306.85,255.09,7.22;16,306.14,317.57,61.14,7.22;16,306.14,338.94,77.37,7.22;16,39.69,384.11,430.75,8.33;16,306.14,189.04,232.03,7.24;16,306.14,199.76,232.77,7.22;16,306.14,210.42,251.86,7.22;16,306.14,221.13,242.06,7.22;16,306.14,231.85,254.98,7.22;16,306.14,242.56,244.18,7.22;16,306.14,253.28,248.74,7.22;16,306.14,263.99,240.95,7.22;16,306.14,274.71,251.63,7.22;16,306.14,285.42,249.45,7.22;16,306.14,296.14,240.20,7.22;16,306.14,306.85,148.48,7.22;16,363.69,317.57,3.60,7.22;16,306.14,338.94,77.37,7.22;16,39.69,384.11,430.75,8.33;16,474.69,385.67,86.08,6.77;16,39.69,396.33,191.93,6.77;16,236.24,396.33,218.83,6.77;16,459.84,396.33,100.90,6.77;16,39.69,407.04,145.63,6.77;16,189.75,407.04,279.86,6.77;16,474.24,407.04,86.54,6.77;16,39.69,417.76,180.38,6.77;16,224.73,417.76,323.73,6.77;16,44.62,460.62,516.13,6.77;16,39.68,471.33,76.94,6.77;16,123.65,471.33,253.99,6.77">Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit <ref type="url" target="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/  licenses/by/4.0/</ref>. © The Author(s) 2022 1 Laboratory for Clinical Neuroscience, Center for Biomedical Technology, Universidad Politécnica de Madrid, IdISSC, Madrid, Spain. <ref type="bibr" target="#b1">2</ref> Epilepsy Unit, Department of Neurology, Hospital Ruber Internacional, Madrid, Spain. <ref type="bibr" target="#b2">3</ref> Fundación Iniciativa Para las Neurociencias (FINCE), Madrid, Spain. <ref type="bibr" target="#b3">4</ref> Hospital Universitario Ramón y Cajal, Servicio de Neurología, Madrid, Spain. <ref type="bibr" target="#b4">5</ref> Department of Neurological Surgery, University of California, San Francisco, CA, USA. <ref type="bibr" target="#b5">6</ref> Department of Biomedical Engineering, Columbia University, New York, NY, USA. <ref type="bibr" target="#b6">7</ref> Department of Neurosurgery, University Hospital Zurich, University of Zurich, Zurich, Switzerland.  Present address: Departamento de Psicología. Facultad de Ciencias de la Educación, Universidad de Cádiz, and Instituto de Investigación Biomédica de Cádiz (INIBICA), Cádiz, Spain. <ref type="bibr" target="#b12">13</ref> These authors contributed equally: Manuela Costa, Diego Lozano-Soldevilla.</p><p coords="16,391.86,471.33,119.30,6.77;16,39.69,482.05,77.23,6.77;16,391.86,471.33,22.58,6.77">e-mail: <ref type="url" target="mailto:manuela.costa@ctb.upm.es">manuela.costa@ctb.upm.es;</ref>  <ref type="url" target="mailto:bryan.strange@upm.es">bryan.strange@upm.es</ref> </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7" coords="16,39.69,426.96,503.77,8.28;16,39.69,437.68,520.44,8.28;16,39.69,448.34,521.10,8.33"><head>8</head><figDesc>Department of Neuropsychology, Institute of Cognitive Neuroscience, Faculty of Psychology, Ruhr University Bochum, Universitaetsstrasse 150, 44801 Bochum, Germany.<ref type="bibr" target="#b8">9</ref> Department of Experimental Psychology, Complutense University of Madrid, Madrid, Spain.<ref type="bibr" target="#b9">10</ref> Department of Neuroimaging, Reina Sofia Centre for Alzheimer's Research, Madrid, Spain.<ref type="bibr" target="#b10">11</ref> Present address: Department of Neurosurgery, Cedars-Sinai Medical Center, Los Angeles, CA 90048, USA.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8" coords="16,39.69,459.05,5.13,4.51"><head>12</head><label>12</label></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Targeting abnormal neural circuits in mood and anxiety disorders: from the laboratory to the clinic NIH Public Access Author Manuscript</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Ressler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Mayberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="1116" to="1124" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Biological studies of post-traumatic stress disorder</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Pitman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="769" to="787" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Synaptic plasticity, engrams, and network oscillations in amygdala circuits for storage and retrieval of emotional memories</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bocchio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nabavi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Capogna</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2017.03.022</idno>
+		<ptr target="https://doi.org/10.1016/j.neuron.2017.03.022" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Role of the basolateral amygdala in memory consolidation</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Paré</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Prog. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">70</biblScope>
+			<biblScope unit="page" from="409" to="420" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Modality-specific retrograde amnesia of fear</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Fanselow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">256</biblScope>
+			<biblScope unit="page" from="675" to="677" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Functional organization of the hippocampal longitudinal axis</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Strange</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Lein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="655" to="655" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Impaired declarative memory for emotional material following bilateral amygdala damage in humans</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Adolphs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Cahill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Schul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Babinsky</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="291" to="300" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Cognitive neuroscience of emotional memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Labar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn1825</idno>
+		<ptr target="https://doi.org/10.1038/nrn" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="page">1825</biblScope>
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">An emotion-induced retrograde amnesia in humans is amygdala-and β-adrenergicdependent</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Strange</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hurlemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1635116100</idno>
+		<ptr target="https://doi.org/10.1073/pnas.1635116100" />
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl. Acad. Sci</title>
+		<meeting>Natl. Acad. Sci</meeting>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Interaction between the amygdala and the medial temporal lobe memory system predicts better memory for emotional events</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Dolcos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Labar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0896-6273(04)00289-2</idno>
+		<ptr target="https://doi.org/10.1016/S0896-6273" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="issue">04</biblScope>
+			<biblScope unit="page" from="289" to="291" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Encoding of emotional memories depends on amygdala and hippocampus and their interactions</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Richardson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Strange</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="278" to="285" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Adrenergic modulation of emotional memory-evoked human amygdala and hippocampal responses</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Strange</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0404282101</idno>
+		<ptr target="https://doi.org/10.1073/pnas.0404282101" />
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl. Acad. Sci</title>
+		<meeting>Natl. Acad. Sci</meeting>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The amygdala modulates the consolidation of memories of emotionally arousing experiences</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcgaugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1" to="28" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Contributions of the amygdala to emotion processing: from animal models to human behavior</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Phelps</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Ledoux</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="175" to="187" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Amygdalar and hippocampal theta rhythm synchronization during fear memory retrieval</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Seidenbecher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Laxmi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Stork</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-C</forename><surname>Pape</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">301</biblScope>
+			<biblScope unit="page" from="846" to="850" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Amygdala-hippocampal dynamics during salient information processing</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zheng</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/ncomms14413</idno>
+		<ptr target="https://doi.org/10.1038/ncomms" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">14413</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Separating the brain regions involved in recollection and familiarity in recognition memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Yonelinas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Otten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Shaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Rugg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="3002" to="3008" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">The cognitive control of emotion</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Ochsner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Gross</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn Sci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="242" to="249" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">The robustness of false memory for emotional pictures</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Bessette-Symons</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Memory</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="171" to="188" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The neural representations of emotional experiences are more similar than those of neutral experiences</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Riberto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Paz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pobric</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Talmi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="2772" to="2785" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">The memory trace of a stressful episode</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bierbrauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-C</forename><surname>Fellner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Heinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">T</forename><surname>Wolf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page">5208</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Elevated false recollection of emotional pictures in young and older adults</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Gallo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Foster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Johnson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. aging</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page">981</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Physiological basis for emotional modulation of memory circuits by the amygdala</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Paz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pare</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="381" to="386" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Oscillations synchronize amygdala-to-prefrontal primate circuits during aversive learning</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Taub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Perets</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kahana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Paz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page">293</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Human memory strength is predicted by theta-frequency phase-locking of single neurons</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rutishauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">B</forename><surname>Ross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Mamelak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Schuman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">464</biblScope>
+			<biblScope unit="page" from="903" to="907" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">The architecture of human memory: insights from human single-neuron recordings</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rutishauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Reddy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Mormann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sarnthein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="883" to="890" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">The relation between neuronal firing, local field potentials and hemodynamic activity in the human amygdala in response to aversive dynamic visual stimuli</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fedele</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2020.116705</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2020.116705" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">213</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Electrical stimulation modulates high γ activity and human memory performance</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Kucewicz</surname></persName>
+		</author>
+		<idno>ENEURO.0369- 17.2018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eneuro</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Measuring phase-amplitude coupling between neuronal oscillations of different frequencies</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B L</forename><surname>Tort</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Komorowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kopell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page" from="1195" to="1210" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The role of phase synchronization in memory processes</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="105" to="118" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">A proposed function for hippocampal theta rhythm: separate phases of encoding and retrieval enhance reversal of prior learning</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bodelón</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Wyble</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="793" to="817" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">The theta/gamma discrete phase code occuring during the hippocampal phase precession may be a more general brain coding scheme</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lisman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="913" to="922" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Nonparametric statistical testing of EEGand MEG-data</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Maris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Oostenveld</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. Methods</title>
+		<imprint>
+			<biblScope unit="volume">164</biblScope>
+			<biblScope unit="page" from="177" to="190" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Cluster-based permutation tests of MEG/EEG data do not establish significance of effect latency or location</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sassenhagen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Draschkow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychophysiology</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page">13335</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Event-specific enhancement of memory via brief electrical stimulation to the basolateral complex of the amygdala in rats</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">I</forename><surname>Bass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Partain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Manns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">126</biblScope>
+			<biblScope unit="page">204</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Amygdala-mediated enhancement of memory for specific events depends on the hippocampus</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">I</forename><surname>Bass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">G</forename><surname>Nizam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Partain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Manns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="37" to="41" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of the basolateral amygdala increased theta-modulated gamma oscillations in the hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Ahlgrim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Manns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Memory-enhancing amygdala stimulation elicits gamma synchrony in the Hippocampus</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">I</forename><surname>Bass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Manns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="page" from="244" to="256" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Direct electrical stimulation of the amygdala enhances declarative memory in humans</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Inman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="98" to="103" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Slow-theta-to-gamma phase-amplitude coupling in human hippocampus supports the formation of new episodic memories</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lega</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Burke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jacobs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Kahana</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="268" to="278" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Hippocampal and neocortical gamma oscillations predict memory formation in humans</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">B</forename><surname>Sederberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1190" to="1196" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Theta-burst microstimulation in the human entorhinal area improves memory specificity</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Titiz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">29515</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Visual-spatial memory may be enhanced with theta burst deep brain stimulation of the fornix: a preliminary investigation with four cases</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Miller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="1833" to="1842" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Deep brain stimulation of the basolateral amygdala for treatment-refractory posttraumatic stress disorder</title>
+		<author>
+			<persName><forename type="first">J.-P</forename><surname>Langevin</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.biopsych.2015.09.003</idno>
+		<ptr target="https://doi.org/10.1016/j.biopsych.2015.09.003" />
+	</analytic>
+	<monogr>
+		<title level="j">Biological Psychiatry</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">A synaptic model of memory: longterm potentiation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Collingridge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">361</biblScope>
+			<biblScope unit="page" from="31" to="39" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Bidirectional synaptic plasticity induced by a single burst during cholinergic theta oscillation in CA1 in vitro</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Huerta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Lisman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="1053" to="1063" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Stimulation in hippocampal region CA1 in behaving rats yields longterm potentiation when delivered to the peak of theta and longterm depression when delivered to the trough</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Hyman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Wyble</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Goyal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Rossi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="11725" to="11731" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Emotional tagging-a simple hypothesis in a complex reality</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Bergado</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lucas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Richter-Levin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Prog. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">94</biblScope>
+			<biblScope unit="page" from="64" to="76" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">B</forename><surname>Roozendaal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcgaugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Memory modulation. Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="page">797</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Emotion, cognition, and behavior</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">298</biblScope>
+			<biblScope unit="page" from="1191" to="1194" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">A fast pathway for fear in human amygdala</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Méndez-Bértolo</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.4324</idno>
+		<ptr target="https://doi.org/10.1038/nn.4324" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Reversed procrastination by focal disruption of medial frontal cortex</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Diehl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Mcevoy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nachev</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="2893" to="2898" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<monogr>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Lang</surname></persName>
+		</author>
+		<title level="m">International affective picture system (IAPS): Affective ratings of pictures and instruction manual</title>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Technical report</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<monogr>
+		<title level="m" type="main">Elements of episodic memory</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Tulving</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1985">1985</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Open source software for advanced analysis of MEG, EEG, and invasive electrophysiological data</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Oostenveld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Fries</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Maris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Schoffelen</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Fieldtrip</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2011/156869</idno>
+		<ptr target="https://doi.org/10.1155/2011/156869" />
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Intell. Neurosci</title>
+		<imprint>
+			<date type="published" when="2011">2011. 2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Functional selectivity in the human occipitotemporal cortex during natural vision: Evidence from combined intracranial EEG and eye-tracking</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Hamamé</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="page" from="276" to="286" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Effect of reference scheme on power and phase of the local field potential</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Shirhatti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Borthakur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="882" to="913" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Layer-specific entrainment of gamma-band neural activity by the alpha rhythm in monkey visual cortex</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Spaak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bonnefond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Maier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Leopold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jensen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="2313" to="2318" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Assessing granger causality in electrophysiological data: removing the adverse effects of common signals via bipolar derivations</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Trongnetrpunya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Syst. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="189" to="189" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">High-frequency changes during interictal spikes detected by time-frequency analysis</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jacobs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kobayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gotman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">122</biblScope>
+			<biblScope unit="page" from="32" to="42" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">BSMART: A Matlab/ C toolbox for analysis of multichannel neural time series</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Bressler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1094" to="1104" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">A MATLAB toolbox for Granger causal connectivity analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Seth</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. Methods</title>
+		<imprint>
+			<biblScope unit="volume">186</biblScope>
+			<biblScope unit="page" from="262" to="273" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Testing the null hypothesis of stationarity against the alternative of a unit root. How sure are we that economic time series have a unit root?</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kwiatkowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C B</forename><surname>Phillips</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Econ</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="159" to="178" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Unilateral connections between amygdala and hippocampus in man. A study of epileptic patients with depth electrodes</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Buser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bancaud</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Electroencephalogr. Clin. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Neural communication patterns underlying conflict detection, resolution, and adaptation</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Oehrn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="10438" to="10452" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Dynamic cross-frequency couplings of local field potential oscillations in rat striatum and hippocampus during performance of a T-maze task</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B L</forename><surname>Tort</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0810524105</idno>
+		<ptr target="https://doi.org/10.1073/pnas.0810524105" />
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl. Acad. Sci</title>
+		<meeting>Natl. Acad. Sci</meeting>
+		<imprint>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">On Information and Sufficiency</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L A</forename><surname>Kullback</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Math. Stat</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="79" to="86" />
+			<date type="published" when="1951">1951</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">How to evaluate phase differences between trial groups in ongoing electrophysiological signals</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Vanrullen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="426" to="426" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Cross-frequency coupling supports multi-item working memory in the human hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="3228" to="3233" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Filters: when, why, and how (not) to use them</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>De Cheveigné</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Nelken</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page" from="280" to="293" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Digital filter design for electrophysiological data-a practical approach</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Widmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Schröger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Maess</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. methods</title>
+		<imprint>
+			<biblScope unit="volume">250</biblScope>
+			<biblScope unit="page" from="34" to="46" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">A novel and fully automatic spike-sorting implementation with variable number of features</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Chaure</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">G</forename><surname>Rey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Quian Quiroga</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">120</biblScope>
+			<biblScope unit="page" from="1859" to="1871" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Single neurons in the human brain encode numbers</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Kutter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bostroem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Elger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Mormann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nieder</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page">754</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Brain oscillations control timing of single-neuron activity in humans</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jacobs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Kahana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Ekstrom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fried</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="3839" to="3844" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">CircStat: a MATLAB toolbox for circular statistics</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Berens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Stat. Softw</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="1" to="21" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

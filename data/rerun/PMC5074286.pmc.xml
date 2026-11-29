@@ -1,0 +1,1116 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Hippocampus</journal-id><journal-id journal-id-type="iso-abbrev">Hippocampus</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9108167</journal-id><journal-id journal-id-type="publisher-id">HIPO</journal-id><journal-title-group><journal-title>Hippocampus</journal-title></journal-title-group><issn pub-type="ppub">1050-9631</issn><issn pub-type="epub">1098-1063</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5074286</article-id><article-id pub-id-type="pmcid-ver">PMC5074286.1</article-id><article-id pub-id-type="pmcaid">5074286</article-id><article-id pub-id-type="pmcaiid">5074286</article-id><article-id pub-id-type="pmid">27009679</article-id><article-id pub-id-type="doi">10.1002/hipo.22587</article-id><article-id pub-id-type="publisher-id">HIPO22587</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Articles</subject></subj-group></article-categories><title-group><article-title>Functional cross‐hemispheric shift between object‐place paired associate memory and spatial memory in the human hippocampus</article-title><alt-title alt-title-type="right-running-head">Lateralization of Hippocampal Memory</alt-title><alt-title alt-title-type="left-running-head">Lee et al.</alt-title></title-group><contrib-group><contrib id="hipo22587-cr-0001" contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="CH">Choong‐Hee</given-names></name><xref ref-type="aff" rid="hipo22587-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="hipo22587-cr-0002" contrib-type="author"><name name-style="western"><surname>Ryu</surname><given-names initials="J">Jungwon</given-names></name><xref ref-type="aff" rid="hipo22587-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="hipo22587-cr-0003" contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="SH">Sang‐Hun</given-names></name><xref ref-type="aff" rid="hipo22587-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="hipo22587-cr-0004" contrib-type="author"><name name-style="western"><surname>Kim</surname><given-names initials="H">Hakjin</given-names></name><xref ref-type="aff" rid="hipo22587-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="hipo22587-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Lee</surname><given-names initials="I">Inah</given-names></name><xref ref-type="aff" rid="hipo22587-aff-0001">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="hipo22587-aff-0001"><label><sup>1</sup></label><named-content content-type="organisation-division">Department of Brain and Cognitive Sciences</named-content><institution>Seoul National University</institution><named-content content-type="city">Seoul</named-content><country country="KR">Korea</country></aff><aff id="hipo22587-aff-0002"><label><sup>2</sup></label><named-content content-type="organisation-division">Department of Psychology</named-content><institution>Korea University</institution><named-content content-type="city">Seoul</named-content><country country="KR">Korea</country></aff><author-notes><corresp id="correspondenceTo"><label>*</label>Correspondence to: Inah Lee, Department of Brain and Cognitive Sciences, Seoul National University, Seoul, Korea 151‐742. E‐mail: <email>inahlee@snu.ac.kr</email></corresp></author-notes><pub-date pub-type="epub"><day>09</day><month>4</month><year>2016</year></pub-date><pub-date pub-type="ppub"><month>8</month><year>2016</year></pub-date><volume>26</volume><issue>8</issue><issue-id pub-id-type="pmc-issue-id">277718</issue-id><issue-id pub-id-type="doi">10.1002/hipo.v26.8</issue-id><fpage>1061</fpage><lpage>1077</lpage><history><date date-type="accepted"><day>10</day><month>3</month><year>2016</year></date></history><pub-history><event event-type="pmc-release"><date><day>21</day><month>10</month><year>2016</year></date></event><event event-type="pmc-live"><date><day>04</day><month>11</month><year>2016</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-06-19 16:25:18.220"><day>19</day><month>06</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2016 The Authors Hippocampus Published by Wiley Periodicals, Inc.</copyright-statement><license license-type="creativeCommonsBy-nc-nd"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by-nc-nd/4.0/">Creative Commons Attribution‐NonCommercial‐NoDerivs</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="HIPO-26-1061.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:HIPO-26-1061.pdf"/><abstract><title>ABSTRACT</title><p>The hippocampus plays critical roles in both object‐based event memory and spatial navigation, but it is largely unknown whether the left and right hippocampi play functionally equivalent roles in these cognitive domains. To examine the hemispheric symmetry of human hippocampal functions, we used an fMRI scanner to measure BOLD activity while subjects performed tasks requiring both object‐based event memory and spatial navigation in a virtual environment. Specifically, the subjects were required to form object‐place paired associate memory after visiting four buildings containing discrete objects in a virtual plus maze. The four buildings were visually identical, and the subjects used distal visual cues (i.e., scenes) to differentiate the buildings. During testing, the subjects were required to identify one of the buildings when cued with a previously associated object, and when shifted to a random place, the subject was expected to navigate to the previously chosen building. We observed that the BOLD activity foci changed from the left hippocampus to the right hippocampus as task demand changed from identifying a previously seen object (object‐cueing period) to searching for its paired‐associate place (object‐cued place recognition period). Furthermore, the efficient retrieval of object‐place paired associate memory (object‐cued place recognition period) was correlated with the BOLD response of the left hippocampus, whereas the efficient retrieval of relatively pure spatial memory (spatial memory period) was correlated with the right hippocampal BOLD response. These findings suggest that the left and right hippocampi in humans might process qualitatively different information for remembering episodic events in space. © 2016 The Authors Hippocampus Published by Wiley Periodicals, Inc.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="hipo22587-kwd-0001">object‐place paired association</kwd><kwd id="hipo22587-kwd-0002">hemispheric lateralization</kwd><kwd id="hipo22587-kwd-0003">virtual reality</kwd><kwd id="hipo22587-kwd-0004">spatial memory</kwd><kwd id="hipo22587-kwd-0005">retrieval efficiency</kwd></kwd-group><funding-group><award-group><funding-source>The Brain Research Program</funding-source><award-id>NRF‐2013M3C7A1044017</award-id><award-id>NRF‐2015M3C7A1031969</award-id></award-group></funding-group><funding-group><award-group><funding-source>Basic Science Research Program</funding-source><award-id>NRF‐2013R1A1A2062882</award-id></award-group></funding-group><funding-group><award-group><funding-source>National Research Foundation of Korea (NRF)</funding-source><award-id>2014051826</award-id></award-group></funding-group><counts><page-count count="17"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>component-id</meta-name><meta-value>hipo22587</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2016</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_NLMPMC version:4.9.5 mode:remove_FC converted:21.10.2016</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="hipo22587-sec-0001"><title>INTRODUCTION</title><p>Whether the region‐specific functions are mirrored between the two hemispheres remains as a fundamental question in systems neuroscience (Ehret, <xref rid="hipo22587-bib-0014" ref-type="ref">2006</xref>). The lateralized effects of memory in humans have long been reported in previous studies, and many studies have suggested the dominance of the right hippocampus in large‐scale, allocentric spatial navigation (Maguire et al., <xref rid="hipo22587-bib-0037" ref-type="ref">1998</xref>; Spiers et al., <xref rid="hipo22587-bib-0052" ref-type="ref">2001a</xref>; Burgess et al., <xref rid="hipo22587-bib-0007" ref-type="ref">2002</xref>; Iaria et al., <xref rid="hipo22587-bib-0026" ref-type="ref">2003</xref>; Igloi et al., <xref rid="hipo22587-bib-0027" ref-type="ref">2010</xref>). For example, the activity in the right hippocampus was observed during a spatial navigation task, correlated with navigational accuracy (Maguire et al., <xref rid="hipo22587-bib-0037" ref-type="ref">1998</xref>). In another study, patients with right temporal lobectomy showed significant impairment in a spatial navigation task (Spiers et al., <xref rid="hipo22587-bib-0052" ref-type="ref">2001a</xref>). The right hippocampus was also recruited in subjects who used an allocentric strategy in a virtual eight‐arm maze (Iaria et al., <xref rid="hipo22587-bib-0026" ref-type="ref">2003</xref>) and in a star maze (Iaria et al., 2010). In animal studies, inactivation of the right hippocampus resulted in deficits in spatial memory retrieval in a Morris water maze task in rats (Klur et al., <xref rid="hipo22587-bib-0031" ref-type="ref">2009</xref>). Also in a study using “split‐brain” mice, the right hippocampus was required for better performance during spatial memory retrieval (Shinohara et al., <xref rid="hipo22587-bib-0050" ref-type="ref">2012</xref>). Lesion of the right hippocampus also impaired spatial memory retrieval in homing pigeons (Kahn and Bingman, <xref rid="hipo22587-bib-0028" ref-type="ref">2004</xref>).</p><p>Despite the evidence demonstrating strong right hemispheric bias for spatial memory in the hippocampus (Maguire et al., <xref rid="hipo22587-bib-0037" ref-type="ref">1998</xref>; Spiers et al., <xref rid="hipo22587-bib-0052" ref-type="ref">2001a</xref>; Burgess et al., <xref rid="hipo22587-bib-0007" ref-type="ref">2002</xref>; Iaria et al., <xref rid="hipo22587-bib-0026" ref-type="ref">2003</xref>; Igloi et al., <xref rid="hipo22587-bib-0027" ref-type="ref">2010</xref>), it remains unknown which cognitive processes require the left hippocampus. Previous studies have suggested that a verbal strategy might be essential for recruiting the left hippocampus (Milner, <xref rid="hipo22587-bib-0040" ref-type="ref">1971</xref>; Frisk and Milner, <xref rid="hipo22587-bib-0018" ref-type="ref">1990</xref>; Wagner et al., <xref rid="hipo22587-bib-0056" ref-type="ref">1998</xref>). However, verbal hemispheric bias was applicable to the entire left hemisphere in general and has seldom been reported as a specific function of the left hippocampus <italic toggle="yes">per se</italic> (Grasby et al., <xref rid="hipo22587-bib-0020" ref-type="ref">1993</xref>; Shallice et al., <xref rid="hipo22587-bib-0049" ref-type="ref">1994</xref>; Buckner et al., <xref rid="hipo22587-bib-0005" ref-type="ref">1995</xref>; Stern et al., <xref rid="hipo22587-bib-0054" ref-type="ref">1996</xref>). More importantly, other tasks that seemingly require nonverbal strategies have been reported to successfully recruit the left hippocampus compared to the right hippocampus. Specifically, various cognitive processes (other than spatial navigational memory) require the left hippocampus more dominantly than the right hippocampus, including temporal sequence memory (Schendan et al., <xref rid="hipo22587-bib-0048" ref-type="ref">2003</xref>; Lehn et al., <xref rid="hipo22587-bib-0034" ref-type="ref">2009</xref>), match‐mismatch associative memory (Kumaran and Maguire, <xref rid="hipo22587-bib-0033" ref-type="ref">2007</xref>), egocentric sequence memory (Igloi et al., <xref rid="hipo22587-bib-0027" ref-type="ref">2010</xref>), and autobiographical event memory (Stern et al., <xref rid="hipo22587-bib-0054" ref-type="ref">1996</xref>; Maguire and Mummery, <xref rid="hipo22587-bib-0039" ref-type="ref">1999</xref>; Maguire et al., <xref rid="hipo22587-bib-0038" ref-type="ref">2000</xref>; Burgess et al., <xref rid="hipo22587-bib-0006" ref-type="ref">2001</xref>, <xref rid="hipo22587-bib-0007" ref-type="ref">2002</xref>; Spiers et al., <xref rid="hipo22587-bib-0052" ref-type="ref">2001a</xref>; Spiers et al., <xref rid="hipo22587-bib-0053" ref-type="ref">2001b</xref>; Maguire and Frith, <xref rid="hipo22587-bib-0036" ref-type="ref">2003</xref>).</p><p>One of the common aspects of the above studies is that the left hippocampal function is sought mostly in nonspatial memory domain as opposed to the right hippocampal dominance in spatial memory. On a related note, a recent theory for explaining the formation of episodic memory posits two independent information processing streams in the medial temporal lobe for processing spatial memory and nonspatial memory (Knierim et al., <xref rid="hipo22587-bib-0032" ref-type="ref">2006</xref>). According to the theory, the neocortical regions in the medial temporal lobe (e.g., perirhinal cortex, parahippocampal cortex, medial entorhinal cortex, lateral entorhinal cortex) residing upstream of the hippocampus process spatial memory (e.g., place) and nonspatial memory (e.g., object) independently and these qualitatively different memories are combined in the hippocampus to form an episodic memory. However, this theory has been largely driven by rodent experimental data (Fyhn et al., <xref rid="hipo22587-bib-0019" ref-type="ref">2004</xref>; Hargreaves et al., <xref rid="hipo22587-bib-0022" ref-type="ref">2005</xref>; Leutgeb et al., <xref rid="hipo22587-bib-0035" ref-type="ref">2005</xref>; Deshmukh et al., <xref rid="hipo22587-bib-0011" ref-type="ref">2012</xref>, Ahn and Lee, <xref rid="hipo22587-bib-0001" ref-type="ref">2015</xref>) and assumes no functional hemispheric differences. Motivated by the strong emphasis on the right hippocampal dominance in spatial memory domain in humans in the literature and by the relative lack of agreement on the cognitive function of the left hippocampus, we investigated a possibility of lateralized functions of object memory and spatial memory in the human hippocampus in the current study.</p><p>In prior studies, the inconsistencies were found with respect to the conditions that functionally recruit the left hippocampus versus the right hippocampus even when seemingly hippocampal‐dependent tasks were used. For example, in a study requiring subjects to remember a lifelike episodic event (composed of object, person, and place) in a virtual reality (VR) town, the hippocampus was mildly recruited because the left hippocampus was only active when the retrieval condition for object‐place paired associate memory was contrasted with the perceptual judgment (i.e., width) condition for objects (Burgess et al., <xref rid="hipo22587-bib-0006" ref-type="ref">2001</xref>). The left hippocampus was not active in any other contrasting conditions (e.g., place‐person, person‐object, etc.). Furthermore, although place was an important factor in the study, the right hippocampus was not active in any of the conditions. By contrast, another study using a VR task for retrieving object‐cued place memory reported activation in the right hippocampus, but not in the left hippocampus (Doeller et al., <xref rid="hipo22587-bib-0013" ref-type="ref">2008</xref>). Hartley et al. have also employed an object‐cued (i.e., word sign) spatial memory retrieval task and found that the BOLD activity in the left hippocampus was higher in subjects with better wayfinding abilities (Hartley et al., <xref rid="hipo22587-bib-0023" ref-type="ref">2003</xref>), whereas the BOLD activity in the right hippocampus reflected trial‐by‐trial wayfinding accuracy within subjects.</p><p>The above inconsistencies among prior studies might be attributable to differences in task demands. In the Doeller et al. study (2008), for example, the cueing object was presented for only 2 s and this might have been too short to see the object‐related mnemonic process in the hippocampus (as compared to over 8 s of mean duration of spatial exploration time in the VR arena). In the Hartley et al. study (2003), the cognitive boundary between the cueing phase (with a word sign) and the retrieval phase of spatial memory was ambiguous because the word cue was always present in the lower corner of the screen during the place search. It is also unclear whether the word sign served as a visual object stimulus or a semantic stimulus (or both). Furthermore, the fact that the activity in the left hippocampus was correlated with between‐subject task difference (wayfinding <italic toggle="yes">versus</italic> trail‐following), but not within‐subject trial accuracy in the wayfinding task, suggests that good and bad performers might have used different strategies.</p><p>To investigate the contributions of nonspatial and spatial memory to the functional lateralization in the hippocampus, we designed a VR task in which discrete mnemonic periods were present in a given trial for remembering a nonspatial item (object cue) with its paired‐associate place and for spatial navigation. To make the task more hippocampal dependent, object‐cued place recognition was required in‐between the nonspatial memory and spatial navigation phases in our task. If the left hippocampus is more important in object‐place paired associate memory as in the Burgess et al. study (2001), the left hippocampus should be more active in the object‐cueing period in our task, compared to the relatively pure spatial navigation period. If the right hippocampal dominance is a universal phenomenon in spatial tasks, we should also observe a more dominant involvement of the right hippocampus than the left hippocampus in the spatial navigation phase compared to the object‐cueing period. We had no <italic toggle="yes">a priori</italic> expectation of the functional hemispheric bias in the object‐cued place recognition period largely because of the inconsistencies observed in the literature. Our results showed that the BOLD response was related with the right hippocampal activity overall, but the efficiency in performance was related with the left hippocampal activity.</p></sec><sec id="hipo22587-sec-0002"><title>MATERIALS AND METHODS</title><sec id="hipo22587-sec-0003"><title>Subjects</title><p>Twenty‐two right‐handed subjects (7 females and 15 males) with normal or corrected‐to‐normal vision participated in the experiment. The subjects were undergraduate and graduate students from different universities in Seoul. Six subjects were removed from the second session, reflecting claustrophobia (<italic toggle="yes">n</italic> = 2), excessive head movement (head movements &gt; 6 mm, <italic toggle="yes">n</italic> = 2) inside the scanner, or low performance on the first session (below 70% correct performance in a novelty detection task for objects, <italic toggle="yes">n</italic> = 2). The remaining sixteen subjects (5 females and 11 males) averaged 22.1 years of age, ranging from 19 to 25 years old. Prior to participation, all subjects provided written informed consents and all protocols were approved by the Institutional Review Board of the Seoul National University.</p></sec><sec id="hipo22587-sec-0004"><title>Stimuli</title><p>The VR environment was built using commercial software (Unreal Development Kit, Epic Games, Cary, NC) and was implemented on a high‐performance gaming laptop computer. The VR environment was a circular environment (∼400‐m radius space when translated to real space) with a virtual plus maze (40 × 40 m<sup>2</sup> when translated to real dimensions) located in the center, elevated ∼1.5‐m above the ground level. Transparent walls along the boundaries of the plus maze prevented subjects from exploring outside the maze boundaries. Distinct natural landmarks (green hill, farm, lake and a mountain; Fig. <xref rid="hipo22587-fig-0001" ref-type="fig">1</xref>A) surrounding the maze were used as distal cues during the tasks. Four identical buildings were located at the ends of the four arms of the maze (Figs. <xref rid="hipo22587-fig-0001" ref-type="fig">1</xref>A,B). Each building contained 20 objects (5 objects per corner in each building; thus, a total of 80 objects were viewed within the four buildings; Fig. <xref rid="hipo22587-fig-0001" ref-type="fig">1</xref>C). On the first day, half of 80 objects (10 objects from each building) were used in a novelty detection task with additional 40 new objects that had not been seen in four buildings. The other half of 80 objects were used as object cues on the second day. In control trials, a pear‐shaped object in a blue‐white checker pattern, unseen during the study phase, was consistently used as an object cue.</p><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>VR Environment. (A) Bird's eye view of the VR environment. N: North, E: East, S: South, W: West. (B) Front view of the east building. (C) Objects in the four corners inside each building. [Color figure can be viewed in the online issue, which is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://wileyonlinelibrary.com">wileyonlinelibrary.com</ext-link>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-1" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g001.jpg"/></fig></sec><sec id="hipo22587-sec-0005"><title>Experimental Procedures</title><p>The experiment comprised two sessions for two consecutive days with a 24‐hr interval between the sessions. Prior to the first session, the subjects practiced navigation in the VR environment using a button box for 5–10 min, depending on whether the subject could navigate smoothly along a circular path in a practice environment. In the first session, performed outside the scanner, the subjects were instructed to explore the environment when visiting each building twice in the order of his or her preference, but to avoid visiting the same building consecutively. Once entering a building, the subjects were instructed to visually sample a set of five objects located in each corner in a pseudorandomized order. The experimenter predetermined the sampling order and signaled the visiting sequence of the corners by turning on and off the green ceiling light in each corner (Fig. <xref rid="hipo22587-fig-0001" ref-type="fig">1</xref>C). Ten seconds after the subject approached the corner and visually sampled the objects, the green light was turned off, and the subject turned around to look for the next lit green lamp. After visiting each place twice, the subject performed an object recognition task. In the task, ten objects from each building and forty novel objects were shown in a pseudorandomized order against a grey wall that prevented the subjects from viewing the surrounding environment. When presented with an object, the subject indicated whether the object was a novel or old one by a binary button response. Only those individuals who performed above 70% correct participated in the second session on the next day. In the second session conducted inside the scanner, the subject performed an object‐place paired associate memory task followed by a simple navigation task (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://inahlee.org/fmri-vr-experiment-sample.html">http://inahlee.org/fmri-vr-experiment-sample.html</ext-link>, Fig. <xref rid="hipo22587-fig-0002" ref-type="fig">2</xref>A). When the second session began, the subjects visited each building to study object‐place paired associations as in the previous session. Once the subject visited all the buildings, the subject received eighty trials as a memory test, alternating between experimental and control trials. The experimental trial was divided into three event periods (Fig. <xref rid="hipo22587-fig-0002" ref-type="fig">2</xref>A). In the first period (object‐cueing period), the subject passively viewed an object in the center of the maze and was required to press a button when he/she recognized the object. We did not use a traditional novelty detection task or object recognition task to prevent uncontrolled heterogeneous cognitive processes (e.g., novelty detection, familiarity judgment, and cued recall, etc.) from complicating the interpretation of the functional imaging data when contrasted to the experimental trials. The emphasis on object‐based memory in the object‐cueing period was mainly to discourage the hippocampal involvement during control trials (Astur et al., <xref rid="hipo22587-bib-0003" ref-type="ref">2002</xref>; Morris et al., <xref rid="hipo22587-bib-0041" ref-type="ref">1982</xref>).</p><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Experimental design. (A) After the encoding period, fMRI scanning was conducted for testing memory retrieval. The structure of a single trial is shown (trial n). Red tick marks denote button responses for recognition. EXP and CTRL denote experimental and control conditions, respectively. Dotted, dashed, and continuous lines denote three types of movement allowed for each period: passive viewing, rotation at a fixed position, and free navigation, respectively. (B) Close‐up views of the building in experimental (left) and control (right) conditions. Note that the light above the entrance door was lit only in the control condition. (C) The control object used throughout all control trials. [Color figure can be viewed in the online issue, which is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://wileyonlinelibrary.com">wileyonlinelibrary.com</ext-link>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g002.jpg"/></fig><p>In this object‐cueing period, the background landscape was occluded from the subject's view by high walls. At 11.2 s (4 TRs) after the object onset, the cueing object disappeared and the gray walls were removed to expose the subject to the surrounding environment. At the beginning of the second event period (11.2 s, object‐cued place recognition period), subjects were still located in the center of the maze, but facing a pseudorandomly chosen angle. The subject was required to rotate (at a fixed angular speed of 45°/s) until recognizing the building associated with the cued object. As soon as the subject recognized the building, the subject pressed a button.</p><p>After the object‐cued place recognition period, both the viewing angle and the position of the subject were suddenly changed, resulting in a pseudorandom shift of the subject's location and viewpoint to one of the entrances of four arms, facing the building associated with the newly chosen arm. Subsequently, the subject was required to navigate (both rotational and translational movements allowed) to the arm previously selected during the object‐cued place recognition period, irrespective of whether the arm previously chosen was correct or incorrect in association with the cueing object. This third event period was called a spatial memory period. Once the subject entered the chosen arm and reached the half point of the arm, further movement was blocked by a transparent wall and the subject pressed a button to end the trial (average duration of 11.1 s). When the button was pressed, regardless of whether the subject entered the correct or an incorrect arm, the subject was relocated to the center of the maze and spent an intertrial interval period ranging from 2.8 to 5.6 s (1–2 TRs) inside the black box before the next trial began. Control trials were identical to the experimental trials described above, except that the target building was explicitly marked by a light cue above the building entrance (Fig. <xref rid="hipo22587-fig-0002" ref-type="fig">2</xref>B), and the same object was presented in all trials during the object‐cueing period (Fig. <xref rid="hipo22587-fig-0002" ref-type="fig">2</xref>C). The start of each period was synchronized with an fMRI trigger signal in each trial. For all three periods, the timestamps associated with button presses were used to measure trial latency, which was subsequently used in regression analysis. A post‐scan interview was conducted to record the strategy used by each subject.</p></sec><sec id="hipo22587-sec-0006"><title>Behavioral Analysis</title><p>The behavioral analysis was conducted on the log file produced by UDK, which included locations, viewing perspectives, and timestamps for task‐relevant events. Matlab (MathWorks, Waltham, MA) and JMP10 (SAS, Cary, NC) were used to analyze the response accuracy and reaction time for each period. The binomial threshold (<italic toggle="yes">n</italic> = 40, <italic toggle="yes">α</italic> = 0.001) was calculated to determine whether each subject performed significantly higher than chance. Additionally, the cumulative amount of angular rotation in the object‐cued place recognition period and the spatial memory period was measured. To determine how effectively the subject identified the target building, we calculated the efficiency index, dividing the standard angular distance (i.e., the shortest distance between starting angle and the angle of the target building) by the cumulative angular distance. Individual efficiency was determined after dividing the average efficiency index for experimental trials by that for control trials. This normalization removed potentially confounding motor skill‐related factors in search behavior.</p><p>There are several advantages in using the cumulative angular rotation over the final angle of view as accuracy measure. Most of all, since most subjects chose one of the four buildings, the final angles of choices were non‐linearly distributed around discrete angles (0°, 90°, 180°), whereas the cumulative angular rotation and the efficiency index provided more continuous distribution of angles. Such distribution was well suited as a regressor for the GLM analysis for analyzing parametric modulation. Furthermore, cumulative angular rotation allowed us to dissociate trials in which the subjects immediately chose a building (presumably based on object‐cued recall) from trials in which the subjects had to turn around multiple times to choose a building (presumably based on place recognition). In a sense, the duration of stay at particular angles incorporated to the cumulative index reflected the confidence of the subject when making choices. For these reasons, we prefer to use the cumulative rotational angle as an index instead of the final angle of choice. Unless otherwise stated, all of the correlations were calculated using Pearson's rho.</p></sec><sec id="hipo22587-sec-0007"><title>Acquisition of Functional MRI (fMRI) Data</title><p>Scanning was performed using a 3T Siemens Tim trio MRI system with a 32‐channel whole‐head coil. Functional images were acquired using a gradient echo EPI sequence [field of view (FOV) =180 mm, image matrix = 72 × 72, repetition time (TR) = 2.8 s, time to echo (TE) = 33 ms, 36 interleaved slices parallel to the hippocampal axis, 2.5 × 2.5 × 2.5 mm<sup>3</sup> resolution], and T1‐weighted in‐plane images in identical slice prescriptions (FOV = 180 mm, image matrix =192 × 192, TR = 1.2 s, TE = 2.85 ms, 0.9 × 0.9 × 2.5 mm<sup>3</sup> resolution) were acquired for image registration. Once the session was completed, high‐resolution T1‐weighted structural images (MPRAGE, FOV = 256 mm, image matrix =256 × 256, TR = 1.9 s, TE = 2.36 ms, 1 × 1 × 1 mm<sup>3</sup> resolution) were acquired. The VR stimuli were projected onto a screen using an LCD projector (Canon XEED SX60), and the subjects viewed the screen through mirrors on goggles. All responses were collected using an MRI‐compatible button box with four buttons. To ensure the safety of MRI data storage, each run typically ended after the 9th trial, depending on the response time for the spatial memory period. For each subject, twelve runs ranging from 12 to 14 runs were acquired on average.</p></sec><sec id="hipo22587-sec-0008"><title>Preprocessing of fMRI Data</title><p>The fMRI data were preprocessed using SPM8 toolbox (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.fil.ion.ucl.ac.uk/spm">http://www.fil.ion.ucl.ac.uk/spm</ext-link>). First, the functional images were corrected for different slice timing in each frame, and subsequently, the images were realigned to the first frame to correct for head motion. After realignment, the functional images were co‐registered to structural images and normalized to the MNI template with the same parameters used to normalize the structural images. The normalized functional images were spatially smoothed using a 6‐mm full‐width‐at‐half‐maximum isotropic Gaussian kernel. To remove global fluctuations resulting from unknown sources in BOLD signals, the across‐voxel average time course was subtracted from the raw responses of each voxel (Fox et al., <xref rid="hipo22587-bib-0017" ref-type="ref">2006</xref>; Pestilli et al., <xref rid="hipo22587-bib-0045" ref-type="ref">2011</xref>; Cardoso et al., <xref rid="hipo22587-bib-0008" ref-type="ref">2012</xref>; Choe et al., <xref rid="hipo22587-bib-0009" ref-type="ref">2014</xref>). In addition, voxels with a response variance exceeding the smallest 90th percentile range of the entire pool of voxels in the region were excluded from analysis to remove blood vessel‐clamping effects (Olman et al., <xref rid="hipo22587-bib-0044" ref-type="ref">2007</xref>; Shmuel et al., <xref rid="hipo22587-bib-0051" ref-type="ref">2007</xref>).</p><p>For anatomical data, the images were processed using FREESURFER software (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://surfer.nmr.mgh.harvard.edu">http://surfer.nmr.mgh.harvard.edu</ext-link>, ver. 5.1.0) to generate anatomical ROIs, including the hippocampus. After automatic segmentation using FREESURFER (Fischl et al., <xref rid="hipo22587-bib-0016" ref-type="ref">2002</xref>; Desikan et al., <xref rid="hipo22587-bib-0012" ref-type="ref">2006</xref>), the hippocampal volume was manually edited according to previously established protocols (Pruessner et al., <xref rid="hipo22587-bib-0046" ref-type="ref">2000</xref>).</p></sec><sec id="hipo22587-sec-0009"><title>Statistical Analysis of the fMRI Data</title><p>Individual statistical tests were conducted using the general linear model (GLM) procedures included in SPM8 toolbox (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.fil.ion.ucl.ac.uk/spm">http://www.fil.ion.ucl.ac.uk/spm</ext-link>), which was implemented in Matlab. To determine how the activity associated with each voxel changed across different periods and conditions, a 2 × 3 factorial design was used (with two levels of trial type and three levels of event period). Later, in the second‐level analysis, contrast images between experimental and control trial types were used for each period to run a one‐way repeated‐measures ANOVA. For both the experimental and control conditions, GLM regressors were generated after convolving the response latency of each condition with the canonical hemodynamic response function. For each subject, total of 80 trials, regardless of their correctness, were included in GLM analysis. For the object‐cued place recognition period and the spatial memory period, the trial‐by‐trial efficiency index for each event period was used as the first‐order modulatory regressor. In addition, regressors for each run and head movements were included in the GLM analysis. A high‐pass filter with a cut‐off time of 128 s was applied to remove slow drifts in the signal irrelevant to the task. The contrast images between resulting beta coefficients for experimental and control conditions were calculated for each period and subsequently used for the second‐level random effect analysis.</p><p>A one‐way within‐subject ANOVA with the period as a factor with three levels (the object‐cueing period, the object‐cued place recognition period, and the spatial memory period) was conducted using the SPM8 toolbox. One‐sample <italic toggle="yes">t</italic> tests were used to analyze the modulatory regressors derived from the efficiency indices of the object‐cued place recognition period and the spatial memory period. Because the region of interest of the current study was the hippocampus, we used a small volume correction approach with anatomically segmented hippocampal volume applied as a mask. A significance threshold of <italic toggle="yes">P</italic> &lt; 0.05 (FWE‐corrected for multiple comparisons) for the peak activity was applied for the hippocampus. Brain areas showing significant activities at the threshold of <italic toggle="yes">P</italic> &lt; 0.001 (uncorrected for multiple comparison) were also reported in Table <xref rid="hipo22587-tbl-0002" ref-type="table-wrap">2</xref>.</p><table-wrap id="hipo22587-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>Performance‐related Descriptive Statistics for Each Period</p></caption><table frame="hsides" rules="groups"><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">OCP</th><th align="center" valign="bottom" rowspan="1" colspan="1">OPRP</th><th align="center" valign="bottom" rowspan="1" colspan="1">SMP</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">EXP accuracy</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">50% (22.1%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">91% (10%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CTRL accuracy</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">92% (6%)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">98% (2%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">EXP latency</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4.2s (1.6 s)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5.4s (0.8 s)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">11.1s (2.2 s)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CTRL latency</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4.2s (1.6 s)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5.0s (0.6 s)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">11.2s (2.1 s)</td></tr></tbody></table><table-wrap-foot><fn id="hipo22587-note-0002"><p>Mean accuracy and latency for each period are shown. Numbers inside parentheses denote standard deviation for each condition. OCP, OPRP, and SMP denote object‐cueing period, object‐cued place recognition period, and spatial memory period, respectively. EXP and CTRL denote experimental and control conditions, respectively.</p></fn></table-wrap-foot></table-wrap><table-wrap id="hipo22587-tbl-0002" xml:lang="en" orientation="portrait" position="float"><label>Table 2</label><caption><p>Brain Areas Showing Significant Increase in BOLD Activity During Each Event Period Compared to the Control Baseline</p></caption><table frame="hsides" rules="groups"><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1">Area</th><th style="border-bottom:solid 1px #000000" colspan="3" align="center" valign="bottom" rowspan="1">Left</th><th style="border-bottom:solid 1px #000000" colspan="4" align="center" valign="bottom" rowspan="1">Right</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>,<italic toggle="yes">y</italic>,<italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th colspan="2" align="center" valign="bottom" rowspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>,<italic toggle="yes">y</italic>,<italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">A. Object‐cueing period.</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td colspan="2" align="left" valign="top" rowspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Superior occipital gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">4.23</td><td align="center" valign="top" rowspan="1" colspan="1">−26 −70 35</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">5.27</td><td colspan="2" align="center" valign="top" rowspan="1">20 −64 45</td><td align="center" valign="top" rowspan="1" colspan="1">43</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Precuneus</td><td align="center" valign="top" rowspan="1" colspan="1">4.77</td><td align="center" valign="top" rowspan="1" colspan="1">−10 −72 42</td><td align="center" valign="top" rowspan="1" colspan="1">26</td><td align="center" valign="top" rowspan="1" colspan="1">5.24</td><td colspan="2" align="center" valign="top" rowspan="1">12 −67 48</td><td align="center" valign="top" rowspan="1" colspan="1">30</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">5.06</td><td colspan="2" align="center" valign="top" rowspan="1">12 −72 42</td><td align="center" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Superior parietal lobule</td><td align="center" valign="top" rowspan="1" colspan="1">5.09</td><td align="center" valign="top" rowspan="1" colspan="1">−23 −70 45</td><td align="center" valign="top" rowspan="1" colspan="1">34</td><td align="center" valign="top" rowspan="1" colspan="1">3.75</td><td colspan="2" align="center" valign="top" rowspan="1">30 −70 50</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Angular gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.44</td><td colspan="2" align="center" valign="top" rowspan="1">37 −67 45</td><td align="center" valign="top" rowspan="1" colspan="1">16</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Middle occipital gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">4.01</td><td align="center" valign="top" rowspan="1" colspan="1">−26 −77 38</td><td align="center" valign="top" rowspan="1" colspan="1">5</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hippocampus</td><td align="center" valign="top" rowspan="1" colspan="1">3.97</td><td align="center" valign="top" rowspan="1" colspan="1">−28 −27 −15</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Inferior parietal lobule</td><td align="center" valign="top" rowspan="1" colspan="1">3.97</td><td align="center" valign="top" rowspan="1" colspan="1">−36 −50 48</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.96</td><td align="center" valign="top" rowspan="1" colspan="1">−33 −52 50</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1">Area</th><th style="border-bottom:solid 1px #000000" colspan="3" align="center" valign="bottom" rowspan="1">Left</th><th style="border-bottom:solid 1px #000000" colspan="3" align="center" valign="bottom" rowspan="1">Right</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>, <italic toggle="yes">y</italic>, <italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>, <italic toggle="yes">y</italic>, <italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">B. Object‐cued place recognition period.</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hippocampus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">5.33</td><td align="center" valign="top" rowspan="1" colspan="1">32 −14 −22</td><td align="center" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Thalamus</td><td align="center" valign="top" rowspan="1" colspan="1">5.21</td><td align="center" valign="top" rowspan="1" colspan="1">−16 −7 0</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">3.87</td><td align="center" valign="top" rowspan="1" colspan="1">4 −12 2</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.07</td><td align="center" valign="top" rowspan="1" colspan="1">−16 −24 15</td><td align="center" valign="top" rowspan="1" colspan="1">7</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.81</td><td align="center" valign="top" rowspan="1" colspan="1">−6 −12 0</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Inferior temporal gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.80</td><td align="center" valign="top" rowspan="1" colspan="1">47 −10 −28</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">3.78</td><td align="center" valign="top" rowspan="1" colspan="1">54 −14 −22</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Heschl's gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.04</td><td align="center" valign="top" rowspan="1" colspan="1">42 −24 12</td><td align="center" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Inferior parietal lobule</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">3.88</td><td align="center" valign="top" rowspan="1" colspan="1">47 −52 48</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1">Area</th><th style="border-bottom:solid 1px #000000" colspan="3" align="center" valign="bottom" rowspan="1">Left</th><th style="border-bottom:solid 1px #000000" colspan="4" align="center" valign="bottom" rowspan="1">Right</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>, <italic toggle="yes">y</italic>, <italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th colspan="2" align="center" valign="bottom" rowspan="1">MNI <italic toggle="yes">x</italic>, <italic toggle="yes">y</italic>, <italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">C. Spatial memory period.</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td colspan="2" align="left" valign="top" rowspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td rowspan="5" align="left" valign="top" colspan="1">Superior temporal gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">7.70</td><td align="center" valign="top" rowspan="1" colspan="1">−63 −34 20</td><td align="center" valign="top" rowspan="1" colspan="1">182</td><td align="center" valign="top" rowspan="1" colspan="1">4.27</td><td colspan="2" align="center" valign="top" rowspan="1">64 −30 20</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">6.02</td><td align="center" valign="top" rowspan="1" colspan="1">−43 −14 −5</td><td align="center" valign="top" rowspan="1" colspan="1">74</td><td align="center" valign="top" rowspan="1" colspan="1">4.17</td><td colspan="2" align="center" valign="top" rowspan="1">57 −20 10</td><td align="center" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.64</td><td align="center" valign="top" rowspan="1" colspan="1">−43 −34 15</td><td align="center" valign="top" rowspan="1" colspan="1">11</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.95</td><td align="center" valign="top" rowspan="1" colspan="1">−66 −47 15</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.77</td><td align="center" valign="top" rowspan="1" colspan="1">−50 3 −2</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td rowspan="7" align="left" valign="top" colspan="1">Middle temporal gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">5.63</td><td align="center" valign="top" rowspan="1" colspan="1">−56 −17 −20</td><td align="center" valign="top" rowspan="1" colspan="1">14</td><td align="center" valign="top" rowspan="1" colspan="1">7.21</td><td colspan="2" align="center" valign="top" rowspan="1">64 −17 −22</td><td align="center" valign="top" rowspan="1" colspan="1">23</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">5.28</td><td align="center" valign="top" rowspan="1" colspan="1">−63 −14 −20</td><td align="center" valign="top" rowspan="1" colspan="1">12</td><td align="center" valign="top" rowspan="1" colspan="1">4.46</td><td colspan="2" align="center" valign="top" rowspan="1">67 −32 0</td><td align="center" valign="top" rowspan="1" colspan="1">10</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.77</td><td align="center" valign="top" rowspan="1" colspan="1">−56 −22 −15</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">4.29</td><td colspan="2" align="center" valign="top" rowspan="1">60 −40 −2</td><td align="center" valign="top" rowspan="1" colspan="1">10</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.01</td><td align="center" valign="top" rowspan="1" colspan="1">−50 −60 22</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">4.19</td><td colspan="2" align="center" valign="top" rowspan="1">54 0 −30</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.86</td><td align="center" valign="top" rowspan="1" colspan="1">−68 −30 −2</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">4.06</td><td colspan="2" align="center" valign="top" rowspan="1">52 −30 −5</td><td align="center" valign="top" rowspan="1" colspan="1">8</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.86</td><td align="center" valign="top" rowspan="1" colspan="1">−66 −42 2</td><td align="center" valign="top" rowspan="1" colspan="1">2</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">3.85</td><td align="center" valign="top" rowspan="1" colspan="1">−53 −52 22</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td rowspan="3" align="left" valign="top" colspan="1">Lingual gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">4.65</td><td align="center" valign="top" rowspan="1" colspan="1">−8 −70 −2</td><td align="center" valign="top" rowspan="1" colspan="1">25</td><td align="center" valign="top" rowspan="1" colspan="1">6.46</td><td colspan="2" align="center" valign="top" rowspan="1">12 −70 −5</td><td align="center" valign="top" rowspan="1" colspan="1">24</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.24</td><td colspan="2" align="center" valign="top" rowspan="1">20 −52 −10</td><td align="center" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">3.98</td><td colspan="2" align="center" valign="top" rowspan="1">10 −67 0</td><td align="center" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Angular gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">6.11</td><td colspan="2" align="center" valign="top" rowspan="1">62 −50 35</td><td align="center" valign="top" rowspan="1" colspan="1">188</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Cuneus</td><td align="center" valign="top" rowspan="1" colspan="1">5.38</td><td align="center" valign="top" rowspan="1" colspan="1">−3 −80 18</td><td align="center" valign="top" rowspan="1" colspan="1">38</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.81</td><td align="center" valign="top" rowspan="1" colspan="1">2 −77 18</td><td align="center" valign="top" rowspan="1" colspan="1">21</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Insula</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.94</td><td colspan="2" align="center" valign="top" rowspan="1">42 −10 −5</td><td align="center" valign="top" rowspan="1" colspan="1">34</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.44</td><td colspan="2" align="center" valign="top" rowspan="1">34 −22 5</td><td align="center" valign="top" rowspan="1" colspan="1">19</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Supramarginal gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.75</td><td colspan="2" align="center" valign="top" rowspan="1">62 −24 30</td><td align="center" valign="top" rowspan="1" colspan="1">12</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Hippocampus</td><td rowspan="2" align="center" valign="top" colspan="1">–</td><td rowspan="2" align="center" valign="top" colspan="1">–</td><td rowspan="2" align="center" valign="top" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.68</td><td colspan="2" align="center" valign="top" rowspan="1">32 −20 −18</td><td align="center" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.27</td><td colspan="2" align="center" valign="top" rowspan="1">20 −12 −18</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Orbitofrontal gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.44</td><td colspan="2" align="center" valign="top" rowspan="1">30 18 −22</td><td align="center" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Rolandic Operculum</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.43</td><td colspan="2" align="center" valign="top" rowspan="1">52 −22 15</td><td align="center" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">3.96</td><td colspan="2" align="center" valign="top" rowspan="1">44 −27 18</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Parahippocampal gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">4.32</td><td colspan="2" align="center" valign="top" rowspan="1">30 −27 −15</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Inferior temporal gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">4.20</td><td align="center" valign="top" rowspan="1" colspan="1">−48 −10 −30</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">4.14</td><td colspan="2" align="center" valign="top" rowspan="1">57 −14 −22</td><td align="center" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Superior occipital gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">3.98</td><td align="center" valign="top" rowspan="1" colspan="1">−10 −92 20</td><td align="center" valign="top" rowspan="1" colspan="1">4</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr></tbody></table><table-wrap-foot><fn id="hipo22587-note-0001"><p>A–C Brain areas showing significant activity during the object‐cueing period, object‐cued place recognition period and the spatial memory period (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected, one‐sample <italic toggle="yes">t</italic> test, df = 15). For each region, <italic toggle="yes">t</italic> value, MNI coordinates of the peak location and the number of significant voxels in the cluster (denoted as <italic toggle="yes">N</italic>) are given separately for the left and right hemispheres.</p></fn></table-wrap-foot></table-wrap><p>Notably, the experimental and control trials for each task shared similar navigational demands, motor responses, speeds of translational/rotational movement, and optic flow. That is, only the task demands were different between the experimental and control conditions; therefore, the BOLD responses from the control trials were used as a baseline for comparison with the BOLD responses from the experimental trials.</p><p>In a separate analytical stream using manual scripting in Matlab, we analyzed the responses of the entire hippocampal voxels across time for each subject. Using a common template (based on the MNI template), BOLD responses in voxels included in the hippocampal template were extracted across time. After removing slow drift in the signal using a Butterworth filter (<italic toggle="yes">N</italic> = 4 and FL = 2.8), the time series in each run was converted to %BOLD signal. Using %BOLD signal, we calculated the normalized difference between the mean responses across time for each individual in the experimental and control trials of all the hippocampal voxels. This line of analysis was intended to check whether hippocampal BOLD activities showed sustained response that might have been undetected by the GLM‐based analysis (Henson, <xref rid="hipo22587-bib-0025" ref-type="ref">2003</xref>). Using the normalized difference between the experimental and control trials, we calculated the hemispheric bias for each event period after subtracting the average normalized differences across the left hippocampal voxels from that of the right hippocampal voxels, followed by a repeated‐measures ANOVA to confirm whether the assumptions of the GLM affected hemispheric specialization. To examine whether differences in difficulty between object‐cued place recognition period and spatial memory period affected lateralization, we divided the trials into two groups based on object‐specific accuracies during the object‐cued place recognition period across participants. Subsequently, the procedures described above were repeated for trials with high and low accuracies. Using the event period, hemisphere and accuracy group as factors, a three‐way repeated‐measures ANOVA was conducted. In addition, same analysis approach was conducted separately for male and female groups to examine the effect of gender on hemispheric bias.</p></sec></sec><sec id="hipo22587-sec-0010"><title>RESULTS</title><sec id="hipo22587-sec-0011"><title>Successful Behavioral Performance in the VR Task</title><p>In the VR task, most subjects successfully located the target building when cued by an object during the object‐cued place recognition period (<italic toggle="yes">P</italic> &lt; 0.001, Rayleigh's test; Fig. <xref rid="hipo22587-fig-0003" ref-type="fig">3</xref>A). Average and standard deviation of individual accuracies and latencies for three periods are listed in Table <xref rid="hipo22587-tbl-0001" ref-type="table-wrap">1</xref>. Although some individual differences were observed during the retrieval period in terms of accuracy for retrieving object‐place paired associate memory, the performance of most subjects exceeded chance level (25%) in the object‐cued place recognition period (<italic toggle="yes">t</italic>
+<sub>(15)</sub> = 4.44, <italic toggle="yes">P</italic> &lt; 0.001, one‐sample <italic toggle="yes">t</italic> test; Fig. <xref rid="hipo22587-fig-0003" ref-type="fig">3</xref>B). During the spatial memory period, all subjects successfully navigated to the target building when shifted to a random position in the central platform of the maze (<italic toggle="yes">t</italic>
+<sub>(15)</sub> = 26.25, <italic toggle="yes">P</italic> &lt; 0.001, one‐sample <italic toggle="yes">t</italic> test; Fig. <xref rid="hipo22587-fig-0003" ref-type="fig">3</xref>C). Performance was more variable during the object‐cued place recognition period than during the spatial memory period (Fig. <xref rid="hipo22587-fig-0003" ref-type="fig">3</xref>B, C), and this may reflect difference in task difficulty between the two event periods. Higher performance levels under the control conditions compared to the experimental conditions demonstrate that the sensory‐motor skills were normal in all subjects (Fig. <xref rid="hipo22587-fig-0003" ref-type="fig">3</xref>B,C). When the performance levels for individual objects were analyzed for the object‐cued place recognition period, object cues with seemingly distinct colors and shapes (e.g., color ball, gift box, or exercise bicycle) tended to result in more accurate target place searches, while objects with gray or black‐and‐white colors with simple shapes (e.g., data projector, hat) were associated with low target search accuracies (Fig. <xref rid="hipo22587-fig-0004" ref-type="fig">4</xref>).</p><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Task performance. (A) Cumulative choices for target buildings (Tgt) in the object‐cued place recognition period (all targets aligned to 0°). The vector arrow indicates the strength of the target response. (B–C) Distributions of response accuracies in the object‐cued place recognition period (OPRP) (B) and the spatial memory period (SMP) (C) for individual subjects. Dashed lines denote chance level (25%). For each period, results of one‐sample <italic toggle="yes">t</italic> tests for comparing average retrieval accuracy during the experimental condition (top) and paired <italic toggle="yes">t</italic> test for comparing average retrieval accuracies between experimental and control conditions (bottom) are shown.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g003.jpg"/></fig><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>Choice accuracy for individual buildings and objects. Average choice accuracy for all objects associated with the four buildings in the experimental condition in the object‐cued place recognition period. Dotted lines indicate the mean accuracy for the corresponding building. Objects are shown in a descending order based on choice accuracy. Mean ± S.E.M. *<italic toggle="yes">P</italic> &lt; 0.05, **<italic toggle="yes">P</italic> &lt; 0.01, ***<italic toggle="yes">P</italic> &lt; 0.001, n.s. <italic toggle="yes">P</italic> &gt; 0.05. [Color figure can be viewed in the online issue, which is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://wileyonlinelibrary.com">wileyonlinelibrary.com</ext-link>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g004.jpg"/></fig><p>Mean accuracy measures for selecting object‐associated target buildings were not significantly different (<italic toggle="yes">F</italic>
+<sub>(3, 63)</sub> = 2.75, <italic toggle="yes">P</italic> = 0.05, repeated‐measures ANOVA), suggesting that the four buildings were well matched with respect to task difficulty during the object‐cued place recognition period. When the search efficiency was examined (for details, see Materials and Methods) in the object‐cued place recognition period, some subjects were more efficient than others in locating the object‐associated building (Fig. <xref rid="hipo22587-fig-0005" ref-type="fig">5</xref>). For example, the search trajectories of subjects 8 and 10 showed organized patterns of rotation with minimal directional confusion during the rotational search in both experimental and control trials, whereas those of subjects 5 and 13 were less organized, resulting in more direction changes with longer latencies.</p><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>Individual difference in search efficiency. Examples of angular trajectory of four subjects with efficiency indices (E) during the object‐cued place recognition period. For each subject, trajectory data were aligned so that the correct target (denoted as Tgt) was located on the east, separately shown for the experimental and control conditions. Distance from the center of the plot represents the duration of time (maximum of 11.2 s, as depicted in inset) and the azimuth of the point depicts the viewing angle of the subject at that particular time. Black and white lines denote trajectories for correct and incorrect trials, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-9" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g005.jpg"/></fig></sec><sec id="hipo22587-sec-0012"><title>BOLD Signal Change during Memory‐based versus Visually Guided Retrieval</title><p>The brain areas that showed a significant increase in BOLD activity in the experimental trials, compared with control trials, are listed in Table <xref rid="hipo22587-tbl-0002" ref-type="table-wrap">2</xref>. When the subject viewed only an object cue and indicated object recognition using a button press during the object‐cueing period, the left hippocampus showed increased BOLD activity during experimental trials compared to control trials (<italic toggle="yes">P</italic> &lt; 0.05, FWE‐corrected, one‐sample <italic toggle="yes">t</italic> test; Fig. <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref>A, <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref>B). Other regions also showed increased BOLD responses, including the superior occipital gyrus, superior parietal lobule, inferior parietal lobule, precuneus, and middle occipital gyrus (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected for multiple comparisons; Table <xref rid="hipo22587-tbl-0002" ref-type="table-wrap">2</xref>). In the object‐cued place recognition period, the right hippocampus showed a significant increase in BOLD activity (<italic toggle="yes">P</italic> &lt; 0.05, FWE‐corrected, one‐sample <italic toggle="yes">t</italic> test; Fig. <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref>C, <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref>D) with other regions including the inferior parietal lobule, inferior temporal gyrus and thalamus (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected for multiple comparisons; Table <xref rid="hipo22587-tbl-0002" ref-type="table-wrap">2</xref>). In the spatial memory period during which subjects were required to navigate to the place selected in the object‐cued place recognition period, the right hippocampus showed a significant increase in BOLD activity (<italic toggle="yes">P</italic> &lt; 0.05, FWE‐corrected, one‐sample <italic toggle="yes">t</italic> test; Fig. <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref>E, <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref>F). Other brain regions also showed similar BOLD responses, including the superior temporal gyrus, middle temporal gyrus, lingual gyrus, and cuneus (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected for multiple comparisons; Table <xref rid="hipo22587-tbl-0002" ref-type="table-wrap">2</xref>).</p><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><p>BOLD activity during object‐cueing period, object‐cued place recognition period, and spatial memory period. (A, C, E) A sagittal (left) and a coronal (right) section showing the peak hippocampal activity for each event period (<italic toggle="yes">P</italic> &lt; 0.05, FWE‐corrected, one‐sample <italic toggle="yes">t</italic> test). MNI coordinates are shown above the corresponding sections. In each row, the scale bar shows the range of the t‐statistics from GLM analysis for each event period with red color representing higher response. OCP: Object‐cueing period, OPRP: Object‐cued place recognition period, SMP: Spatial memory period. Mean ± S.E.M. *<italic toggle="yes">P</italic> &lt; 0.05, **<italic toggle="yes">P</italic> &lt; 0.01, ***<italic toggle="yes">P</italic> &lt; 0.001. (A) Object‐cueing period (OCP): A subset of voxels in the left hippocampus showing significant activity during the object‐cueing period (highlighted with a dotted circle), compared to the control. (B) Mean coefficient contrasts of the OCP‐responsive voxels in the left hippocampus across three different periods. (C) Object‐cued place recognition period (OPRP): A subset of voxels in the right hippocampus (highlighted with dotted circles) showing significant BOLD activity during the OPRP. (D) Mean coefficient contrasts of the OPRP‐response voxels in the right hippocampus across three different event periods. (E) Spatial memory period (SMP): During the spatial memory period, the right hippocampus (highlighted with a dotted circle) showed significant BOLD activity compared to the control condition. (F) Average coefficient contrasts of the SMP‐responsive voxels in the right hippocampus across three different event periods. [Color figure can be viewed in the online issue, which is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://wileyonlinelibrary.com">wileyonlinelibrary.com</ext-link>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-11" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g006.jpg"/></fig><p>These results suggest that the left hippocampus was active during object recognition (the object‐cueing period), but that the functional activity focus shifted to the right hippocampus (Fig. 6B, 6D, 6F) (i) as place memory was retrieved in association with object memory (the object‐cued place recognition period) and (ii) when spatial navigation was required (the spatial memory period). In addition, during the object‐cueing period, the areas showing significant BOLD activities included the regions typically associated with the early processing of visual information (e.g., middle occipital gyrus). Areas typically associated with the retrieval of episodic memory, such as the hippocampus and the angular gyrus (Rugg and Vilberg, <xref rid="hipo22587-bib-0047" ref-type="ref">2013</xref>), were also active during the object‐cueing period. During the object‐cued place recognition period, only a few brain regions, including the right hippocampus, showed significant activity, compared to the other two periods. In the spatial memory period, consistent with prior studies using spatial memory tasks, the right hippocampus was active. In addition, both superior and middle temporal gyri showed a significant increase in BOLD activity.</p></sec><sec id="hipo22587-sec-0013"><title>Contributions of Other Factors to Hemispheric Bias</title><p>Other possibilities that might have contributed to the observed hemispheric differences were also examined. Among those, we examined the possibility that the assumptions of regression analysis affected the current findings. For example, a regression‐based analysis might be biased toward selecting voxels showing phasic responses, but might not detect voxels showing sustained responses (Henson, <xref rid="hipo22587-bib-0025" ref-type="ref">2003</xref>). The hemispheric bias calculated based on normalized activity in the hippocampus using this GLM assumption‐free approach showed results similar to those obtained with the regression analysis (<italic toggle="yes">F</italic>
+<sub>(2, 47)</sub> = 7, <italic toggle="yes">P</italic> &lt; 0.01, repeated‐measures ANOVA; Fig. <xref rid="hipo22587-fig-0007" ref-type="fig">7</xref>A).</p><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0007" orientation="portrait" position="float"><label>Figure 7</label><caption><p>Contributions of object‐associated task difficulty and sex to the hemispheric bias in %BOLD signal change. (A) Hemispheric bias in normalized %BOLD signal change in each event period. (B) Hemispheric bias in normalized %BOLD signal change for each event period, shown separately for the objects with which performance levels were either high (Hi, <italic toggle="yes">n</italic> = 19) or low (Lo, <italic toggle="yes">n</italic> = 21). (C) Hemispheric bias in normalized % BOLD signal change for each event period, drawn separately for female (F, <italic toggle="yes">n</italic> = 5) and male (M, <italic toggle="yes">n</italic> = 11) subjects. OCP: object‐cueing period, OPRP: object‐cued place recognition period, SMP: spatial memory period. Mean ± S.E.M. **<italic toggle="yes">P</italic> &lt; 0.01, ***<italic toggle="yes">P</italic> &lt; 0.001. [Color figure can be viewed in the online issue, which is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://wileyonlinelibrary.com">wileyonlinelibrary.com</ext-link>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-13" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g007.jpg"/></fig><p>Because the performance data indicated that the spatial memory period was easier than the object‐cued place recognition period in the current study in terms of task difficulty (Fig. <xref rid="hipo22587-fig-0003" ref-type="fig">3</xref>B,C), task difficulty between the object‐cued place recognition period and the spatial memory period might have contributed to the hemispheric differences. The difference in task difficulty may have been caused by the relatively short retention time between the encoding and retrieval of memory in the spatial memory period, compared to the object‐cued place recognition period. Alternatively, in the spatial memory period, the subject was required to simply move to the previously chosen building in the object‐cued place recognition period, irrespective of whether the building was a correct paired associate of the object cue or not. Nonetheless, task difficulty alone could not explain these results because the amount of lateralization observed with the object cues associated with high performance levels in the object‐cued place recognition period was not significantly different from that associated with less difficult object cues although there was a trend (<italic toggle="yes">F</italic>
+<sub>(2, 47)</sub> = 2.86, <italic toggle="yes">P</italic> = 0.07, repeated‐measures ANOVA; Fig. <xref rid="hipo22587-fig-0007" ref-type="fig">7</xref>B). Because gender could also have influenced our results (Gron et al., <xref rid="hipo22587-bib-0021" ref-type="ref">2000</xref>), we examined whether a significant difference was found in hemispheric bias across task periods between male and female subjects. However, we found no significant gender effect (<italic toggle="yes">F</italic>
+<sub>(2, 47)</sub> = 0.06, <italic toggle="yes">P</italic> = 0.95, repeated‐measures ANOVA; Fig. <xref rid="hipo22587-fig-0007" ref-type="fig">7</xref>C).</p></sec><sec id="hipo22587-sec-0014"><title>Hemispheric Difference in BOLD Activity Correlated with the Efficient Retrieval of Object‐place Memory and Spatial Memory</title><p>We examined whether the BOLD response was significantly correlated with the search efficiency (Fig. <xref rid="hipo22587-fig-0005" ref-type="fig">5</xref>) of the subject in the event periods involving spatial components (i.e., object‐cued place recognition period and spatial memory period; Fig. <xref rid="hipo22587-fig-0008" ref-type="fig">8</xref>A, <xref rid="hipo22587-fig-0008" ref-type="fig">8</xref>B). When comparing the coefficient contrasts of the voxels significantly correlated with search efficiencies in the left and right hippocampi, a significant interaction was found between the hemisphere and the task period (<italic toggle="yes">F</italic>
+<sub>(1, 15)</sub> = 23.8, <italic toggle="yes">P</italic> &lt; 0.001, repeated‐measures ANOVA; Fig. <xref rid="hipo22587-fig-0008" ref-type="fig">8</xref>C). The BOLD signals of the voxels in the left hippocampus were significantly modulated by search efficiency in the object‐cued place recognition period (<italic toggle="yes">P</italic> &lt; 0.05, Bonferroni corrected, <italic toggle="yes">post hoc</italic> paired <italic toggle="yes">t</italic> test; Fig. <xref rid="hipo22587-fig-0008" ref-type="fig">8</xref>A and Table <xref rid="hipo22587-tbl-0003" ref-type="table-wrap">3</xref>), whereas the BOLD responses of the right hippocampal voxels were significantly modulated by search efficiency during the spatial memory period (<italic toggle="yes">P</italic> &lt; 0.01, Bonferroni corrected, <italic toggle="yes">post hoc</italic> paired <italic toggle="yes">t</italic> test; Fig. <xref rid="hipo22587-fig-0008" ref-type="fig">8</xref>B and Table <xref rid="hipo22587-tbl-0003" ref-type="table-wrap">3</xref>). Although the hippocampus was the only area showing significant correlation between the BOLD response and search efficiency in the left hemisphere (Table <xref rid="hipo22587-tbl-0003" ref-type="table-wrap">3</xref>), in the right hemisphere, the BOLD signals of the voxels in the calcarine sulcus and lingual gyrus were also significantly correlated with search efficiency in addition to the hippocampus (Table <xref rid="hipo22587-tbl-0003" ref-type="table-wrap">3</xref>). These results demonstrate that the left hippocampus was more important than the right hippocampus for efficiently retrieving the object‐associated place memory, whereas the right hippocampus was more important than the left hippocampus for the efficient retrieval of relatively pure form of spatial memory.</p><fig fig-type="Figure" xml:lang="en" id="hipo22587-fig-0008" orientation="portrait" position="float"><label>Figure 8</label><caption><p>Left and right hippocampal BOLD activity correlated with efficient search for target place during the object‐cued place recognition period (OPRP) and spatial memory period (SMP), respectively. (A,B) Sagittal (left) and coronal (right) hippocampal sections showing the regions significantly modulated by search efficiency during the OPRP and the SMP, two event periods in which spatial memory components were important. Scale bars show the range of the t‐statistics from <italic toggle="yes">t</italic> test. (A) The BOLD signal in the left hippocampus (highlighted with dotted circles) was significantly modulated by search efficiency during the OPRP, compared to the control baseline (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected, one‐sample <italic toggle="yes">t</italic> test). (B) The BOLD response of the right hippocampus (highlighted with dotted circles) was significantly modulated by search efficiency during the SMP, compared to the control baseline (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected, one‐sample <italic toggle="yes">t</italic> test). (C) Comparison of the modulatory coefficient contrasts for the left and right hippocampal voxels showed a significant interaction between hemisphere and event period. Mean ± S.E.M. *<italic toggle="yes">P</italic> &lt; 0.05, **<italic toggle="yes">P</italic> &lt; 0.01, ***<italic toggle="yes">P</italic> &lt; 0.001 (Bonferroni corrected, paired <italic toggle="yes">t</italic> test). [Color figure can be viewed in the online issue, which is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://wileyonlinelibrary.com">wileyonlinelibrary.com</ext-link>.]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-15" position="float" orientation="portrait" xlink:href="HIPO-26-1061-g008.jpg"/></fig><table-wrap id="hipo22587-tbl-0003" xml:lang="en" orientation="portrait" position="float"><label>Table 3</label><caption><p>Brain Areas Showing Significant Modulation of BOLD Response by Search Efficiency in the Object‐place Recognition Period (OPRP) and Spatial Memory Period (SMP)</p></caption><table frame="hsides" rules="groups"><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1">Area</th><th style="border-bottom:solid 1px #000000" colspan="3" align="center" valign="bottom" rowspan="1">Left</th><th style="border-bottom:solid 1px #000000" colspan="4" align="center" valign="bottom" rowspan="1">Right</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>,<italic toggle="yes">y</italic>,<italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th colspan="2" align="center" valign="bottom" rowspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>,<italic toggle="yes">y</italic>,<italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th></tr></thead><tbody valign="top"><tr><td rowspan="2" align="left" valign="top" colspan="1">Hippocampus</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4.57</td><td align="char" char="−" valign="top" rowspan="1" colspan="1">−23 −20 −20</td><td align="center" valign="top" rowspan="1" colspan="1">3</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">4.09</td><td align="char" char="−" valign="top" rowspan="1" colspan="1">−18 −12 −20</td><td align="center" valign="top" rowspan="1" colspan="1">1</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td colspan="2" align="center" valign="top" rowspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td></tr></tbody></table><table frame="hsides" rules="groups"><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><col style="border-bottom:solid 1px #000000border-right:solid 1px #000000" width="80pt" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th rowspan="2" align="left" valign="bottom" colspan="1">Area</th><th style="border-bottom:solid 1px #000000" colspan="3" align="center" valign="bottom" rowspan="1">Left</th><th style="border-bottom:solid 1px #000000" colspan="3" align="center" valign="bottom" rowspan="1">Right</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>,<italic toggle="yes">y</italic>,<italic toggle="yes">z</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">t</italic> value</th><th align="center" valign="bottom" rowspan="1" colspan="1">MNI <italic toggle="yes">x</italic>,<italic toggle="yes">y</italic>,z</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">B. SMP efficiency.</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr><tr><td rowspan="2" align="left" valign="top" colspan="1">Calcarine</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4.49</td><td align="center" valign="top" rowspan="1" colspan="1">12 −90 0</td><td align="center" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4.13</td><td align="center" valign="top" rowspan="1" colspan="1">17 −84 5</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lingual gyrus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="char" char="." valign="top" rowspan="1" colspan="1">4.32</td><td align="center" valign="top" rowspan="1" colspan="1">14 −80 −8</td><td align="center" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hippocampus</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="center" valign="top" rowspan="1" colspan="1">–</td><td align="char" char="." valign="top" rowspan="1" colspan="1">3.16</td><td align="center" valign="top" rowspan="1" colspan="1">27 −40 0</td><td align="center" valign="top" rowspan="1" colspan="1">1</td></tr></tbody></table><table-wrap-foot><fn id="hipo22587-note-0003"><p>A Brain areas whose BOLD signals were significantly modulated by the search efficiency for target place in the OPRP (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected, one‐sample <italic toggle="yes">t</italic> test, d.f. = 15). (B) Brain areas whose BOLD signals were significantly modulated by the search efficiency for target place in the SMP (<italic toggle="yes">P</italic> &lt; 0.001, uncorrected, one‐sample <italic toggle="yes">t</italic> test, d.f. = 15).</p></fn></table-wrap-foot></table-wrap></sec></sec><sec id="hipo22587-sec-0015"><title>DISCUSSION</title><p>In the current study, we showed how multiple brain areas were differentially recruited as the task demand switched from retrieving object‐place paired associate memory to spatial navigation. The activity foci in the hippocampus shifted from the left hippocampus to the right hippocampus as additional spatial components were required in the task. Outside of the hippocampus, the areas responding to the task shifted from the early visual information processing areas to the higher information processing areas as the task demand changed from object recognition to object‐cued place recognition and subsequently to spatial navigation. Moreover, the left and right hippocampal BOLD activities were modulated by the efficient retrieval of object‐place paired associate memory and spatial memory, respectively. In addition, a comparison of the BOLD response differences in the entire hippocampal voxels between the object‐place paired associate memory and spatial memory revealed that the left hippocampus was important for efficient retrieval of object‐place paired associate memory and the right hippocampus was important for efficient retrieval of spatial memory. Although previous studies used navigation paradigms in VR environments (Burgess et al., <xref rid="hipo22587-bib-0006" ref-type="ref">2001</xref>, <xref rid="hipo22587-bib-0007" ref-type="ref">2002</xref>; Brown et al., <xref rid="hipo22587-bib-0004" ref-type="ref">2010</xref>), the hemispheric dissociation between object‐place paired associate memory and spatial memory remained unclear, and, to our knowledge, our study demonstrates the first within‐subject cross‐hemispheric shift of functional bias in association with a task demand.</p><p>What made the left hippocampus more active during the object‐cueing period in our study? One possibility is that the subjects used a verbal strategy (Burgess et al., <xref rid="hipo22587-bib-0006" ref-type="ref">2001</xref>; Brown et al., <xref rid="hipo22587-bib-0004" ref-type="ref">2010</xref>) for remembering objects (and possibly their paired‐associate places) because we used common objects. Some studies with verbal components have indeed reported the involvement of the left hippocampus in retrieving remote autobiographical memory (Maguire et al., <xref rid="hipo22587-bib-0037" ref-type="ref">1998</xref>; Burgess et al., <xref rid="hipo22587-bib-0006" ref-type="ref">2001</xref>; Spiers et al., <xref rid="hipo22587-bib-0052" ref-type="ref">2001a</xref>; Spiers et al., <xref rid="hipo22587-bib-0053" ref-type="ref">2001b</xref>). However, Maguire et al. (<xref rid="hipo22587-bib-0037" ref-type="ref">1998</xref>) observed no correlation between navigational accuracy and the degree of activity in the left hippocampus. Instead, they reported a significant correlation between navigational accuracy and activity in the right hippocampus. Furthermore, the left hemispheric bias typically includes the entire left hemisphere in the literature (Burgess et al., <xref rid="hipo22587-bib-0006" ref-type="ref">2001</xref>, Spiers et al., 2001), but not specifically localized within the left hippocampus. Also, various tasks, not necessarily requiring verbalization for performance, still successfully activated the left hippocampus more than the right hippocampus (Shallice et al., <xref rid="hipo22587-bib-0049" ref-type="ref">1994</xref>; Stern et al., <xref rid="hipo22587-bib-0054" ref-type="ref">1996</xref>; Kumaran and Maguire, <xref rid="hipo22587-bib-0033" ref-type="ref">2007</xref>; Igloi et al., <xref rid="hipo22587-bib-0027" ref-type="ref">2010</xref>). For example, Burgess et al. (<xref rid="hipo22587-bib-0007" ref-type="ref">2002</xref>) used a VR town environment that might have involved additional verbal strategies compared to the VR tasks conducted in the present study, as some of the buildings were physically associated with verbal signs, such as <bold>“</bold>CINEMA<bold>”</bold> and <bold>“</bold>BAR.<bold>”</bold> Moreover, words (e.g., PLACE, OBJECT, PERSON) were used as cues to indicate the episodic task demand in the previous study. Nevertheless, Burgess et al. (<xref rid="hipo22587-bib-0007" ref-type="ref">2002</xref>) showed no clear evidence of direct verbal mediation. It is difficult to unequivocally dispute the involvement of the verbal component and the verbal strategy might have adopted in our study, but the results from the previous studies (Milner, <xref rid="hipo22587-bib-0040" ref-type="ref">1971</xref>; Frisk and Milner, <xref rid="hipo22587-bib-0018" ref-type="ref">1990</xref>; Grasby et al., <xref rid="hipo22587-bib-0020" ref-type="ref">1993</xref>; Buckner et al., <xref rid="hipo22587-bib-0005" ref-type="ref">1995</xref>) and the current study suggest that there might be other strong functional roles of the left hippocampus in object‐based memory than just verbal information processing.</p><p>In regards to gender differences in the hemispheric lateralization, Gron et al. (<xref rid="hipo22587-bib-0021" ref-type="ref">2000</xref>) reported activation in the left hippocampus only for the gender contrast and not for the navigation task itself. However, such gender differences were not found in the current study, with both gender groups showing equal level of hippocampal hemispheric lateralization. Overall, we conclude that gender differences alone may not fully explain the hemispheric bias observed in the current study.</p><p>In our task, the BOLD activity in the left hippocampus was significantly elevated when subjects were cued by objects (compared to control conditions), but not when the subjects looked for the target building associated with the object cue and when they tried to reorient to the target building once disoriented (Fig. <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref>). The BOLD response of the right hippocampus showed opposite patterns. Our efficiency‐related BOLD data may appear to contradict these results because the left hippocampal voxels showed significant efficiency‐related BOLD activity in the object‐cued place recognition period (Fig. <xref rid="hipo22587-fig-0007" ref-type="fig">7</xref>A). However, we would like to emphasize that the cognitive components involved in these two analyses (i.e., BOLD activity contrast between experimental and control trials in Fig. <xref rid="hipo22587-fig-0006" ref-type="fig">6</xref> and BOLD activity related to more “efficient” spatial search in Fig. <xref rid="hipo22587-fig-0007" ref-type="fig">7</xref>) are not identical, and the results may not be necessarily interpreted as contradicting. One way to reconcile the two results are as follows: Overall, when a spatial component is added (to the object‐cued period) as in the object‐cued place recognition period, the right hippocampal importance significantly increases compared to the preceding object‐cueing period in which relatively pure object‐recognition memory was required. This may be detected as significantly active voxels residing in the right hippocampus, but not in the left hippocampus in the object‐cued place recognition period. The same interpretation may be applied to the right hemispheric correlates in the spatial memory period. However, unlike the spatial memory period, object memory (which appears to depend more on the left hippocampus) may still play critical roles during object‐associated place search in the object‐cued place recognition period and, importantly, the level of involvement of object memory during this period might determine how efficiently a subject finds the target building. For example, the significant BOLD response correlated with “efficiency” of search in the left hippocampus may be related to the fact that the efficient place searchers in our task might try to actively “recall” the target place based on strong object memory, whereas poor searchers might just try to “recognize” a scene while rotating in the environment. Such assumption is further supported by the fact that ten out of sixteen subjects indicated that they recalled the associated building immediately after an object cue was presented. This type of dissociation between left and right hippocampal responses can also be found in the literature. For example, in the Hartley et al. (<xref rid="hipo22587-bib-0023" ref-type="ref">2003</xref>) study, a subject was required to find a place (in a VR environment) associated with a cueing word displayed at the bottom of the screen, which can be thought of as an overtly verbal version of object cue in our study. In that study, subjects with good wayfinding performance showed a significant involvement of the left hippocampus, but not with the right hippocampus, when compared against a trail‐following control task. However, the within‐subject trial‐by‐trial wayfinding performance was related more with the right hippocampal activity than with the left hippocampal activity in that study. Although the design and task demands of the Hartley et al. study were not identical with our task (e.g., object cue disappearing in our task versus the word cue remaining throughout a trial in the Hartley et al. study, etc.), the results nonetheless point to the possibility of observing functional dissociation between the left and right hippocampi when analyzing brain activity in an event period irrespective of efficiency <italic toggle="yes">versus</italic> focusing more on the efficiency of performance in that period.</p><p>Although we showed that the amount of lateralization associated with higher performance was not significantly different from that associated with less difficult object‐place paired association in the object‐cued place recognition period, we could not completely rule out the possibility that the level of task difficulty contributed to the hemispheric difference between the object‐cued place recognition period and the spatial memory period. For instance, the performance data clearly indicate that subjects showed higher accuracy in the spatial memory period than in the object‐cued place recognition period. Moreover, there were only four places (i.e., buildings) to recognize in the spatial memory period, but there were eighty different objects to remember in association with the four buildings in the object‐cued place recognition period. Therefore, memory load and mnemonic interference were presumably higher in the object‐cued place recognition period than in the spatial memory period. Associating more places with the objects in the task might have reduced the differences in the task difficulties between the object‐cued place recognition period and the spatial memory period, but we avoided this design because it might overly complicate the task. In addition, during the spatial memory period, the subject had to navigate toward the target immediately after being disoriented, whereas in the object‐cued place recognition period, there was a 2‐ to 40<bold>‐</bold>min delay period prior to searching for the target building associated with the object. Therefore, a delay‐dependent mismatch might have influenced the task difficulty between the object‐cued place recognition period and the spatial memory period. However, if task difficulty is the dominant underlying factor for the left‐to‐right hemispheric shift of activity loci in the hippocampus, then it would be more reasonable to expect the initial activation of a higher network volume in the hippocampus when the task was more difficult (i.e., the object‐cued place recognition period). Then, the proportion of active hippocampus would decrease as the task became easier (i.e., the spatial memory period). For example, both left and right hippocampi would be active during the object‐cued place recognition period, whereas only either the left or the right hippocampus would be more active during the spatial memory period, which was not the case in the present study.</p><p>Along the anteroposterior axis in the hippocampus, the posterior hippocampus was modulated according to the efficiency of spatial navigation. Similar posterior dominance in spatial memory has been reported in previous human (Maguire et al., <xref rid="hipo22587-bib-0038" ref-type="ref">2000</xref>; Iaria et al., <xref rid="hipo22587-bib-0026" ref-type="ref">2003</xref>) and animal studies (Morris et al., <xref rid="hipo22587-bib-0041" ref-type="ref">1982</xref>; Moser et al., <xref rid="hipo22587-bib-0042" ref-type="ref">1993</xref>). The results might reflect the fact that the human posterior hippocampus is anatomically equivalent to the dorsal hippocampus in rodents. In rodents, neurons in the dorsal hippocampus show more spatial firing than those in the ventral hippocampus (Kjelstrup et al., <xref rid="hipo22587-bib-0030" ref-type="ref">2008</xref>), presumably because the dorsal hippocampus is connected strongly to the dorsolateral MEC in which grid cells were detected (Amaral and Witter, <xref rid="hipo22587-bib-0002" ref-type="ref">1989</xref>; Strange et al., <xref rid="hipo22587-bib-0055" ref-type="ref">2014</xref>).</p><p>The hippocampus has long been hypothesized to process different types of information, regarding items and events episodically encountered in an environment and information about spatial positions in the environment (Milner, <xref rid="hipo22587-bib-0040" ref-type="ref">1971</xref>). How these two types of representations are merged to render autobiographical memory experience remains largely unknown and is an active area of investigation (O'Keefe, <xref rid="hipo22587-bib-0043" ref-type="ref">1976</xref>; Wagner et al., <xref rid="hipo22587-bib-0056" ref-type="ref">1998</xref>; Davachi, <xref rid="hipo22587-bib-0010" ref-type="ref">2006</xref>; Eichenbaum and Lipton, <xref rid="hipo22587-bib-0015" ref-type="ref">2008</xref>; Brown et al., <xref rid="hipo22587-bib-0004" ref-type="ref">2010</xref>). Previous studies and the results of the present study suggest that, at least in humans, the left and right hippocampi might perform fundamentally different computations as episodic memory is interweaved with spatial memory. Understanding the neurobiological mechanisms underlying the hemispheric asymmetry in synaptic plasticity (Kawakami et al., <xref rid="hipo22587-bib-0029" ref-type="ref">2003</xref>; Knierim et al., <xref rid="hipo22587-bib-0032" ref-type="ref">2006</xref>; Henriksen et al., <xref rid="hipo22587-bib-0024" ref-type="ref">2010</xref>) might provide deeper insights into how the hippocampus processes information in mammals.</p></sec></body><back><ack id="hipo22587-sec-0016"><title>Acknowledgments</title><p>The authors thank James Knierim and Randolph Blake for helpful comments and discussions on earlier versions of the manuscript. The authors declare no competing financial interests.</p></ack><ref-list content-type="cited-references"><title>REFERENCES</title><ref id="hipo22587-bib-0001"><mixed-citation publication-type="journal" id="hipo22587-cit-0001">
+<string-name name-style="western">
+<surname>Ahn</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>I.</given-names>
+</string-name>
+<year>2015</year>
+<article-title>Neural correlates of object‐associated choice behavior in the perirhinal cortex of rats</article-title>. <source>J Neurosci</source>
+<volume>35</volume>:<fpage>1692</fpage>–<lpage>1705</lpage>.
+<pub-id pub-id-type="pmid">25632144</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.3160-14.2015</pub-id><pub-id pub-id-type="pmcid">PMC4308609</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0002"><mixed-citation publication-type="journal" id="hipo22587-cit-0002">
+<string-name name-style="western">
+<surname>Amaral</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witter</surname>
+<given-names>MP.</given-names>
+</string-name>
+<year>1989</year>
+<article-title>The three‐dimensional organization of the hippocampal formation: A review of anatomical data</article-title>. <source>Neuroscience</source>
+<volume>31</volume>:<fpage>571</fpage>–<lpage>591</lpage>.
+<pub-id pub-id-type="pmid">2687721</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0306-4522(89)90424-7</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0003"><mixed-citation publication-type="journal" id="hipo22587-cit-0003">
+<string-name name-style="western">
+<surname>Astur</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>LB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mamelak</surname>
+<given-names>AN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Philpott</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sutherland</surname>
+<given-names>RJ.</given-names>
+</string-name>
+<year>2002</year>
+<article-title>Humans with hippocampus damage display severe spatial memory impairments in a virtual Morris water task</article-title>. <source>Behav Brain Res</source>
+<volume>132</volume>:<fpage>77</fpage>–<lpage>84</lpage>.
+<pub-id pub-id-type="pmid">11853860</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0166-4328(01)00399-0</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0004"><mixed-citation publication-type="journal" id="hipo22587-cit-0004">
+<string-name name-style="western">
+<surname>Brown</surname>
+<given-names>TI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ross</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keller</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hasselmo</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stern</surname>
+<given-names>CE.</given-names>
+</string-name>
+<year>2010</year>
+<article-title>Which way was I going? Contextual retrieval supports the disambiguation of well learned overlapping navigational routes</article-title>. <source>J Neurosci</source>
+<volume>30</volume>:<fpage>7414</fpage>–<lpage>7422</lpage>.
+<pub-id pub-id-type="pmid">20505108</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.6021-09.2010</pub-id><pub-id pub-id-type="pmcid">PMC2905880</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0005"><mixed-citation publication-type="journal" id="hipo22587-cit-0005">
+<string-name name-style="western">
+<surname>Buckner</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ojemann</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miezin</surname>
+<given-names>FM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Squire</surname>
+<given-names>LR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raichle</surname>
+<given-names>ME.</given-names>
+</string-name>
+<year>1995</year>
+<article-title>Functional anatomical studies of explicit and implicit memory retrieval tasks</article-title>. <source>J Neurosci</source>
+<volume>15</volume>:<fpage>12</fpage>–<lpage>29</lpage>.
+<pub-id pub-id-type="pmid">7823123</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.15-01-00012.1995</pub-id><pub-id pub-id-type="pmcid">PMC6578325</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0006"><mixed-citation publication-type="journal" id="hipo22587-cit-0006">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spiers</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Keefe</surname>
+<given-names>J.</given-names>
+</string-name>
+<year>2001</year>
+<article-title>A temporoparietal and prefrontal network for retrieving the spatial context of lifelike events</article-title>. <source>Neuroimage</source>
+<volume>14</volume>:<fpage>439</fpage>–<lpage>453</lpage>.
+<pub-id pub-id-type="pmid">11467917</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/nimg.2001.0806</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0007"><mixed-citation publication-type="journal" id="hipo22587-cit-0007">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Keefe</surname>
+<given-names>J.</given-names>
+</string-name>
+<year>2002</year>
+<article-title>The human hippocampus and spatial and episodic memory</article-title>. <source>Neuron</source>
+<volume>35</volume>:<fpage>625</fpage>–<lpage>641</lpage>.
+<pub-id pub-id-type="pmid">12194864</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0896-6273(02)00830-9</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0008"><mixed-citation publication-type="journal" id="hipo22587-cit-0008">
+<string-name name-style="western">
+<surname>Cardoso</surname>
+<given-names>MMB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sirotin</surname>
+<given-names>YB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lima</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glushenkova</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Das</surname>
+<given-names>A.</given-names>
+</string-name>
+<year>2012</year>
+<article-title>The neuroimaging signal is a linear sum of neurally distinct stimulus‐ and task‐related components</article-title>. <source>Nat Neurosci</source>
+<volume>15</volume>:<fpage>1298</fpage>‐ <lpage>U172</lpage>.
+<pub-id pub-id-type="pmid">22842146</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nn.3170</pub-id><pub-id pub-id-type="pmcid">PMC3690535</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0009"><mixed-citation publication-type="journal" id="hipo22587-cit-0009">
+<string-name name-style="western">
+<surname>Choe</surname>
+<given-names>KW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blake</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>SH.</given-names>
+</string-name>
+<year>2014</year>
+<article-title>Dissociation between neural signatures of stimulus and choice in population activity of human V1 during perceptual decision‐making</article-title>. <source>J Neurosci</source>
+<volume>34</volume>:<fpage>2725</fpage>–<lpage>2743</lpage>.
+<pub-id pub-id-type="pmid">24523561</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.1606-13.2014</pub-id><pub-id pub-id-type="pmcid">PMC3921435</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0010"><mixed-citation publication-type="journal" id="hipo22587-cit-0010">
+<string-name name-style="western">
+<surname>Davachi</surname>
+<given-names>L.</given-names>
+</string-name>
+<year>2006</year>
+<article-title>Item, context and relational episodic encoding in humans</article-title>. <source>Curr Opin Neurobiol</source>
+<volume>16</volume>:<fpage>693</fpage>–<lpage>700</lpage>.
+<pub-id pub-id-type="pmid">17097284</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.conb.2006.10.012</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0011"><mixed-citation publication-type="journal" id="hipo22587-cit-0011">
+<string-name name-style="western">
+<surname>Deshmukh</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knierim</surname>
+<given-names>JJ.</given-names>
+</string-name>
+<year>2012</year>
+<article-title>Perirhinal cortex represents nonspatial, but not spatial, information in rats foraging in the presence of objects: Comparison with lateral entorhinal cortex</article-title>. <source>Hippocampus</source>
+<volume>22</volume>:<fpage>2045</fpage>–<lpage>2258</lpage>.
+<pub-id pub-id-type="pmid">22987681</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hipo.22046</pub-id><pub-id pub-id-type="pmcid">PMC3870144</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0012"><mixed-citation publication-type="journal" id="hipo22587-cit-0012">
+<string-name name-style="western">
+<surname>Desikan</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Segonne</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fischl</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quinn</surname>
+<given-names>BT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dickerson</surname>
+<given-names>BC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blacker</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buckner</surname>
+<given-names>RL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dale</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>RP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hyman</surname>
+<given-names>BT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Albert</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Killiany</surname>
+<given-names>RJ</given-names>
+</string-name>. <year>2006</year>
+<article-title>An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest</article-title>. <source>Neuroimage</source>
+<volume>31</volume>:<fpage>968</fpage>–<lpage>980</lpage>. 
+<pub-id pub-id-type="pmid">16530430</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuroimage.2006.01.021</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0013"><mixed-citation publication-type="journal" id="hipo22587-cit-0013">
+<string-name name-style="western">
+<surname>Doeller</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N.</given-names>
+</string-name>
+<year>2008</year>
+<article-title>Parallel striatal and hippocampal systems for landmarks and boundaries in spatial memory</article-title>. <source>Proc Natl Acad Sci USA</source>
+<volume>105</volume>:<fpage>5915</fpage>–<lpage>5920</lpage>.
+<pub-id pub-id-type="pmid">18408152</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0801489105</pub-id><pub-id pub-id-type="pmcid">PMC2311337</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0014"><mixed-citation publication-type="book" id="hipo22587-cit-0014">
+<string-name name-style="western">
+<surname>Ehret</surname>
+<given-names>G.</given-names>
+</string-name>
+<year>2006</year>
+<chapter-title>Hemisphere dominance of brain function‐which functions are lateralized and why</chapter-title>? In: <person-group person-group-type="editor"><name name-style="western"><surname>Hemmen</surname><given-names>JLV</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Sejnowski</surname><given-names>TJ</given-names></name></person-group>, editors. <source>23 Problems in Systems Neuroscience</source>. <publisher-loc>New York (NY)</publisher-loc>: <publisher-name>Oxford University Press</publisher-name> pp <fpage>44</fpage>–<lpage>64</lpage>.
+</mixed-citation></ref><ref id="hipo22587-bib-0015"><mixed-citation publication-type="journal" id="hipo22587-cit-0015">
+<string-name name-style="western">
+<surname>Eichenbaum</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lipton</surname>
+<given-names>PA.</given-names>
+</string-name>
+<year>2008</year>
+<article-title>Towards a functional organization of the medial temporal lobe memory system: Role of the parahippocampal and medial entorhinal cortical areas</article-title>. <source>Hippocampus</source>
+<volume>18</volume>:<fpage>1314</fpage>–<lpage>1324</lpage>.
+<pub-id pub-id-type="pmid">19021265</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hipo.20500</pub-id><pub-id pub-id-type="pmcid">PMC2592493</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0016"><mixed-citation publication-type="journal" id="hipo22587-cit-0016">
+<string-name name-style="western">
+<surname>Fischl</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salat</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Busa</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Albert</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dieterich</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haselgrove</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Kouwe</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Killiany</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klaveness</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montillo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makris</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosen</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dale</surname>
+<given-names>AM</given-names>
+</string-name>. <year>2002</year>
+<article-title>Whole brain segmentation: Automated labeling of neuroanatomical structures in the human brain</article-title>. <source>Neuron</source>
+<volume>33</volume>:<fpage>341</fpage>–<lpage>355</lpage>.
+<pub-id pub-id-type="pmid">11832223</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0896-6273(02)00569-x</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0017"><mixed-citation publication-type="journal" id="hipo22587-cit-0017">
+<string-name name-style="western">
+<surname>Fox</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Snyder</surname>
+<given-names>AZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zacks</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raichle</surname>
+<given-names>ME.</given-names>
+</string-name>
+<year>2006</year>
+<article-title>Coherent spontaneous activity accounts for trial‐to‐trial variability in human evoked brain responses</article-title>. <source>Nat Neurosci</source>
+<volume>9</volume>:<fpage>23</fpage>–<lpage>25</lpage>.
+<pub-id pub-id-type="pmid">16341210</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nn1616</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0018"><mixed-citation publication-type="journal" id="hipo22587-cit-0018">
+<string-name name-style="western">
+<surname>Frisk</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milner</surname>
+<given-names>B.</given-names>
+</string-name>
+<year>1990</year>
+<article-title>The role of the left hippocampal region in the acquisition and retention of story content</article-title>. <source>Neuropsychologia</source>
+<volume>28</volume>:<fpage>349</fpage>–<lpage>359</lpage>.
+<pub-id pub-id-type="pmid">2111523</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0028-3932(90)90061-r</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0019"><mixed-citation publication-type="journal" id="hipo22587-cit-0019">
+<string-name name-style="western">
+<surname>Fyhn</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Molden</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witter</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>EI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>MB.</given-names>
+</string-name>
+<year>2004</year>
+<article-title>Spatial representation in the entorhinal cortex</article-title>. <source>Science</source>
+<volume>305</volume>:<fpage>1258</fpage>–<lpage>1264</lpage>.
+<pub-id pub-id-type="pmid">15333832</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1099901</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0020"><mixed-citation publication-type="journal" id="hipo22587-cit-0020">
+<string-name name-style="western">
+<surname>Grasby</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frith</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Friston</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frackowiak</surname>
+<given-names>RSJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dolan</surname>
+<given-names>RJ.</given-names>
+</string-name>
+<year>1993</year>
+<article-title>Activation of the human hippocampal‐formation during auditory‐verbal long‐term‐memory function</article-title>. <source>Neurosci Lett</source>
+<volume>163</volume>:<fpage>185</fpage>–<lpage>188</lpage>.
+<pub-id pub-id-type="pmid">8309629</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0304-3940(93)90378-x</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0021"><mixed-citation publication-type="journal" id="hipo22587-cit-0021">
+<string-name name-style="western">
+<surname>Gron</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wunderlich</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spitzer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomczak</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riepe</surname>
+<given-names>MW.</given-names>
+</string-name>
+<year>2000</year>
+<article-title>Brain activation during human navigation: Gender‐different neural networks as substrate of performance</article-title>. <source>Nat Neurosci</source>
+<volume>3</volume>:<fpage>404</fpage>–<lpage>408</lpage>.
+<pub-id pub-id-type="pmid">10725932</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/73980</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0022"><mixed-citation publication-type="journal" id="hipo22587-cit-0022">
+<string-name name-style="western">
+<surname>Hargreaves</surname>
+<given-names>EL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rao</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knierim</surname>
+<given-names>JJ.</given-names>
+</string-name>
+<year>2005</year>
+<article-title>Major dissociation between medial and lateral entorhinal input to dorsal hippocampus</article-title>. <source>Science</source>
+<volume>308</volume>:<fpage>1792</fpage>–<lpage>1794</lpage>.
+<pub-id pub-id-type="pmid">15961670</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1110449</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0023"><mixed-citation publication-type="journal" id="hipo22587-cit-0023">
+<string-name name-style="western">
+<surname>Hartley</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spiers</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N.</given-names>
+</string-name>
+<year>2003</year>
+<article-title>The well‐worn route and the path less traveled: Distinct neural bases of route following and wayfinding in humans</article-title>. <source>Neuron</source>
+<volume>37</volume>:<fpage>877</fpage>–<lpage>888</lpage>.
+<pub-id pub-id-type="pmid">12628177</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0896-6273(03)00095-3</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0024"><mixed-citation publication-type="journal" id="hipo22587-cit-0024">
+<string-name name-style="western">
+<surname>Henriksen</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colgin</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barnes</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witter</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>M‐B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>EI.</given-names>
+</string-name>
+<year>2010</year>
+<article-title>Spatial representation along the proximodistal axis of CA1</article-title>. <source>Neuron</source>
+<volume>68</volume>:<fpage>127</fpage>–<lpage>137</lpage>.
+<pub-id pub-id-type="pmid">20920796</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2010.08.042</pub-id><pub-id pub-id-type="pmcid">PMC3093538</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0025"><mixed-citation publication-type="book" id="hipo22587-cit-0025">
+<string-name name-style="western">
+<surname>Henson</surname>
+<given-names>RNA.</given-names>
+</string-name>
+<year>2003</year>
+<chapter-title>Analysis of fMRI time series: Linear time‐invariant models, event‐related fMRI and optimal experiment design</chapter-title> In: <person-group person-group-type="editor"><name name-style="western"><surname>Frackowiak</surname><given-names>R</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Frith</surname><given-names>C</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Dolan</surname><given-names>R</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Price</surname><given-names>C</given-names></name></person-group>, editors. <source>Human Brain Function</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Elsevier</publisher-name> pp <fpage>793</fpage>–<lpage>822</lpage>.
+</mixed-citation></ref><ref id="hipo22587-bib-0026"><mixed-citation publication-type="journal" id="hipo22587-cit-0026">
+<string-name name-style="western">
+<surname>Iaria</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petrides</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dagher</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pike</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bohbot</surname>
+<given-names>VD.</given-names>
+</string-name>
+<year>2003</year>
+<article-title>Cognitive strategies dependent on the hippocampus and caudate nucleus in human navigation: variability and change with practice</article-title>. <source>J Neurosci</source>
+<volume>23</volume>:<fpage>5945</fpage>–<lpage>5952</lpage>.
+<pub-id pub-id-type="pmid">12843299</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.23-13-05945.2003</pub-id><pub-id pub-id-type="pmcid">PMC6741255</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0027"><mixed-citation publication-type="journal" id="hipo22587-cit-0027">
+<string-name name-style="western">
+<surname>Igloi</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doeller</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berthoz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rondi‐Reig</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N.</given-names>
+</string-name>
+<year>2010</year>
+<article-title>Lateralized human hippocampal activity predicts navigation based on sequence or place memory</article-title>. <source>Proc Natl Acad Sci USA</source>
+<volume>107</volume>:<fpage>14466</fpage>–<lpage>14471</lpage>.
+<pub-id pub-id-type="pmid">20660746</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1004243107</pub-id><pub-id pub-id-type="pmcid">PMC2922562</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0028"><mixed-citation publication-type="journal" id="hipo22587-cit-0028">
+<string-name name-style="western">
+<surname>Kahn</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bingman</surname>
+<given-names>VP.</given-names>
+</string-name>
+<year>2004</year>
+<article-title>Lateralization of spatial learning in the avian hippocampal formation</article-title>. <source>Behav Neurosci</source>
+<volume>118</volume>:<fpage>333</fpage>–<lpage>344</lpage>.
+<pub-id pub-id-type="pmid">15113259</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1037/0735-7044.118.2.333</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0029"><mixed-citation publication-type="journal" id="hipo22587-cit-0029">
+<string-name name-style="western">
+<surname>Kawakami</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shinohara</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kato</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sugiyama</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shigemoto</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ito</surname>
+<given-names>I.</given-names>
+</string-name>
+<year>2003</year>
+<article-title>Asymmetrical allocation of NMDA receptor epsilon 2 subunits in hippocampal circuitry</article-title>. <source>Science</source>
+<volume>300</volume>:<fpage>990</fpage>–<lpage>994</lpage>.
+<pub-id pub-id-type="pmid">12738868</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1082609</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0030"><mixed-citation publication-type="journal" id="hipo22587-cit-0030">
+<string-name name-style="western">
+<surname>Kjelstrup</surname>
+<given-names>KB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Solstad</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brun</surname>
+<given-names>VH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hafting</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leutgeb</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witter</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>EI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>M‐B.</given-names>
+</string-name>
+<year>2008</year>
+<article-title>Finite scale of spatial representation in the hippocampus</article-title>. <source>Science</source>
+<volume>321</volume>:<fpage>140</fpage>–<lpage>143</lpage>.
+<pub-id pub-id-type="pmid">18599792</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1157086</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0031"><mixed-citation publication-type="journal" id="hipo22587-cit-0031">
+<string-name name-style="western">
+<surname>Klur</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muller</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Vasconcelos</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ballard</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopez</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galani</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Certa</surname>
+<given-names>U</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cassel</surname>
+<given-names>JC.</given-names>
+</string-name>
+<year>2009</year>
+<article-title>Hippocampal‐dependent spatial memory functions might be lateralized in rats: An Approach combining gene expression profiling and reversible inactivation</article-title>. <source>Hippocampus</source>
+<volume>19</volume>:<fpage>800</fpage>–<lpage>816</lpage>.
+<pub-id pub-id-type="pmid">19235229</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hipo.20562</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0032"><mixed-citation publication-type="journal" id="hipo22587-cit-0032">
+<string-name name-style="western">
+<surname>Knierim</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hargreaves</surname>
+<given-names>EL.</given-names>
+</string-name>
+<year>2006</year>
+<article-title>Hippocampal place cells: Parallel input streams, subregional processing, and implications for episodic memory</article-title>. <source>Hippocampus</source>
+<volume>16</volume>:<fpage>755</fpage>–<lpage>764</lpage>.
+<pub-id pub-id-type="pmid">16883558</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hipo.20203</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0033"><mixed-citation publication-type="journal" id="hipo22587-cit-0033">
+<string-name name-style="western">
+<surname>Kumaran</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA.</given-names>
+</string-name>
+<year>2007</year>
+<article-title>Match mismatch processes underlie human hippocampal responses to associative novelty</article-title>. <source>J Neurosci</source>
+<volume>27</volume>:<fpage>8517</fpage>–<lpage>8524</lpage>.
+<pub-id pub-id-type="pmid">17687029</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.1677-07.2007</pub-id><pub-id pub-id-type="pmcid">PMC2572808</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0034"><mixed-citation publication-type="journal" id="hipo22587-cit-0034">
+<string-name name-style="western">
+<surname>Lehn</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steffenach</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Strien</surname>
+<given-names>NM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Veltman</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witter</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haberg</surname>
+<given-names>AK.</given-names>
+</string-name>
+<year>2009</year>
+<article-title>A specific role of the human hippocampus in recall of temporal sequences</article-title>. <source>J Neurosci</source>
+<volume>29</volume>:<fpage>3475</fpage>–<lpage>3484</lpage>.
+<pub-id pub-id-type="pmid">19295153</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.5370-08.2009</pub-id><pub-id pub-id-type="pmcid">PMC6665256</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0035"><mixed-citation publication-type="journal" id="hipo22587-cit-0035">
+<string-name name-style="western">
+<surname>Leutgeb</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leutgeb</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barnes</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>EI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McNaughton</surname>
+<given-names>BL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>MB.</given-names>
+</string-name>
+<year>2005</year>
+<article-title>Independent codes for spatial and episodic memory in hippocampal neuronal ensembles</article-title>. <source>Science</source>
+<volume>309</volume>:<fpage>619</fpage>–<lpage>623</lpage>.
+<pub-id pub-id-type="pmid">16040709</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1114037</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0036"><mixed-citation publication-type="journal" id="hipo22587-cit-0036">
+<string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frith</surname>
+<given-names>CD.</given-names>
+</string-name>
+<year>2003</year>
+<article-title>Lateral asymmetry in the hippocampal response to the remoteness of autobiographical memories</article-title>. <source>J Neurosci</source>
+<volume>23</volume>:<fpage>5302</fpage>–<lpage>5307</lpage>.
+<pub-id pub-id-type="pmid">12832555</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.23-12-05302.2003</pub-id><pub-id pub-id-type="pmcid">PMC6741182</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0037"><mixed-citation publication-type="journal" id="hipo22587-cit-0037">
+<string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Donnett</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frackowiak</surname>
+<given-names>RSJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frith</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Keefe</surname>
+<given-names>J.</given-names>
+</string-name>
+<year>1998</year>
+<article-title>Knowing where and getting there: A human navigation network</article-title>. <source>Science</source>
+<volume>280</volume>:<fpage>921</fpage>–<lpage>924</lpage>.
+<pub-id pub-id-type="pmid">9572740</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.280.5365.921</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0038"><mixed-citation publication-type="journal" id="hipo22587-cit-0038">
+<string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gadian</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnsrude</surname>
+<given-names>IS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Good</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ashburner</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frackowiak</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frith</surname>
+<given-names>CD.</given-names>
+</string-name>
+<year>2000</year>
+<article-title>Navigation‐related structural change in the hippocampi of taxi drivers</article-title>. <source>Proc Nat Acad Sci USA</source>
+<volume>97</volume>:<fpage>4398</fpage>–<lpage>4403</lpage>.
+<pub-id pub-id-type="pmid">10716738</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.070039597</pub-id><pub-id pub-id-type="pmcid">PMC18253</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0039"><mixed-citation publication-type="journal" id="hipo22587-cit-0039">
+<string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mummery</surname>
+<given-names>CJ.</given-names>
+</string-name>
+<year>1999</year>
+<article-title>Differential modulation of a common memory retrieval network revealed by positron emission tomography</article-title>. <source>Hippocampus</source>
+<volume>9</volume>:<fpage>54</fpage>–<lpage>61</lpage>.
+<pub-id pub-id-type="pmid">10088900</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/(SICI)1098-1063(1999)9:1&lt;54::AID-HIPO6&gt;3.0.CO;2-O</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0040"><mixed-citation publication-type="journal" id="hipo22587-cit-0040">
+<string-name name-style="western">
+<surname>Milner</surname>
+<given-names>B.</given-names>
+</string-name>
+<year>1971</year>
+<article-title>Interhemispheric differences in the localization of psychological processes in man</article-title>. <source>Br Med Bull</source>
+<volume>27</volume>:<fpage>272</fpage>–<lpage>277</lpage>.
+<pub-id pub-id-type="pmid">4937273</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/oxfordjournals.bmb.a070866</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0041"><mixed-citation publication-type="journal" id="hipo22587-cit-0041">
+<string-name name-style="western">
+<surname>Morris</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garrud</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rawlins</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Keefe</surname>
+<given-names>J.</given-names>
+</string-name>
+<year>1982</year>
+<article-title>Place navigation impaired in rats with hippocampal lesions</article-title>. <source>Nature</source>
+<volume>297</volume>:<fpage>681</fpage>–<lpage>683</lpage>.
+<pub-id pub-id-type="pmid">7088155</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/297681a0</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0042"><mixed-citation publication-type="journal" id="hipo22587-cit-0042">
+<string-name name-style="western">
+<surname>Moser</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen</surname>
+<given-names>P.</given-names>
+</string-name>
+<year>1993</year>
+<article-title>Spatial‐learning impairment parallels the magnitude of dorsal hippocampal‐lesions, but is hardly present following ventral lesions</article-title>. <source>J Neurosci</source>
+<volume>13</volume>:<fpage>3916</fpage>–<lpage>3925</lpage>.
+<pub-id pub-id-type="pmid">8366351</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.13-09-03916.1993</pub-id><pub-id pub-id-type="pmcid">PMC6576447</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0043"><mixed-citation publication-type="journal" id="hipo22587-cit-0043">
+<string-name name-style="western">
+<surname>O'Keefe</surname>
+<given-names>J.</given-names>
+</string-name>
+<year>1976</year>
+<article-title>Place units in the hippocampus of the freely moving rat</article-title>. <source>Exp Neurol</source>
+<volume>51</volume>:<fpage>78</fpage>–<lpage>109</lpage>.
+<pub-id pub-id-type="pmid">1261644</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0014-4886(76)90055-8</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0044"><mixed-citation publication-type="journal" id="hipo22587-cit-0044">
+<string-name name-style="western">
+<surname>Olman</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inati</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heeger</surname>
+<given-names>DJ.</given-names>
+</string-name>
+<year>2007</year>
+<article-title>The effect of large veins on spatial localization with GE BOLD at 3 T: Displacement, not blurring</article-title>. <source>Neuroimage</source>
+<volume>34</volume>:<fpage>1126</fpage>–<lpage>1135</lpage>.
+<pub-id pub-id-type="pmid">17157534</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuroimage.2006.08.045</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0045"><mixed-citation publication-type="journal" id="hipo22587-cit-0045">
+<string-name name-style="western">
+<surname>Pestilli</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carrasco</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heeger</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gardner</surname>
+<given-names>JL.</given-names>
+</string-name>
+<year>2011</year>
+<article-title>Attentional enhancement via selection and pooling of early sensory responses in human visual cortex</article-title>. <source>Neuron</source>
+<volume>72</volume>:<fpage>832</fpage>–<lpage>846</lpage>.
+<pub-id pub-id-type="pmid">22153378</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2011.09.025</pub-id><pub-id pub-id-type="pmcid">PMC3264681</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0046"><mixed-citation publication-type="journal" id="hipo22587-cit-0046">
+<string-name name-style="western">
+<surname>Pruessner</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serles</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pruessner</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>DL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kabani</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lupien</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>
+<given-names>AC.</given-names>
+</string-name>
+<year>2000</year>
+<article-title>Volumetry of hippocampus and amygdala with high‐resolution MRI and three‐dimensional analysis software: Minimizing the discrepancies between laboratories</article-title>. <source>Cereb Cortex</source>
+<volume>10</volume>:<fpage>433</fpage>–<lpage>442</lpage>.
+<pub-id pub-id-type="pmid">10769253</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/cercor/10.4.433</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0047"><mixed-citation publication-type="journal" id="hipo22587-cit-0047">
+<string-name name-style="western">
+<surname>Rugg</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vilberg</surname>
+<given-names>KL.</given-names>
+</string-name>
+<year>2013</year>
+<article-title>Brain networks underlying episodic memory retrieval</article-title>. <source>Curr Opin Neurobiol</source>
+<volume>23</volume>:<fpage>255</fpage>–<lpage>260</lpage>.
+<pub-id pub-id-type="pmid">23206590</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.conb.2012.11.005</pub-id><pub-id pub-id-type="pmcid">PMC3594562</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0048"><mixed-citation publication-type="journal" id="hipo22587-cit-0048">
+<string-name name-style="western">
+<surname>Schendan</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Searl</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melrose</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stern</surname>
+<given-names>CE.</given-names>
+</string-name>
+<year>2003</year>
+<article-title>An fMRI study of the role of the medial temporal lobe in implicit and explicit sequence learning</article-title>. <source>Neuron</source>
+<volume>37</volume>:<fpage>1013</fpage>–<lpage>1025</lpage>.
+<pub-id pub-id-type="pmid">12670429</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0896-6273(03)00123-5</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0049"><mixed-citation publication-type="journal" id="hipo22587-cit-0049">
+<string-name name-style="western">
+<surname>Shallice</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fletcher</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frith</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grasby</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frackowiak</surname>
+<given-names>RSJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dolan</surname>
+<given-names>RJ.</given-names>
+</string-name>
+<year>1994</year>
+<article-title>Brain‐regions associated with acquisition and retrieval of verbal episodic memory</article-title>. <source>Nature</source>
+<volume>368</volume>:<fpage>633</fpage>–<lpage>635</lpage>.
+<pub-id pub-id-type="pmid">8145849</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/368633a0</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0050"><mixed-citation publication-type="journal" id="hipo22587-cit-0050">
+<string-name name-style="western">
+<surname>Shinohara</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hosoya</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamasaki</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmed</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hattori</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eguchi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamaguchi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miyakawa</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirase</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shigemoto</surname>
+<given-names>R.</given-names>
+</string-name>
+<year>2012</year>
+<article-title>Right‐hemispheric dominance of spatial memory in split‐brain mice</article-title>. <source>Hippocampus</source>
+<volume>22</volume>:<fpage>117</fpage>–<lpage>121</lpage>.
+<pub-id pub-id-type="pmid">21069782</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hipo.20886</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0051"><mixed-citation publication-type="journal" id="hipo22587-cit-0051">
+<string-name name-style="western">
+<surname>Shmuel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yacoub</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chaimow</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Logothetis</surname>
+<given-names>NK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ugurbil</surname>
+<given-names>K.</given-names>
+</string-name>
+<year>2007</year>
+<article-title>Spatio‐temporal point‐spread function of fMRI signal in human gray matter at 7 Tesla</article-title>. <source>Neuroimage</source>
+<volume>35</volume>:<fpage>539</fpage>–<lpage>552</lpage>.
+<pub-id pub-id-type="pmid">17306989</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuroimage.2006.12.030</pub-id><pub-id pub-id-type="pmcid">PMC2989431</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0052"><mixed-citation publication-type="journal" id="hipo22587-cit-0052">
+<string-name name-style="western">
+<surname>Spiers</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartley</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vargha‐Khadem</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Keefe</surname>
+<given-names>J.</given-names>
+</string-name>
+<year>2001a</year>
+<article-title>Bilateral hippocampal pathology impairs topographical and episodic memory but not visual pattern matching</article-title>. <source>Hippocampus</source>
+<volume>11</volume>:<fpage>715</fpage>–<lpage>725</lpage>.
+<pub-id pub-id-type="pmid">11811666</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hipo.1087</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0053"><mixed-citation publication-type="journal" id="hipo22587-cit-0053">
+<string-name name-style="western">
+<surname>Spiers</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maguire</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baxendale</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartley</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Keefe</surname>
+<given-names>J.</given-names>
+</string-name>
+<year>2001b</year>
+<article-title>Unilateral temporal lobectomy patients show lateralized topographical and episodic memory deficits in a virtual town</article-title>. <source>Brain</source>
+<volume>124</volume>:<fpage>2476</fpage>–<lpage>2489</lpage>.
+<pub-id pub-id-type="pmid">11701601</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/brain/124.12.2476</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0054"><mixed-citation publication-type="journal" id="hipo22587-cit-0054">
+<string-name name-style="western">
+<surname>Stern</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Corkin</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gonzalez</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guimaraes</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jennings</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carr</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sugiura</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vedantham</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosen</surname>
+<given-names>BR.</given-names>
+</string-name>
+<year>1996</year>
+<article-title>The hippocampal formation participates in novel picture encoding: Evidence from functional magnetic resonance imaging</article-title>. <source>Proc Natl Acad Sci USA</source>
+<volume>93</volume>:<fpage>8660</fpage>–<lpage>8665</lpage>.
+<pub-id pub-id-type="pmid">8710927</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.93.16.8660</pub-id><pub-id pub-id-type="pmcid">PMC38729</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0055"><mixed-citation publication-type="journal" id="hipo22587-cit-0055">
+<string-name name-style="western">
+<surname>Strange</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witter</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lein</surname>
+<given-names>ES</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moser</surname>
+<given-names>EI.</given-names>
+</string-name>
+<year>2014</year>
+<article-title>Functional organization of the hippocampal longitudinal axis</article-title>. <source>Nat Rev Neurosci</source>
+<volume>15</volume>:<fpage>655</fpage>–<lpage>669</lpage>.
+<pub-id pub-id-type="pmid">25234264</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrn3785</pub-id></mixed-citation></ref><ref id="hipo22587-bib-0056"><mixed-citation publication-type="journal" id="hipo22587-cit-0056">
+<string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schacter</surname>
+<given-names>DL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rotte</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koutstaal</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maril</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dale</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosen</surname>
+<given-names>BR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buckner</surname>
+<given-names>RL.</given-names>
+</string-name>
+<year>1998</year>
+<article-title>Building memories: Remembering and forgetting of verbal experiences as predicted by brain activity</article-title>. <source>Science</source>
+<volume>281</volume>:<fpage>1188</fpage>–<lpage>1191</lpage>.
+<pub-id pub-id-type="pmid">9712582</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.281.5380.1188</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,1315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Resistance exercise improves hippocampus-dependent memory</title>
+				<funder>
+					<orgName type="full">CNPq</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Centro de Estudos em Psicobiologia e Exercício</orgName>
+					<orgName type="abbreviated">CEPE</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Centro de Estudo Multidisciplinar em Sonolência e Acidentes</orgName>
+					<orgName type="abbreviated">CEMSA</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Centro de Pesquisa, Inovação e Difusão (CEPID-Sleep</orgName>
+				</funder>
+				<funder ref="#_Nxnz2rY">
+					<orgName type="full">FAPESP</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Associação Fundo de Incentivo à Pesquisa</orgName>
+					<orgName type="abbreviated">AFIP</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Cassilhas</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Centro de Estudos em Psicobiologia e Exercício</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Departamento de Psicobiologia</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Departamento de Bioquímica</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Venâncio</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Departamento de Psicobiologia</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">M</forename><forename type="middle">G M</forename><surname>Oliveira</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Departamento de Psicobiologia</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">S</forename><surname>Tufik</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Departamento de Psicobiologia</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>De Mello</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Centro de Estudos em Psicobiologia e Exercício</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Departamento de Psicobiologia</orgName>
+								<orgName type="institution">Universidade Federal de São Paulo</orgName>
+								<address>
+									<settlement>São Paulo</settlement>
+									<region>SP</region>
+									<country key="BR">Brasil</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Faculdade</forename><surname>De Medicina De Ribeirão</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Explore High -Performance MS Orbitrap Technology In Proteomics &amp; Metabolomics</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Preto</forename><surname>Campus</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Explore High -Performance MS Orbitrap Technology In Proteomics &amp; Metabolomics</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ribeirão</forename><surname>Preto</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Explore High -Performance MS Orbitrap Technology In Proteomics &amp; Metabolomics</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Resistance exercise improves hippocampus-dependent memory</title>
+					</analytic>
+					<monogr>
+						<idno type="ISSN">1414-431X</idno>
+					</monogr>
+					<idno type="MD5">27EBD3294B4B153FB0B6BD6F14DAFD47</idno>
+					<idno type="DOI">10.1590/S0100-879X2012007500138</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Physical exercise</term>
+					<term>Passive avoidance</term>
+					<term>Insulin-like growth factor 1</term>
+					<term>Resistance training</term>
+					<term>Hippocampus</term>
+					<term>Memory</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="2,70.87,277.19,470.27,8.85;2,70.87,287.19,470.30,8.85;2,70.87,297.19,470.23,8.85;2,70.87,307.19,470.26,8.85;2,70.87,317.19,470.27,8.85;2,70.87,327.19,470.27,8.85;2,70.87,337.19,470.25,8.85;2,70.87,347.19,470.26,8.85;2,70.87,357.19,470.25,8.85;2,70.87,367.19,470.25,8.85;2,70.87,377.19,470.27,8.85;2,70.87,387.19,470.25,8.85;2,70.87,397.19,470.27,8.85;2,70.87,407.19,144.56,8.85">It has been demonstrated that resistance exercise improves cognitive functions in humans. Thus, an animal model that mimics this phenomenon can be an important tool for studying the underlying neurophysiological mechanisms. Here, we tested if an animal model for resistance exercise was able to improve the performance in a hippocampus-dependent memory task. In addition, we also evaluated the level of insulin-like growth factor 1/insulin growth factor receptor (IGF-1/IGF-1R), which plays pleiotropic roles in the nervous system. Adult male Wistar rats were divided into three groups (N = 10 for each group): control, SHAM, and resistance exercise (RES). The RES group was submitted to 8 weeks of progressive resistance exercise in a vertical ladder apparatus, while the SHAM group was left in the same apparatus without exercising. Analysis of a cross-sectional area of the flexor digitorum longus muscle indicated that this training period was sufficient to cause muscle fiber hypertrophy. In a step-through passive avoidance task (PA), the RES group presented a longer latency than the other groups on the test day. We also observed an increase of 43 and 94% for systemic and hippocampal IGF-1 concentration, respectively, in the RES group compared to the others. A positive correlation was established between PA performance and systemic IGF-1 (r = 0.46, P &lt; 0.05). Taken together, our data indicate that resistance exercise improves the hippocampus-dependent memory task with a concomitant increase of IGF-1 level in the rat model. This model can be further explored to better understand the effects of resistance exercise on brain functions.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,70.87,458.24,64.16,12.01">Introduction</head><p coords="2,70.87,689.13,419.08,8.33;2,70.87,698.73,107.26,8.33;2,70.87,717.93,245.46,8.33;2,85.04,482.07,213.87,9.37;2,70.87,493.27,228.04,9.37;2,70.87,504.47,228.07,9.37;2,70.87,515.67,228.03,9.37;2,70.87,526.87,164.80,9.37;2,248.54,526.87,50.39,9.37;2,70.87,538.07,228.02,9.37;2,70.87,549.27,228.05,9.37;2,70.87,560.47,14.51,9.37;2,105.79,560.47,3.58,9.37">Correspondence: M.T. Mello, Rua Francisco de Castro, 93, 04020-050 São Paulo, SP, Brasil. Fax: +55-11-5572-0177. E-mail: tmello@demello.net.br Received March 1, 2012. Accepted August 14, 2012. Available online <ref type="bibr">August 31, 2012</ref><ref type="bibr">. Published December 17, 2012.</ref> The recent literature has reported that resistance exercise may be a promising intervention for some chronic diseases. For instance, bone mineral density, power, muscle mass, muscle strength, and functional abilities can be enhanced by this type of exercise <ref type="bibr" target="#b0">(1)</ref>. In addition, a number of studies performed in humans have suggested that resistance training improves several aspects of cognition <ref type="bibr" target="#b1">(2)</ref><ref type="bibr" target="#b2">(3)</ref><ref type="bibr" target="#b3">(4)</ref><ref type="bibr" target="#b4">(5)</ref>.</p><p coords="2,85.04,571.67,213.87,9.37;2,70.87,582.87,228.04,9.37;2,70.87,594.07,228.03,9.37;2,70.87,605.27,228.05,9.37;2,70.87,616.47,23.00,9.37;2,107.06,616.47,191.84,9.37;2,70.87,627.67,228.04,9.37;2,70.87,638.87,100.67,9.37;2,184.37,638.87,114.53,9.37;2,70.87,650.07,228.05,9.37;2,313.09,482.07,169.07,9.37;2,502.17,482.07,3.50,9.37">Our group showed that resistance training for 24 weeks induced explicit long-term memory, working memory and executive function in elderly individuals with a significant increase in systemic insulin-like growth factor 1 (IGF-1) levels <ref type="bibr" target="#b4">(5)</ref>. A similar increase of systemic IGF-1 in elderly subjects submitted to resistance training has also been reported in another study <ref type="bibr" target="#b5">(6)</ref>. Moreover, peripheral IGF-1 level appears to positively correlate with cognitive perfor-mance, especially in the elderly population <ref type="bibr" target="#b6">(7,</ref><ref type="bibr" target="#b7">8)</ref>.</p><p coords="2,327.26,493.27,213.88,9.37;2,313.09,504.47,228.05,9.37;2,313.09,515.67,228.07,9.37;2,313.09,526.87,228.03,9.37;2,313.09,538.07,228.04,9.37;2,313.09,549.27,201.91,9.37;2,527.68,549.27,13.45,9.37;2,313.09,560.47,228.04,9.37;2,313.09,571.67,228.04,9.37;2,313.09,582.87,228.03,9.37;2,313.09,594.07,164.06,9.37;2,494.45,594.07,3.70,9.37">These findings suggest that circulating IGF-1 contributes to the neuronal plasticity induced by resistance training. Indeed, studies have shown that peripheral IGF-1 can cross the brain blood barrier and play roles as a neurotrophic factor, particularly in the hippocampus, activating various central mechanisms related to cognitive processes <ref type="bibr" target="#b8">(9)</ref>. In addition to the systemic source, locally expressed IGF-1 and its receptor (IGF-1R) in the hippocampus can also play a part in neuroplastic changes induced by voluntary physical exercise as shown by Ding et al. <ref type="bibr" target="#b9">(10)</ref>.</p><p coords="2,327.26,605.27,213.87,9.37;2,313.09,616.47,228.05,9.37;2,313.09,627.67,228.04,9.37;2,313.09,638.87,228.03,9.37;2,313.09,650.07,228.03,9.37;3,476.17,745.88,64.96,7.29;3,70.87,746.16,72.10,7.29;3,158.39,746.16,15.57,7.29;3,70.87,112.47,228.04,9.37;3,70.87,123.67,228.03,9.37;3,70.87,134.87,228.05,9.37;3,70.87,146.07,86.54,9.37;3,174.19,146.07,3.57,9.37">Whereas the positive impact of resistance exercise on cognitive functions is evident in humans, its driving neurophysiological mechanisms remain unclear, although IGF-1 appears to be one of the mediators. Thorough investigation of these beneficial effects may not only bring new insight <ref type="url" target="www.bjournal.com.br">www.bjournal.com.br</ref> Braz J Med Biol Res 45 <ref type="bibr" target="#b13">(12)</ref> 2012 into the communication between central nervous system and body parts, but may also provide valuable information for the development of novel therapeutic strategies for neurological diseases <ref type="bibr" target="#b10">(11)</ref>.</p><p coords="3,85.04,157.27,213.88,9.37;3,70.87,168.47,228.03,9.37;3,70.87,179.67,228.04,9.37;3,70.87,190.87,76.61,9.37;3,164.37,190.87,134.54,9.37;3,70.87,202.07,228.06,9.37;3,70.87,213.27,228.04,9.37;3,70.87,224.47,228.05,9.37;3,70.87,235.67,228.04,9.37;3,70.87,246.87,228.04,9.37;3,70.87,258.07,173.55,9.37">Improved muscle strength and hypertrophy observed in humans after resistance exercise can be reproduced in rodent models using several distinct apparatuses for resistance exercise <ref type="bibr" target="#b13">(12)</ref>. However, the effect of resistance exercise on brain functions has not been evaluated in these models. Thus, the objective of the present study was to validate an animal model for resistance exercise (in rats), capable of improving the performance in hippocampusdependent memory tasks and also to correlate memory task performance with IGF-1/IGF-1R levels.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,70.87,279.04,112.46,12.01">Material and Methods</head><p coords="3,85.04,302.87,213.92,9.37;3,70.87,314.07,228.02,9.37;3,70.87,325.27,228.04,9.37;3,70.87,336.47,228.04,9.37;3,70.87,347.67,228.02,9.37;3,70.87,358.87,168.07,9.37">All animal procedures followed the National Institutes of Health Guide for the Care and Use of Laboratory Animals (Publication No. 85-23, revised 1985), approved by the Ethics Committee of UNIFESP (License No. 0778/07) and were performed under adherence to the American College of Sports Medicine animal care standards.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,70.87,381.27,51.02,9.83">Animal care</head><p coords="3,85.04,392.47,213.87,9.37;3,70.87,403.67,228.05,9.37;3,70.87,414.87,228.06,9.37;3,70.87,426.07,228.04,9.37;3,70.87,437.27,228.11,9.37;3,70.87,448.47,228.03,9.37;3,70.87,459.67,228.03,9.37;3,70.87,470.87,228.02,9.37;3,70.87,482.07,228.05,9.37;3,70.87,493.27,140.07,9.37;3,228.24,493.27,3.70,9.37">Wistar rats, 90 days old, were provided by the "Centro de Desenvolvimento de Modelos Experimentais para Medicina e Biologia" (CEDEME), Universidade Federal de São Paulo. The animals were housed in groups of 5 in standard polypropylene cages. Room temperature was maintained at 22° ± 1°C and relative humidity at 55 ± 3%. Animals were kept on a 12:12-h light-dark schedule (lights on at 7:00 am) and had free access to food and water. All experimental procedures were performed between 1:00 and 5:00 pm according to established guidelines <ref type="bibr" target="#b14">(13)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,70.87,515.67,204.54,9.83">Familiarization protocol: up ladder performance</head><p coords="3,85.04,526.87,213.76,9.37;3,70.87,538.07,228.02,9.37;3,70.87,549.27,227.98,9.37;3,70.87,560.47,228.02,9.37;3,70.87,571.67,160.64,9.37;3,259.32,571.67,3.68,9.37">Before any manipulations or resistance training, all animals were submitted to a familiarization session named "up ladder performance" on an 80° inclined vertical ladder apparatus (110 x 18 cm) with 2-cm grid steps. A housing chamber (25 x 25 x 20 cm) was located at the top of the ladder <ref type="bibr" target="#b13">(12,</ref><ref type="bibr" target="#b15">14)</ref>.</p><p coords="3,85.04,582.87,213.87,9.37;3,70.87,594.07,228.11,9.37;3,70.87,605.27,228.03,9.37;3,70.87,616.47,228.05,9.37;3,70.87,627.67,228.06,9.37;3,70.87,638.87,228.05,9.37;3,70.87,650.07,228.03,9.37;3,70.87,661.27,228.03,9.37;3,70.87,672.47,228.03,9.37;3,70.87,683.67,228.05,9.37;3,70.87,694.87,228.03,9.37;3,70.87,706.07,228.05,9.37;3,70.87,717.27,171.57,9.37">The familiarization protocol consisted of three trials per day for 3 days. During this protocol, the rats were kept in the housing chamber for 60 s, and then placed on the proximal length (35 cm) of the ladder. In the second trial, the rats were placed on the middle length (55 cm) of the ladder. In the last trial, the rats climbed the whole ladder (110 cm), and the time spent climbing was recorded. According to this up ladder performance, the animals were paired and distributed into the following groups: control group (CTRL, N = 10), sham group (SHAM, N = 10), and resistance exercise group (RES, N = 10). This protocol assures that the animals are homogenously distributed into three groups, at least in relation to climbing performance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,313.09,112.47,59.99,9.83">Control group</head><p coords="3,327.26,123.67,213.86,9.37;3,313.09,134.87,228.04,9.37;3,313.09,146.07,109.04,9.37">CTRL animals were left in their home cages throughout the experiment and were handled for 5 min daily, 5 times a week (Monday to Friday).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,313.09,168.47,54.50,9.83">SHAM group</head><p coords="3,327.26,179.67,213.85,9.37;3,313.09,190.87,228.05,9.37;3,313.09,202.07,228.03,9.37;3,313.09,213.27,228.04,9.37;3,313.09,224.47,228.04,9.37;3,313.09,235.67,107.04,9.37">SHAM animals were left at the top of the vertical ladder for 15 min while RES animals exercised on the same apparatus. This procedure was performed 5 times per week (Monday to Friday). This group was included to evaluate possible effect of animal exposure to a novel environment (vertical ladder apparatus).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,313.09,258.07,124.55,9.83">Resistance exercise protocol</head><p coords="3,327.26,269.27,213.87,9.37;3,313.09,280.47,116.03,9.37;3,459.25,280.47,81.87,9.37;3,313.09,291.67,228.10,9.37;3,313.09,302.87,228.04,9.37;3,313.09,314.07,228.03,9.37;3,313.09,325.27,228.03,9.37;3,313.09,336.47,228.02,9.37;3,313.09,347.67,228.09,9.37;3,313.09,358.87,228.04,9.37;3,313.09,370.07,228.03,9.37;3,313.09,381.27,30.85,9.37;3,355.45,381.27,4.50,9.37">The resistance training protocol was modified from the previously described one <ref type="bibr" target="#b13">(12,</ref><ref type="bibr" target="#b15">14)</ref>. RES animals were submitted to progressive resistance exercise for 8 weeks, 5 times a week (Monday to Friday) using a load that consisted of 50-mL conical tubes attached to 13.5-cm plastic-coated steel cable fixed by a coastlock snap swivel. The load was fixed on the tail of the rats using a Scotch 23 rubber tape (Scotch 3M, USA). For each climb, the animals had to make 8-12 repetitive dynamic movements to reach the housing chamber. The resistance exercise protocol is presented in Table <ref type="table">S1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,313.09,403.67,100.56,9.83">Passive avoidance task</head><p coords="3,327.26,414.87,213.87,9.37;3,313.09,426.07,228.05,9.37;3,313.09,437.27,228.03,9.37;3,313.09,448.47,228.04,9.37;3,313.09,459.67,228.04,9.37;3,313.09,470.87,228.03,9.37;3,313.09,482.07,228.05,9.37;3,313.09,493.27,228.02,9.37;3,313.09,504.47,228.04,9.37;3,313.09,515.67,228.04,9.37;3,313.09,526.87,228.04,9.37;3,313.09,538.07,228.03,9.37;3,313.09,549.27,228.05,9.37;3,313.09,560.47,228.04,9.37;3,313.09,571.67,228.04,9.37;3,313.09,582.87,228.04,9.37;3,313.09,594.07,228.05,9.37;3,313.09,605.27,228.04,9.37;3,313.09,616.47,136.36,9.37;3,480.52,616.47,60.60,9.37;3,313.09,627.67,98.55,9.37">Twenty-four hours after the last training session, the animals were submitted to a step-through passive avoidance (PA) task. The PA apparatus consisted of two acrylic boxes, each measuring 21 x 26 x 27.5 cm, connected by a sliding door. A box with white acrylic walls was designated as the safe compartment, whereas the other black acrylic box was the aversive compartment. The floor of the apparatus consisted of parallel metal rods (0.4 cm in diameter), separated by a distance of 1.2 cm from each other, and connected to an electric shock generator. During the task training, each animal was placed in the safe compartment with the sliding door closed. Ten seconds later, the door was opened. As soon as the animal crossed to the aversive compartment with its four paws, the door was closed and the animal received one footshock (0.6 mA/1 s). The latency to cross into the black chamber was measured in seconds. In the test phase, 24 h later, the animals were subjected to the same test and the latency to move to the aversive chamber was measured <ref type="bibr" target="#b16">(15,</ref><ref type="bibr" target="#b17">16)</ref>. The maximal latency was set at 540 s.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,313.09,650.07,141.89,9.83">Tissue collection and processing</head><p coords="3,327.26,661.27,213.87,9.37;3,313.09,672.47,228.02,9.37;3,313.09,683.67,228.04,9.37;3,313.09,694.87,227.95,9.37;3,313.09,706.07,228.04,9.37;3,313.09,717.27,228.05,9.37;4,70.87,112.47,228.03,9.37;4,70.87,123.67,228.37,9.37;4,70.87,134.87,228.02,9.37;4,70.87,146.07,228.03,9.37;4,70.87,157.27,228.03,9.37;4,70.87,168.47,121.15,9.37">Twenty-four hours after the memory task, the rats were euthanized by decapitation. The trunk blood was collected into dry tubes and centrifuged (3500 g, 10 min) for serum collection. The hippocampus and the striated skeletal muscle flexor digitorum longus muscle (FDL, an ankle extensor muscle that participates in the climbing move-ment) of the right leg were dissected. The hippocampus was immediately frozen in liquid nitrogen, and each FDL muscle was entirely removed and coated with embedding medium (Tissue-Tek OCT, Miles Inc., USA) and immersed in liquid nitrogen-cooled isopentane. All tissues and serum were stored at -80°C until use.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,70.87,190.87,227.56,9.83;4,70.87,202.07,31.01,9.83">Measurement of fiber cross-sectional area of the FDL muscle</head><p coords="4,85.04,213.27,213.92,9.37;4,70.87,224.47,228.02,9.37;4,70.87,235.67,228.04,9.37;4,70.87,246.87,228.03,9.37;4,70.87,258.07,228.03,9.37;4,70.87,269.27,228.03,9.37;4,70.87,280.47,228.05,9.37;4,70.87,291.67,227.98,9.37;4,70.87,302.87,228.04,9.37;4,70.87,314.07,176.02,9.37">Transverse sections (8-µM thick) were cut from the midbelly of the flexor muscle in a cryostat at -20°C, melted onto poly-L-lysine coated microscopic slides (Superfrost, Fisher Scientific, USA) and stained with Meyer's hematoxylineosin (H&amp;E). Digital images of H&amp;E-stained sections were obtained with an Olympus bright field microscope BX50, fitted with a DP71 camera (USA) with a 40X objective. Blind analysis of the cross-sectional area of 100 fibers per muscle sample was performed using the Axio Vision 4.6 software (Carl Zeiss MicroImaging GmbH, Germany).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,70.87,336.47,84.02,9.83">IGF-1 measurement</head><p coords="4,85.04,347.67,213.87,9.37;4,70.87,358.87,228.03,9.37;4,70.87,370.07,119.82,9.37;4,208.70,370.07,90.22,9.37;4,70.87,381.27,228.08,9.37;4,70.87,392.47,227.92,9.37;4,70.87,403.67,228.03,9.37;4,70.87,414.87,228.03,9.37;4,70.87,426.07,228.06,9.37;4,70.87,437.27,228.06,9.37;4,70.87,448.47,220.62,9.37">The hippocampus was homogenized as described elsewhere (17) and the total protein content was determined by the method of Lowry et al. <ref type="bibr" target="#b19">(18)</ref>. The concentration of systemic and hippocampal IGF-1 was measured (in serum) using an immunoradiometric assay kit for IGF-1 (IRMA IGF-1 A15729, Immunotech, France) according to manufacturer specifications. Human recombinant IGF-1 was provided for the standard curve, which was not appropriate for rat samples. Thus, the IGF-1 levels in the SHAM and RES groups are reported as percentage of the control mean.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,70.87,470.87,80.54,9.83">Statistical analysis</head><p coords="4,85.04,482.07,213.88,9.37;4,70.87,493.27,228.03,9.37;4,70.87,504.47,171.21,9.37;4,70.87,515.67,171.22,9.37;4,70.87,526.87,171.20,9.37;4,70.87,538.07,171.23,9.37;4,70.87,549.27,171.21,9.37;4,70.87,560.47,171.20,9.37;4,70.87,571.67,171.21,9.37;4,70.87,582.87,171.21,9.37;4,70.87,594.07,171.22,9.37;4,70.87,605.27,171.21,9.37;4,70.87,616.47,171.20,9.37;4,70.87,627.67,51.96,9.37">The Statistica software (Statsoft, USA) was used for all statistical analyses. The Shapiro-Wilk W-test was used to determine normality. For the parametric variables (latency on the day of the PA test; muscle fiber cross-sectional area), one-way ANOVA was used, followed by the Tukey test. The Kruskal-Wallis test was used for the nonparametric variables (systemic and hippocampal IGF-1 and hippocampal IGF-1R). The Spearman correlation coefficient between PA performance and systemic IGF-1 was calculated. The level of significance was set at 5%, and data are reported as means ± SD.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,70.87,648.64,39.73,12.01">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,70.87,672.47,136.55,9.83;4,70.87,683.67,102.88,9.83">Effect of progressive resistance exercise on FDL muscle</head><p coords="4,85.04,694.87,157.04,9.37;4,70.87,706.07,171.20,9.37;4,70.87,717.27,160.28,9.37;4,238.34,717.27,3.75,9.37;4,313.09,112.47,228.02,9.37;4,313.09,123.67,228.04,9.37;4,313.09,133.46,228.04,10.78;4,313.09,144.66,228.05,11.82;4,313.09,157.27,228.04,9.37;4,313.09,168.47,49.36,9.37">To ensure the effectiveness of the exercise, we analyzed the cross-sectional area of the FDL muscle. As shown in Figure <ref type="figure" target="#fig_0">1</ref>, the muscle fiber area of the RES group was increased compared to SHAM and CTRL [CTRL = 2753.80 ± 359.54 µm 2 ; SHAM = 2620.57 ± 205.93 µm 2 ; RES = 3711.84 ± 279.45 µm 2 ; F (2,27) = 42.56, P ≤ 0.001], indicating the efficacy of the protocol applied for 8 weeks to cause muscle hypertrophy.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,313.09,190.87,204.58,9.83;4,313.09,202.07,55.52,9.83">Effect of progressive resistance exercise on the memory task</head><p coords="4,327.26,213.27,25.51,9.37;4,363.21,213.27,177.89,9.37;5,70.87,746.16,103.10,7.29;5,70.87,112.47,228.04,9.37;5,70.87,123.67,228.05,9.37;5,70.87,134.87,228.02,9.37;5,70.87,146.07,228.03,9.37;5,70.87,157.27,135.07,10.40">Figure <ref type="figure" target="#fig_1">2</ref> shows the results of the inhibitory avoidance  <ref type="url" target="www.bjournal.com.br">www.bjournal.com.br</ref> Braz J Med Biol Res 45(12) 2012 test, measured by latency to enter the dark compartment on the test day, indicating an improvement of memory in the RES group compared to the other groups [CTRL = 275.50 ± 214.61 s; SHAM = 291.60 ± 134.02 s; RES = 470.30 ± 132.48 s; F (2,27) = 4.64, P ≤ 0.05].</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,70.87,179.67,204.58,9.83;5,70.87,190.87,50.53,9.83">Effect of the progressive resistance exercise on IGF-1 levels</head><p coords="5,85.04,202.07,74.12,9.37;5,173.05,202.07,125.85,9.37;5,70.87,213.27,228.04,9.37;5,70.87,224.47,228.01,9.37;5,79.87,235.67,219.03,9.37;5,70.87,246.87,173.95,9.37">As shown in Figure <ref type="figure">3A</ref> and B, the relative concentration of systemic and hippocampal IGF-1 was increased in the RES group compared to the CTRL and SHAM groups [Figure <ref type="figure">3A</ref>: CTRL = 100 ± 5.81%; SHAM = 95.92 ± 7.12%; RES = 143.40 ± 14.89%; H = 20.39, P ≤ 0.001].</p><p coords="5,70.87,258.07,28.01,9.37;5,110.36,258.07,134.48,9.37;5,70.87,269.27,173.96,9.37;5,70.87,280.47,173.97,9.37;5,70.87,291.67,173.96,9.37;5,70.87,302.87,174.49,9.37;5,70.87,314.07,45.39,9.37;5,122.38,314.07,122.46,9.37;5,70.87,325.27,173.97,9.37;5,70.87,336.47,157.67,9.37;5,235.20,336.47,9.65,9.37;5,70.87,347.67,173.93,9.37;5,70.87,358.87,170.57,9.37">[Figure <ref type="figure">3B</ref>: CTRL = 100 ± 14.77%; SHAM = 104 ± 20.05%; RES = 194.64 ± 27.76%; H = 19.59, P ≤ 0.001]. Systemic IGF-1 showed a positive correlation with the latency to cross into the dark compartment on the day of the PA test (Figure <ref type="figure">4</ref>; r = 0.46; P ≤ 0.05). Moreover, the concentration of systemic IGF-1 was correlated with hippocampal IGF-1 (Figure <ref type="figure">5</ref>; r = 0.83; P ≤ 0.001), suggesting a relationship between systemic and hippocampal IGF-1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,70.87,379.84,58.69,12.01">Discussion</head><p coords="5,85.04,403.67,159.79,9.37;5,70.87,414.87,173.97,9.37;5,70.87,426.07,173.96,9.37;5,70.87,437.27,174.08,9.37;5,70.87,448.47,174.10,9.37;5,70.87,459.67,174.08,9.37;5,70.87,470.87,174.14,9.37;5,70.87,482.07,174.09,9.37;5,70.87,493.27,143.40,9.37;5,231.41,493.27,13.55,9.37;5,70.87,504.47,174.09,9.37;5,70.87,515.67,174.10,9.37;5,70.87,526.87,73.58,9.37;5,176.27,526.87,68.69,9.37;5,70.87,538.07,174.07,9.37;5,70.87,549.27,174.09,9.37;5,70.87,560.47,136.56,9.37">Resistance training, a type of physical exercise to increase muscle mass, strength by doing repetitive exercises with weights, weight machines, or resistance bands, is one of the most recommended exercises and is applied as a primary intervention for sarcopenia, improvement of physical function, and prevention of functional limitations and muscle weakness in elderly persons <ref type="bibr" target="#b20">(19)</ref>. In addition, there is growing evidence that resistance exercise may be a positive factor for cognitive functions <ref type="bibr" target="#b1">(2,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b21">20)</ref>. Thus, an animal model that mimics the effects of resistance exercise may be an important tool to understand the underlying mechanisms.</p><p coords="5,85.04,571.67,159.90,9.37;5,70.87,582.87,174.11,9.37;5,70.87,594.07,174.09,9.37;5,70.87,605.27,174.10,9.37;5,70.87,616.47,174.09,9.37;5,70.87,627.67,174.42,9.37;5,70.87,638.87,174.12,9.37;5,70.87,650.07,174.09,9.37;5,70.87,661.27,174.09,9.37;5,70.87,672.47,26.51,9.37;5,127.01,672.47,3.88,9.37">The increase of muscle size is referred to as hypertrophy, and this adaptation is one of the most important features associated with resistance exercise training. In the present study, the RES group, which performed progressive resistance training, exhibited FDL muscle fiber hypertrophy. This result confirms the efficacy of the exercise protocol and corroborates other studies that found similar results <ref type="bibr" target="#b13">(12,</ref><ref type="bibr" target="#b15">14)</ref>.</p><p coords="5,85.04,683.67,159.91,9.37;5,70.87,694.87,174.11,9.37;5,70.87,706.07,174.09,9.37;5,70.87,717.27,174.42,9.37;5,313.09,112.47,228.03,9.37;5,313.09,123.67,228.03,9.37;5,313.09,134.87,228.03,9.37;5,313.09,146.07,168.14,9.37;5,524.52,146.07,16.62,9.37;5,313.09,157.27,228.01,9.37;5,313.09,168.47,228.04,9.37;5,313.09,179.67,228.03,9.37;5,313.09,190.87,228.03,9.37;5,313.09,202.07,228.05,9.37;5,313.09,213.27,106.39,9.37;5,422.85,213.27,118.28,9.37;5,313.09,224.47,228.03,9.37;5,313.09,235.67,228.03,9.37;5,259.41,689.15,281.71,8.74;5,259.41,698.75,281.70,8.33;5,259.41,708.35,281.72,8.33;5,259.41,717.95,225.19,8.33">After the intervention period, the RES group took more time to enter the dark compartment on the test day in the inhibitory avoidance task compared to the CTRL and SHAM groups. Similar memory improvement has also been observed in animals submitted to forced treadmill running, swimming or voluntary wheel running protocols, where aerobic metabolism is emphasized <ref type="bibr" target="#b9">(10,</ref><ref type="bibr" target="#b22">(21)</ref><ref type="bibr" target="#b23">(22)</ref><ref type="bibr" target="#b24">(23)</ref><ref type="bibr" target="#b25">(24)</ref><ref type="bibr" target="#b26">(25)</ref><ref type="bibr" target="#b27">(26)</ref><ref type="bibr" target="#b28">(27)</ref><ref type="bibr" target="#b29">(28)</ref>. To the best of our knowledge, ours is the first study that shows the positive impact of progressive resistance exercise on memory using an animal model. Moreover, the properties of this animal model not only reproduced our previous observation showing induction of serum IGF-1 after resistance training in humans ( <ref type="formula">5</ref>), but also demonstrated that hippocampal and systemic IGF-1 increased concomitantly. Similar results were observed in clinical studies showing Figure 4. Correlation between the concentration of systemic insulin-like growth factor-1 (IGF-1, ng/mL) and the latency to enter the dark compartment of the passive avoidance apparatus on the test day. The Spearman rank order correlation test was performed using samples from all groups (N = 30).</p><p coords="6,70.87,112.47,41.95,9.37;6,146.17,112.47,66.38,9.37;6,70.87,123.67,172.63,9.37;6,70.87,134.87,97.52,9.37">that young <ref type="bibr" target="#b30">(29,</ref><ref type="bibr" target="#b31">30)</ref> or elderly people <ref type="bibr" target="#b32">(31,</ref><ref type="bibr" target="#b33">32)</ref> submitted to a resistance protocol had increased systemic IGF-1.</p><p coords="6,85.04,146.07,158.45,9.37;6,70.87,157.27,172.62,9.37;6,70.87,168.47,172.62,9.37;6,70.87,179.67,172.63,9.37;6,70.87,190.87,135.68,9.37;6,222.90,190.87,20.58,9.37;6,70.87,202.07,172.64,9.37;6,70.87,213.27,172.63,9.37;6,70.87,224.47,172.64,9.37;6,70.87,235.67,172.54,9.37;6,70.87,246.87,172.63,9.37;6,70.87,258.07,172.62,9.37;6,70.87,269.27,172.62,9.37;6,70.87,280.47,172.59,9.37;6,70.87,291.67,172.63,9.37;6,70.87,302.87,172.61,9.37;6,70.87,314.07,18.00,9.37;6,120.85,314.07,122.64,9.37;6,70.87,325.27,172.62,9.37;6,70.87,336.47,172.62,9.37;6,70.87,347.67,172.67,9.37;6,70.87,358.87,37.01,9.37;6,125.18,358.87,3.70,9.37">It is well known that blood IGF-1 can cross the blood-brain barrier (33), activate the IGF-1/IGF-1R signaling pathway (34), influence the hippocampal structure and improve cognition and neuroplasticity <ref type="bibr" target="#b36">(35)</ref>. The positive correlations between performance in the PA task and systemic IGF-1 levels and between hippocampal and systemic IGF-1 levels reinforce the idea that circulating IGF-1 has an important role in mediating the effects of resistance exercise on the brain. In fact, the blockage of peripheral IGF-1 prevents running-induced adult neurogenesis, cell proliferation in the dentate gyrus and spine density in basal dendrites of CA1 pyramidal cells <ref type="bibr" target="#b37">(36,</ref><ref type="bibr" target="#b38">37)</ref>. This crosstalk between peripheral and central compartments makes the IGF-1/IGF-1R signaling pathway an interesting therapeutic target for neurological disorders <ref type="bibr" target="#b36">(35)</ref>.</p><p coords="6,85.04,370.07,158.45,9.37;6,70.87,381.27,172.63,9.37;6,70.87,392.47,172.62,9.37;6,70.87,403.67,228.02,9.37;6,70.87,414.87,228.04,9.37;6,70.87,426.07,215.09,9.37">The memory improvement observed in humans after resistance training was reproduced in a rat model with a concomitant increase of systemic and hippocampal IGF-1. This rat model of resistance training opens a new avenue of research in neuroscience related to sports medicine and exercise.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="4,313.09,437.40,227.50,8.74;4,313.09,447.00,227.79,8.33;4,313.09,456.60,227.51,8.33;4,313.09,466.20,227.50,8.33;4,313.09,475.80,227.49,8.33;4,313.09,485.40,227.51,8.33;4,313.09,495.00,41.50,8.33;4,340.70,235.12,198.53,191.45"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Effect of resistance exercise on the cross-sectional area of the rat flexor digitorum longus (FDL) muscle. The FDL muscle fiber cross-sectional area of control (CTRL, N = 10), sham (SHAM, N = 10), and resistance exercise groups (RES, N = 10) was measured after 8 weeks of exercise. Data are reported as means ± SD. *P ≤ 0.001 (one-way ANOVA followed by the Tukey test).</figDesc><graphic coords="4,340.70,235.12,198.53,191.45" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="4,256.25,679.57,284.85,8.74;4,256.25,689.17,284.88,8.33;4,256.25,698.77,284.87,8.33;4,256.25,708.37,284.86,8.33;4,256.25,717.97,182.38,8.33;4,280.17,533.96,240.54,131.12"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Effect of resistance exercise on the passive avoidance test. Latency to enter the dark compartment on the training day and test day of control (CTRL, N = 10), sham (SHAM, N = 10), and resistance exercise groups (RES, N = 10) was measured after 8 weeks of exercise. Data are reported as means ± SD in relation to the CTRL group. *P ≤ 0.001 (Kruskal-Wallis test).</figDesc><graphic coords="4,280.17,533.96,240.54,131.12" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="5,259.01,373.32,282.12,8.74;5,259.01,382.92,282.13,8.33;5,259.01,392.52,282.10,8.33;5,259.01,402.12,282.12,8.33;5,259.01,411.72,208.62,8.33;5,290.89,274.62,249.53,82.50"><head>Figure 3 .Figure 4 .</head><label>34</label><figDesc>Figure 3. Systemic and hippocampal insulin-like growth factor-1 (IGF-1, ng/mL). The concentration of systemic (A) and hippocampal (B) IGF-1 of control (CTRL, N = 10), sham (SHAM, N = 10), and resistance exercise groups (RES, N = 10) was measured after 8 weeks of exercise. Data are reported as means ± SD in relation to the CTRL group. *P ≤ 0.001 (Kruskal-Wallis test)</figDesc><graphic coords="5,290.89,274.62,249.53,82.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="1,0.00,0.58,611.71,164.40"><graphic coords="1,0.00,0.58,611.71,164.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="6,281.44,113.24,255.17,216.41"><graphic coords="6,281.44,113.24,255.17,216.41" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="6,70.87,745.88,64.96,7.29;6,438.03,745.77,103.10,7.29"><p>www.bjournal.com.br Braz J Med Biol Res 45(12) 2012</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p coords="6,313.09,402.24,97.19,12.01;6,327.26,426.07,213.80,9.37;6,313.09,437.27,228.04,9.37;6,313.09,448.47,228.05,9.37;6,313.09,459.67,228.00,9.37;6,313.09,470.87,213.91,9.37">Acknowledgments Research supported by <rs type="funder">FAPESP</rs> (#<rs type="grantNumber">2008/03083-6</rs>), <rs type="funder">CNPq</rs>, <rs type="funder">Associação Fundo de Incentivo à Pesquisa (AFIP)</rs>, <rs type="funder">Centro de Estudos em Psicobiologia e Exercício (CEPE)</rs>, <rs type="funder">Centro de Estudo Multidisciplinar em Sonolência e Acidentes (CEMSA)</rs>, and <rs type="funder">Centro de Pesquisa, Inovação e Difusão (CEPID-Sleep</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_Nxnz2rY">
+					<idno type="grant-number">2008/03083-6</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,70.87,447.04,124.71,12.01">Supplementary material</head><p coords="6,85.04,470.87,21.51,9.37;6,118.06,470.87,4.50,9.37">Table <ref type="table">S1</ref>.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Physical activity and public health: updated recommendation for adults from the American College of Sports Medicine and the American Heart Association</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Haskell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">M</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Pate</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Powell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">N</forename><surname>Blair</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Franklin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Med Sci Sports Exerc</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="1423" to="1434" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Resistance training and executive functions: a 12-month randomized controlled trial</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Liu-Ambrose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">S</forename><surname>Nagamatsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Graf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Beattie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Ashe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Handy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Intern Med</title>
+		<imprint>
+			<biblScope unit="volume">170</biblScope>
+			<biblScope unit="page" from="170" to="178" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Effect of strength and endurance training on cognition in older people</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">Y</forename><surname>Özkaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Aydýn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">N</forename><surname>Toraman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Kýzýlay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Cetinkaya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Sports Sci &amp; Med</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="300" to="313" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The effects of resistance training on well-being and memory in elderly volunteers</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Perrig-Chiello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Perrig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ehrsam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Staehelin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Krings</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Age Ageing</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="469" to="475" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">The impact of resistance exercise on the cognitive function of the elderly</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Cassilhas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">A</forename><surname>Viana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Grassmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Santos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Santos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tufik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Med Sci Sports Exerc</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="1401" to="1407" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Effects of resistance training on insulin-like growth factor-I and IGF binding proteins</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Borst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">De</forename><surname>Hoyos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">V</forename><surname>Garzarella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Vincent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Pollock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">H</forename><surname>Lowenthal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Med Sci Sports Exerc</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="648" to="653" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Insulin-like growth factor-I and cognitive function in healthy older men</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Aleman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Verhaar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>De Haan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">De</forename><surname>Vries</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">R</forename><surname>Samson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Drent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Endocrinol Metab</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="471" to="475" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Insulin-like growth factor I (IGF-I) and cognitive decline in older persons</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Dik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Pluijm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Jonker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Deeg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Z</forename><surname>Lomecky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lips</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Aging</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="573" to="581" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Central actions of liver-derived insulinlike growth factor I underlying its pro-cognitive effects</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Trejo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Piriz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Llorens-Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Fernandez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bolos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Leroith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1118" to="1128" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Insulin-like growth factor I interfaces with brain-derived neurotrophic factor-mediated synaptic plasticity to modulate aspects of exercise-induced cognitive function</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vaynman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Akhavan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ying</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Gomez-Pinilla</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">140</biblScope>
+			<biblScope unit="page" from="823" to="833" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<monogr>
+		<title level="m" type="main">Jardim Figure 5. Correlation between systemic and hippocampal insulin-like growth factor-1 (IGF-1, ng/mL). The Spearman rank order correlation test was performed using samples from all groups (N = 30)</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Arpa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Sanz-Gallego</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Medina-Baez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">V</forename><surname>Portela</surname></persName>
+		</author>
+		<ptr target="www.bjournal.com.br" />
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Braz J Med Biol Res</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">2012</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Subcutaneous insulin-like growth factor-1 treatment in spinocerebellar ataxias: an open label clinical trial</title>
+		<author>
+			<persName><surname>Lb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Torres-Aleman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mov Disord</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="358" to="359" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Effects of ovariectomy and resistance training on MMP-2 activity in skeletal muscle</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prestes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>De Cassia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Shiguemoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Leite</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">B</forename><surname>Pereira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Selistre-De-Araujo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appl Physiol Nutr Metab</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="700" to="706" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<title level="m" type="main">Animal models as ethical tools in biomedical research. 1st edn</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tufik</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+			<publisher>CLR Balieiro Editores</publisher>
+			<pubPlace>São Paulo</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Physiological hypertrophy of the FHL muscle following 8 weeks of progressive resistance exercise in the rat</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Hornberger</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Farrar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Can J Appl Physiol</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="16" to="31" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Deficits in avoidance responding after paradoxical sleep deprivation are not associated with altered [ 3 H] pirenzepine binding to M1 muscarinic receptors in rat brain</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Moreira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Hipolide</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Nobrega</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">F</forename><surname>Bueno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tufik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Oliveira</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">977</biblScope>
+			<biblScope unit="page" from="31" to="37" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Oxidative stress induced by intense and exhaustive exercise impairs murine cognitive function</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Rosa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Aboulafia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">L</forename><surname>Nouailhetas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Oliveira</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="1820" to="1826" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Effects of nonstrangulated small bowel obstruction on intestinal histology, insulin-like growth factor-I level, antioxidants, and lipid peroxidation in rats</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">F</forename><surname>Ozguner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Savas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ozguner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Delibas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Saudi Med J</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="405" to="407" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Protein measurement with the Folin phenol reagent</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">H</forename><surname>Lowry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Rosebrough</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Farr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Randall</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">193</biblScope>
+			<biblScope unit="page" from="265" to="275" />
+			<date type="published" when="1951">1951</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Sarcopenia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clin Geriatr Med</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="331" to="346" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Exploring the dose-response relationship between resistance exercise intensity and cognitive function</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">K</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Etnier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Sport Exerc Psychol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="640" to="656" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Effects of treadmill running on mid-term memory and swim speed in the rat with Morris water maze test</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Alaei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Moloudi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Sarkaki</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Bodyw Mov Ther</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="72" to="75" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Long-term regular exercise promotes memory and learning in young but not in older rats</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Asl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Sheikhzade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Torchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Roshangar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Khamnei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pathophysiology</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="9" to="12" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Exercise improves cognitive responses to psychological stress through enhancement of epigenetic mechanisms and gene expression in the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Collins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Hill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chandramohan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Whitcomb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Droste</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Reul</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">4330</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">BMP signaling mediates effects of exercise on hippocampal neurogenesis and cognition in mice</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Gobeske</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Bonaguidi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Weiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Radulovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Disterhoft</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">7506</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">The effects of moderate-, strenuous-and over-training on oxidative stress markers, DNA repair, and memory, in rat brain</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ogonovszky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Berkes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kumagai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kaneko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tahara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Goto</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurochem Int</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="635" to="640" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The effects of training and detraining on memory, neurotrophins and oxidative stress markers in rat brain</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Radak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Toldy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Szabo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Siamilis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Nyakas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Silye</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurochem Int</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="387" to="392" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Exercise enhances learning and hippocampal neurogenesis in aged mice</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Van Praag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Shubert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="8680" to="8685" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Exercise induces BDNF and synapsin I to specific hippocampal subfields</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vaynman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ying</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Gomez-Pinilla</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci Res</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page" from="356" to="362" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Resistance exercise-induced increases in putative anabolic hormones do not enhance muscle protein synthesis or intracellular signalling in young men</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>West</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Kujbida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Moore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Atherton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Burd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Padzik</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Physiol</title>
+		<imprint>
+			<biblScope unit="volume">587</biblScope>
+			<biblScope unit="page" from="5239" to="5247" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Effect of resistance exercise on serum levels of growth factors in humans</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">S</forename><surname>Rojas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Knicker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Hollmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Bloch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">K</forename><surname>Struder</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Horm Metab Res</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="982" to="986" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Effects of muscle strength and aerobic training on basal serum levels of IGF-1 and cortisol in elderly women</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Vale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>De Oliveira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Pernambuco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">P</forename><surname>De Meneses</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Novaes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>De Andrade</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Gerontol Geriatr</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="343" to="347" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Mood, anxiety, and serum IGF-1 in elderly men given 24 weeks of high resistance exercise</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Cassilhas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">K</forename><surname>Antunes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tufik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>De Mello</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Percept Mot Skills</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="265" to="276" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Circulating insulin-like growth factor I mediates effects of exercise on the brain</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Carro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nunez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Busiguina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Torres-Aleman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="2926" to="2933" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Role of serum insulin-like growth factor I in mammalian brain aging</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Trejo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Carro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lopez-Lopez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Torres-Aleman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Growth Horm IGF Res</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="39" to="S43" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+	<note>Suppl A</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Spatial memory is improved by aerobic and resistance exercise through divergent molecular mechanisms</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Cassilhas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fernandes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Oliveira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tufik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Meeusen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">202</biblScope>
+			<biblScope unit="page" from="309" to="317" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Circulating insulin-like growth factor I mediates exercise-induced increases in the number of new neurons in the adult hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Trejo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Carro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Torres-Aleman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1628" to="1634" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Blockade of insulin-like growth factor-I has complex effects on structural plasticity in the hippocampus</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Glasper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Llorens-Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Leuner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gould</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Trejo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="706" to="712" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

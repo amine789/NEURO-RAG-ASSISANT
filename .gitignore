@@ -1,8 +1,5 @@
-# Secrets
+# Secrets: never committed (make new keys on a new machine)
 .env
-
-# Data (raw corpus, indexes)
-/data/
 
 # Python
 __pycache__/
@@ -13,7 +10,6 @@ venv/
 .pytest_cache/
 .ruff_cache/
 
-# Local planning notes
-advanded_rag_project.txt
-docs/architecture-decisions.pdf
-docs/src/make_architecture_decisions.py
+# OS / editor junk
+.DS_Store
+~$*

@@ -1,0 +1,1998 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">pupil size changes signal hippocampus-related memory functions</title>
+				<funder ref="#_SuqKxxV">
+					<orgName type="full">National Research, Development and Innovation Office (Hungary)</orgName>
+				</funder>
+				<funder ref="#_MCQ6kZ3">
+					<orgName type="full">Bolyai János Research Scholarship of the Hungarian Academy of Sciences</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><surname>Pajkossy</surname></persName>
+							<email>ppajkossy@cogsci.bme.hu</email>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience and Psychology</orgName>
+								<orgName type="institution">Research Centre for Natural Sciences</orgName>
+								<address>
+									<addrLine>Magyar tudósok körútja 2</addrLine>
+									<postCode>1117</postCode>
+									<settlement>Budapest</settlement>
+									<country key="HU">Hungary</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Cognitive Science</orgName>
+								<orgName type="institution">Budapest University of Technology and Economics</orgName>
+								<address>
+									<addrLine>Egry József u. 1</addrLine>
+									<postCode>1111</postCode>
+									<settlement>Budapest</settlement>
+									<country key="HU">Hungary</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ágnes</forename><surname>Szőllősi</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience and Psychology</orgName>
+								<orgName type="institution">Research Centre for Natural Sciences</orgName>
+								<address>
+									<addrLine>Magyar tudósok körútja 2</addrLine>
+									<postCode>1117</postCode>
+									<settlement>Budapest</settlement>
+									<country key="HU">Hungary</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Cognitive Science</orgName>
+								<orgName type="institution">Budapest University of Technology and Economics</orgName>
+								<address>
+									<addrLine>Egry József u. 1</addrLine>
+									<postCode>1111</postCode>
+									<settlement>Budapest</settlement>
+									<country key="HU">Hungary</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mihály</forename><surname>Racsmány</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Institute of Cognitive Neuroscience and Psychology</orgName>
+								<orgName type="institution">Research Centre for Natural Sciences</orgName>
+								<address>
+									<addrLine>Magyar tudósok körútja 2</addrLine>
+									<postCode>1117</postCode>
+									<settlement>Budapest</settlement>
+									<country key="HU">Hungary</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Cognitive Science</orgName>
+								<orgName type="institution">Budapest University of Technology and Economics</orgName>
+								<address>
+									<addrLine>Egry József u. 1</addrLine>
+									<postCode>1111</postCode>
+									<settlement>Budapest</settlement>
+									<country key="HU">Hungary</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">pupil size changes signal hippocampus-related memory functions</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">CB65DFB3389A8F7F4F4071378253C5E6</idno>
+					<idno type="DOI">10.1038/s41598-020-73374-9</idno>
+					<note type="submission">Received: 9 April 2020; Accepted: 14 September 2020</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:27+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>A major task of episodic memory is to create unique, distinguishable representations of highly overlapping perceptual inputs. Several studies on this basic function have shown that it is based on the intact functioning of certain subregions of the hippocampus and is among the most sensitive behavioral indicators of mild cognitive impairment (MCI) and dementia. Here we assessed pupil dilation associated with performance in a widely used recognition paradigm that aims to uncover the intactness of fine-graded mnemonic discrimination. A sample of healthy undergraduate students was used. First, we showed that the correct discrimination between highly similar lure items and target items elicit larger pupil response than correct target identification. Second, we found that mnemonic discrimination is associated with larger pupil response in general as compared to target identification, regardless of whether the response was correct or not. These results suggest the pupil changes differentiate mnemonic discrimination and memory identification processes in recognition performance.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>One of the most fascinating aspects of episodic memory is our ability to store and correctly retrieve several similar experiences in the form of unique memories (e.g. the different parking lots used near our workplace in the past year). This ability requires to build distinct representations from overlapping inputs (parking slot used yesterday vs. parking slot used today). Computational models suggest that the process of pattern separation is an efficient way to build distinct representations from similar inputs <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref> . Pattern separation has been linked to specific subregions of the hippocampus, a neuroanatomical structure widely held to be responsible for episodic memory functions <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref> : results of both human <ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref> and nonhuman <ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref> studies show that pattern separation is related to the dentate gyrus and the CA3 subregions of the hippocampus.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Lure discrimination as behavioral indicator of pattern separation.</head><p>A way to examine the behavioral consequences of pattern separation in humans is to use tasks that "characterize the behavioral outcomes of neural pattern separation, " (p 2443 in <ref type="bibr" target="#b12">13</ref> ), that is, tasks that tap into the distinctive character of memories. One example is the Mnemonic Similarity Task (MST, see e.g. <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14</ref> , for a review, see <ref type="bibr" target="#b14">15</ref> ), an object recognition task, in which participants have to discriminate previously seen target items from visually similar lure items. Beside targets and lures, previously not seen new items (foils) are also presented. Like in a traditional recognition memory test, participants' task is to identify target items as old and foil items as new. Importantly, subjects are also explicitly instructed to identify lure items as similar. Such successful lure discrimination is suggested to involve the neural computation of pattern separation, because participants are required to successfully discriminate between two overlapping representations <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> . The mapping between the measures of the MST and neural computations performed by the hippocampus is supported by studies showing that successful lure discrimination in the MST engages those subregions of the hippocampus, which are assumingly associated with the process of pattern separation <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b17">18</ref> . Importantly, the MST has been frequently used to prove the crucial role of pattern separation deficit in age-related decline of memory performance <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref> . The results show an interesting dissociation in behavioral performance: whereas the ability of older people to recognize target items remained intact, with age they became gradually unable to successfully discriminate lure items (i.e. label them as 'similar'). A similar dissociation between intact recognition memory performance and impaired lure discrimination emerged in psychiatric and neurological disorders as well (Schizophrenia: <ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b22">23</ref> Early multiple sclerosis: <ref type="bibr" target="#b23">24</ref> ). These interesting dissociations between recognition memory and successful lure discrimination reveals the importance of examining the differences between 'similar' responses given to lures and the correct recognition of target items. Crucially, whereas the MST is reliably linked to both hippocampal activity <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b17">18</ref> and aging deficits <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref> , due to different level of explanation, the task is not intended to provide a direct measure of hippocampal pattern separation <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b14">15</ref> : On the one hand, the MST provides a behavioral measure reflecting a psychological process (i.e. to label an item 'similar' based on the comparison of a currently presented and a retrieved item). On the other hand, pattern separation in the hippocampus is a neural computation acting upon representations coded by different set of neurons. Drawing inferences between concepts from different explanatory levels can be problematic (see e.g. the problem of reverse interference <ref type="bibr" target="#b24">25</ref> ) and thus the developers of the task suggest that the MST can be regarded as an indirect measure of hippocampal pattern separation <ref type="bibr" target="#b14">15</ref> , which characterizes the behavioral outcomes of pattern separation <ref type="bibr" target="#b12">13</ref> . Because of this, a more complete understanding of the selective pattern separation deficit associated with aging and other conditions requires the thorough investigation of cognitive processes underlying lure discrimination: by specifying what cognitive processes underlie lure discrimination, and how they can be linked to neural pattern separation, we can strengthen the link between the behavioral measures of lure discrimination and the neural computation of pattern separation.</p><p>One psychological mechanism which has been frequently suggested to play a role in lure discrimination is the strategy of participants to recall the original target item and then compare it with the presented lure item <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b15">16</ref> . Current models of recognition memory assume that such recall-to-reject strategy is involved during the correct rejection of an item that is similar to but not the same as a studied item <ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref> . In other words, when there is an overlap between the features of a new and a studied item, it is necessary to recall the memory of the original stimulus in order to distinguish it from the present item. This process is also accompanied by a feeling of the self in the past, often termed 'recollective experience' <ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref> . In line with this, Kim and Yassa <ref type="bibr" target="#b16">17</ref> showed that successful lure discrimination in the MST was often associated with a subjective feeling of 'remembering' , that is participants reported a conscious recollection of details from the study episode (but see <ref type="bibr" target="#b13">14</ref> ).</p><p>It follows from this account that a crucial feature of labelling an item in the MST as 'similar' is the comparison and differentiation between two similar representations -and one can assume that pattern separation and the orthogonalization of similar representations underlies the discrimination between the two representations. Here we propose additionally, that an important step in elucidating the link between lure discrimination and the recall-to-reject strategy is the investigation of judgement veridicality. If the recall-to-reject strategy is accompanying neural pattern separation, then the mere act of lure discrimination (i.e. using the 'similar' response option) should be differentiated from the correctness of the judgement (i.e. the 'similar' response is given to a lure or not). When participants on a recognition test make the decision that the presented stimulus is not the same as the stimulus they have previously seen, the veridicality of the decision is irrelevant for lure discrimination: based on the logic of the recall-to-reject theory, participants made a "similar" decision because they retrieved a previously seen target element and considered that it did not match the stimulus being seen. For if they had not recalled the target stimulus, their decision about the recognition stimulus would be "new", and if they had recalled the target and found that it perfectly matched the stimulus they had just seen, they would have made an "old" decision. That is, the behavioral index of pattern separation in fact should be the "similar" response itself, irrespective of the status of the stimulus (whether it is a target, lure, or foil). In contrast, the correctness/veridicality of the 'similar' response is not about the pattern separation process itself, but about the quality of the recall process, whether participants have recalled the target element correctly and in sufficient detail.</p><p>That is, in order to understand the behavioral correlates of pattern separation, one should examine both correct and incorrect lure discrimination behavior. To this aim, one important step is to examine whether correct and incorrect 'similar' and 'old' responses can be dissociated by psychological or physiological variables accompanying the decision. Differences associated with veridicality (correct vs. incorrect response) can be associated with the quality of recall during the supposed recall-to-reject process, whereas differences between response types ('similar' vs. 'old') might be regarded as a behavioral indicator of pattern separation. Previously, pupil responses during recognition decisions has been found to be sensitive to such objective and subjective assessments of recognition memory <ref type="bibr" target="#b31">[32]</ref><ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref> , thus we set out to investigate pupil size changes associated with correct and incorrect lure discrimination.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>pupil size changes as physiological indicators of memory decisions.</head><p>Task-related transient pupil dilation (PD) has been linked to several cognitive processes, including processing load of mental operations <ref type="bibr" target="#b34">[35]</ref><ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref><ref type="bibr" target="#b37">[38]</ref> , surprise or prediction error <ref type="bibr" target="#b38">[39]</ref><ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref> , and uncertainty or response confidence <ref type="bibr" target="#b42">43,</ref><ref type="bibr" target="#b43">44</ref> .</p><p>Importantly, pupil size changes and pattern separation processes have partly overlapping neural background. Pupil size covaries with the activity of the locus coeruleus (LC), a small brain-stem nucleus responsible for noradrenergic (NA) activity in the cortex <ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b45">46</ref> . The association between PD and the above described variety of cognitive functions is caused by the fact that this LC/NA system coordinates a general arousal response, which underlies the coordination of adaptive and flexible behavior in different environmental circumstances <ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b46">47,</ref><ref type="bibr" target="#b47">48</ref> . Importantly, the dentate gyrus, which is linked to neural pattern separation, receives strong direct and indirect noradrenergic projections from the LC <ref type="bibr" target="#b48">49,</ref><ref type="bibr" target="#b49">50</ref> , and this points toward a possible involvement of the LC/NA system in the neural processes underlying pattern separation <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b50">51</ref> .</p><p>Furthermore, pupillometric investigations of recognition memory revealed also interesting findings: it was found that PD is larger during correct 'old' responses than during correct 'new' responses <ref type="bibr" target="#b51">52,</ref><ref type="bibr" target="#b52">53</ref> , an effect termed pupil old-new effect. Based on this finding, it is often suggested that PD could be used as an objective measure of memory strength (see e.g. <ref type="bibr" target="#b53">54</ref> ), but the evidence supporting this claim is controversial (see e.g. <ref type="bibr" target="#b54">55</ref> ).</p><p>One important caveat of this link is related to the finding that PD accompanying 'old' responses in a recognition task is found to be sensitive to both objective and subjective aspects of the decision. On the one hand, it was repeatedly shown, that incorrect 'old' responses to foil items are associated with increased PD, when compared to correct 'new' responses to foil items <ref type="bibr" target="#b31">32,</ref><ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b53">54,</ref><ref type="bibr" target="#b55">56</ref> , and this suggests that the subjective feeling of familiarity also triggers an increased pupil response. On the other hand, in recognition tasks, PD was found to be higher for correct than for incorrect 'old' decisions <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b53">54</ref> and the pupil old/new effect can be also observed when participants are instructed to pretend amnesia or respond always with 'new' <ref type="bibr" target="#b56">57</ref> . This suggest that PD can also signal prior occurrence or memory strength independently from the subjective judgement of the participants. Finally, 'old' responses to foils, which are semantically related to target items also show sensitivity to objective and subjective familiarity: 'old' responses to such lure items fell in between correct 'old' and correct 'new' responses to targets and foils, respectively <ref type="bibr" target="#b53">54</ref> . Similar result was reported for lures with low degree of similarity to targets, whereas 'old' responses to lures with high similarity to targets were indistinguishable from 'old' responses to targets <ref type="bibr" target="#b57">58</ref> . This pattern of results suggests that both subjective familiarity (the act of responding with 'old') and objective familiarity (overlap between target and lure representations) contributes to PD magnitude.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>pupillometric investigation of the MSt: the current study.</head><p>To sum up, pupil size changes and pattern separation both can be linked to the activity of the LC/NA system and PD is a sensitive measure of judgement veridicality in recognition tasks. Because of this, in the current study, we investigated the psychophysiological correlates of neural pattern separation. Specifically, we measured the size of the pupil during an MST. The design of the task is depicted on Fig. <ref type="figure" target="#fig_0">1a-b</ref>. In the encoding phase, healthy undergraduate participants (N = 22, 14 woman, M age = 23.1 years, SD age = 1.9) were presented with 128 pictures of everyday objects and were asked to judge whether they are used indoor or outdoor. This was followed by a surprise recognition test, where participants were presented 64 target items (pictures seen in the encoding phase), 64 lure items (pictures, which were visually similar to, but not identical with one of the pictures seen in the encoding phase), and 64 foil items (previously unseen new pictures). Participants were asked to respond to these item types with 'old' , 'similar' , or 'new' , respectively. Item presentation and information processing associated with the response triggered a dilation of the pupil, which was measured using an infrared video-based eye-tracker.</p><p>One participant was excluded due to poor data quality, thus data of 21 participants were analyzed. Furthermore, in some auxiliary analyses, due to insufficient observations (fewer than four observations in a condition), for some of the participants and for some of the conditions, pupil data could not be meaningfully interpreted. Because of this, these analyses were conducted after excluding these participants (see details in "Methods").</p><p>To enable comparison with previous pupillometric investigations of recognition memory, we first investigated pupil responses associated with correct responses to targets, lures and foils (i.e. 'old' responses to targets vs. 'similar' responses to lures vs. 'new' responses to foils). On the one hand, we attempted to replicate the pupil/ old new effect also in the context of mnemonic discrimination (i.e. when target items are presented together with lures and foils): we predicted that target hits evoke larger PDs than foil correct rejections. On the other hand, we predicted that successful lure discrimination will be associated with larger PDs than target hits: the recall-to-reject process presumably requires more processing resources, which causes the pupils to dilate more. The association between recollection of sensory details and the recall-to-reject strategy also points toward larger PDs associated with correct lure discrimination, because recollection is associated with large PDs (see e.g. <ref type="bibr" target="#b31">32,</ref><ref type="bibr" target="#b53">54,</ref><ref type="bibr" target="#b58">59</ref> ).</p><p>This analysis, however, confounds the effects of item type and response type and does not account for incorrect responses. Thus, we also investigated whether response type ('old' / 'similar' / 'new'), judgement veridicality (correct / incorrect) or both can be associated with distinctive pupil responses. We had two specific hypotheses: First, we predicted that 'similar' responses should be associated with larger PDs, as compared to 'old' responses, irrespective of judgement veridicality. Specifically, if the 'similar' response and the underlying recall-to-reject process are correlates of pattern separation, then it should show the same psychophysiological signature regardless of whether the result of the process is correct or not. Second, based on previous research <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b53">54</ref> , we predicted that PDs for incorrect 'old' responses will be in between PDs measured for correct 'old' and correct 'foil' items, respectively.</p><p>Finally, two control analyses were also conducted. Due to the intimate relationship between the measures of reaction time (RT) and pupil size (see e.g. <ref type="bibr" target="#b59">60,</ref><ref type="bibr" target="#b60">61</ref> ), and previous findings showing RT differences in the MST <ref type="bibr" target="#b15">16</ref> , to control for possible confounding effects, we also examined RT differences between conditions. Besides, pupil size is sensitive to changes in stimulus luminance <ref type="bibr" target="#b61">[62]</ref><ref type="bibr" target="#b62">[63]</ref><ref type="bibr" target="#b63">[64]</ref> , thus we also conducted control analyses to rule out that differences in stimulus luminance have affected our results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MSt performance.</head><p>The distribution of the three response types ('old' , 'new' , and 'similar') for the different item types (target, lure, and foil) are presented in Table <ref type="table" target="#tab_0">1</ref>. Whereas targets and foils were identified with high accuracy as old and new, respectively, on average, 48% of the lures were identified as similar, and 37% of lure items was labelled old. This pattern is similar to the performance reported in other samples of healthy university students (see e.g. <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b16">17</ref> ).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reaction time differences between conditions.</head><p>The mean RTs for the different condition of interest are presented in Fig. <ref type="figure" target="#fig_1">2a</ref>. The average number of trials in each condition is also presented with dashed line. As we aimed to investigate, whether differences in RT and PD mirror each other, the same analyses were conducted, as planned for PDs.</p><p>First, we examined RTs of correct responses using a one-way repeated measures ANOVA with response type ('old' vs. 'new' vs. 'similar') as an independent factor. The main effect was significant, F(2,40) = 26.32, p &lt; 0.001, ηp 2 = 0.57. Pairwise comparisons revealed that correct 'similar' responses to lures (similar|lure) were slower, as compared to both correct 'old' responses to targets (old|target), F(1,20) = 42.22, p &lt; 0.001, ηp 2 = 0.68, and to correct 'new' responses to foils (new|foil), F(1,20) = 36.81, p &lt; 0.001, ηp 2 = 0.65. The mean RT of correct 'old' and 'new' responses did not differ, F(1,20) = 1.08, p = 0.31, ηp 2 = 0.05.</p><p>Second, to examine the effect of judgement veridicality, a two-way repeated measures ANOVA with response type ('old' vs. 'similar') and judgement veridicality ('correct' vs. 'incorrect') was conducted: we found a significant main effect of both response type, F(1,20) = 30.29, p &lt; 0.001, ηp 2 = 0.60, and judgement veridicality, F(1,20) = 10.14, p = 0.005, ηp 2 = 0.34, and no significant interaction of the factors, F(1,20) = 2.66, p = 0.12, ηp 2 = 0.12. Finally, we compared RTs of correct and incorrect 'old' responses, and found that the latter were significantly slower, t(20) = 4.64, p &lt; 0.001, d = 0.95. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>pupil dilation associated response type and judgement veridicality -time course analysis.</head><p>To investigate whether there are differences in the time course of pupil size changes between the conditions, we segmented raw data into separate data samples of seven seconds representing each trial (from two seconds before until five seconds after the stimulus presentation). Raw pupil size values were first standardized and then baseline corrected by subtracting from all data points the mean pupil size of the 500 ms preceding stimulus presentation. As can be seen on Fig. <ref type="figure" target="#fig_2">3</ref>, there are marked differences between pupil size changes associated with the different conditions.</p><p>To test the significance of these differences, for each time-point, we used participant-level data samples, and compared pupil size values of different conditions using paired samples t-tests. To exclude false alarms due to the high number of comparisons, significant differences between two curves were only interpreted if the p value of these t-tests was below 0.05 for a consecutive period of at least 500 ms. The periods with significant differences extending over 500 ms are marked with horizontal lines in Fig. <ref type="figure" target="#fig_2">3</ref> below the pupil curves. As can be seen on Fig. <ref type="figure" target="#fig_2">3a</ref>, the similar|lure condition was associated with larger pupil response, as compared to the old|target condition, whereas the new|foil condition was linked to the smallest PD. Differences between pupil responses associated with correct and incorrect responses are presented on Fig. <ref type="figure" target="#fig_2">3b-d</ref>. Pupil responses were larger for incorrect 'new' responses to targets and lures (new|target&amp;lure), as compared to correct 'new' responses to foils. In contrast, there was no difference between pupil responses evoked by correct 'similar' responses given to lures and incorrect 'similar' responses given to targets or foils (similar|target&amp;foil). Similarly, PD did not differ for correct 'old' responses given to targets and incorrect 'old' responses given to lures and foils (old|lure&amp;foil).</p><p>Importantly, there were significant RT differences between the conditions (see previous section and also vertical lines depicting average RT on Fig. <ref type="figure" target="#fig_2">3a</ref>). Because motor responses also evoke pupil dilation <ref type="bibr" target="#b64">65,</ref><ref type="bibr" target="#b65">66</ref> , the different timing of these motor responses might have also contributed to the demonstrated effects. To rule out this possibility, the above described analyses were repeated, but this time the raw data were segmented into responsealigned segments: for each trial, the three seconds before and after the response was selected. As can be seen in Fig. <ref type="figure" target="#fig_3">4</ref>, the pattern of results remains unchanged -with this analysis, motor-related pupil responses are aligned in time, thus their different timing cannot contribute to the differences between conditions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>pupil dilation associated response type and judgement veridicality -peak pupil dilation.</head><p>To conduct more complex, multivariate statistical analyses, which specifically targets our hypotheses, we quantified the magnitude of pupil dilation for each trial by computing peak dilation, that is the maximal dilation of the pupil relative to the baseline. Due to its robustness to confounds related to RT differences, we used responsealigned data to compare peak PD for the different conditions (using stimulus-aligned data leads to similar pattern of results, see details in supplementary material). The mean peak PD values are presented in Fig. <ref type="figure" target="#fig_1">2b</ref>.</p><p>First, we tested PD associated with correct responses, using a one-way repeated measures ANOVA with correct response type, as an independent factor (old|target vs. similar|lure vs. new|foil). The main effect was significant, F(2,40) = 17.07, p &lt; 0.001, η p 2 = 0.46. To further explore differences between the conditions, simple contrasts were used, which showed that correct 'similar' responses trigger larger PD than both correct 'old' responses, F(1,20) = 7.19, p = 0.014, η p 2 = 0.26, and correct 'new' responses, F(1,20) = 26.74, p &lt; 0.001, η p 2 = 0.57. We also found a significant pupil old-new effect, as PD accompanying correct 'old' responses was higher than PD associated with correct 'new' responses, F(1,20) = 13.80, p = 0.001, η p 2 = 0.41. That is, correct responses in the MST were associated with marked differences in evoked pupil responses.</p><p>Second, we tested whether the difference between 'similar' and 'old' responses is dependent on judgement veridicality. To this aim, we used a two-way repeated measures ANOVA with judgement veridicality (correct vs. incorrect) and response type ('old' vs. 'similar'), as within-subject factors. The results showed that response type had a significant main effect, F(1,20) = 12.37, p = 0.002, η p 2 = 0.38, whereas no significant effect was detected either for judgement veridicality, F(1,20) = 0.71, p = 0.41, η p 2 = 0.04, or for the interaction of the factors, F(1,20) = 0.05, p = 0.83, η p 2 = 0.01. That is, 'similar' responses evoked larger pupil responses than 'old' responses, irrespective of judgement veridicality. Importantly, in this analysis, we merged responses given to different item types in the incorrect response conditions (e.g. incorrect 'old' responses could be given to both lures and foils). Responses to different item types might involve different processes, thus we repeated our analysis by investigating only 'old' and 'similar' responses given to targets and lures (combinations of incorrect responses involving either foils or 'new' responses were rare, see Table <ref type="table" target="#tab_0">1</ref>). The main effect of response type ('old' vs. 'similar') was significant, F(1,17) = 13.93, p = 0.002, η p 2 = 0.45, whereas no significant effect was detected for item type (target vs. lure), F(1,17) = 0.37, p = 0.55, η p 2 = 0.02, and no significant interaction emerged, F(1,17) = 0.27, p = 0.61, η p 2 = 0.02. Third, we tested whether judgement veridicality affects PDs associated with 'old' responses, using paired samples t-test. In line with the time course analysis (see Fig. <ref type="figure" target="#fig_2">3b</ref> and <ref type="figure" target="#fig_3">4b</ref>), we found no significant differences between the old|target and the old|foil&amp;lure conditions, t(20) = 0.44, p = 0.63, d = 0.07. As 'old' responses to foils were rare, this difference also suggests that 'old' responses to target and foils do not differ (this was also indicated by the previous analysis).</p><p>Fourth, although not a priori predicted, we also investigated differences between pupil response between correct and incorrect 'new' responses, because the time course analysis suggested significant PD differences. We used paired samples t-test, and found that peak PD is significantly higher for incorrect 'new' responses to targets and lures, as compared to correct 'new' responses to foils, t(17) = 4.84, p &lt; 0.001, d = 1.13. Due to the low number of observations, we could not disentangle incorrect 'new' responses to targets and lures, respectively.</p><p>To sum up, we found that PDs to correct 'similar' responses to lures were larger than correct 'old' responses to targets, and both were higher than correct 'new' responses to foils. Furthermore, 'similar' responses evoked larger PDs than 'old' responses irrespective of judgement veridicality and item type. PDs for correct and incorrect 'old' responses did not differ, but incorrect 'new' responses were associated with larger PDs, as compared to correct 'new' responses.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>control of luminance and illuminance.</head><p>Pupil size is sensitive to changes in stimulus luminance <ref type="bibr" target="#b61">[62]</ref><ref type="bibr" target="#b62">[63]</ref><ref type="bibr" target="#b63">[64]</ref> , thus the experimental design was constructed in a way to ensure that the demonstrated PD differences are not confounded by brightness differences between stimuli (e.g. randomization of stimuli, see "Methods" for a detailed description). Nevertheless, assignment of stimuli to correct and incorrect response conditions depends on participant's responses, and so cannot be a priori randomized.</p><p>To control for this issue, we measured the amount of incoming light on participant's eye during the examination of different pictures, that is the level of illuminance (we used illuminance instead of stimulus luminance due to the specifics of our experimental setting, see "Methods" for details). Illuminance measured during the presentation of a picture significantly and negatively predicted the average pupil response (pooled across the different conditions), as revealed using linear regression analysis (model parameter: R 2 = 0.13, F [1,383] = 59.97, p &lt; 0.001; predictor parameters: b = -0.359, SD(b) = 0.04, β = -0.368, see Supplementary Fig. <ref type="figure" target="#fig_0">S1</ref> for a scatterplot).</p><p>To check whether this link between illuminance and PD influences our results, we calculated for each participant the average illuminance during the pictures presented in different conditions (see Fig. <ref type="figure" target="#fig_1">2c</ref> for mean illuminance associated with the different conditions). We conducted all the analyses reported in previous section also with the illuminance values, to check whether there are significant differences between relevant comparisons. We found that incorrect responses were associated with higher illuminance level, F(1,20) = 4.31, p = 0.051, η p 2 = 0.18, which was due to the fact that pictures presented during correct 'old' responses were associated with higher illuminance, as compared to incorrect 'old' responses, t(20) = 3.07, p = 0.006, d = 57. This might be due to the fact that highly similar lures were associated with somewhat higher illuminance values (see details in supplementary material). No other main effect, interaction or planned contrast was significant (all Fs &lt; 0.2.81, all ts &lt; 1.28. all ps &gt; 0.11, see supplementary material for details).</p><p>Importantly, the differences between conditions are in no cases more than 0.05 lx. The results of the linear regression analysis reveal that one lux increase in illuminance is associated with 0.386 standardized unit decrease in PD (i.e. the value of the unstandardized regression coefficient). Thus, the illuminance differences between conditions can cause only small changes in PD values (around 0.01-0.03 standardized unit), and this is one order of magnitude below the PD differences found between the conditions (0.1-0.3 standardized units).</p><p>Nevertheless, to rule out any possible confounding effect of illuminance, we made an additional analysis using a linear mixed modelling. This statistical method allows to investigate the effect of interest (i.e. fixed effects, differences between conditions) and at the same time enables to control for the effects resulting from differences between certain features of stimuli on a trial-by-trial level. Using this method, we showed that after accounting for the effect of illuminance, there was still a significant difference between PDs of correct and incorrect 'new' responses, χ 2 (1) = 13.97, p &lt; 0.001, whereas for the other two response types, no significant difference between PDs to correct and incorrect responses were found ('old' responses: χ 2 (1) = 0.09, p = 0.75; 'similar' responses: χ 2 (1) = 0.41, p = 0.51). Thus, we replicated the results of the ANOVA analysis with the statistical control of illuminance differences between correct and incorrect trials.</p><p>To sum up, pictures presented on incorrect trials tended to be somewhat brighter, but the differences are small and do not explain PD differences between the conditions -this is also supported by the results of the linear mixed model analysis, where illuminance differences between pictures are controlled statistically.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>In this study, we examined pupil dilation differences in a task assessing mnemonic discrimination between highly similar photographs of everyday objects. First, we demonstrated that correct 'similar' responses given to the lures (i.e. lure discrimination) elicit larger PD than correct 'old' responses given to the targets (i.e. recognition of target items). Second, we also showed that this difference is not related to veridicality: 'similar' responses in general were associated with larger PD -and it did not depend on whether the response was correct or not. Third, we replicated the pupil old-new effect (see e.g. <ref type="bibr" target="#b51">52,</ref><ref type="bibr" target="#b53">54,</ref><ref type="bibr" target="#b56">57</ref> ) in the context of the MST: target hits were associated with larger pupil dilation, as compared to the correct rejection of foils. Interestingly, RT differences between conditions mirrored PD differences between correct 'similar' and 'old' responses, but they diverged when correct 'old' and 'new' responses were compared. In the following, we will discuss these results in more detail.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Enhanced pupil dilation associated with the feeling of similarity.</head><p>One intriguing aspect of our results is that pupil responses triggered by 'similar' and 'old' responses were not sensitive to judgement veridicality: correct and incorrect 'similar' responses were associated with similar PD, and both evoked larger pupil responses than correct or incorrect 'old' responses. Importantly, 'similar' responses were also significantly slower than 'old' responses. This pattern of findings suggests, that the mere feeling of similarity (i.e. labelling an item similar and discriminating it from a previously seen object) exhibits a distinctive psychophysiological signature, as compared to the feeling of recognizing an item as old. An important further question concerns what is the cause for this distinct arousal response.</p><p>First, it might be the case that enhanced PD is a sign of the recall-to-reject strategy: the comparison of an on-screen stimulus to a memory representation requires working-memory processes and so increases processing load. Because the magnitude of PD correlates with processing load <ref type="bibr" target="#b34">[35]</ref><ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref><ref type="bibr" target="#b37">[38]</ref> , the increased PD accompanying the 'similar' response might be caused by increased processing load of the recall-to-reject process. Furthermore, because recollective processes are also thought to be associated with increased PD <ref type="bibr" target="#b31">32,</ref><ref type="bibr" target="#b53">54,</ref><ref type="bibr" target="#b58">59</ref> , our results are also in line with the suggested involvement of recollection in the recall-to-reject strategy. Finally, increased RTs are associated both with cognitive control processes <ref type="bibr" target="#b66">[67]</ref><ref type="bibr" target="#b67">[68]</ref><ref type="bibr" target="#b68">[69]</ref> and with recollection <ref type="bibr" target="#b69">70</ref> , thus our results are in line with the assumption, that the 'similar' response is accompanied by increased processing load and recollection.</p><p>Second, increased PDs might signal differences in decision variables associated with labeling an item 'similar' vs. 'old' . The LC/NA system and the evoked PDs have been repeatedly associated with surprise <ref type="bibr" target="#b38">39,</ref><ref type="bibr" target="#b40">41</ref> and mismatch detection <ref type="bibr" target="#b70">71,</ref><ref type="bibr" target="#b71">72</ref> , thus evoked PDs might signal that a mismatch was detected between the stored memory representation and the presented input. Alternatively, our results might signal reduced response confidence and uncertainty. In a recent study <ref type="bibr" target="#b13">14</ref> , it was found that successful lure discrimination relies less on recollection, and responses are more frequently based on a sense of familiarity without conscious recollection of the target item. It was also shown that subjects are less confident in their correct 'similar' responses, as compared to their correct 'old' responses. Because low response confidence was shown to be accompanied by both large RTs <ref type="bibr" target="#b72">73,</ref><ref type="bibr" target="#b73">74</ref> and large PDs <ref type="bibr" target="#b42">43,</ref><ref type="bibr" target="#b43">44</ref> , our results are also compatible with the assumption proposing that 'similar' responses are associated with reduced response confidence and familiarity <ref type="bibr" target="#b13">14</ref> .</p><p>These two explanations rest on somewhat contradictory assumptions: One the one hand, according to the recall-to-reject account, 'similar' responses are associated with increased cognitive load and vivid recollection of the original target item. On the other hand, it might be the case that 'similar' responses reflect a vague feeling of familiarity and decision uncertainty. In line with our results, both explanations would predict increased PDs and RTs. Importantly, these accounts are not mutually exclusive: It might be also the case that 'similar' responses sometimes involve recollection and recall-to-reject, whereas sometimes are a result of uncertainty and familiarity. Interestingly, 'similar' responses were linked to both familiarity and recollection in the two studies investigating this issue <ref type="bibr" target="#b13">14,</ref><ref type="bibr" target="#b16">17</ref> , only the relative frequency with which these processes were associated with the 'similar' response differed. Thus task-variables (instruction, task difficulty) might influence whether the 'similar' response rather reflects recall-to-reject processing or is more driven by uncertainty. Importantly, only the recall-to-reject account provides a clear link between neural pattern separation and lure discrimination in the MST: the comparison and discrimination of similar representations might require the pattern separation process conducted by the hippocampus. In contrast, if 'similar' responses are driven by a feeling of familiarity and decision uncertainty, then the involvement of pattern separation is less straightforward. Because of this, further research of this issue is warranted to establish under what circumstances can the 'similar' response be taken as a behavioral proxy of pattern separation.</p><p>Finally, a third, direct link between neural pattern separation and the pattern of PD differences can be also proposed: previously it was suggested that NA projections from the LC to the hippocampus play a role in neural pattern separation <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b50">51</ref> , thus increased PD associated with the 'similar' response might be taken as a sign of increased noradrenergic activity associated with pattern separation. Importantly, this explanation requires further validation, as it suggest a direct link between neural and psychological phenomena, and so is subject to the problems of inference detailed in the introduction.</p><p>Further research is required to clarify the contribution of the above factors in the elevated pupil response associated with the feeling of similarity. Irrespective of the exact cause, this pattern of results implies that the behavioral correlate of neural pattern separation is the "similar" response itself -regardless of the correctness of the decision.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Pupil responses associated with objective and subjective factors in recognition memory.</head><p>We replicated the pupil old-new effect in the context of the MST. This finding is noteworthy, because the MST differs from a traditional recognition memory test with respect to both the presented stimuli and the available response options. The fact that these differences leave the pupil-old new effect unaffected provides further evidence that this effect accompanies the access of a memory representation.</p><p>Interestingly, whereas the PD differences between correct 'similar' and 'old' responses were accompanied by significant differences in RT as well, this was not the case for the comparison of correct 'old' and 'new' items. Here, a marked difference in PD was linked to no changes in RT. This result also supports the suggestion, that the pupil old/new effect cannot be linked to cognitive load or decision uncertainty, but is associated with memory strength.</p><p>Similar to previous results, we could also differentiate between objective and subjective factors affecting the link between memory processes and pupil responses, but the pattern of our results somewhat diverge from those published in previous studies.</p><p>First, in previous studies, it was shown that false recognition was usually associated with smaller PD than correct recognition <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b53">54,</ref><ref type="bibr" target="#b55">56</ref> , which can be taken as an evidence that PD triggered by 'old' responses are not only mediated by decision-related variables, but also by the strength of the underlying memory trace. In contrast to this, we could not demonstrate any difference between PD triggered by correct and incorrect 'old' responses. This might be explained by the fact that in the above mentioned studies incorrect 'old' responses to foils were investigated whereas such responses in our study were extremely rare (on average only 2% of all trials). In our data set, incorrect 'old' responses were almost exclusively given to lure items. Thus, it is possible, that in some of the incorrect 'old' responses participants were engaged in a recall-to-reject processing with the result of incorrectly labelling a lure item as 'old' . In such cases, this process might have also contributed to PD and might so overshadow differences caused by memory strength.</p><p>Second, item type exerted a large influence on PD triggered by 'new' responses: incorrect 'new' responses to targets and lures elicited significantly higher PD than correct rejection of foils. This is an intriguing finding as it suggests that PD might signal prior encounter with a stimulus also in the absence of conscious recognition of that item. Interestingly, whereas nominal differences between PD evoked by misses and correct rejections have been reported previously <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b74">75</ref> , to the best of our knowledge, this is the first study reporting significant differences. Further research has to clarify whether this difference can be also demonstrated in standard recognition paradigms or is caused by the specifics of the MST design.</p><p>To sum up, in line with previous research, we also found that PD associated with recognition memory can signal memory strength or prior encounter with a stimulus, and it can be also related to psychophysiological signature of the decision processes involved in a recognition. Interestingly, the pattern of results using the MST differs from those reported for simple recognition memory tasks, which highlights the important role of taskspecific details (e.g. presentation of lure items or the availability of a 'similar' response option) in determining the influence of such objective and subjective factors on PD.</p><p>implications for the clinical use of the MSt. Our results clearly suggest that lure discrimination and recognition memory can be discriminated by the underlying psychophysiological processes. This might be an important information for clinical application of the MST: whereas previous research proved that the MST assesses behavioral output associated with neural pattern separation <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b8">9</ref> , our data open up the possibility that performance on the task might be influenced by other processes as well. For example, our data showing increased PDs are compatible with the suggestion that successful lure discrimination is associated with increased cognitive load associated with the recall-to-reject strategy. If this assumption were true than group differences in MST performance could be also caused by differences in how participants are able to exert controlled attention during an effortful task (see e.g. <ref type="bibr" target="#b75">76</ref> ). Importantly, Stark, Stevenson, Wu, Rutledge, and Stark <ref type="bibr" target="#b19">20</ref> ruled out this interpretation in the case of aging deficits, by using a simple old-new test format which is less reliant on the recall-to-reject strategy. But with the increasing use of the standard MST test format to test hippocampal dysfunction in different psychiatric and neurological conditions (for a review, see <ref type="bibr" target="#b14">15</ref> ), we suggest that tight control of such confounding factors is required to reliably assess behavioral proxies of hippocampal function.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Limitations.</head><p>One important limitation of our research must be considered. For the sake of comparability with other studies using the MST, we used the original, colored pictorial stimuli, which differ in luminance level and color. Because pupil size is affected by the color and luminance changes of the focally presented stimuli <ref type="bibr" target="#b61">[62]</ref><ref type="bibr" target="#b62">[63]</ref><ref type="bibr" target="#b63">[64]</ref> , this is a potential confound of our research. We made several measures to avoid that luminance differences between MST pictures confound our results. By using a white background before the presentation of the darker stimuli, we restricted any luminance related pupil size changes to the darkness reflex, and thus excluded any confounding effect from the different time course associated with the darkness and the lightness reflex <ref type="bibr" target="#b63">64</ref> . Furthermore, we randomized the MST pictures between conditions and so the average darkness reflex evoked during the presentation of lures, targets and foils was equated in our sample. Finally, we measured average illuminance during presenting the different MST pictures and found no significant differences in illuminance levels associated with the different conditions, except the difference between correct and incorrect responses. Importantly, the magnitude of differences in illuminance predicts only small changes in PD, which are one order of magnitude smaller than PD differences between conditions. Finally, we conducted linear mixed model analyses, which enable to statistically control for the effect of illuminance on a trial level: these analyses also suggested that illuminance differences do not confound our results.</p><p>Thus, whereas some caution is required in interpreting the differences between correct and incorrect responses, we suggest that differences in stimulus luminance cannot explain the overall pattern of our results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>conclusion</head><p>In this study we have shown that lure discrimination (i.e. labelling lure items as similar) evokes larger pupil responses, as compared to recognition memory (i.e. labelling a target item as old). Whereas previous studies highlighted neurobiological differences, our results provide evidence that these two functions can be also discriminated by a basic psychophysiological variable. Importantly, the difference was related to the response itself, and was unrelated to judgement veridicality. That is, the feeling of similarity evokes larger pupil response, as compared to the feeling of recognizing an item -regardless of the correctness of this feeling. We propose that the similar response itself can be taken as a behavioral correlate of the pattern separation process.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods participants.</head><p>Twenty-two participants participated in our study for partial credit in introductory psychology courses (14 woman, M age = 23.1, SD age = 1.9). They all gave informed consent. One participant was excluded from data analysis due to poor data quality. The experiment was conducted in accordance with the relevant guidelines and regulations for research involving human subjects, and it was approved by the United Ethical Review Committee for Research in Psychology, Hungary.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>procedure.</head><p>The experiment was conducted in a dimly lit room. Pupil size was measured using an SMI RED HiSpeed tower-mounted eye-tracker. Participants were seated before a standard monitor and were asked to place their head into the chinrest of the eye-tracker.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stimuli.</head><p>We used the stimulus set developed by Stark, Yassa, Lacy and Stark <ref type="bibr" target="#b12">13</ref> . This set contains pairs of pictures of everyday objects, which are similar to each other to a varying degree, that is they are each other's lures (see Fig. <ref type="figure" target="#fig_0">1a</ref>). The degree of similarity between such lure pairs was quantified in a study in which participants were asked to discriminate between previously seen target items and lures <ref type="bibr" target="#b12">13</ref> . They categorized the lure pairs into five distinct bins, which are characterized by decreasing similarity and increasing successful lure rejection rates. To be representative of varying degrees of similarity, we included equal amount of lure pairs with very high, medium, and low levels of similarity (labelled as Lure Bin 1, Lure Bin 3, Lure Bin 5, respectively in 13 ). We selected 192 picture pairs of similar everyday object (i.e. 384 pictures altogether).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Mnemonic similarity task.</head><p>Task design is depicted in Fig. <ref type="figure" target="#fig_0">1a</ref>. During encoding, we showed participants 128 pictures of everyday objects. Incidental encoding was applied. Participants were asked to decide whether the objects are used rather indoor or outdoor (response buttons were F and K, respectively). Following this, a set of 192 pictures were shown (there was no delay between the encoding and test phases). This set contained 64 target items (pictures seen in the encoding phase), 64 lure items (pictures, which were visually similar to, but not identical with one of the pictures seen in the encoding phase), and 64 foil items (previously unseen, new pictures). We asked participants to decide whether they saw the same picture as before, a similar picture, or a new picture. The response buttons were F ('old'), H ('similar'), and K ('new') on a standard keyboard.</p><p>In both the encoding and test phases, pictures were shown in the middle of the screen, on a white background. Each stimulus was shown for 2500 ms with an inter-stimulus interval of 2000 ms (see Fig. <ref type="figure" target="#fig_0">1b</ref>).</p><p>Furthermore, because eye-movements can influence pupil size <ref type="bibr" target="#b76">77</ref> , the pictures were presented in small format (under 5 visual degree) to minimize eye-movements. Besides, we also investigated gaze patterns during the period of stimulus presentation by plotting all fixations during this period (see Fig <ref type="figure" target="#fig_2">S3</ref> for an example). As expected, most of the fixations were distributed in close proximity to each other -participants fixated mostly the center of the screen, where the objects were presented. Nevertheless, we could identify outlier fixations, for which either the x or thy y coordinate deviated by the more than three standard deviations from the mean of the given participants. We assumed that during such fixations participants looked away from the pictures -to avoid confounds in pupil size due to large eye-movements, trials with such outlier fixations were excluded from further analysis. On average, 4.13 percent of the trials (SD: 3.03) had to be excluded due to outlier fixations.</p><p>processing of pupil data. The diameter of the left eye's pupil was estimated by the built-in algorithm of the eye-tracker, based on the amount of pixels occluded by the pupil on the video image of the eye-tracker. Data were preprocessed using a self-written MATLAB code. Because pupil size changes are relatively slow, the original data recorded on 1250 Hz were downsampled to 125 Hz. The vertical diameter of the pupil was measured.</p><p>Data filtering was conducted in several steps. First, using the built-in event-detection algorithm of the eyetracker, data points identified as blinks were removed (ratio of removed data points: M = 6.40% SD = 6.68). To filter out noise associated with the movement of the eyelids before and after blinks, data from the 60 ms preceding and following blinks were also removed (ratio of removed data points: M = 3.67% SD = 2.60). Thereafter, all remaining data points with zero value xwere removed (ratio of removed data points: M = 0.33% SD = 0.73). After this, the data were separated to 192 short sequences of 10 secs. Each segment started at the presentation of an ISI, and consisted the period of picture presentation and also the subsequent ISI -this latter was included to assess the whole pupil response, which overlapped with the beginning of the next ISI after picture presentation (see Figs. <ref type="figure" target="#fig_2">3</ref>, <ref type="figure" target="#fig_3">4</ref>). Data points which were 2.5 standard deviations above the mean pupil size in a given data sequence were removed, and also data from the preceding and subsequent 60 ms (ratio of removed data points: M = 1.07% SD = 0.75).</p><p>Overall, 11.46% (SD = 8.01) of the data points were filtered. These missing data points were interpolated using linear interpolation. Trials with more than 30% of filtered data points were removed from analysis. On average, 9.36 (SD = 19.25) trials were removed -for one participant, an excessive amount of data sequences had to be removed (81 trials), thus his/her data was excluded from further analysis.</p><p>Thereafter, all data sequences were smoothed using a Savitzky-Golay filter (parameters: polynomial order:2, frame size:41) and standardized using the mean and standard deviation of that sequence.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sample size for the different analyses.</head><p>Three participants had fewer than four observations for the condition new|target&amp;lure. Because of this, they were excluded from all analysis involving this condition (i.e. analyses comparing correct and incorrect 'new' responses). Furthermore, in the control analysis without 'new' responses and foil items, five participants had less than four observations for the condition similar|target. Consequently, they were excluded from this analysis. In all other analysis, data from all participants were included.</p><p>pupil time course analysis. Time course analysis of pupil data was conducted with both stimulus-and response aligned data. For the analysis using stimulus-aligned data, we first segmented raw, preprocessed data into separate data samples of seven seconds representing each trial (from two seconds before until five seconds after stimulus presentation). Data in each segment was baseline corrected: we computed the mean pupil size for the 500 ms preceding stimulus presentation for each trial, and this mean value was subtracted from each data point of the given data segment. Thereafter, these trial-level data segments associated with different conditions were averaged for each participant and each condition separately. Finally, these participant-level condition-specific data samples were averaged separately for each condition to get the sample-level grand pupil size curve for each condition. These grand-average pupil size curves are presented on Figs. <ref type="figure" target="#fig_2">3</ref>, <ref type="figure" target="#fig_3">4</ref>.</p><p>Differences between the pupil size curves were done using paired-sample t-tests: for each data point, we selected from the participant-specific data samples those pupil size values, which belonged to the given time point and the to one of the to-be compared conditions (e.g. old|target or similar|lure). Then, using these data points of the two conditions, we conducted a paired-sample t-test to test whether there was significant difference between the two conditions in that given time-point. This procedure was repeated for each time point-differences between curves were interpreted where the paired-sample t-tests were significant for a consequitve period of at least 500 ms.</p><p>Response-aligned data was processed the same way, with two exceptions: first, we selected data segments for each trial by choosing data points between 3000 ms preceeding and 3000 ms following the key press on that given trial. Second, the way of baseline correction was different: First, the RT of the given trial was used to identify the onset of the stimuli in that given data segment. Then, the mean pupil size of the 500 ms preceeding this time point was calculated. Finally, this mean pupil size value was subtracted from each data point of the given data segment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of peak dilation.</head><p>We first computed for each trial the peak dilation, that is the maximum value of pupil size. Because the examination of Figs. <ref type="figure" target="#fig_2">3</ref> and <ref type="figure" target="#fig_3">4</ref> suggest that the largest pupil size change can be observed parallel with the behavioral response, peak dilation was determined as the maximum pupil size value in the period of one second before and two seconds after the response. These peak PD values from each trial were separately averaged for each condition and each participant: For each participant, we computed peak PD for trials where he/she responded correctly with one of the three response types: that is we computed PDs for 'old' responses given to targets (old|target), for 'similar' responses given to lures (similar|lure), and for 'new' responses given to foils (new|foil). In a similar vein, for each participant, we also computed peak PD for trials in which he/she responded incorrectly with one of the three response types: that is, we computed 'old responses given to lures and foils (old|lure&amp;foil), for 'similar' responses given to targets and foils (similar|target&amp;foil), and for 'new' responses given to targets and lures (new|target&amp;lure). These average peak PD values were then used in repeated measures ANOVAs described in the results section. We used the Kolmogornov-Smirnof test to check whether the peak PD values for the different conditions are normally distributed or not. We found that all variables were normally distributed, thus the usage of parametric statistical methods was justified.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of reaction times.</head><p>Mean reaction time was calculated separately for responses to all relevant experimental conditions (e.g. old|target, similar|target&amp;foil). Because we wanted to examine the link between PD and RT, only trials were included for which we also had valid pupil size data (i.e. trials excluded from pupillometric analysis due to poor data quality or outlier fixations were also excluded from RT analysis).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Linear mixed modelling.</head><p>We used the lme4 package in R <ref type="bibr" target="#b77">78</ref> to conduct trail-level linear-mixed model analysis. We first built a base model which predicted trial-level PDs by participant-specific differences and by the illuminance of the picture presented on the specific trial. The random effect structure of this model was random intercept for both illuminance and participant. In the second step, we added a dichotomous variable coding the to-be-comparable conditions, as fixed effect. Then, we investigated whether model with the fixed effect significantly increased model fit, as compared to the base model -significant improvement was taken as an evidence for a significant fixed effect.</p><p>Luminance control of stimuli. Pupil size is sensitive to changes in stimulus luminance <ref type="bibr" target="#b59">[60]</ref><ref type="bibr" target="#b60">[61]</ref><ref type="bibr" target="#b61">[62]</ref><ref type="bibr" target="#b62">[63]</ref><ref type="bibr" target="#b63">[64]</ref> : due to a complex interaction of the sympathetic and the parasympathetic system, pupil size decreases when stimulus luminance increases (pupillary light reflex), and decreases when stimulus luminance increases (darkness reflex). Because of this, one of the most important methodological aspect of pupillometric studies is to control stimulus luminance differences. This is often achieved by using isoluminant stimuli. However, we did not want to alter the stimuli, as they were validated as effective lures in their original, colored form in Stark et al. <ref type="bibr" target="#b12">13</ref> . Furthermore, even the presentation of isoluminant stimuli can lead to perceptually driven pupil size changes <ref type="bibr" target="#b62">63,</ref><ref type="bibr" target="#b78">79,</ref><ref type="bibr" target="#b79">80</ref> .</p><p>Because of this, we did not try to eliminate noise from perceptual sources, but aimed to hold this type of noise random and opted to use the original, colored pictures and to counterbalance them between conditions. To this aim, we designed our task in a way that each picture was assigned to each condition equally often-with this manipulation, luminance differences of pictures presented in the different conditions was equated. Specifically, we selected 192 picture pairs from the database used in several previous studies (e.g. <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b18">19</ref> ). Each picture depicted an everyday object, and each picture pair depicted similar objects (i.e. they were each other's lures). We created three stimulus groups of 64 picture pairs -in each stimulus group, the amount of pictures from the three lure bins was equated (lure bin 1, 3 and 5). Then, we built six different stimulus sets, with all possible combination of the assignment of stimulus group to experimental condition (target, lure, foil). Each participant was administered randomly one of the stimulus sets, and so the luminance features of different pictures randomly influenced the average luminance of the lure, target and foil conditions.</p><p>Furthermore, we also took in account the fact that light reflex and the darkness reflex have a differential time course <ref type="bibr" target="#b63">64</ref> . Thus, additional variability in the pupil signal might be expected if some of the presented stimulus activates the light reflex, whereas other pictures engage the darkness reflex. This can be the case, if some of the pictures are lighter, whereas other are darker than the background color of the screen presented before the picture. To avoid this, we used a white screen as background color during both the inter-stimulus interval (ISI) and during stimulus presentation (see Fig. <ref type="figure" target="#fig_0">1b</ref>). Because a plain white surface has higher luminance than any colored picture, this stimulus outlay ensured that the luminance of the fixated area decreased after presentation of the MST items. With this manipulation, we granted that luminance related pupil size changes are always mediated by the darkness reflex, whereas the light reflex is not involved.</p><p>Nonetheless, whereas this randomization assures that luminance features of the pictures randomly influence pupil responses in different conditions, it is not fully able to eliminate luminance confounds when comparing pupil responses accompanying responses to groups of stimuli in the same condition. For example, when comparing pupil dilation to lure items associated with 'old' versus 'similar' responses, the picture luminance levels cannot be a priori randomized, as they are dependent on the response of the participant. To control for spurious effects arising from this, we investigated whether our results might be confounded by luminance differences between the stimuli present for correct and incorrect trials.</p><p>Due to the special features of our particular design and the applied stimuli, instead of stimulus luminance we monitored the illuminance at the location where the participants' head are placed. For explanation let us consider the difference between the two mentioned quantities. Luminance, at the observer's eye, is the amount of light incident from a given direction to unit projected area within unit solid angle. In contrast, illuminance is the total amount of light per unit area incoming from the entire half space. According to former measurements, the accommodated pupil size is determined by both the luminance produced by the fixated object, and the solid angle which it subtends at the eye (for a review, see <ref type="bibr" target="#b80">81</ref> ). These authors found that pupil diameter changes are driven by the product of luminance and solid angle, which is the illuminance (at least for small angles). In our design, test objects were presented on a white screen. This occupied a large portion of the participant's visual field, and so in itself it was a significant source of illumination strongly affecting the pupil size. The pixels of the test objects covered only a small area on the screen. Since the individual pixels are observed from different directions by the eye, their actual value specifies the luminance in that given direction. Turning one pixel black results in zero luminance, however, it causes little change in pupil diameter. This is in correspondence with the fact that switching one pixel black hardly changes the illuminance, which varies depending on the number of non-white pixels and their luminance value. Because of this, the level of illuminance can be better used to characterize stimulus changes than luminance differences. Importantly, background illumination in the room was constant during the task, thus any differences in illumination measured for the subsequent test pictures were due to differences in stimulus illuminance.</p><p>To measure illuminance, a digital light meter (type: SBS-LM-200C) was fixed at the top of the chin-rest of the eye-tracker, approximately at the position where the eye's of the participants are located during the experiment. The mean illuminance measured during presenting of the 384 pictures was 42.95 lx (SD = 0.49, range: 41.2-43.9). During the white background screen, illuminance was 44 lx.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Design and Trial Structure of the Mnemonic Similarity Task. (a) Design: during encoding, participant made indoor/outdoor judgements about 128 pictures of everyday objects. Thereafter, in a surprise recognition test, participants have to discriminate between previously presented target pictures, similar lure items and new items. (b) Trial structure: Each picture was presented for 2500 ms and an intertrial interval (ISI) of 2000 ms was intermixed between pictures.</figDesc><graphic coords="3,155.91,50.50,360.00,364.32" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Differences between the experimental conditions in reaction time (a), pupil dilation (b) and illuminance (c). (a) Mean reaction time for correct and incorrect 'old' , 'similar' and 'new' responses. (b) Mean pupil dilation for correct and incorrect 'old' , 'similar' and 'new' responses. (c) Mean illuminance measured during correct and incorrect 'old' , 'similar' and 'new' responses. Significance is indicated only for comparisons which were reported in the results section. Due to participant exclusion, the bar representing incorrect 'new' responses to foils represents data from 18 participants, whereas the other bars represent data from all participants. Because of this, significance between the difference for correct and incorrect 'new' responses are not indicated with asterisk on the graph. *p &lt; .05; **p &lt; .01; ***p &lt; .001; Error bars represent the standard error of the mean.</figDesc><graphic coords="5,72.25,50.50,481.92,171.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Stimulus-aligned Pupil Size Changes for the Different MST Conditions. (a) Pupil size changes evoked by correct 'old' , 'similar' and 'new' responses. (b-d) Pupil size changes depicted separately for correct and incorrect 'old' (b), 'similar' (c) and 'new' (d) responses. Data are aligned to stimulus onset. Values are standardized and baseline corrected: the mean of the 500 ms preceding stimulus onset is subtracted from each data point. Time is shown relative to the onset of the trial. Horizontal lines below the pupil size curves indicate significant difference between conditions in that time-window (p &lt; .05 for at least 500 ms, see text for more detail). The color of the line refers to the two conditions being compared, e.g. blue-red line indicates significant difference between 'old' and 'similar' response condition. Due to participant exclusion, Panel (d) represents data of 18 participants, whereas the other graphs represent data from all participants.</figDesc><graphic coords="6,129.01,50.50,425.16,463.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Response-aligned Pupil Size Changes for the Different MST Conditions. (a) Pupil size changes evoked by correct 'old' , 'similar' and 'new' responses. (b-d) Pupil size changes depicted separately for correct and incorrect 'old' (b), 'similar' (c) and 'new' (d) responses. Data are aligned to the behavioral response. Values are standardized and baseline corrected: the mean of the 500 ms preceding stimulus onset is subtracted from each data point. Time is shown relative to the behavioral response. Horizontal lines below the pupil size curves indicate significant difference between conditions in that time-window (p &lt; .05 for at least 500 ms, see text for more detail). The color of the line refers to the two conditions being compared, e.g. blue-red line indicates significant difference between 'old' and 'similar' response condition. Due to participant exclusion, Panel (d) represents data of 18 participants, whereas the other graphs represent data from all participants.</figDesc><graphic coords="7,129.01,50.50,425.16,472.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Distribution of responses in the MST. Mean proportion of 'old' , 'similar' and 'new' responses for target, lure and foil items (standard deviation in parenthesis).</figDesc><table><row><cell>Item type</cell><cell></cell><cell></cell></row><row><cell>Target</cell><cell>Lure</cell><cell>Foil</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Scientific RepoRtS |(2020) 10:16393 | https://doi.org/10.1038/s41598-020-73374-9</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Vol:.(1234567890) Scientific RepoRtS | (2020) 10:16393 | https://doi.org/10.1038/s41598-020-73374-9</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>Vol.:(0123456789) Scientific RepoRtS | (2020) 10:16393 | https://doi.org/10.1038/s41598-020-73374-9</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>This work was supported by the <rs type="grantNumber">2017-1.2.1-NKP-2017-00002 Research</rs> Grant (<rs type="programName">National Brain Research Program</rs>, <rs type="person">Hungary</rs>) and the K124098 research grant of the <rs type="funder">National Research, Development and Innovation Office (Hungary)</rs>. <rs type="person">Péter Pajkossy</rs> was supported by the <rs type="funder">Bolyai János Research Scholarship of the Hungarian Academy of Sciences</rs>. The authors would like to thank <rs type="person">Gábor Erdei</rs> for his help and advices related to illuminance measurement. <rs type="person">Ágnes Szőllősi</rs> was supported by the <rs type="programName">ÚNKP-20-4-II New National Excellence Program</rs> of the <rs type="institution">Ministry of Human Capacities, Hungary</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_SuqKxxV">
+					<idno type="grant-number">2017-1.2.1-NKP-2017-00002 Research</idno>
+					<orgName type="program" subtype="full">National Brain Research Program</orgName>
+				</org>
+				<org type="funding" xml:id="_MCQ6kZ3">
+					<orgName type="program" subtype="full">ÚNKP-20-4-II New National Excellence Program</orgName>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>All data generated or analysed during this study are included in this published article (and its Supplementary Information files).</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>competing interests</head><p>The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>P.P.: conceptualization, design, methodology, data acquisition, interpretation, manuscript:original draft; Á.S.Z.: conceptualization, methodology, manuscript: review &amp; editing; M.R.: interpretation, manuscript: review &amp; editing, funding acquisition.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Why there are complementary learning systems in the hippocampus and neocortex: insights from the successes and failures of connectionist models of learning and memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcclelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="419" to="457" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Modeling hippocampal and neocortical contributions to recognition memory: a complementarylearning-systems approach</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Norman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rew</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="611" to="646" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Pattern separation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="515" to="525" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Cognitive neuroscience and the study of memory</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Milner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="445" to="468" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Loss of recent memory after bilateral hippocampal lesions</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Scoville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Milner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatr</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="11" to="21" />
+			<date type="published" when="1957">1957</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Human amnesia and the medial temporal region: enduring memory impairment following a bilateral lesion limited to field CA1 of the hippocampus</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zola-Morgan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2950" to="2967" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Distinct pattern separation related transfer functions in human CA3/dentate and CA1 revealed using high-resolution fMRI and variable mnemonic similarity</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Lacy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">T</forename><surname>Muftuler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="15" to="18" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Global similarity and pattern separation in the human medial temporal lobe predict subsequent memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">F</forename><surname>Larocque</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="5466" to="5474" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Pattern separation in the human hippocampal CA3 and dentate gyrus</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bakker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Kirwan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">319</biblScope>
+			<biblScope unit="page" from="1640" to="1642" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Dentate gyrus NMDA receptors mediate rapid pattern separation in the hippocampal network</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">317</biblScope>
+			<biblScope unit="page" from="94" to="99" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Pattern separation in the dentate gyrus and CA3 of the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">315</biblScope>
+			<biblScope unit="issue">5814</biblScope>
+			<biblScope unit="page" from="961" to="966" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">CA3 retrieves coherent representations from degraded input: direct evidence for CA3 pattern completion and dentate gyrus pattern separation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Neunuebel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Knierim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="416" to="427" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A task to assess behavioral pattern separation (BPS) in humans: Data from healthy aging and mild cognitive impairment</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Lacy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="2442" to="2449" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Behavioural pattern separation is strongly associated with familiarity-based decisions</title>
+		<author>
+			<persName><forename type="first">Á</forename><surname>Szőllősi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bencze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Racsmány</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Memory</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="337" to="347" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Mnemonic similarity task: a tool for assessing hippocampal integrity</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Kirwan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends. Cog. Sci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="938" to="951" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Kirwan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="625" to="633" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Assessing recollection and familiarity of similar lures in a behavioral pattern separation task</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="287" to="294" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Object and spatial mnemonic interference differentially engage lateral and medial entorhinal cortex in humans</title>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">M</forename><surname>Reagh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="issue">40</biblScope>
+			<biblScope unit="page" from="4264" to="4273" />
+			<date type="published" when="2014">2014</date>
+			<pubPlace>USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Individual differences in spatial pattern separation performance associated with healthy aging in humans</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="284" to="288" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Stability of age-related deficits in the mnemonic similarity task across task variations</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Stevenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rutledge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="257" to="268" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Visual object pattern separation deficits in nondemented older adults</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Toner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pirogovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Kirwan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Gilbert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="338" to="342" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Loss of pattern separation performance in schizophrenia suggests dentate gyrus dysfunction</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Das</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Ivleva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Tamminga</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Schiz. Res</title>
+		<imprint>
+			<biblScope unit="volume">159</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="193" to="197" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Mnemonic discrimination deficits in first-episode psychosis and a ketamine model suggests dentate gyrus pathology linked to N-methyl-D-aspartate receptor hypofunction</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">V</forename><surname>Kraguljac</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry Cogn. Neurosci. Neuroimaging</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="231" to="238" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Pattern separation performance is decreased in patients with early multiple sclerosis</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Planche</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Behav</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">739</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Can cognitive processes be inferred from neuroimaging data?</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Poldrack</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cognit. Sci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="59" to="63" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Global matching models of recognition memory: How the models match the data</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Gronlund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Bull. Rev</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="37" to="60" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Associative recognition: A case of recall-to-reject processing</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Rotello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Heit</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mem. Cogn</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="907" to="922" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Recall-to-reject in recognition: Evidence from ROC curves</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Rotello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Macmillan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Van Tassel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mem. Lang</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="67" to="88" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">What is recollective memory</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">F</forename><surname>Brewer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Remembering Our Past: Studies in Autobiographical Memory</title>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Rubin</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cambridge</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cambridge University Press</publisher>
+			<date type="published" when="1996">1996</date>
+			<biblScope unit="page" from="19" to="66" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Memory and the self</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Conway</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mem. Lang</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="594" to="628" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Memory and consciousness</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Tulving</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Can. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="1985">1985</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">The pupillary response discriminates between subjective and objective familiarity and novelty</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kafkas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Montaldi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychophysics</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1305" to="1316" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">subjective&quot; pupil old/new effect: Is the truth plain to see?</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Montefinese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ambrosini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Fairfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mammarella</surname></persName>
+		</author>
+		<author>
+			<persName><surname>The</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Psychophys</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="48" to="56" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Keeping an eye on the truth? Pupil size changes associated with recognition memory</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Heaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Hutton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Memory</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="398" to="405" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Pupil diameter and load on memory</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kahneman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Beatty</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="issue">3756</biblScope>
+			<biblScope unit="page" from="1583" to="1585" />
+			<date type="published" when="1966">1966</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Task-evoked pupillary responses, processing load, and the structure of processing resources</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Beatty</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Bull</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="276" to="292" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Pupil size signals mental effort deployed during multiple object tracking and predicts brain activity in the dorsal attention network and the locus coeruleus</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Alnæs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Vis</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">1</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">A locus coeruleus-norepinephrine account of individual differences in working memory capacity and attention control</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Unsworth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Robison</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psych. Bull. Rew</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1282" to="1311" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Pupil dilation signals surprise: Evidence for noradrenaline&apos;s role in decision making</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Preuschoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Hart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Einhauser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">115</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Pupil dilation indicates the coding of past prediction errors: evidence for attentional learning theory</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Koenig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Uengoer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lachnit</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychophysics</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Pupil size tracks perceptual content and surprise</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Kloosterman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1068" to="1078" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">How pupil responses track value-based decision-making during and after reinforcement learning</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Van Slooten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jahfari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Knapen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Theeuwes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoSComput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page">1006632</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Pupil-linked arousal is driven by decision uncertainty and alters serial choice bias</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Urai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Braun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Donner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">14637</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Relating pupil dilation and metacognitive confidence during auditory decisionmaking</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Lempert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Fleming</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page">126588</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Adaptive gain and the role of the locus coeruleus-norepinephrine system in optimal performance</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Aston-Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Cohen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">493</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="99" to="110" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Relationships between pupil diameter and neuronal activity in the locus coeruleus, colliculi, and cingulate cortex</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Joshi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Kalwani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Gold</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="221" to="234" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Network reset: a simplified overarching theory of locus coeruleus noradrenaline function</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bouret</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Sara</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="574" to="582" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Orienting and reorienting: the locus coeruleus mediates cognition through arousal</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Sara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bouret</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="130" to="141" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Memory consolidation and the amygdala: a systems perspective</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcgaugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="456" to="461" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">The limbic region. I: The septohippocampal system</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Swanson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Köhler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Björklund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Chemical Neuroanatomy</title>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Björklund</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Amsterdam</addrLine></address></meeting>
+		<imprint>
+			<publisher>Elsevier</publisher>
+			<date type="published" when="1987">1987</date>
+			<biblScope unit="page" from="125" to="277" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Neurocognitive aging and the hippocampus across species</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Leal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="800" to="812" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">The coupling of emotion and cognition in the eye: Introducing the pupil old/new effect</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L H</forename><surname>Võ</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychophysics</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="130" to="140" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Memory strength and specificity revealed by pupillometry</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Papesh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Goldinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Hout</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Psychophys</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="56" to="64" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Pupil size changes during recognition memory</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Otero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Weekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Hutton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychophysics</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1346" to="1353" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Memory, emotion, and pupil diameter: Repetition of natural scenes</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Bradley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Lang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychophysics</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1186" to="1193" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Decision-related factors in pupil old/new effects: Attention, response execution, and false memory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Brocher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Graf</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page" from="124" to="134" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Keeping an eye on the truth: Pupil size, recognition memory and malingering</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Heaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Hutton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Psychophys</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">306</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Recognition memory and featural similarity between concepts: the pupil&apos;s point of view</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Montefinese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ambrosini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psych</title>
+		<imprint>
+			<biblScope unit="volume">135</biblScope>
+			<biblScope unit="page" from="159" to="169" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Familiarity and recollection produce distinct eye movement, pupil and medial temporal lobe responses when memory strength is matched</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kafkas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Montaldi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="3080" to="3093" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<monogr>
+		<title level="m" type="main">Attention and effort</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kahneman</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1973">1973</date>
+			<pubPlace>Englewood Cliffs</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Global gain modulation generates time-dependent urgency during perceptual choice in humans</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Boonstra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nieuwenhuis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Com</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="15" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<monogr>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">E</forename><surname>Loewenfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Lowenstein</surname></persName>
+		</author>
+		<title level="m">The Pupil: Anatomy, Physiology, and Clinical Applications</title>
+		<meeting><address><addrLine>New York</addrLine></address></meeting>
+		<imprint>
+			<publisher>Wiley</publisher>
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">The pupillary system</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Beatty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lucero-Wagoner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Cacioppo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Psychophysiology</title>
+		<meeting><address><addrLine>Cambridge</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cambridge University Press</publisher>
+			<date type="published" when="2000">2000</date>
+			<biblScope unit="page" from="142" to="162" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Modulation of stimulus contrast on the human pupil orienting response</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Munoz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="2822" to="2832" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Pupil dynamics during bistable motion perception</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Hupé</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lamirel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lorenceau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Vis</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="10" to="10" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Pupil dilation in response preparation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Moresi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Psychophys</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="124" to="130" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Effects of noise letters upon the identification of a target letter in a nonsearch task</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Eriksen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Eriksen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Percept. Psychophys</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="43" to="49" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Studies of interference in serial verbal reactions</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Stroop</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psych</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page">643</biblScope>
+			<date type="published" when="1935">1935</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Toward an instance theory of automatization</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Logan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psych. Rew</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">492</biblScope>
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">The nature of recollection and familiarity: A review of 30 years of research</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Yonelinas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mem. Lang</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="441" to="517" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">E. I spy with my little eye: Detection of temporal violations in event sequences and the pupillary response</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Raisig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Welke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hagendorf</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Van Der Meer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Psychophys</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Human pupillary dilation response to deviant auditory stimuli: Effects of stimulus properties and voluntary attention</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">I</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yoneya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kidani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kashino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Furukawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">43</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Confidence in value-based choice</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>De Martino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Fleming</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Garrett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="105" to="110" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Modeling confidence and response time in recognition memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ratcliff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Starns</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">59</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">The eye of the retriever: developing episodic memory mechanisms in preverbal infants assessed through pupil dilation</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hellmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Söderlund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Gredebäck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dev. Sci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">12520</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">A controlled-attention view of working-memory capacity</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Kane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Bleckley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Conway</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Engle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol. Gen</title>
+		<imprint>
+			<biblScope unit="volume">130</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="169" to="183" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Cognitive and ocular factors jointly determine pupil responses under equiluminance</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Knapen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page">155574</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Fitting linear mixed-effects 824 models using lme4</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bates</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maechler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bolker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Walker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Stat. Softw</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="1" to="48" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Learning from the pupil-studies of basic mechanisms and clinical applications</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Barbur</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Visual Neurosciences</title>
+		<editor>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Chalupa</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Werner</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cambridge</addrLine></address></meeting>
+		<imprint>
+			<publisher>MIT Press</publisher>
+			<date type="published" when="2004">2004</date>
+			<biblScope unit="page" from="641" to="656" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Continuous recording of accommodation and pupil size using the Shin-Nippon SRW-5000 autorefractor</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Wolffsohn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gilmartin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Mallen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Tsujimura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ophthal. Physl. Opt</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="108" to="113" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">A unified formula for light-adapted pupil size</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Watson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Yellott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Vis</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page">12</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,2388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Modeling Contextual Modulation of Memory Associations in the Hippocampus</title>
+				<funder ref="#_uVa7wNW">
+					<orgName type="full">Intelligence Advanced Research Projects Agency (IARPA) via Department of the Interior (DOI)</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2018-11-09">09 November 2018</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">James</forename><forename type="middle">B</forename><surname>Aimone</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="institution">University of Haifa</orgName>
+								<address>
+									<country key="IL">Israel</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<settlement>Irvine</settlement>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Praveen</forename><forename type="middle">K</forename><surname>Pilly</surname></persName>
+							<email>pkpilly@hrl.com</email>
+							<affiliation key="aff2">
+								<orgName type="department">Sandia National Laboratories (SNL)</orgName>
+								<address>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Michael</forename><forename type="middle">D</forename><surname>Howard</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="laboratory">Information and Systems Sciences Laboratory</orgName>
+								<orgName type="institution" key="instit1">Center for Human-Machine Collaboration</orgName>
+								<orgName type="institution" key="instit2">HRL Laboratories</orgName>
+								<address>
+									<settlement>Malibu</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rajan</forename><surname>Bhattacharyya</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="laboratory">Information and Systems Sciences Laboratory</orgName>
+								<orgName type="institution" key="instit1">Center for Human-Machine Collaboration</orgName>
+								<orgName type="institution" key="instit2">HRL Laboratories</orgName>
+								<address>
+									<settlement>Malibu</settlement>
+									<region>CA</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Modeling Contextual Modulation of Memory Associations in the Hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2018-11-09">09 November 2018</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">BEE064F8E267182CE18ED9FBF76CA278</idno>
+					<idno type="DOI">10.3389/fnhum.2018.00442</idno>
+					<note type="submission">Received: 22 May 2018 Accepted: 12 October 2018</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:28+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>hippocampus</term>
+					<term>contextual coding</term>
+					<term>pattern completion</term>
+					<term>dentate gyrus</term>
+					<term>memory encoding</term>
+					<term>memory retrieval</term>
+					<term>memory interference</term>
+					<term>catastrophic forgetting</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>We present a computational model of how memories can be contextually acquired and recalled in the hippocampus. Our adaptive contextual memory model comprises the lateral entorhinal cortex (LEC), the dentate gyrus (DG) and areas CA3 and CA1 in the hippocampus, and assumes external inputs about context that originate in the prefrontal cortex (PFC). Specifically, we propose that there is a top-down bias on the excitability of cells in the DG of the hippocampus that recruits a sub-population of cells to differentiate contexts, independent of experienced stimuli, expanding the "pattern separation" role typically attributed to the DG. It has been demonstrated in rats that if PFC is inactivated, both acquisition and recall of memory associations are impaired. However, PFC inactivation during acquisition of one set of memory associations surprisingly leads to subsequent facilitation of the acquisition of a conflicting set of memory associations in the same context under normal PFC operation. We provide here the first computational and algorithmic account of how the absence or presence of the top-down contextual biases on the excitability of DG cells during different learning phases of these experiments explains these data. Our model simulates PFC inactivation as the loss of inhibitory control on DG, which leads to full or partial activation of DG cells related to conflicting memory associations previously acquired in different contexts. This causes context-inappropriate memory traces to become active in the CA3 recurrent network and thereby the output CA1 area within the hippocampus. We show that these incongruous memory patterns proactively interfere with and slow the acquisition of new memory associations. Further, we demonstrate that pattern completion within CA3 in response to a partial cue for the recall of previously acquired memories is also impaired by PFC inactivation for the same reason. Pre-training the model with interfering memories in contexts different from those used in the experiments, simulating a lifetime of experiences, was crucial to reproduce the rat behavioral data. Finally, we made several testable predictions based on the model that suggest future experiments to deepen our understanding of brain-wide memory processes.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">INTRODUCTION</head><p>A defining characteristic of our daily lives is our ability to recall memories of experiences that occurred in arbitrary places, even from the distant past. So, a fundamental question is what enables the brain to represent these seemingly countless memories? It has been known for a long time that the hippocampus is critical for the formation of long-term declarative memories. Its main function is to rapidly bind together multi-modal cortical signals representing a current event into a memory engram <ref type="bibr" target="#b65">(Poo et al., 2016)</ref>, such that a partial cue presented later can trigger the reactivation of the corresponding engram and thereby the episodic memory recall <ref type="bibr" target="#b49">(Marr, 1971;</ref><ref type="bibr" target="#b76">Squire and Alvarez, 1995)</ref>. Distributed regions beyond the medial temporal lobe, such as the prefrontal cortex (PFC), are also known to be involved in memory processing, but their roles are computationally less clear. In this regard, the main goal of this article is to advance a computational account of how external contextual signals can modulate various aspects of associative memory encoding and recall in the entorhinal-hippocampal system. In support of our computational model, we present simulation results that replicate experimental data from rats related to regulating interference in the encoding and recall of context-based associative memories. That data showed that memory associations can be not only impaired but also facilitated by the inactivation of PFC under various conditions <ref type="bibr" target="#b58">(Navawongse and Eichenbaum, 2013;</ref><ref type="bibr" target="#b63">Peters et al., 2013)</ref>. In particular, if PFC is inactivated, both acquisition and recall of memory associations are impaired. However, PFC inactivation during acquisition of one set of memory associations surprisingly leads to subsequent facilitation of the acquisition of a conflicting set of memory associations in the same context under normal PFC operation. Furthermore, the typical advantage for learning a conflicting set of memory associations in a different context is lost under PFC inactivation.</p><p>Context is a high-level functional concept, more than simply a particular grouping of spatial locations. A set of items that need to be memorized together can signify a context, and so can a common set of task rules governing behavior in a given situation <ref type="bibr" target="#b66">(Preston and Eichenbaum, 2013)</ref>. In the <ref type="bibr" target="#b58">Navawongse and Eichenbaum (2013)</ref> and <ref type="bibr" target="#b63">Peters et al. (2013)</ref> experiments, contextual cues are supplied by placing the rats in rooms with different wallpapers or ambient odors that serve to functionally distinguish the varied memory-based responses. When a familiar context is recognized, PFC is thought to bias the retrieval of context-appropriate memories in the hippocampus to guide current behavior <ref type="bibr" target="#b66">(Preston and Eichenbaum, 2013)</ref>. PFC is generally agreed to be the brain region responsible for top-down executive control, able to filter out arbitrary task-irrelevant neural representations in distributed cortical areas with its widespread connectivity <ref type="bibr" target="#b52">(Miller and Cohen, 2001)</ref>. Several studies support the involvement of PFC in memory processing, with coordinated interactions between PFC and hippocampus <ref type="bibr" target="#b75">(Siapas and Wilson, 1998;</ref><ref type="bibr" target="#b30">Jones and Wilson, 2005;</ref><ref type="bibr" target="#b64">Peyrache et al., 2009;</ref><ref type="bibr" target="#b36">Kim et al., 2011;</ref><ref type="bibr" target="#b8">Brincat and Miller, 2015)</ref>.</p><p>It is well known that different subsets of hippocampal neurons are assigned to encode memories experienced in different contexts <ref type="bibr" target="#b37">(Kubie and Muller, 1991;</ref><ref type="bibr" target="#b43">Leutgeb et al., 2004</ref><ref type="bibr" target="#b42">Leutgeb et al., , 2005))</ref>.</p><p>Specifically, DG neurons encoding various memories in one context are not only sparse and distributed but also statistically independent from those encoding memories in a different context <ref type="bibr" target="#b48">(Markus et al., 1995;</ref><ref type="bibr" target="#b16">Doboli et al., 2000;</ref><ref type="bibr" target="#b10">Chawla et al., 2005;</ref><ref type="bibr" target="#b46">Liu et al., 2012;</ref><ref type="bibr" target="#b67">Ramirez et al., 2013)</ref>, and involve a local inhibitory circuit for context-based retrieval <ref type="bibr" target="#b69">(Raza et al., 2017)</ref>. Our model makes a direct link between these two sets of data, positing coordinated interactions between PFC and DG for contextualizing memories. In particular, we demonstrate that the experimental data from the PFC inactivation experiments can be simulated by adding an external biasing signal over DG granule cells to exert inhibitory control of their excitability, whereby an independent subset of cells are recruited for the acquisition and recall of memory associations experienced in a given context. Based on the <ref type="bibr" target="#b58">Navawongse and Eichenbaum (2013)</ref> and <ref type="bibr" target="#b63">Peters et al. (2013)</ref> experiments, we propose that this external biasing signal is present only when the PFC is online. We believe our computational work adds to the emerging understanding of brain-wide memory processes at the neural, circuit, and network levels.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">MODEL</head><p>Our memory model (see Figure <ref type="figure" target="#fig_0">1</ref>) provides a computational account of how episodic memory associations can be encoded and retrieved in a context-sensitive manner. It employs ratecoded point neurons in multiple layers and subfields within the entorhinal-hippocampal system; namely, superficial (ECin) and deep (ECout) layers of lateral entorhinal cortex (LEC), dentate gyrus (DG), and areas CA3 and CA1 within the hippocampus. CA3 is modeled as a dense recurrent neural network where active cells comprising the current episodic experience learn to rapidly "auto-associate" (i.e., learn projections to themselves), which allows for pattern completion of the corresponding "engram" pattern when only a subset of them are activated subsequently. The lateral entorhinal cortical signals traverse the hippocampal circuitry from LEC to CA1 along two streams; namely, the direct (monosynaptic) pathway: ECin → CA1, and the indirect (trisynaptic) pathway: ECin → (DG and CA3), DG → CA3, CA3 → CA1 <ref type="bibr" target="#b2">(Amaral and Witter, 1995)</ref>. Our model builds on a previous hippocampal model proposed by <ref type="bibr" target="#b35">Ketz et al. (2013)</ref> in the emergent neural network simulator (O' <ref type="bibr">Reilly and Munakata, 2000;</ref><ref type="bibr" target="#b1">Aisa et al., 2008)</ref>. The Ketz model differentially modulates these hippocampal pathways in different phases of the hippocampal theta rhythm as suggested by some prior computational models <ref type="bibr" target="#b22">(Hasselmo et al., 2002;</ref><ref type="bibr" target="#b39">Kunec et al., 2005)</ref>; see <ref type="bibr" target="#b17">Douchamps et al. (2013)</ref> for pertinent data.</p><p>We have made several changes to the <ref type="bibr" target="#b35">Ketz et al. (2013)</ref> model. Our key innovation is to instantiate different subsets of DG cells in different situational contexts. This is critical as it relates to our main hypothesis that the contextual recruitment of DG cells is governed by a top-down inhibitory control mechanism. We also made a number of technical changes to conform to known anatomy and physiology. First, synaptic plasticity in a majority of the connectivity (perforant path: ECin → {DG and CA3}; mossy fibers: DG → CA3; Schaffer collaterals: CA3 → CA1) Top-down context bias modulates memory encoding and retrieval in the entorhinal-hippocampal system by dynamically facilitating only one subset of DG granule cells for a particular context (represented by red dots in this particular illustration). Here four contextual ensembles of DG cells are depicted, but note that there would be innumerable such ensembles within a real DG that are each recruited for a specific context. The superficial (II/III) and deep (V/VI) layers in only the lateral entorhinal cortex (LEC) are included, because the constituents of episodic memories relevant to the PFC inactivation experiments that our model simulates <ref type="bibr" target="#b58">(Navawongse and Eichenbaum, 2013;</ref><ref type="bibr" target="#b63">Peters et al., 2013)</ref> are non-spatial odor cues. The connectivity within the entorhinal-hippocampal system follows well-known anatomical details: perforant path projections from superficial layers of LEC to DG, CA3, and CA1; powerful mossy fiber projections from DG to CA3; recurrent collaterals within CA3; Schaffer collaterals from CA3 to CA1; back-projections from CA1 to deep layers of LEC; and intracortical feedforward projections within LEC from deep to superficial layers. High-level cortical signals conveying requisite codes for the two odor cues in each discrimination problem arrive at LEC as the input. Memory retrieval of the odor associated with reward, for a given pair of cues, is assessed by comparing the activity in the deep layers of LEC at the end of the second half of the minus phase to the target pattern.</p><p>is fully Hebbian (i.e., k hebb = 1.0 in Equation <ref type="formula" target="#formula_13">6</ref>), and not a combination of Hebbian and error-driven learning that is heavily biased toward the latter, as in <ref type="bibr" target="#b35">Ketz et al. (2013)</ref>. Second, there are no EC-like "slots" (or groupings of cells) in CA1 coding individual input streams, as CA1 has conjunctive/episodic cells like CA3 <ref type="bibr" target="#b43">(Leutgeb et al., 2004</ref>) that can develop and sustain even without CA3 inputs <ref type="bibr" target="#b9">(Brun et al., 2002)</ref> in response to divergent perforant path projections from superficial layers of entorhinal cortex <ref type="bibr" target="#b56">(Naber et al., 2001)</ref>. Lastly, we removed ECout → CA1 backprojections, as there is little supporting evidence. Details of the model are described below in the Model Equations section.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">EXPERIMENTAL DETAILS</head><p>We now briefly describe how a contextual memory association is formed and recalled in our model. Suppose a rat enters context A for the first time and encounters two dishes X 1 and Y 1 with distinct odors. The experimenter has placed a reward only in one dish, say X 1 , and the rat is allowed to dig for the reward only from one dish in each trial. If by chance the rat chooses the baited dish and thereby obtains the reward, then an episodic memory is formed for context A that is composed of the association between the two odor cues of X 1 and Y 1 and the presence of reward in X 1 (i.e., {X 1 , Y 1 } → X 1 ). As the memory of the rewarded event gets strengthened from several trials in context A, the rat gradually makes fewer errors in making the memory-guided choice whenever it encounters odor cues X 1 and Y 1 in context A. The rat can learn several other discrimination memories within the same context; e.g., {X 2 , Y 2 } → X 2 , {X 3 , Y 3 } → X 3 , and so on. In Experiment 1A of <ref type="bibr" target="#b63">Peters et al. (2013)</ref> the rats were presented with a sequence of eight discrimination problems in random order on each day until they reached a criterion level of performance in terms of the number of correct choices across the eight pairs. The rats can also learn and remember a new set of odor discrimination problems in another context B. The context B-specific memories can exhibit different levels of overlap in the components of episodes from context A. In the experiment of <ref type="bibr" target="#b58">Navawongse and Eichenbaum (2013)</ref>, the rats were presented with the same pair of odor cues in context B (e.g., {X 1 , Y 1 }) but the baited dish was the opposite of that in context A; i.e., {X 1 , Y 1 } → Y 1 . And in Experiments 2 and 3 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, the rats were required to learn a new set of odor discrimination problems either within the same context or a different context. Here the memories overlapped only in one component. In particular, one odor in each pair was retained and the reward prediction of this odor was reversed compared to the first set. For example, for the episode</p><formula xml:id="formula_0">{X 1 , Y 1 } → X 1 , if X 1 were retained then the new rewarded event would be {X 1 , Z 1 } → Z 1 ; whereas if Y 1 were retained then the new rewarded event would be {Z 1 , Y 1 } → Y 1 .</formula><p>The three components of each odor discrimination memory (e.g., {X 1 , Y 1 } → X 1 ) are represented by sparse distributed codes in distinct cortical populations upstream of the entorhinalhippocampal system; see groups of neurons labeled X, Y, and R in Figure <ref type="figure">2</ref>. In our simulations, each unique odor is assigned a randomly constructed binary bit pattern on a 6x4 grid with exactly six cells turned on (maximal activation of 1). Our model incorporates four independent contextual subsets of cells in DG (namely, DGa, DGb, DGc, and DGd), whose recruitment is controlled by direct modulation of cell excitability (see Figure <ref type="figure" target="#fig_0">1</ref>). In the biological DG, there can be some minimal overlap among contextual ensembles, and new ensembles can constantly be created due to neurogenesis <ref type="bibr" target="#b47">(Luu et al., 2012)</ref>; so our model is only a very simple test of the concept. In particular, the excitability of context-inappropriate DG cells is temporarily suppressed by raising the maximal conductance of their lateral inhibitory channels (namely, ḡi in Equation <ref type="formula" target="#formula_9">2</ref>); see Table <ref type="table" target="#tab_0">1</ref>. When PFC is inactivated, there is a loss of this contextual inhibitory control over the DG. In other words, the excitability of all DG cells remains at normal levels without any top-down relative bias for a particular contextual ensemble.</p><p>Context A is used to simulate the data for Experiments 1A and 1B in <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, while contexts A and B are both employed for the other experiments. We devised a simple scheme to emulate the innumerable contexts the rats may have experienced in their lifetimes, for which they have formed memories that could potentially interfere with encoding stimuli in these contexts. For this purpose, two odor discrimination lists FIGURE 2 | A screenshot of our model's activity. The network is shown in the emergent neural network simulator <ref type="bibr" target="#b1">(Aisa et al., 2008)</ref> when exposed to context A at the end of the second half of the minus phase. Only the context A-relevant subset of DG cells (represented by the green dots in Figure <ref type="figure" target="#fig_0">1</ref>) is facilitated to potentially become active (shown), with cell excitability drastically reduced for the other pools related to the other three (3) contexts (not shown). The odor stimuli that define the discrimination problem are represented by high-level neural codes in the segmented cortical pools named X and Y , upstream of the superficial layers of LEC (ECin). The cortical pool named R identifies which of the two odors is associated with reward in this problem. The memory system must complete the missing pattern for R in the corresponding pool (or slot) within the deep layers of LEC (ECout) based on intrahippocampal interactions, including those in CA3 recurrent network. The pattern recalled for R is the same as the one for X, which means that X is the one that led to the reward earlier.</p><p>with high interference (overlap of one odor in each problem presented in the contexts at hand) were designed. Simulated rats acquired these lists for five blocks each in the other two contexts C and D before the experimental manipulations. See section 3.1 for how each simulated rat was instantiated.</p><p>For all experiments, the retrieval performance P (%) in response to each discrimination problem was assessed by using a similarity metric based on the root mean squared error (RMSE), E, between the correct pattern R targ and the pattern R out recalled in the third field of the deep layers of LEC (ECout), which represents the cortical read-out of the hippocampal recall process, as follows:</p><formula xml:id="formula_1">P(%) = min 50%, 100 × (1 -E) 10 0.5 10 + (1 -E) 10 , (<label>1</label></formula><formula xml:id="formula_2">)</formula><p>where E is in the range 0-1. Note Equation 1 ensures that chance performance is 50%, as the rats have to choose between two odors  <ref type="table" target="#tab_1">2</ref>. Note that all sub-regions share the same parameter values, except for the level of sparseness in activity (namely, k in Equation <ref type="formula">5</ref>). Consistent with data <ref type="bibr" target="#b31">(Jung and McNaughton, 1993;</ref><ref type="bibr" target="#b10">Chawla et al., 2005)</ref>, DG is the sparsest compared to CA3 and CA1 in the hippocampus (archicortex), which are still less sparse relative to the superficial and deep layers of LEC (neocortex). And note ḡi is set to 1 for the DG ensemble assigned to a current context and set to 5 for other DG ensembles assigned to other contexts.</p><p>for each discrimination problem. We now briefly describe how each of the experiments was simulated. Navawongse and Eichenbaum (2013): Simulated rats (N = 10) learned a list of odor discrimination memories ({X i , Y i } → X i /Y i , i = 1...8) in context A across several blocks until criterion performance was achieved (i.e., 90% accuracy in two consecutive blocks) and then learned a list of conflicting associations ({X i , Y i } → Y i /X i , i = 1...8) in context B to criterion. This training phase was followed by blocks of test trials ({X i , Y i } →?, i = 1...8) in each context to assess memory retrieval performance with saline or muscimol injections into PFC. As mentioned above, we simulated the muscimol condition by allowing all DG ensembles to potentially become active (with a lower ḡi ), whereas we simulated the saline (control) condition by selectively increasing ḡi for all DG ensembles except the one that is pertinent to the current context. We also simulated prior experiences that could potentially interfere with the new memories of the experiment by pre-training the rats on interfering lists of discrimination problems in contexts C and D for 10 blocks each (C :</p><formula xml:id="formula_3">{X i , Z i } → X i /Z i , i = 1...8); (D :{Z i , Y i } → Z i /Y i , i = 1...8).</formula><p>Peters et al. (2013) -Experiment 1A: Simulated rats (N = 10 for normal PFC <ref type="bibr">[control]</ref>; N = 10 for inactivated PFC [muscimol]) learned a list of odor discrimination memories ({X i , Y i } → X i /Y i , i = 1...8) in context A across several blocks until criterion performance was achieved (i.e., 90% accuracy in two consecutive blocks). Each discrimination problem was presented once per block in random order. Muscimol rats had their PFC inactivated only during the first three training blocks. For each rat, once criterion was reached, four test blocks were conducted to assess memory retrieval performance. As in the experiment, PFC inactivation was applied to the first three test blocks for the simulated control rats only. We simulated prior experiences that could potentially interfere with the new memories of the experiment by pre-training the rats on interfering lists of discrimination problems in contexts C and D for 10 blocks each (C :</p><formula xml:id="formula_4">{X i , Z i } → X i /Z i , i = 1...8); (D :{Z i , Y i } → Z i /Y i , i = 1...8).</formula><p>Peters <ref type="formula">et al. (2013)</ref>-Experiment 1B: Simulated rats (N = 10 for normal PFC <ref type="bibr">[control]</ref>; N = 10 for inactivated PFC [muscimol]) were trained to learn one odor discrimination problem at a time to criterion ({X i , Y i } → X i /Y i , i = 1...10), unlike the concurrent acquisition in Experiment 1A. The relative order for acquiring the memories was chosen randomly for each rat. For muscimol rats, all training trials occurred under PFC inactivation. We also simulated prior experiences that could potentially interfere with the new memories of the experiment by pre-training the rats on interfering lists of discrimination problems in contexts C and D for 10 blocks each (C :</p><formula xml:id="formula_5">{X i , Z i } → X i /Z i , i = 1...8); (D :{Z i , Y i } → Z i /Y i , i = 1...8).</formula><p>Peters <ref type="formula">et al. (2013)</ref>-Experiment 2: Simulated rats (N = 40) were first trained in context A to learn to criterion the same list of discrimination problems that was used for Experiment 1A. They were then trained on a new list of memories for five blocks. As mentioned earlier, these two lists conflicted as follows: for each context A memory (say, {X 1 , Y 1 } → Y 1 ), one of the two odor cues was randomly replaced by a new cue (say, W 1 instead of Y 1 ) and the reward prediction of the remaining cue from context A (i.e., X 1 ) was reversed leading to {X 1 , W 1 } → X 1 . Rats were exposed to List 2 either in the same context A (N = 10) or a different context B (N = 10), with either a normal (N = 10) or an inactivated (N = 10) PFC. In other words, this experiment employed a 2x2 design with the following subsets of rats: control -different context, control -same context, muscimol -different context, and muscimol -same context. As in Experiment 1A, muscimol rats had their PFC inactivated only for the first three blocks to learn List 2. We also simulated prior experiences that could potentially interfere with the new memories of the experiment by pre-training the rats on interfering lists of discrimination problems in contexts C and D for 10 blocks each (C :</p><formula xml:id="formula_6">{X i , Z i } → X i /Z i , i = 1...8); (D :{Z i , Y i } → Z i /Y i , i = 1...8).</formula><p>Peters et al. ( <ref type="formula">2013</ref>) -Experiment 3: Simulated rats (N = 10 for normal PFC <ref type="bibr">[control]</ref>; N = 10 for inactivated PFC [muscimol]) were first trained in context A for five blocks with the same list of discrimination problems used in Experiment 1A, and then trained on the second, conflicting list from Experiment 2 for five blocks in the same context A. PFC inactivation for the muscimol group occurred only during the first three training blocks for List 1. We also simulated prior experiences that could potentially interfere with the new memories of the experiment by pretraining the rats on interfering lists of discrimination problems in contexts C and D for 10 blocks each (C :</p><formula xml:id="formula_7">{X i , Z i } → X i /Z i , i = 1...8); (D :{Z i , Y i } → Z i /Y i , i = 1...8).</formula></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.">Model Equations</head><p>We now provide structural and functional details of our model, including values for the various parameters. The model simulates associative memory formation and recall using dynamic sparse ensemble codes and activity-dependent synaptic plasticity in the recurrent connections within the hippocampus. Simulations were performed in the emergent neural network simulator <ref type="bibr" target="#b61">(O'Reilly and Munakata, 2000;</ref><ref type="bibr" target="#b1">Aisa et al., 2008)</ref>, whose underlying equations are described in detail below. Following <ref type="bibr" target="#b35">Ketz et al. (2013)</ref>, we simulated a cycle of three different phases of hippocampal processing during each trial of memory formation; namely, first and second halves of the minus phase, followed by the plus phase. In the first half of the minus phase, the trisynaptic pathway is suppressed, inhibiting the CA3-based recall of previous memories. But the monosynaptic pathway is still active, which enables the activity pattern in CA1 (decoupled from CA3) to be learned as an auto-encoded representation of the EC inputs. In the second half of the minus phase, the monosynaptic pathway is suppressed in favor of the trisynaptic pathway. Memory recall thus coincides with the second half of the minus phase, when the system expectation is registered in ECout as a result of pattern completion in CA3. In this way, CA1 activity is controlled by different input streams in the different minus phases. The emergent framework also posits a plus phase that is similar to the first half of the minus phase but with ECout clamped to the incoming cortical patterns representing the memory association (in the streams for the input cues and the rewarded cue). The patterns in the cortical areas upstream to ECin are clamped during all phases in each trial.</p><p>During memory acquisition, the synaptic weights in the network change in an activity-dependent manner at the end of the plus phase using a combination of Hebbian and error-driven learning. For Hebbian learning, the weight changes depend on just the plus phase activities. For error-driving learning, the weight changes for connections depend on activities in the plus phase and the corresponding minus phase. In particular, synaptic weight changes in the monosynaptic pathway (ECin → CA1, CA1 → ECout, ECout → ECin) depend on activities in the plus phase and the first half of the minus phase. Of particular importance, during memory acquisition, the CA3 → CA1 connections are adapted such that the pattern-completing CA3 activity can reproduce the auto-encoded representation in CA1 during subsequent cue-based recall. There are now more biologically plausible implementations of error-driven learning for training multi-layered recurrent neural networks <ref type="bibr" target="#b44">(Liao et al., 2016;</ref><ref type="bibr" target="#b45">Lillicrap et al., 2016;</ref><ref type="bibr" target="#b21">Hassabis et al., 2017;</ref><ref type="bibr" target="#b72">Scellier and Bengio, 2017;</ref><ref type="bibr" target="#b82">Whittington and Bogacz, 2017)</ref> without requiring matching feedforward and feedback connectivity and non-local information for updating weights.</p><p>The model equations are described next, and values for various model parameters are listed in Tables <ref type="table" target="#tab_0">1</ref>, <ref type="table" target="#tab_1">2</ref>. The membrane potential V m of a given model cell is defined by Equation 2 that obeys shunting dynamics within a recurrent competitive network:</p><formula xml:id="formula_8">dV m (t) dt = τ [ ḡl (E l -V m (t)) + g e (t) ḡe (E e -V m (t)</formula><p>)</p><formula xml:id="formula_9">+ g i (t) ḡi (E i -V m (t))],<label>(2)</label></formula><p>where τ scales the rate of the cell's temporal integration; ḡl is the constant conductance of the leak Cl -channel; E l is the reversal potential of the leak channel; ḡe is the maximal conductance of each excitatory channel and E e is the corresponding reversal Details of the connections among various sub-regions within our entorhinal-hippocampal model, including the type of connectivity <ref type="bibr">[namely, one-to-one, full (each-to-all)</ref>, random with probability], the proportion of Hebbian learning compared to error-driven learning (0 ≤ k hebb ≤ 1 in Equation <ref type="formula" target="#formula_13">6</ref>), and the values for absolute scaling parameter and relative weight (see a j and r j in Equation <ref type="formula" target="#formula_10">3</ref>). Parameter ǫ, which scales the rate of learning, is set to 0.01 for all connections.</p><p>potential; ḡi is the maximal conductance of each inhibitory channel and E i is the corresponding reversal potential; g e is the net synaptic weight of excitatory channels controlled by cells either within the network or from other networks; and g i is the net synaptic weight of inhibitory channels controlled by cells within the network. Equation 2 was numerically integrated using Euler's forward method with a fixed time step t = 1 ms. The net excitatory synaptic weight g e is defined as follows:</p><formula xml:id="formula_10">g e (t) = j h r j k r k a j w h j ,<label>(3)</label></formula><p>where w h j is the synaptic weight of the excitatory projection from the h th cell in the jth network; r j is the relative weight for the jth network that is normalized by net relative weight for all incoming networks; and a j is the absolute scaling parameter for the projections from the jth network. The output activity y(t) of the cell is computed using an activation function that operates on the membrane potential as follows:</p><formula xml:id="formula_11">y(t) = χ 1 + χ , with χ = ϒ V m (t) -θ + ,<label>(4)</label></formula><p>where ϒ is a scaling parameter; θ is the activity threshold on the membrane potential; and [ ] + denotes the half-wave rectifier function. The net inhibitory synaptic weight g i is a constant for all cells within the network such that only a given proportion of the cells (say, the top k) exhibit non-zero activities at any moment, and is defined as follows:</p><formula xml:id="formula_12">g k θ = g e ḡe (E e -θ ) + ḡl (E l -θ ) θ -E i , and g i (t) = g k+1 θ +q g k θ -g k+1 θ ,</formula><p>(5) where 0 &lt; q &lt; 1, g k θ is the threshold inhibition for the cell with the k th most activity in the network. These equations to determine g i , thus, implement k-Winner Take All (kWTA) inhibition leading to distributed representations with variable sparsities (O' <ref type="bibr">Reilly and Munakata, 2000)</ref>. They provide a simple computational approximation to the function of feedback inhibitory interneurons in real neural networks.</p><p>All membrane potentials are initialized to V rest at the start of each trial. But model CA1 cells are reset to V rest at the start of each of the three theta phases in every trial. Additionally, cell activities in the deep layers of LEC (namely, ECout) are clamped during the plus phase (in the encoding trials) to the incoming pattern in the high-level cortical area upstream to LEC. In every encoding trial the three phases proceed in sequence as follows, each with a fixed number of time steps to allow for the activities to settle: first half of minus phase (30 steps) → second half of minus phase (30 steps) → plus phase (30 steps).</p><p>The adaptive weights, w j h , of the excitatory synaptic connection from the h th cell in the jth network are updated at the end of plus phase in each encoding trial using a combination of Hebbian learning and error-driven learning (O' <ref type="bibr">Reilly and Munakata, 2000)</ref>:</p><formula xml:id="formula_13">w j h = ǫ k hebb ( w hebb ) + (1 -k hebb )( w err ) , (<label>6</label></formula><formula xml:id="formula_14">)</formula><p>where 0 ≤ k hebb ≤ 1, ǫ scales the rate of learning; and k hebb is a parameter that determines the proportion of Hebbian learning compared to error-driven learning in the mixture. The Hebbian ( w hebb ) and error-driven ( w err ) weight updates are defined as follows:</p><formula xml:id="formula_15">w hebb = y + x + h,j -w j h ,<label>(7)</label></formula><formula xml:id="formula_16">w err = x + h,j y + -x - h,j y -,<label>(8)</label></formula><p>where x h,j is the activity of the projecting cell, and the superscripts + and -correspond to activities at the end of the plus phase and the applicable minus phase, respectively. Equation 7 is a variant of Hebbian learning that prevents the weights from growing without bounds <ref type="bibr" target="#b20">(Grossberg, 1976;</ref><ref type="bibr" target="#b70">Rumelhart and Zipser, 1986;</ref><ref type="bibr" target="#b61">O'Reilly and Munakata, 2000)</ref>. It ensures the selective strengthening of projections from those input cells that are consistently co-active with the post-synaptic cell during the plus phase. Equation 8, which is equivalent to the contrastive Hebbian learning rule <ref type="bibr" target="#b25">(Hinton, 1990)</ref>, ensures gradual matching between the activities at the end of minus (expectation) and plus (output) phases. The error-driven weight updates and the weights themselves are subject to soft bounding between the limits of 0 and 1. The weights of all present projections for each simulated rat are initialized at the beginning of experience by random sampling from a uniform distribution with mean 0.5 and variance 0.25; see Table <ref type="table" target="#tab_1">2</ref> for probabilities related to sparse connectivity in the perforant path and mossy fiber projections.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.">RESULTS AND EXPLANATION</head><p>This section presents the simulation results of our model that explain the data from the odor discrimination experiments <ref type="bibr" target="#b58">(Navawongse and Eichenbaum, 2013;</ref><ref type="bibr" target="#b63">Peters et al., 2013)</ref>, which reveal the top-down modulation of context-based memory associations in the hippocampus and highlight the distributed nature of memory processes. With independent pools of DG cells that are facilitated one at a time for a given context under normal operation, our model can successfully retrieve contextappropriate memories and correctly discriminate in response to various pairs of odor cues. Even if the same stimulus is experienced in different contexts (say, odor X 1 ), varied and potentially conflicting associations can nevertheless be learned (e.g.,</p><formula xml:id="formula_17">X 1 ↔ Y 1 in context A; X 1 ↔ Z 1 in context B); see Figure 6</formula><p>for an illustrated explanation. This is possible despite the direct perforant path projections from the input layers of LEC (ECin) to CA3 and CA1. Our model is capable of forming and recalling contextual memories, because not only are the different contexts distinguished within the DG, but also the mossy fiber projections from DG to CA3 are the strongest relative to other connections to CA3 cells (namely, EC → CA3 and CA3 → CA3); see Table <ref type="table" target="#tab_1">2</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1.">How Contextual Bias Affects Memory</head><p>It is well accepted that DG plays a crucial role in mediating the important sub-function of "pattern separation" by virtue of sparse connectivity in its perforant path projections from EC, its much larger size compared to the input EC layers, and its sparse distributed activity <ref type="bibr" target="#b49">(Marr, 1971;</ref><ref type="bibr" target="#b31">Jung and McNaughton, 1993;</ref><ref type="bibr" target="#b78">Treves and Rolls, 1994;</ref><ref type="bibr" target="#b50">McClelland et al., 1995)</ref>. There is a variety of evidence that the DG helps to distinguish similar memories experienced in different contexts. The degree of overlap among sets of DG cells that get activated for various memories within two different contexts is just 1%, which is much less than the 30% overlap in CA1 <ref type="bibr" target="#b77">(Thompson and Best, 1989;</ref><ref type="bibr" target="#b67">Ramirez et al., 2013)</ref>. Moreover, the selection of a new ensemble of DG cells can be triggered by exposure to a new environment or change in the behavioral task <ref type="bibr" target="#b10">(Chawla et al., 2005;</ref><ref type="bibr" target="#b41">Leutgeb et al., 2007;</ref><ref type="bibr" target="#b71">Satvat et al., 2011;</ref><ref type="bibr" target="#b73">Schmidt et al., 2012;</ref><ref type="bibr" target="#b11">Deng et al., 2013)</ref>.</p><p>With its random network comprising extensive recurrent collaterals <ref type="bibr" target="#b3">(Amaral and Witter, 1989)</ref>, CA3 underlies the crucial sub-functions of "auto-association" during encoding and "pattern completion" during cue-triggered retrieval <ref type="bibr" target="#b49">(Marr, 1971;</ref><ref type="bibr" target="#b78">Treves and Rolls, 1994)</ref>. Recurrent connections among CA3 cells that are simultaneously activated by a current event are selectively strengthened in an activity-dependent manner, which thereby subsequently support pattern completion in response to a partial cue <ref type="bibr" target="#b51">(McNaughton and Morris, 1987;</ref><ref type="bibr" target="#b57">Nakazawa et al., 2002)</ref>. As noted above, DG projects to CA3 with extremely sparse but potent mossy fibers <ref type="bibr">(Henze et al.</ref>, 1997) contributing to auto-association and pattern completion to minimize interference from similar memories <ref type="bibr" target="#b41">(Leutgeb et al., 2007)</ref>. We propose that all these properties work in conjunction with, and are further enhanced, by the additional contextual recruitment of DG cells; see also <ref type="bibr" target="#b11">Deng et al. (2013)</ref>. In other words, the mossy fibers from DG to CA3 bias the selection of the appropriate attractor state within the CA3 recurrent network in response to cues shared between multiple familiar contexts.</p><p>Given the specifics of the intra-hippocampal connectivity (see Figure <ref type="figure" target="#fig_0">1</ref> and Table <ref type="table" target="#tab_1">2</ref>), context-specific subsets could also be triggered in CA3 and CA1 downstream from DG. However, CA3 and CA1 would exhibit an appreciable overlap among cells participating in different contexts <ref type="bibr" target="#b77">(Thompson and Best, 1989;</ref><ref type="bibr" target="#b67">Ramirez et al., 2013)</ref> owing to their smaller sizes and more densely distributed activities compared to DG. We hypothesize that the contextual mossy fibers from DG to CA3 can bias the selection of the appropriate attractor state within the CA3 recurrent network in response to cues shared among multiple familiar contexts. As in the experiment of <ref type="bibr" target="#b58">Navawongse and Eichenbaum (2013)</ref>), our simulated rats learned to perform the contextual odor discrimination task almost perfectly. And they exhibited highly impaired performance when their PFC was inactivated [t (9) = 33.52, p = 0; see Figure <ref type="figure" target="#fig_1">3</ref>]. The ability to learn one or more memory associations in the same or different contexts for subsequent robust behavioral recall indicates the presence of stable attractor states in the CA3 recurrent network.</p><p>Figure <ref type="figure" target="#fig_2">4</ref> shows the activity patterns recalled by a representative simulated rat for the correct choice in response to each pair of odors in both contexts with and without PFC inactivation during the test blocks. The Control column shows the recalled patterns for normal PFC operation, which faithfully match the corresponding trained R patterns. The Muscimol column shows the recalled patterns when PFC is inactivated, and it appears that the recalled patterns are a random choice between the corresponding patterns for contexts A and B, and not a mixture of the two contexts.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2.">Concurrent and Blocked Acquisition of Memories</head><p>Figure <ref type="figure" target="#fig_3">5</ref> compares the results of our model simulation with the data from Experiment 1A of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, which shows that PFC inactivation can affect the ability to discriminate various pairs of odors even if they have only been presented in a single context. The model simulated 10 control rats and 10 muscimol rats, with each simulated rat being presented with a sequence of eight discrimination problems in random order on each epoch until a criterion level of performance was reached. The performance data of the simulated rats from the first three training blocks was analyzed using a two-way repeated measures ANOVA with inactivation condition and training block as factors. Both simulated control and muscimol rats showed evidence of learning, with a significant main effect of training block [F (2, 54) = 94.49, p = 0], as in the data (see Figures <ref type="figure" target="#fig_3">5A</ref>,<ref type="figure">C</ref>). And similar to the data, simulated muscimol rats learned the memory associations less accurately than simulated control rats initially, with a significant main effect of inactivation condition [F (1, 54) = 119.64, p = 0]. Also matching the data, there was no interaction between PFC inactivation and training block in our model [F (2, 54) = 0.56, p = 0.5737]. The performance data of the simulated rats from the first three test blocks, after concurrent acquisition to criterion performance, was also analyzed using a two-way repeated measures ANOVA with inactivation condition and training block as factors. As in the data, muscimol infusion for the simulated control rats severely impaired their ability to recall well-formed memories, with a significant main effect of inactivation condition [F (1, 54) = 654.09, p = 0; see Figures <ref type="figure" target="#fig_3">5B</ref>,<ref type="figure">D</ref>]. Finally, when PFC inactivation ceased in these simulated control rats for the last test block, retrieval behavior returned to about the same level as the simulated muscimol rats, as seen in the data.</p><p>Figure <ref type="figure">6</ref> illustrates our explanation for the impairment of memory encoding and retrieval that results from PFC inactivation. In the absence of inhibitory control by top-down contextual signals (see Figure <ref type="figure">6</ref>, lower right panels), various sorts of context-inappropriate memory traces simultaneously emerge in the subfields of the hippocampus. In our model, the cause of these interfering signals is the indiscriminate activation of cells within the multiple contextual ensembles in DG to varying degrees in response to the current input. These DG traces promote the activation of their corresponding attractor states within the CA3 recurrent network via their previously tuned mossy fiber projections. The presence of multiple potential CA3 attractor states proactively conflicts with the auto-associative learning of the relevant activity pattern within CA3 during encoding. In particular, CA3 could randomly slip into one of the attractor states in each training trial. As a result, the trial-to-trial learning of CA3-to-CA1 Schaffer collaterals will be slower because of the lack of consistency in the CA3 activity pattern for the same discrimination problem across multiple acquisition trials while the PFC is inactivated. Moreover, the tuned Schaffer collaterals from CA3 cells to CA1 cells, and the tuned connections from CA1 cells to ECout cells, representing a previously encoded memory engram (to which CA3 converged)  <ref type="formula">2013</ref>) are in the bottom row (C,D), which are related to the effects of PFC inactivation on concurrent acquisition (A,C) and concurrent performance (B,D) of multiple odor discrimination memories. The muscimol condition corresponds to PFC inactivation during the first three training blocks (depicted by the box in A,C), and the saline condition is the control. CR on the x-axis in all panels refers to the training block in which rats reached criterion performance. Control rats with saline injection during acquisition received muscimol infusion during the three test blocks following acquisition to criterion (depicted by the box in B,D), but not the muscimol rats. The error bars correspond to standard error of mean. Panels (C,D) are reprinted with permission from <ref type="bibr" target="#b63">Peters et al. (2013)</ref>.</p><p>will also offer some inertia to the formation of the new memory. Thus, the consequent activation of conflicting memory traces in CA3 not only slows the learning of new contextual memories (see Figure <ref type="figure">6</ref>, right panel in second row), but also impairs the cuebased retrieval of previously learned context-specific memories. Similar to encoding under PFC inactivation, during recall as well, there would be competition among multiple potential attractor states within CA3. Further, it is possible that the CA3 recurrent network may not converge to any previously learned memory engram owing to the fragmentary nature of the activated traces within various DG pools. In any case, the previously tuned CA3 → CA1 and CA1 → ECout projections will likely interfere with the generation of the correct recall pattern in the output layers of LEC (Figure <ref type="figure">6</ref>, lower right).</p><p>Our model also simulates the data from Experiment 1B of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, in which rats learned each odor discrimination memory one at a time to criterion before training on another in the set (see Figure <ref type="figure" target="#fig_4">7</ref>). As in the data, simulated muscimol rats were slower overall in acquiring the memories [trials to criterion difference: t (18) = -3.85, p = 0.0012], and less accurate through their blocked acquisition [percent correct difference: t (18) = 2.52, p = 0.022]. When the odor discrimination problems were separated into the best and worst halves according to the number of trials to criterion, the model shows a significant interaction between the discrimination difficulty and inactivation condition factors [F (1, 36) = 21.03, p = 0.0051; two-way repeated measures ANOVA], as in the data. <ref type="bibr" target="#b63">Peters et al. (2013)</ref> interpreted this data as implying that PFC is not critical when acquiring memories one at a time in a single context, but that PFC is essential when many discrimination problems are to be learned and remembered at the same time. In contrast, our simulations suggest that interference from older FIGURE 6 | Illustration of our theory. Top-down bias on DG affects memory encoding and recall by controlling the activation of memory traces within the hippocampal subfields (namely, DG, CA3, CA1). The top panel exemplifies prior experience where an associative memory {X, Y } → Y is encoded in room A with top-down bias from PFC. The other panels depict the encoding (second row) and retrieval (third row) for a conflicting associative memory {X, Z} → X in room B with (lower left panels) and without (lower right panels) the context bias. Note that normal PFC operation allows only context-appropriate memory traces to become active. With PFC inactivation, the learning of the conflicting association {X, Z} → X in room B is slowed because of the interfering memory traces triggered by concurrent activation of granule cells in the two DG contextual ensembles in response to the common cue X. If the two memories {X, Y } → Y and {X, Z} → X were acquired in contexts A and B, respectively, under normal conditions, PFC inactivation during recall performance {X, Z} →? in context B would also lead to concurrent activation of memory traces related to both associations in response to the common cue X in all hippocampal subfields starting with DG. Pattern completion processes in CA3 would then probabilistically converge to either memory engram in different trials, leading to impaired retrieval behavior.</p><p>memories is potentially present even for blocked acquisition of single memories, and the strength of interference is not equal for all memories. In addition, the encoding process cannot be equal for all memories. It depends on the particular high-level cortical patterns that need to be encoded and the precise connectivity structure within the entorhinal-hippocampal system at the time of encoding. In other words, each discrimination problem does not have the same exact probability of being encoded. Thus, any untuned discrepancies between the experimental and simulated data, such as the differences in Day 1 performance between the saline and muscimol conditions for the concurrent acquisition of memories (see Figure <ref type="figure" target="#fig_3">5</ref>) and in the overall number of trials to criterion for the blocked acquisition of memories (see Figure <ref type="figure" target="#fig_4">7</ref>), are likely due to the particular neural codes chosen for the high-level cortical representation of the odor cues, the particular values chosen for the various parameters, and the particular initial entorhinal-hippocampal connectivity that was randomly sampled for each simulated rat, among others.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3.">Acquisition of Conflicting Memories</head><p>Our simulations match the data from Experiment 2 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, which is related to the effects of PFC inactivation on the dynamics of acquiring conflicting memories in the same and different contexts (see Figure <ref type="figure" target="#fig_5">8</ref>). We simulate the data from control rats on the well-known effect of slower learning in a context where conflicting memories were previously formed <ref type="bibr" target="#b6">(Barnes and Underwood, 1959)</ref>. In this experiment, the rats were required to learn a new set of odor discrimination problems either within the same context or a different context, with and without PFC inactivation, where the new set conflicted with the set used in Experiment 1A. Here the memories of the two lists overlapped in one component, so that one odor in each X 1 , Y 1 pair was retained and the reward prediction was reversed compared to the first set. For example, for the episode {X 1 , Y 1 } → X 1 , if X 1 were retained then the new event would be {X 1 , Z 1 } → Z 1 ; whereas if Y 1 were retained then the new event would be {Z 1 , Y 1 } → Z 1 (Z 1 is a new pattern, distinct from either X 1 or Y 1 ). The four different groups of simulated rats (PFC inactivation x context) first learned the list of memories employed in Experiment 1A (namely, List 1) and showed no difference in retrieval performance following acquisition to criterion [F (3, 36) = 1.17, p = 0.33]. The performance data of the simulated rats from the first three training blocks for List 2 was analyzed using a two-way ANOVA with inactivation and context conditions as the between subject factors and training block as the within subject factor. Similar to the data, this analysis revealed a significant main effect of inactivation condition [F (1, 110) = 303.76, p = 0] and a significant interaction between inactivation and context conditions [F (1, 110) = 22.29, p = 0]; see Figures <ref type="figure" target="#fig_5">8A</ref>,<ref type="figure">D</ref>. Simulated control rats exhibited a significant main effect of context condition [F (1, 54) = 32.28, p = 0], while simulated muscimol rats did not differentiate between the same and different context conditions [F (1, 54) = 0.62, p = 0.44] with respect to encoding the new memories from List 2, which interfered with older memories from List 1. Further, the interference from List 1 when learning List 2 memories was higher for simulated muscimol rats than simulated control rats [t (18) = 5.99, p = 0; Figure <ref type="figure" target="#fig_5">8B</ref>], as in the data shown in Figure <ref type="figure" target="#fig_5">8E</ref>. This was quantified using an interference index metric, which is defined as the difference between the average percent correct for List 2 vs. that for List 1 in their first five training blocks <ref type="bibr" target="#b63">(Peters et al., 2013)</ref>.</p><p>The errors that occur during the learning of the conflicting List 2 memories are of two types: perseverative and nonperseverative. Consider an odor that was employed in both Lists 1 and 2 and was rewarded in List 1, but not in List 2 by design. If the rat makes an error by choosing it during List 2 acquisition, it would be a perseverative error (i.e., choosing the same odor despite the change from List 1 to List 2). Along the same lines, a non-perseverative error is one in which a new odor in a List 2 problem is chosen when it is paired with an unrewarded odor from List 1. The number of errors made by the simulated rats during the five training blocks of List 2 was analyzed by a twoway repeated measures ANOVA with inactivation condition and error type as factors. As in the data, there were more perseverative errors than non-perseverative errors [significant main effect of error type, F (1, 36) = 7.79, p = 0.0084], and while the simulated muscimol rats made more errors than the simulated control rats [significant main effect of inactivation condition, F (1, 36) = 9.73, p = 0.0036], the proportion of perseverative and nonperseverative errors was not significantly different between the simulated control and muscimol rats [no interaction between error type and inactivation condition, F = 0.16, p = 0.70; two-way ANOVA]; see Figures <ref type="figure" target="#fig_5">8C</ref>,<ref type="figure">F</ref>.</p><p>When learning a List 2 problem in the same context, interference occurs because of the activation of conflicting memory traces (related to the corresponding List 1 problem) in each of the hippocampal subfields in general (and CA3 in particular). The projections from each CA3 engram corresponding to a List 1 associative memory to CA1, as well as auto-associative projections within CA3, need to overcome their prior tuning before new connections can be established to be able to correctly retrieve the List 2 memory. This impairment, which slows encoding, does not occur if List 2 memories are acquired in a new context; note that the "Saline Different" condition is uniformly better than "Saline Same" in Figure <ref type="figure" target="#fig_5">8A</ref>, as the data shown in Figure <ref type="figure" target="#fig_5">8D</ref>. When PFC is inactivated, there is even greater interference because the lack of top-down bias over DG allows innumerable traces within various contextual ensembles of DG cells that respond partially to the current association to be activated (see Figure <ref type="figure">6</ref>). This includes the memory traces corresponding to List 1. Acquisition of List 2 memories was thus drastically affected by PFC inactivation, and also did not benefit from employing a different context. In the model, both perseverative and non-perseverative errors during List 2 learning occur because of interference from prior associations, or lack thereof, to the component of the memory engram signifying the rewarded odor. So, the relative proportion of perseverative and non-preservative errors did not significantly differ between the simulated control and muscimol rats. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4.">Long-Term Effects of PFC Inactivation</head><p>Figure <ref type="figure" target="#fig_6">9</ref> provides the results of our model simulation of Experiment 3 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, showing rats that learned the first set of odor memory associations with a deactivated PFC were surprisingly better at acquiring the second set of interfering memories in the same context under normal PFC operation. Similar to Experiment 1A, the performance data of the simulated rats from the first three training blocks of List 1 was analyzed using a two-way repeated measures ANOVA with inactivation condition and training block as factors. As in the data, simulated muscimol rats were initially less accurate in learning List 1 memories compared to simulated control rats [significant main effect of inactivation condition, F (1, 54) = 186.28, p = 0]. Also, there was a significant main effect of training block [F (2, 54) = 105.97, p = 0], but no interaction between inactivation condition and training block [F (2, 54) = 0.1, p = 0.91]. Though the simulated muscimol rats were initially impaired, the performance was not different between the saline and muscimol conditions by the fifth training block [t (18) = -1.41, p = 0.17]. Next, the performance data of the simulated rats from the five training blocks of List 2 was analyzed using a two-way repeated measures ANOVA with inactivation condition and training block as factors. Note that muscimol rats had their PFC inactivated only during the learning of List 1 for the first three blocks, and not during the learning of List 2. As in the data, simulated muscimol rats were surprisingly more accurate in learning List 2 memories compared to simulated control rats [significant main effect of inactivation condition, F (1, 54) = 21.18, p = 0]. Also, there was a significant main effect of training block [F (2, 54) = 61.74p = 0], but no interaction between inactivation condition and training block [F (2, 54) = 0.09, p = 0.92]. In our model, List 1 memories for muscimol rats were initially acquired with activities enabled for all contextual ensembles in DG. As a result, CA3 memory engrams gradually became tuned to DG cells across various contextual ensembles during initial encoding. Although simulated muscimol rats did continue learning for two additional blocks with the top-down contextual bias over DG in place (i.e., with only one appropriate ensemble of DG cells facilitated), we suggest that the distributed projections from across various contextual DG ensembles to CA3 for the List 1 memory engrams were still sufficiently preserved by the time List 2 learning began. During List 2 acquisition in the same context, the activation of the conflicting memory traces in CA3 for simulated muscimol rats was not as strong as that for simulated control rats because the DG support for pattern completion in CA3 was critically shrunk to just one contextual ensemble. In other words, List 2 acquisition underwent relatively weaker interference from previously acquired List 1 memory traces for simulated muscimol rats, explaining the reversal in the encoding dynamics for List 2 between the muscimol and control rats.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.">DISCUSSION</head><p>The main contribution of this article is its computational and algorithmic explanation for how the hippocampus could employ top-down contextual signals originating in prefrontal cortex (PFC) to reduce interference when encoding and retrieving conflicting associative memories experienced in different contexts. Specifically, we demonstrated that external signals that modulate cell excitability to select a contextually relevant subset of dentate gyrus (DG) neurons play a key role in replicating the rat data on various negative as well as positive effects of inactivating PFC on associative memory formation and recall <ref type="bibr" target="#b58">(Navawongse and Eichenbaum, 2013;</ref><ref type="bibr" target="#b63">Peters et al., 2013)</ref>. Pre-training the model to learn conflicting memory associations in contexts other than those used in the experiments is the other key element we found necessary to account for the multifarious aspects of the behavioral data. This pre-training qualitatively simulates prior experiences of the adult lab rats, which can conflict with target memories when the contextual bias is suppressed as a result of PFC inactivation. In this regard, even though Experiment 1 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref> did not directly manipulate context (see Figures <ref type="figure" target="#fig_3">5</ref>, <ref type="figure" target="#fig_4">7</ref>), we show that inactivating PFC can lead to additional corollary activation of interfering memory traces from multiple other, previously experienced contexts. Along these lines, Experiment 2 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref> and our model simulations (see Figure <ref type="figure" target="#fig_5">8</ref>) show that under PFC inactivation, the advantage of a new context in reducing interference while learning a conflicting set of memory associations is lost.</p><p>As mentioned in the Introduction section, we define "context" as the functional background with respect to which salient objects in the foreground (comprising an episode) are experienced. Context is not simply a collection of spatial locations that encompass an environment; it is a more holistic construct based on rapidly fusing several relevant spatial and nonspatial cues. Its chief function is to aid in disambiguating the perception of stimuli, recall of memories, and choice of actions <ref type="bibr" target="#b16">(Doboli et al., 2000;</ref><ref type="bibr" target="#b40">Lee and Lee, 2013)</ref>. Several studies have implicated PFC in rapid extraction of contextual information, which is then leveraged for top-down contextual facilitation of memory-related functions ranging from recognition to recall <ref type="bibr" target="#b5">(Bar, 2004)</ref>. Moreover, different sub-regions of PFC have been shown to be involved in different aspects of cuebased episodic memory retrieval <ref type="bibr" target="#b15">(Dobbins et al., 2002)</ref>. This emerging understanding is in concert with the notion that PFC is the source of the external contextual bias to the hippocampus.</p><p>Alternative theories posit that contextual information arrives at the hippocampus through the entorhinal cortex (EC) as an explicit input that is associated with other cortical signals coding for salient objects to form an episodic memory (O' <ref type="bibr">Reilly and Rudy, 2001;</ref><ref type="bibr" target="#b59">O'Reilly, 2004)</ref>. These Complementary Learning Systems models (O'Reilly et al., 2014) perform pattern completion for the AB-AC associative learning task <ref type="bibr" target="#b6">(Barnes and Underwood, 1959)</ref> using EC as the gateway for cortical inputs representing list elements and context, and result in the encoding of context and list items as a joint representation within DG. Although the CLS models could, in theory, simulate contextdependent memory retrieval by providing context as one of the recall cues, they would not exhibit contextual clustering of cells within the DG. Very similar list items in different contexts would result in significantly overlapping DG ensembles across contexts, which would be inconsistent with well-known data. In particular, the degree of overlap among sets of DG cells that get activated for various memories within two different contexts is about just 1% <ref type="bibr" target="#b77">(Thompson and Best, 1989;</ref><ref type="bibr" target="#b67">Ramirez et al., 2013)</ref>. Moreover, the selection of a new ensemble of DG cells can also be triggered by a change in the behavioral task within the same environment <ref type="bibr" target="#b10">(Chawla et al., 2005;</ref><ref type="bibr" target="#b41">Leutgeb et al., 2007;</ref><ref type="bibr" target="#b71">Satvat et al., 2011;</ref><ref type="bibr" target="#b73">Schmidt et al., 2012;</ref><ref type="bibr" target="#b11">Deng et al., 2013)</ref>.</p><p>Recent experimental work has examined the role of a local inhibitory circuit in DG between granule cells and hilar perforant path (HIPP) cells that modulates the strength of contextual memories <ref type="bibr" target="#b69">(Raza et al., 2017)</ref>. In particular, the study found that the mechanism behind the formation of contextual granule cell ensembles in DG involves HIPP cells. To our knowledge, there has been only one computational model <ref type="bibr" target="#b16">(Doboli et al., 2000)</ref> that simulates the recruitment and sustenance of contextual ensembles ("latent attractors") of DG cells, while responding to time-varying inputs from EC. Indeed, as EC inputs change, different cells within the winner DG ensemble become active. In this model, contextual hilar cells within DG are pre-configured to receive excitatory projections from the corresponding granule cells, while they inhibit granule cells configured for the other contexts, and vice versa. Recruitment of an arbitrary ensemble can be achieved by an excitatory perturbation of the appropriate set of DG cells, pointing to control by an external source. This model, however, does not exploit the contextual coding in DG to understand interferencefree pattern completion and memory retrieval in an adaptive hippocampus.</p><p>It is interesting to note that, in addition to its large size and highly sparse activity compared to other regions of the hippocampus, DG is one of the few brain areas where adult neurogenesis has been reported in mammalian brains including humans <ref type="bibr" target="#b38">(Kuhn et al., 1996)</ref>. Moreover, the rate at which new DG granule cells are born in adult mice has been shown to covary with the variety and richness of their experiences <ref type="bibr" target="#b32">(Kempermann et al., 1997</ref><ref type="bibr" target="#b33">(Kempermann et al., , 1998))</ref>. We speculate that the self-regulated birth of new DG cells continuing through adulthood is what enables animals and humans alike to acquire memories in ever-new contexts through their lifespans without catastrophic forgetting of older contextual memories. The effect of neurogenesis in the hippocampus has been examined in computational models that simulate this experience-dependent recruitment of new granule cells and their extended process of maturation resulting in changes in their excitability <ref type="bibr" target="#b0">(Aimone et al., 2009)</ref>. This could facilitate the use of temporal information as another aspect of the contextual modulation in the encoding process <ref type="bibr" target="#b68">(Rangel et al., 2014)</ref>. Despite the high excitability of immature DG granule cells, they do not respond broadly to afferent activity from EC due to their much sparser connectivity than mature cells, supporting their role in providing orthogonal representations for encoding new memories that are similar to those previously experienced <ref type="bibr" target="#b14">(Dieni et al., 2016)</ref>. Another modeling study has investigated the advantageous role of a heterogeneous population of DG granule cells for encoding an increasingly large number of new inputs <ref type="bibr" target="#b74">(Severa et al., 2017)</ref>. In addition, the reduction of neurogenesis in DG has been experimentally observed when using focal cranial irradiation to eliminate the advantage of a new context for the acquisition of conflicting odor discrimination memories <ref type="bibr" target="#b47">(Luu et al., 2012)</ref>. While DG has been previously shown to be critical for both the encoding and recall of contextual memories of emotional experiences in rats <ref type="bibr" target="#b24">(Hernández-Rabaza et al., 2008;</ref><ref type="bibr" target="#b7">Bernier et al., 2017)</ref>, a recent optogenetic study has demonstrated that successful contextual fear conditioning relies on adult-born DG granule cells arising from neurogenesis <ref type="bibr" target="#b26">(Huckleberry et al., 2018)</ref>. <ref type="bibr" target="#b12">Depue (2012)</ref> reviewed prior literature to develop a conceptual model of prefrontal-hippocampal interactions in which PFC plays the key role of suppressing task-irrelevant memories. Three specific hypotheses for PFC-mediated inhibitory control of cue-triggered memory retrieval were considered (see their Figure <ref type="figure" target="#fig_0">1</ref>); namely, (1) "direct inhibition" of specific memory engrams in the hippocampus <ref type="bibr" target="#b4">(Anderson et al., 2004)</ref>, (2) "reactivation inhibition" of the memory retrieval output of the hippocampus to its neocortical targets including EC <ref type="bibr" target="#b13">(Depue et al., 2007)</ref>, and (3) "competitive attentional inhibition" by shifting attention to distractor memory engrams in the hippocampus <ref type="bibr" target="#b83">(Wimber et al., 2008)</ref>. <ref type="bibr" target="#b12">Depue (2012)</ref> concluded that prior behavioral and imaging studies related to white bear suppression, directed forgetting, think/no-think tasks provide support only for the direct inhibition and reactivation inhibition hypotheses. While Depue's model relates more to proactive memory suppression than to context-dependent memory retrieval, our hypothesis of PFC inhibitory control to suppress inappropriate contextual ensembles of DG cells is closer to the direct inhibition hypothesis. Large-scale optical imaging of single cells in each hippocampal subfield and the superficial and deep layers of both LEC and MEC will be required to clarify the precise modus operandi of PFC inhibition on memory circuits.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.1.">Possible Indirect Route for PFC Bias of Hippocampus</head><p>No direct mechanism for PFC control of inhibitory bias on DG cells has been identified, but there are some possibilities for an indirect connection. PFC can disynaptically modulate hippocampal cell excitability via hypothalamus and thalamus <ref type="bibr" target="#b84">(Wyss et al., 1979)</ref>. <ref type="bibr" target="#b18">Engin et al. (2015)</ref> showed that tonic inhibition of DG granule cells by GABAergic interneurons, which regulates their excitability, is indeed critical for minimizing interference in the encoding of similar or overlapping memories experienced at different times. Such inhibitory control signals can originate from PFC and arrive at DG by means of hypothalamic supramammillary nucleus (SuMN) <ref type="bibr" target="#b81">(Vertes and McKenna, 2000;</ref><ref type="bibr" target="#b57">Nakanishi et al., 2001)</ref>. SuMN is connected strongly to DG as well as to several structures that project to the hippocampus, and has been suggested to gate the flow of neural signals within the hippocampus <ref type="bibr" target="#b80">(Vertes, 1992)</ref> possibly by modulating cell excitability <ref type="bibr" target="#b53">(Mizumori et al., 1989;</ref><ref type="bibr" target="#b29">Jiang and Khanna, 2006)</ref>. SuMN has also been shown to key for achieving memory specificity <ref type="bibr" target="#b85">(Xu and Südhof, 2013)</ref>. Fear conditioning in the absence of SuMN signals to DG would lead to encoding of fear memories across various DG contextual ensembles, resulting in over-generalization to other contexts. While the PFC-SuMN-DG circuit seems pertinent as a mechanism for inhibitory bias on DG, it is unclear how the relatively small number of neurons in the SuMN are capable of biasing the huge number of very specific contextual ensembles that may be activated in the DG.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="5.2.">Testable Hypotheses</head><p>Future experiments are in order to clarify the precise influences of contextual signals on hippocampal processing in general and DG in particular. In this regard, our mechanistic explanation makes several clear predictions. First, in order to match the data from Experiments 1A, 1B, and 2 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, it was crucial that we pre-train the hippocampus with interfering memories in contexts different than those used to train the target memories in the experiments. This would suggest that PFC inactivation should not affect hippocampal function as assessed in these experiments for animals raised in a single environment, compared to animals with a large number of experiences across multiple environments. In other words, inexperienced animals do not have a storehouse of contradictory associations across different contexts that are unleashed when PFC is inactivated. On the other hand, we predict that the facilitation of List 2 acquisition due to prior PFC inactivation during learning of conflicting List 1 memories, seen in Experiment 3 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, would still hold for these inexperienced rats. This is because the interference from List 1 on the acquisition of List 2 memories would be instantiated within the time course of the experiment. Figures 10, 11 (top row) show quantitative predictions of our model in the absence of pretraining for Experiments 1A and 3 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>. As can be seen in Figure <ref type="figure" target="#fig_7">10</ref> with respect to Experiment 1A of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, the difference in memory behavior between the saline and muscimol conditions is eliminated during concurrent acquisition [no effect of inactivation condition, F (1, 54) = 0.15, p = 0.70] and greatly reduced during concurrent performance (from 30.45% As in Figure <ref type="figure" target="#fig_3">5</ref>, the muscimol condition corresponds to PFC inactivation during the first three training blocks (depicted by the box in A), and the saline condition is the control. CR on the x-axis in both panels refers to the training block in which rats reached criterion performance. Control rats with saline injection during acquisition received muscimol infusion during the three test blocks following training to criterion (depicted by the box in B), but not the muscimol rats. Our model simulation results with pre-training, which are shown in Figure <ref type="figure" target="#fig_3">5</ref>, are repeated here with dashed lines for comparison. The error bars correspond to standard error of mean.</p><p>drop in Figure <ref type="figure" target="#fig_3">5B</ref> to 3.36% drop in Figure <ref type="figure" target="#fig_7">10B</ref>). In particular, there was no effect of inactivation condition during concurrent acquisition [F (1, 54) = 0.15, p = 0.70]. However, as can be seen in Figure <ref type="figure" target="#fig_8">11</ref> (top row) with respect to Experiment 3 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>, while the difference in memory behavior between the saline and muscimol conditions is eliminated during List 1 acquisition [no effect of inactivation condition, F (1, 54) = 2.52, p = 0.12], the facilitation in List 2 acquisition for muscimol rats remains [significant main effect of inactivation condition, F (1, 54) = 28.39, p = 0]. Furthermore, it seems that the lack of previous conflicting experiences also renders the task of acquiring a list of 8 discrimination memories (namely, List 1) from scratch much easier due to the absence of any implicit interference within the hippocampal network (especially CA3).</p><p>We also explored the effects of varying the sparseness of activity in DG on the acquisition dynamics of conflicting List 1 and List 2 memories for Experiment 3 of <ref type="bibr" target="#b63">Peters et al. (2013)</ref>. These simulations were done in the absence of pre-training any conflicting memories to better isolate the role of sparse activities in DG for this data (see Figure <ref type="figure" target="#fig_8">11</ref>). As DG activities become more dense, the pattern separability within DG for similar memories would be expected to be weakened leading to slower memory formation. However, we see no apparent differences in List 1 acquisition across the three sparseness levels (compare List 1 results from the 3 rows in Figure <ref type="figure" target="#fig_8">11</ref>). While the memory capacity of our hippocampal network is reduced with more dense DG activities, it is likely much higher than the 8 discrimination memories that are being acquired in the case of no pre-training. Interestingly, the facilitation in List 2 acquisition for muscimol rats seems to exhibit a gradual decrease as sparseness levels in DG are reduced [k = 10%: significant main effect of inactivation condition, F (1, 54) = 17.89, p = 0.0001; k = 25%: significant main effect of inactivation condition, F (1, 54) = 6.11, p = 0.0166]. For the muscimol condition, as the activities in DG become more dense across all contextual ensembles (with increasing k), the proportional drop in the absolute number of active DG cells from List 1 acquisition to List 2 acquisition would likely not preclude the pattern completion of List 1 memory traces in the recurrent CA3 network (and thereby in CA1 and ECout) to interfere with the formation of List 2 memories.</p><p>Second, the number of active DG cells should increase when PFC is inactivated, because numerous contextual ensembles are enabled due to the lack of top-down inhibition, or cell excitability modulation, from PFC. This can be verified using existing optical sensing technologies to measure c-Fos (or some other immediate-early gene) expression per unit area in DG <ref type="bibr" target="#b46">(Liu et al., 2012;</ref><ref type="bibr" target="#b67">Ramirez et al., 2013)</ref>. Third, if the mossy fibers from DG to CA3 are lesioned, then all the contextual effects simulated here from the Navawongse and Eichenbaum (2013) and <ref type="bibr" target="#b63">Peters et al. (2013)</ref> studies should be eliminated or greatly reduced. In particular, these animals will exhibit significant impairments in behavioral tasks that require distinguishing similar or overlapping memories acquired in different contexts.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="6.">CONCLUSION</head><p>The new understanding of how PFC exerts top-down control of hippocampal memory circuits can be leveraged to causally enhance memory performance. Prior rat data suggests increased top-down attention to the context in which events occur improves the long-term stability of memories <ref type="bibr" target="#b34">(Kentros et al., 2004;</ref><ref type="bibr">Muzzio et al., 2009a,b)</ref>. Moreover, a number of human studies demonstrating declarative memory enhancement by transcranial current stimulation (tCS) during encoding have targeted the PFC <ref type="bibr" target="#b28">(Javadi and Walsh, 2012;</ref><ref type="bibr" target="#b27">Javadi and Cheng, 2013)</ref>. Interestingly, transfer learning, where a schema learned in one context is applied to a different context, has been shown to be inversely related to functional connectivity between  <ref type="formula">2013</ref>) by varying the sparseness of activity in DG. The three rows provide our model simulation results in the absence of pre-training any conflicting memories, and at different sparseness levels of activity in DG (top row: k = 1%, middle: k = 10%, bottom: k = 25%), on the acquisition of List 2 memories (B,D,F) following the encoding of conflicting List 1 memories (A,C,E) in the same context with and without PFC inactivation. Note that as k is increased (see Equation <ref type="formula">5</ref>) for DG, the activities in DG become more dense (i.e., less sparse). As in Figure <ref type="figure" target="#fig_6">9</ref>, the muscimol condition corresponds to PFC inactivation during only the first three blocks of List 1 acquisition (depicted by the box in A,C,E), and the saline condition is the control. The error bars correspond to standard error of mean.</p><p>PFC and hippocampus <ref type="bibr" target="#b79">(van Kesteren et al., 2012;</ref><ref type="bibr" target="#b19">Gerraty et al., 2014)</ref>. When contextual biasing signals from PFC on DG are weak, memories learned in one context generalize to other contexts. Stronger contextual signals from PFC lead to greater memory specificity during encoding, resulting in more stable memories. In summary, our memory model provides a computational account for the top-down contextual modulation of encoding and recall processes in the hippocampus by postulating contextual recruitment of independent pools of DG cells that critically depends on normal PFC operation.</p><p>and by the Defense Advanced Research Projects Agency (DARPA) via SPAWAR Systems Center Pacific (SSC Pacific) Contract No. N66001-14-C-4066 (Restoring Active Memory: RAM) and via Air Force Research Laboratory (AFRL) Contract No. FA8750-18-C-0103 (Lifelong Learning Machines: L2M). Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of IARPA, DOI, DARPA, SSC Pacific, AFRL, or the US Government.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1 |</head><label>1</label><figDesc>FIGURE 1 | Block diagram illustrating the connectivity of our model.Top-down context bias modulates memory encoding and retrieval in the entorhinal-hippocampal system by dynamically facilitating only one subset of DG granule cells for a particular context (represented by red dots in this particular illustration). Here four contextual ensembles of DG cells are depicted, but note that there would be innumerable such ensembles within a real DG that are each recruited for a specific context. The superficial (II/III) and deep (V/VI) layers in only the lateral entorhinal cortex (LEC) are included, because the constituents of episodic memories relevant to the PFC inactivation experiments that our model simulates<ref type="bibr" target="#b58">(Navawongse and Eichenbaum, 2013;</ref><ref type="bibr" target="#b63">Peters et al., 2013)</ref> are non-spatial odor cues. The connectivity within the entorhinal-hippocampal system follows well-known anatomical details: perforant path projections from superficial layers of LEC to DG, CA3, and CA1; powerful mossy fiber projections from DG to CA3; recurrent collaterals within CA3; Schaffer collaterals from CA3 to CA1; back-projections from CA1 to deep layers of LEC; and intracortical feedforward projections within LEC from deep to superficial layers. High-level cortical signals conveying requisite codes for the two odor cues in each discrimination problem arrive at LEC as the input. Memory retrieval of the odor associated with reward, for a given pair of cues, is assessed by comparing the activity in the deep layers of LEC at the end of the second half of the minus phase to the target pattern.</figDesc><graphic coords="3,50.00,69.64,235.20,167.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>FIGURE 3 |</head><label>3</label><figDesc>FIGURE 3 | Comparison of our model with the rat experiment of Navawongse and Eichenbaum (2013). (A,B) provide our model simulation results and the memory retrieval performance data from Navawongse and Eichenbaum (2013), respectively, with (muscimol) and without (saline) PFC inactivation in the context-guided object association task. The gray bars correspond to baseline performances for retrieving conflicting memories that were acquired in two different contexts, and the white bars correspond to performances under either normal PFC operation with saline (SAL) or bilateral PFC inactivation with muscimol (BILAT). The error bars correspond to standard error of mean. Panel (B) is reprinted with permission from Navawongse and Eichenbaum (2013).</figDesc><graphic coords="7,310.28,69.60,235.20,112.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIGURE 4 |</head><label>4</label><figDesc>FIGURE 4 | Modeling context-based retrieval with and without PFC inactivation in the rat experiment of<ref type="bibr" target="#b58">Navawongse and Eichenbaum (2013)</ref>. Following the learning of two conflicting lists of odor discrimination memories in different contexts (A and B), the control condition faithfully recalls the correct odor (R) for each pair ({X i , Y i }, i = 1...8) based on the context; see the match between columns titled "R" and "Control." However, the muscimol condition reduces overall accuracy by recalling the incorrect odor for a few pairs of memories; for example, see the divergent recalls in the control and muscimol conditions for {X 6 , Y 6 } in context A. Note the activation patterns in columns titled "X," "Y," and "R" correspond to incoming high-level neural codes upstream of the superficial layers of LEC (ECin) during training. And the activation patterns in columns titled "Control" and "Muscimol" correspond to activities recalled for R i in the third field of the deeper layers of LEC (ECout) at the end of the second half of the minus phase in response to inputs {X i , Y i } in columns titled "X" and "Y" during testing.</figDesc><graphic coords="8,48.50,69.51,237.60,440.16" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>FIGURE 5 |</head><label>5</label><figDesc>FIGURE 5 | Comparison of our model with rat experiments 1A of Peters et al. (2013). Results of our model simulation are in the top row (A,B), and the data from Experiment 1A of Peters et al. (2013) are in the bottom row (C,D), which are related to the effects of PFC inactivation on concurrent acquisition (A,C) and concurrent performance (B,D) of multiple odor discrimination memories. The muscimol condition corresponds to PFC inactivation during the first three training blocks (depicted by the box in A,C), and the saline condition is the control. CR on the x-axis in all panels refers to the training block in which rats reached criterion performance. Control rats with saline injection during acquisition received muscimol infusion during the three test blocks following acquisition to criterion (depicted by the box in B,D), but not the muscimol rats. The error bars correspond to standard error of mean. Panels (C,D) are reprinted with permission from<ref type="bibr" target="#b63">Peters et al. (2013)</ref>.</figDesc><graphic coords="9,85.14,69.71,425.28,360.96" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>FIGURE 7 |</head><label>7</label><figDesc>FIGURE 7 | Comparison of our model with rat experiment 1B of Peters et al. (2013). Results of our model simulation are in (A), and the data from Experiment 1B of Peters et al. (2013) are in (B), which are related to the effects of PFC inactivation on the blocked acquisition of several memories one at a time to criterion. The muscimol condition corresponds to PFC inactivation, and the saline condition is the control. Overall performance for each discrimination problem (P#) is shown separately. The inset in either panel shows the number of trials to criterion for the saline and muscimol conditions with the discrimination problems divided into two halves based on learning difficulty. The error bars correspond to standard error of mean. Panel (B) is reprinted with permission from Peters et al. (2013).</figDesc><graphic coords="11,85.14,69.47,425.28,199.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>FIGURE 8 |</head><label>8</label><figDesc>FIGURE 8 | Comparison of our model with rat experiment 2 of Peters et al. (2013). Results of our model simulation are in (A-C), and the data from Experiment 2 of Peters et al. (2013) are in (D-F), related to the effects of PFC inactivation on the acquisition of List 2 memories, which conflict with List 1 memories, under various conditions. The muscimol condition corresponds to PFC inactivation during the first three blocks for List 2 acquisition (depicted by the box in A,D), and the saline condition is the control. Same and different conditions correspond to whether List 2 is acquired in the same or different context as List 1. (B,E) provide the amount of interference from List 1 on the acquisition of List 2 memories (called Interference Index) for the two PFC inactivation conditions. Panels (C,F) show the overall number of perseverative and non-preservative errors in the discriminative choices while acquiring List 2 memories. The error bars correspond to standard error of mean. Panels (D-F) are reprinted with permission from Peters et al. (2013).</figDesc><graphic coords="12,85.14,69.19,425.28,306.48" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>FIGURE 9 |</head><label>9</label><figDesc>FIGURE 9 | Comparison of our model with rat experiment 3 of Peters et al. (2013). Results of our model simulation are in the top row (A,B), and the data from Experiment 3 of Peters et al. (2013) are in the bottom row (C,D), which are related to the acquisition of List 2 memories (right column) following the encoding of conflicting List 1 memories (left column) in the same context with and without PFC inactivation. The muscimol condition corresponds to PFC inactivation during only the first three blocks of List 1 acquisition (depicted by the box in A,C), and the saline condition is the control. The error bars correspond to standard error of mean. Panels (C,D) are reprinted with permission from Peters et al. (2013).</figDesc><graphic coords="13,85.14,70.04,425.28,362.64" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>FIGURE 10 |</head><label>10</label><figDesc>FIGURE 10 | Modeling rat experiment 1A of Peters et al. (2013) without pre-training. Panels (A,B) show our model simulation results in the absence of pre-training any conflicting memories, on the effects of PFC inactivation during concurrent acquisition (A) and concurrent performance (B) of multiple odor discrimination memories.As in Figure5, the muscimol condition corresponds to PFC inactivation during the first three training blocks (depicted by the box in A), and the saline condition is the control. CR on the x-axis in both panels refers to the training block in which rats reached criterion performance. Control rats with saline injection during acquisition received muscimol infusion during the three test blocks following training to criterion (depicted by the box in B), but not the muscimol rats. Our model simulation results with pre-training, which are shown in Figure5, are repeated here with dashed lines for comparison. The error bars correspond to standard error of mean.</figDesc><graphic coords="16,113.63,69.56,368.40,147.12" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>FIGURE 11 |</head><label>11</label><figDesc>FIGURE 11 | Modeling rat experiment 3 of<ref type="bibr" target="#b63">Peters et al. (2013)</ref> by varying the sparseness of activity in DG. The three rows provide our model simulation results in the absence of pre-training any conflicting memories, and at different sparseness levels of activity in DG (top row: k = 1%, middle: k = 10%, bottom: k = 25%), on the acquisition of List 2 memories (B,D,F) following the encoding of conflicting List 1 memories (A,C,E) in the same context with and without PFC inactivation. Note that as k is increased (see Equation5) for DG, the activities in DG become more dense (i.e., less sparse). As in Figure9, the muscimol condition corresponds to PFC inactivation during only the first three blocks of List 1 acquisition (depicted by the box in A,C,E), and the saline condition is the control. The error bars correspond to standard error of mean.</figDesc><graphic coords="17,127.64,69.19,340.08,420.48" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><graphic coords="4,50.00,69.92,235.20,263.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><graphic coords="10,113.63,69.91,368.40,473.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>TABLE 1 |</head><label>1</label><figDesc>Model parameters.</figDesc><table><row><cell>Parameter</cell><cell>Equation</cell><cell>LEC (II/III, V/VI)</cell><cell>DG</cell><cell>CA3,CA1</cell></row><row><cell>ḡl</cell><cell>(2)</cell><cell>0.1</cell><cell>0.1</cell><cell>0.1</cell></row><row><cell>ḡe</cell><cell>(2)</cell><cell>1</cell><cell>1</cell><cell>1</cell></row><row><cell>ḡi</cell><cell>(2)</cell><cell>1</cell><cell>1 or 5</cell><cell>1</cell></row><row><cell>(ϒ, θ)</cell><cell>(4)</cell><cell>(100, 0.5)</cell><cell>(100, 0.5)</cell><cell>(100, 0.5)</cell></row><row><cell>(E l , E e , E i )</cell><cell>(2)</cell><cell>(0.3, 1, 0.25)</cell><cell>(0.3, 1, 0.25)</cell><cell>(0.3, 1, 0.25)</cell></row><row><cell>V rest</cell><cell>(2)</cell><cell>0.3</cell><cell>0.3</cell><cell>0.3</cell></row><row><cell>q</cell><cell>(5)</cell><cell>0.25</cell><cell>0.25</cell><cell>0.25</cell></row><row><cell>k in kWTA</cell><cell>(5)</cell><cell>25%</cell><cell>1%</cell><cell>2.5%</cell></row><row><cell cols="5">Values for various parameters in each sub-region within our entorhinal-hippocampal</cell></row><row><cell cols="5">model that were used to simulate the experimental data related to the effects of</cell></row><row><cell cols="5">PFC inactivation on memory encoding and recall behavior. Parameter values for the</cell></row><row><cell cols="4">connections among various sub-regions are provided in Table</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>TABLE 2 |</head><label>2</label><figDesc>Model connectivity.</figDesc><table><row><cell>Projections between brain regions</cell><cell>Connectivity</cell><cell>k hebb (Equation 6)</cell><cell>Weight scale (absolute, relative)</cell></row><row><cell>LEC II/III → DG (perforant path)</cell><cell>p = 25%</cell><cell>1</cell><cell>(1, 1)</cell></row><row><cell>LEC II/III → CA3 (perforant path)</cell><cell>p = 25%</cell><cell>1</cell><cell>(1, 1)</cell></row><row><cell>LEC II/III → CA1 (perforant path)</cell><cell>p = 25%</cell><cell>0.05</cell><cell>(1, 1)</cell></row><row><cell>DG → CA3 (mossy fibers)</cell><cell>p = 4%</cell><cell>1</cell><cell>(10, 3.5)</cell></row><row><cell>CA3 → CA1 (Schaffer collaterals)</cell><cell>full</cell><cell>1</cell><cell>(5, 1)</cell></row><row><cell>CA1 → LEC VI/VI (recurrent collaterals)</cell><cell>full</cell><cell>0.05</cell><cell>(1, 2)</cell></row><row><cell>LEC VI/VI → LEC II/III (intracortical)</cell><cell>one-to-one</cell><cell>0.05</cell><cell>(1, 1)</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Frontiers in Human Neuroscience | www.frontiersin.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>November 2018 | Volume 12 | Article 442</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><head>FUNDING</head><p>This material is based upon work supported by the <rs type="funder">Intelligence Advanced Research Projects Agency (IARPA) via Department of the Interior (DOI)</rs> Contract No. <rs type="grantNumber">D10PC20021</rs>,</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_uVa7wNW">
+					<idno type="grant-number">D10PC20021</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of Interest Statement:</head><p>The authors were employed by HRL Laboratories, LLC, and have a pending patent application on a contextually biased memory system.</p><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AUTHOR CONTRIBUTIONS</head><p>PP conceived the study. MH and PP performed the simulation experiments. MH, PP, and RB analyzed the data. PP and MH wrote the paper.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Computational influence of adult neurogenesis on memory encoding</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Aimone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wiles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2008.11.026</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="187" to="202" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The emergent neural modeling system</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Aisa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mingus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neunet.2008.06.016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1146" to="1152" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Hippocampal formation: the rat nervous system</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Amaral</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Witter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1146" to="1152" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The three-dimensional organization of the hippocampal formation: a review of anatomical data</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0306-4522(89)90424-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="571" to="591" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Neural systems underlying the suppression of unwanted memories</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">N</forename><surname>Ochsner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kuhl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cooper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Robertson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Gabrieli</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1089504</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">303</biblScope>
+			<biblScope unit="page" from="232" to="235" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Visual objects in context</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bar</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn1476</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">617</biblScope>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Fate&quot; of first-list associations in transfer theory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Underwood</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/h0047507</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page">97</biblScope>
+			<date type="published" when="1959">1959</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Dentate gyrus contributes to retrieval as well as encoding: evidence from context fear conditioning, recall, and extinction</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Bernier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Lacagnina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ayoub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Shue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">V</forename><surname>Zemelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">B</forename><surname>Krasne</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.3029-16.2017</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="6359" to="6371" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Frequency-specific hippocampalprefrontal interactions during associative learning</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Brincat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Miller</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.3954</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page">576</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Place cells and place recognition maintained by direct entorhinal-hippocampal circuitry</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">H</forename><surname>Brun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Otnass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Molden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">A</forename><surname>Steffenach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1071089</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">296</biblScope>
+			<biblScope unit="page" from="2243" to="2246" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Sparse, environmentally selective expression of Arc RNA in the upper blade of the rodent fascia dentata by brief spatial experience</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Chawla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ramirez-Amaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lipa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Hoffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Marriott</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20091</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="579" to="586" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<monogr>
+		<title level="m" type="main">Selection of distinct populations of dentate granule cells in response to inputs as a mechanism for pattern separation in mice</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mayford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+		<idno type="DOI">10.7554/eLife.00312</idno>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">312</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A neuroanatomical model of prefrontal inhibitory modulation of memory retrieval</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Depue</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2012.02.012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci. Biobehav. Rev</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="1382" to="1399" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Prefrontal regions orchestrate suppression of emotional memories via a two-phase process</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Depue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Curran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Banich</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1139560</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">317</biblScope>
+			<biblScope unit="page" from="215" to="219" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Low excitatory innervation balances high intrinsic excitability of immature dentate neurons</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">V</forename><surname>Dieni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Panichi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Aimone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Kuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Wadiche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Overstreet-Wadiche</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/ncomms11313</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">11313</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Executive control during episodic retrieval: multiple prefrontal processes subserve source memory</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">G</forename><surname>Dobbins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Foley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0896-6273(02)00858-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="989" to="996" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Latent attractors: a model for context-dependent place representations in the hippocampus</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Doboli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Minai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Best</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/089976600300015484</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1009" to="1043" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Evidence for encoding versus retrieval scheduling in the hippocampus by theta phase and acetylcholine</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Douchamps</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jeewajee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Blundell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Burgess</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lever</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.4483-12.2013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="8689" to="8704" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Tonic inhibitory control of dentate gyrus granule cells by α5-containing GABAA receptors reduces memory interference</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Engin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Zarnowska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Benke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Tsvetkov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sigal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Keist</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1370-15.2015y</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="13698" to="13712" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Transfer of learning relates to intrinsic connectivity between hippocampus, ventromedial prefrontal cortex, and large-scale networks</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Gerraty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Davidow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Wimmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Kahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Shohamy</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.0185-14.2014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="11297" to="11303" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Adaptive pattern classification and universal recoding: I. Parallel development and coding of neural feature detectors</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Grossberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF00344744</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Cybern</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="121" to="134" />
+			<date type="published" when="1976">1976</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Neuroscience-inspired artificial intelligence</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hassabis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kumaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Summerfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Botvinick</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2017.06.011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="page" from="245" to="258" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">A proposed function for hippocampal theta rhythm: separate phases of encoding and retrieval enhance reversal of prior learning</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bodelón</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Wyble</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/089976602317318965</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="793" to="817" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Large amplitude miniature excitatory postsynaptic currents in hippocampal CA3 pyramidal neurons are of mossy fiber origin</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Henze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Card</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Barrionuevo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ben-Ari</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/jn.1997.77.3.1075</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="1075" to="1086" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The hippocampal dentate gyrus is essential for generating contextual memories of fear and drug-induced reward</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Hernández-Rabaza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hontecillas-Prieto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Velázquez-Sánchez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Ferragud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pérez-Villaba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Arcusa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nlm.2008.06.008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="page" from="553" to="559" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Connectionist learning procedures</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Hinton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Machine Learning</title>
+		<editor>
+			<persName><forename type="first">Y</forename><surname>Kodratoff</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Michalski</surname></persName>
+		</editor>
+		<meeting><address><addrLine>San Mateo, CA</addrLine></address></meeting>
+		<imprint>
+			<publisher>Morgan Kaufmann Press</publisher>
+			<date type="published" when="1990">1990</date>
+			<biblScope unit="volume">III</biblScope>
+			<biblScope unit="page" from="555" to="610" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Dorsal and ventral hippocampal adult-born neurons contribute to context fear memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Huckleberry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Shue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Copeland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Chitwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Yin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Drew</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41386-018-0109-6</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="2487" to="2496" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Transcranial direct current stimulation (tDCS) enhances reconsolidation of long-term memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Javadi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cheng</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.brs.2012.10.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Stimul</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="668" to="674" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Transcranial direct current stimulation (tDCS) of the left dorsolateral prefrontal cortex modulates declarative memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Javadi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Walsh</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.brs.2011.06.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Stimul</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="231" to="241" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Microinjection of carbachol in the supramammillary region suppresses CA1 pyramidal cell synaptic excitability</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Khanna</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20219</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="891" to="905" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Theta rhythms coordinate hippocampalprefrontal interactions in a spatial memory task</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pbio.0030402</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Biol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">402</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Spatial selectivity of unit activity in the hippocampal granular layer</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.450030209</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="165" to="182" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">More hippocampal neurons in adult mice living in an enriched environment</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kempermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">G</forename><surname>Kuhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/386493a0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">386</biblScope>
+			<biblScope unit="page">493</biblScope>
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Experience-induced neurogenesis in the senescent dentate gyrus</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kempermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">G</forename><surname>Kuhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.18-09-03206.1998</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="3206" to="3212" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Increased attention to spatial context increases both place field stability and spatial memory</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Kentros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">T</forename><surname>Agnihotri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Streater</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Hawkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0896-6273(04)00192-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="283" to="295" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Theta coordinated error-driven learning in the hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ketz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Morkonda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pcbi.1003067</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Computat. Biol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">1003067</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Neural correlates of object-in-place learning in hippocampus and prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Delcasso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lee</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.2859-11.2011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="16991" to="17006" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Multiple representations in the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Kubie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">U</forename><surname>Muller</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.450010305</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="240" to="242" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Neurogenesis in the dentate gyrus of the adult rat: age-related decrease of neuronal progenitor proliferation</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">G</forename><surname>Kuhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Dickinson-Anson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.16-06-02027.1996</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="2027" to="2033" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Encoding and retrieval in the CA3 region of the hippocampus: a model of theta-phase separation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kunec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kopell</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/jn.00731.2004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">94</biblScope>
+			<biblScope unit="page" from="70" to="82" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Putting an object in context and acting on it: neural mechanisms of goal-directed response to contextual object</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+		<idno type="DOI">10.1515/revneuro-2012-0073</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="27" to="49" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Pattern separation in the dentate gyrus and CA3 of the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1135801</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">315</biblScope>
+			<biblScope unit="page" from="961" to="966" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Independent codes for spatial and episodic memory in hippocampal neuronal ensembles</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1114037</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">309</biblScope>
+			<biblScope unit="page" from="619" to="623" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Distinct ensemble codes in hippocampal areas CA3 and CA1</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Treves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1100265</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">305</biblScope>
+			<biblScope unit="page" from="1295" to="1298" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">How important is weight symmetry in backpropagation</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Leibo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Poggio</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">AAAI</title>
+		<imprint>
+			<biblScope unit="page" from="1837" to="1844" />
+			<date type="published" when="2016">2016</date>
+			<pubPlace>Phoenix, AZ</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Random synaptic feedback weights support error backpropagation for deep learning</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Lillicrap</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Cownden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Tweed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Akerman</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/ncomms13276</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Communic</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">13276</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of a hippocampal engram activates fear memory recall</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Puryear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Govindarajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Deisseroth</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature11028</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">484</biblScope>
+			<biblScope unit="page">381</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">The role of adult hippocampal neurogenesis in reducing interference</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Luu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">C</forename><surname>Sill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Gao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Becker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wojtowicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Smith</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0028252</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">126</biblScope>
+			<biblScope unit="page">381</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Interactions between location and task affect the spatial and directional firing of hippocampal neurons</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Markus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Qin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Leonard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Skaggs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.15-11-07079.1995</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="7079" to="7094" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Simple memory: a theory for archicortex</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marr</surname></persName>
+		</author>
+		<idno type="DOI">10.1098/rstb.1971.0078</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Philos. Trans. R. Soc. Lond. B Biol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">262</biblScope>
+			<biblScope unit="page">23</biblScope>
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Why there are complementary learning systems in the hippocampus and neocortex: insights from the successes and failures of connectionist models of learning and memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcclelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-295X.102.3.419</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page">419</biblScope>
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Hippocampal synaptic enhancement and information storage within a distributed memory system</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0166-2236(87)90011-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="408" to="415" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">An integrative theory of prefrontal cortex function</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Cohen</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev.neuro.24.1.167</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="167" to="202" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">A comparison of supramammillary and medial septal influences on hippocampal field potentials and single-unit activity</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mizumori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/jn.1989.61.1.15</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="15" to="31" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">What is remembered? Role of attention on the encoding and retrieval of hippocampal representations</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Muzzio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kentros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kandel</surname></persName>
+		</author>
+		<idno type="DOI">10.1113/jphysiol.2009.172445</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">587</biblScope>
+			<biblScope unit="page" from="2837" to="2854" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Attention enhances the retrieval and stability of visuospatial and olfactory representations in the dorsal hippocampus</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Muzzio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Levita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kulkarni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Monaco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kentros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Stead</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pbio.1000140</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Biol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">1000140</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Reciprocal connections between the entorhinal cortex and hippocampal fields CA1 and the subiculum are in register with the projections from CA1 to the subiculum</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Naber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Lopes Da Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.1028</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="99" to="104" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">The supramammillary nucleus contributes to associative EPSP-spike potentiation in the rat dentate gyrus in vivo</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nakanishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Saito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Abe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nakazawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Quirk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Chitwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Watanabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Yeckel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Sun</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1071795</idno>
+		<idno>doi: 10.1126/science.1071795</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Euro. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="211" to="218" />
+			<date type="published" when="2001">2001. 2002</date>
+		</imprint>
+	</monogr>
+	<note>Requirement for hippocampal CA3 NMDA receptors in associative memory recall Science</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Distinct pathways for rule-based retrieval and spatial mapping of memory representations in hippocampal neurons</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Navawongse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.3891-12.2013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="1002" to="1013" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">The division of labor between the neocortex and hippocampus</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Connectionist Models in Cognitive Psychology</title>
+		<editor>
+			<persName><forename type="first">G</forename><surname>Houghton</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York, NY</addrLine></address></meeting>
+		<imprint>
+			<publisher>Psychology Press</publisher>
+			<date type="published" when="2004">2004</date>
+			<biblScope unit="page">143</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Complementary learning systems</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bhattacharyya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ketz</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1551-6709.2011.01214.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="1229" to="1248" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<monogr>
+		<title level="m" type="main">Computational Explorations in Cognitive Neuroscience: Understanding the Mind by Simulating the Brain</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Munakata</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2000">2000</date>
+			<publisher>MIT Press</publisher>
+			<pubPlace>Cambridge, MA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Conjunctive representations in learning and memory: principles of cortical and hippocampal function</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rudy</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-295X.108.2.311</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">108</biblScope>
+			<biblScope unit="page" from="311" to="345" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">The medial prefrontal cortex is critical for memory retrieval and resolving interference</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Peters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Marcus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Smith</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.029249.112</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="201" to="209" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Replay of rule-learning related neural patterns in the prefrontal cortex during sleep</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Peyrache</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khamassi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Benchenane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Wiener</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Battaglia</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.2337</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">919</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">What is memory? The present state of the engram</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Poo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pignatelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Ryan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bonhoeffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Martin</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12915-016-0261-6</idno>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Biol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">40</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Interplay of hippocampus and prefrontal cortex in memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cub.2013.05.041</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="764" to="R773" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Creating a false memory in the hippocampus</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Suh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pignatelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Redondo</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1239073</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">341</biblScope>
+			<biblScope unit="page" from="387" to="391" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Temporally selective contextual encoding in the dentate gyrus of the hippocampus</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Rangel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Alexander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Aimone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wiles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Chiba</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/ncomms4181</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Communic</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">3181</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">HIPP neurons in the dentate gyrus mediate the cholinergic modulation of background context memory salience</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Raza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Albrecht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Çalişkan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Müller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">E</forename><surname>Demiray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ludewig</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-017-00205-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Communic</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">189</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Chapter 5: Feature discovery by competitive learning</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Rumelhart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zipser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Parallel Distributed Processing: Explorations in the Microstructure of Cognition</title>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Feldman</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Hayes</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Rumelhart</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cambridge, MA; USA</addrLine></address></meeting>
+		<imprint>
+			<publisher>MIT Press</publisher>
+			<date type="published" when="1986">1986</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="151" to="193" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Changes in task demands alter the pattern of zif268 expression in the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Satvat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Argraves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Marrone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Markus</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.0094-11.2011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="7163" to="7167" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Equilibrium propagation: Bridging the gap between energy-based models and backpropagation</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Scellier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Bengio</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fncom.2017.00024</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Comput. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">24</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Disambiguating the similar: the dentate gyrus and pattern separation</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Marrone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Markus</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2011.08.039</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">226</biblScope>
+			<biblScope unit="page" from="56" to="65" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">A combinatorial model for dentate gyrus sparse coding</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Severa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Parekh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Aimone</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/NECO_a_00905</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="94" to="117" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Coordinated interactions between hippocampal ripples and cortical spindles during slow-wave sleep</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Siapas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0896-6273(00)80629-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1123" to="1128" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Retrograde amnesia and memory consolidation: a neurobiological perspective</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Alvarez</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0959-4388(95)80023-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="169" to="177" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Place cells and silent cells in the hippocampus of freely-behaving rats</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">T</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Best</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.09-07-02382.1989</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="2382" to="2390" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Computational analysis of the role of the hippocampus in memory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Treves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">T</forename><surname>Rolls</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.450040319</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="374" to="391" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">How schema and novelty augment memory formation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Van Kesteren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Ruiter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fernández</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Henson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tins.2012.02.001</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="211" to="219" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">PHA-L analysis of projections from the supramammillary nucleus in the rat</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Vertes</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cne.903260408</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comparat. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">326</biblScope>
+			<biblScope unit="page" from="595" to="622" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b81">
+	<analytic>
+		<title level="a" type="main">Collateral projections from the supramammillary nucleus to the medial septum and hippocampus</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Vertes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Mckenna</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1098-2396(20001201)38:3&lt;281::AID-SYN7&gt;3.0.CO;2-6</idno>
+		<idno>AID-SYN7&gt;3.0. CO;2-6</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Synapse</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="281" to="293" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b82">
+	<analytic>
+		<title level="a" type="main">An approximation of the error backpropagation algorithm in a predictive coding network with local hebbian synaptic plasticity</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C R</forename><surname>Whittington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bogacz</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/NECO_a_00949</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="1229" to="1262" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b83">
+	<analytic>
+		<title level="a" type="main">Neural markers of inhibition in human memory retrieval</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wimber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Bäuml</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Bergström</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Markopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Heinze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Richardson-Klavehn</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1916-08.2008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="13419" to="13427" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b84">
+	<analytic>
+		<title level="a" type="main">A study of subcortical afferents to the hippocampal formation in the rat</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wyss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Swanson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Cowan</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0306-4522(79)90124-6</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="463" to="476" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b85">
+	<analytic>
+		<title level="a" type="main">A neural circuit for memory specificity and generalization</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Südhof</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1229534</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">339</biblScope>
+			<biblScope unit="page" from="1290" to="1295" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

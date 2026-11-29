@@ -1,0 +1,1639 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Genetic disruption of the core circadian clock impairs hippocampus-dependent memory</title>
+				<funder ref="#_3bUJ3nb">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_TfVM2Dv">
+					<orgName type="full">National Institutes of Health</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Sarah</forename><forename type="middle">M</forename><surname>Wardlaw</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Pharmacology</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">University of Washington</orgName>
+								<address>
+									<postCode>98195-7750</postCode>
+									<settlement>Seattle</settlement>
+									<region>Washington</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Trongha</forename><forename type="middle">X</forename><surname>Phan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Pharmacology</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">University of Washington</orgName>
+								<address>
+									<postCode>98195-7750</postCode>
+									<settlement>Seattle</settlement>
+									<region>Washington</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Amit</forename><surname>Saraf</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Pharmacology</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">University of Washington</orgName>
+								<address>
+									<postCode>98195-7750</postCode>
+									<settlement>Seattle</settlement>
+									<region>Washington</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xuanmao</forename><surname>Chen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Pharmacology</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">University of Washington</orgName>
+								<address>
+									<postCode>98195-7750</postCode>
+									<settlement>Seattle</settlement>
+									<region>Washington</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Daniel</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+							<email>dstorm@u.washington.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Pharmacology</orgName>
+								<orgName type="department" key="dep2">School of Medicine</orgName>
+								<orgName type="institution">University of Washington</orgName>
+								<address>
+									<postCode>98195-7750</postCode>
+									<settlement>Seattle</settlement>
+									<region>Washington</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Picower Institute for Learning and Memory</orgName>
+								<orgName type="institution" key="instit2">Massa- chusetts Institute of Technology</orgName>
+								<address>
+									<postCode>02139</postCode>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Genetic disruption of the core circadian clock impairs hippocampus-dependent memory</title>
+					</analytic>
+					<monogr>
+						<idno type="ISSN">1549-5485/14</idno>
+					</monogr>
+					<idno type="MD5">D589764E2C72BCC535E33468FAC6217B</idno>
+					<idno type="DOI">10.1101/lm.035451.114</idno>
+					<note type="submission">Received April 14, 2014; accepted in revised form June 11, 2014.</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,80.28,205.90,449.99,8.29;1,80.28,216.90,450.02,8.29;1,80.28,227.90,264.36,8.29;1,345.09,226.51,15.09,5.41;1,364.31,227.90,165.94,8.29;1,80.28,238.89,449.99,8.29;1,80.28,249.89,152.96,8.29;1,233.69,248.51,15.09,5.41;1,251.04,249.89,279.27,8.29;1,80.28,260.89,118.72,8.29;1,199.45,259.50,15.09,5.41;1,217.25,260.89,313.01,8.29;1,80.28,271.89,449.99,9.27;1,80.28,282.89,142.41,8.29;1,223.14,281.50,15.09,5.41;1,241.00,282.89,289.29,8.29;1,80.28,293.89,449.97,8.29;1,80.28,304.88,105.33,8.29">Perturbing the circadian system by electrolytically lesioning the suprachiasmatic nucleus (SCN) or varying the environmental light:dark schedule impairs memory, suggesting that memory depends on the circadian system. We used a genetic approach to evaluate the role of the molecular clock in memory. Bmal1 2/2 mice, which are arrhythmic under constant conditions, were examined for hippocampus-dependent memory, LTP at the Schaffer-collateral synapse, and signal transduction activity in the hippocampus. Bmal1 2/2 mice exhibit impaired contextual fear and spatial memory. Furthermore, LTP in hippocampal slices from Bmal1 2/2 mice is also significantly decreased relative to that from wild-type mice. Activation of Erk 1,2 MAP kinase (MAPK) during training for contextual fear memory and diurnal oscillation of MAPK activity and cAMP in the hippocampus is also lost in Bmal1 2/2 mice, suggesting that the memory defects are due to reduction of the memory consolidation pathway in the hippocampus. We conclude that critical signaling events in the hippocampus required for memory depend on BMAL1.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,56.30,338.13,239.98,7.59;1,56.30,348.11,189.16,7.59;1,145.02,358.09,151.24,7.59;1,56.30,368.12,240.05,8.23;1,56.30,378.10,67.48,7.59;1,75.85,388.08,220.47,7.59;1,56.30,398.11,211.10,7.59;1,249.67,408.09,46.62,7.59;1,56.30,418.12,239.99,7.59;1,199.10,438.08,3.91,7.59">Hippocampus-dependent learning and memory is initiated by a calcium influx mediated through NMDA receptors <ref type="bibr" target="#b30">(Morris et al. 1986;</ref><ref type="bibr" target="#b43">Tsien et al. 1996)</ref> and leads to the activation of several signaling pathways, including the cAMP and Erk 1,2 MAP kinase (MAPK) pathways <ref type="bibr" target="#b0">(Adams and Sweatt 2002;</ref><ref type="bibr" target="#b45">Wang and Storm 2003)</ref>. Activation of CaM-stimulated adenylyl cyclases and MAPK causes stimulation of CRE-mediated transcription <ref type="bibr" target="#b21">(Impey et al. 1998;</ref><ref type="bibr" target="#b2">Athos et al. 2002;</ref><ref type="bibr" target="#b39">Sindreu et al. 2007)</ref>. Perturbing any of these signaling events disrupts memory consolidation <ref type="bibr" target="#b5">(Bourtchuladze et al. 1994;</ref><ref type="bibr" target="#b3">Atkins et al. 1998;</ref><ref type="bibr" target="#b49">Wong et al. 1999;</ref><ref type="bibr" target="#b2">Athos et al. 2002;</ref><ref type="bibr" target="#b34">Pittenger et al. 2002)</ref>.</p><p coords="1,74.27,448.11,222.01,7.59;1,56.30,458.09,240.01,7.59;1,56.30,468.13,240.03,7.59;1,56.30,478.10,240.03,7.59;1,56.30,488.08,17.57,7.59;1,292.42,488.08,3.91,7.59;1,204.83,498.12,91.42,7.59;1,56.30,508.10,240.04,7.59;1,56.30,518.13,240.05,7.59;1,56.30,528.11,239.96,7.59;1,56.30,538.08,239.98,7.59;1,56.30,548.12,226.01,7.59">Despite the potential for memories to persist over the lifetime of an individual, the proteins that underlie strengthened synaptic connections degrade. Recurring rounds of transcription and protein synthesis may contribute to the persistence of memories <ref type="bibr" target="#b4">(Bekinschtein et al. 2007;</ref><ref type="bibr" target="#b15">Eckel-Mahan et al. 2008)</ref>. <ref type="bibr">Specifically, Eckel-Mahan et al. (2008)</ref> showed that the cAMP/ MAPK/CREB transcriptional pathway undergoes a circadian oscillation in the hippocampus that, when blocked, inhibits the maintenance of contextual fear memory in mice. The mammalian circadian system may provide the signal to coordinate returning rounds of transcription important for memory maintenance.</p><p coords="1,74.27,558.10,222.04,7.59;1,56.30,568.08,240.01,7.59;1,56.30,578.11,190.32,7.59;1,236.57,588.09,59.72,7.59;1,56.30,598.12,239.99,7.59;1,56.30,608.10,26.06,7.59;1,175.91,608.10,120.38,7.59;1,56.30,618.08,239.99,7.59;1,56.30,628.11,240.02,7.59;1,56.30,638.09,239.98,7.59;1,56.30,648.13,93.03,7.59;1,96.15,668.08,3.91,7.59">Previous research has established that time of day can influence learning and memory of fear conditioning under both light:dark entrained and free-running conditions <ref type="bibr" target="#b8">(Chaudhury and Colwell 2002;</ref><ref type="bibr" target="#b15">Eckel-Mahan et al. 2008)</ref>. Hippocampal LTP also depends on time of day under light:dark entrained conditions <ref type="bibr" target="#b9">(Chaudhury et al. 2005)</ref>. This time-of-day influence on memory and LTP suggests involvement of the circadian system. Perturbing the circadian system through environmental disruption of lighting conditions or lesioning the master circadian regulator can impair memory <ref type="bibr" target="#b42">(Tapp and Holloway 1981;</ref><ref type="bibr" target="#b12">Devan et al. 2001;</ref><ref type="bibr" target="#b28">Lyons et al. 2006;</ref><ref type="bibr" target="#b38">Ruby et al. 2008;</ref><ref type="bibr" target="#b26">Loh et al. 2010;</ref><ref type="bibr" target="#b33">Phan et al. 2011)</ref>.</p><p coords="1,332.28,338.13,222.00,7.59;1,314.25,348.11,240.04,7.59;1,314.25,358.09,240.02,7.59;1,314.25,368.12,240.09,7.59;1,314.25,378.10,24.70,7.59;1,427.63,378.10,126.66,7.59;1,314.25,388.08,240.05,7.59;1,314.25,398.11,240.04,7.59;1,314.25,408.09,89.27,7.59;1,501.90,408.09,52.38,7.59;1,314.25,418.12,240.05,7.59;1,314.25,428.10,240.04,7.59;1,314.25,438.08,240.08,7.59;1,314.25,448.12,240.08,7.59;1,314.25,458.09,240.03,7.59;1,314.25,468.13,240.02,7.59;1,314.25,478.11,240.05,7.59;1,314.25,488.08,22.87,7.59">The suprachiasmatic nucleus (SCN) is the master regulatory clock in mammals. The SCN receives light input from the environment via the retinohypothalamic pathway and synchronizes peripheral oscillators via synaptic connection or diffusible factors <ref type="bibr" target="#b1">(Antle and Silver 2005)</ref>. A molecular clock comprised of positively and negatively regulated transcriptional/translational loops drives the oscillations in central and peripheral sites with a period of about 24 h <ref type="bibr" target="#b23">(Ko and Takahashi 2006)</ref>. BMAL1 and CLOCK heterodimerize and bind to E-box elements to promote the transcription of circadian-regulated genes, including the heterodimer's negative regulators, Period and Cryptochrome. PERIOD and CRYPTOCHROME dimerize and translocate to the nucleus to inhibit the activity of the BMAL1:CLOCK heterodimer. A second loop involving the competitive binding of REV-ERBa and RORa at RORE sites in the Bmal1 promoter regulates BMAL1 levels.</p><p coords="1,332.28,498.12,63.17,7.59;1,395.83,496.43,13.39,4.80;1,414.31,498.12,139.95,7.59;1,314.25,508.09,240.03,7.59;1,314.25,518.13,59.78,7.59;1,457.68,518.13,96.65,7.59;1,314.25,528.11,240.07,7.59;1,314.25,538.08,240.08,7.59;1,314.25,548.12,26.49,7.59;1,420.60,558.10,28.65,7.59;1,449.63,556.41,13.39,4.80;1,465.22,558.10,89.11,7.59;1,314.25,568.08,240.07,7.59;1,314.25,578.11,43.32,7.59">Only the Bmal1 2/2 mouse is completely arrhythmic in constant conditions and exhibits impaired entrainment to a light:dark cycle <ref type="bibr" target="#b7">(Bunger et al. 2000)</ref>. Other molecular clock knockout mouse strains retain some rhythmicity due to compensatory functional isoforms and present with subtle or no memory deficits <ref type="bibr" target="#b16">(Garcia et al. 2000;</ref><ref type="bibr" target="#b11">Debruyne et al. 2006;</ref><ref type="bibr" target="#b50">Zueger et al. 2006;</ref><ref type="bibr" target="#b44">Van der Zee et al. 2008)</ref>. Bmal1 2/2 mice provide an intriguing model to genetically address the role of the molecular clock in memory.</p><p coords="1,332.28,588.09,221.97,7.59;1,314.25,598.12,240.03,7.59;1,314.25,608.10,240.12,7.59;1,314.25,618.08,22.98,7.39;1,337.61,616.45,13.39,4.80;1,353.14,618.08,201.12,7.59;1,314.25,628.11,240.02,7.59;1,314.25,638.09,240.02,7.59;1,314.25,648.12,54.54,7.59">We hypothesize that the molecular clock is required for the diurnal oscillation of signaling activity in the hippocampus and hippocampus-dependent memory. Here, we report that Bmal1 2/2 mice have impaired contextual fear memory, defects in learning and spatial memory, impaired LTP at the Schaffercollateral synapse, as well as no diurnal change in cAMP and MAPK activity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,59.98,69.97,31.34,10.13">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,59.98,92.21,19.97,9.21;2,80.50,90.72,16.74,6.01;2,100.74,92.21,194.32,9.21;2,59.98,104.23,90.05,9.21">Bmal1 2/2 mice exhibit impaired hippocampus-dependent learning and memory</head><p coords="2,59.98,120.60,121.89,7.59;2,256.47,120.60,29.33,7.59;2,286.19,118.92,13.39,4.80;2,59.98,130.58,240.03,7.59;2,59.98,140.61,22.98,7.39;2,83.28,138.82,12.79,5.16;2,99.95,140.61,200.06,7.59;2,76.13,150.59,34.78,7.59;2,111.23,148.91,13.39,4.80;2,128.75,150.59,171.21,7.59;2,59.98,160.62,115.47,7.59;2,193.11,160.62,106.96,7.59;2,59.98,170.60,136.82,7.59">Consistent with previous reports <ref type="bibr" target="#b7">(Bunger et al. 2000)</ref>, Bmal1 2/2 mice are arrhythmic under dark:dark (DD) conditions while Bmal1 +/+ littermates exhibit an expected t close to 24 h (Fig. <ref type="figure" target="#fig_0">1C</ref>,<ref type="figure">D</ref>). Bmal1 2/2 mice also exhibit difficulties entraining to a 12-h light:dark (LD) cycle (Fig. <ref type="figure" target="#fig_0">1A</ref>,<ref type="figure">B</ref>), thus all experiments were performed under diurnal conditions.</p><p coords="2,77.95,178.84,35.70,9.13;2,115.20,180.58,38.17,7.59;2,153.75,178.95,13.39,4.80;2,168.66,180.58,131.37,7.59;2,59.98,190.61,240.04,7.59;2,59.98,200.59,148.86,7.59;2,149.44,210.63,150.57,7.59;2,59.98,220.60,239.98,7.59;2,59.98,230.58,240.07,7.59;2,59.98,240.62,22.98,7.39;2,83.28,238.93,13.39,4.80;2,100.46,240.62,199.56,7.59;2,59.98,250.03,239.60,8.86;2,59.98,260.57,240.02,7.59;2,67.60,270.61,56.06,7.59;2,124.04,268.93,13.39,4.80;2,139.24,270.61,160.76,7.59;2,59.98,280.59,239.98,7.59;2,59.98,290.62,16.14,7.59;2,84.95,290.62,215.07,7.59;2,59.98,300.60,117.82,7.59;2,178.19,298.80,12.74,5.16;2,192.42,300.60,56.76,7.59;2,249.51,298.92,13.39,4.80;2,264.42,300.60,35.62,7.59;2,59.98,308.84,207.59,9.33;2,269.69,310.58,30.33,7.59;2,317.99,70.60,174.88,7.59;2,502.71,70.60,55.27,7.59;2,317.99,80.01,239.62,8.86;2,317.99,90.61,240.02,7.59;2,317.99,100.59,22.98,7.39;2,341.29,98.96,13.39,4.80;2,358.07,100.59,199.91,7.59;2,317.99,110.62,240.02,7.59;2,317.99,120.60,22.98,7.39;2,341.29,118.80,12.79,5.16;2,356.31,120.60,179.78,7.59">Bmal1 +/+ and Bmal1 2/2 mice were trained and tested for contextual fear conditioning from ZT3 (3 h after light onset) to ZT5, the peak of MAPK activity and fear memory <ref type="bibr" target="#b8">(Chaudhury et al. 2002;</ref><ref type="bibr" target="#b15">Eckel-Mahan et al. 2008)</ref>, and under red light from ZT15 to ZT17, the trough of MAPK activity and fear memory. Mice explored a novel context for 2 min before receiving a 0.7-mA foot shock. Bmal1 2/2 mice froze significantly less than their wild-type littermates when they were tested 24 h after training (F (5,45) ¼ 31.44, P , 0.0001, one-way ANOVA, Tukey post-hoc test) (Fig. <ref type="figure" target="#fig_1">2A</ref>). While Bmal1 2/2 mice did learn to associate the novel context with a foot shock (P , 0.0001 and P , 0.05, Tukey post-hoc test) (Fig. <ref type="figure" target="#fig_1">2A</ref>), their long-term memory for contextual fear conditioning was not as strong as that of Bmal1 +/+ controls. Bmal1 2/2 mice contextual fear memory was comparable to that of Bmal1 +/+ controls when trained and tested during the night (Fig. <ref type="figure" target="#fig_1">2B</ref>). Both groups freeze more 30 min and 24 h after training (F (5,41) ¼ 17.49, P , 0.0001, one-way ANOVA, Tukey post-hoc test). Thus, while Bmal1 2/2 mice are able to learn and remember contextual fear conditioning, the strength of their memory is comparable to Bmal1 +/+ freezing levels during the trough of fear memory.</p><p coords="2,335.96,128.84,141.26,9.33;2,481.32,130.58,40.83,7.59;2,522.54,128.95,13.39,4.80;2,540.06,130.58,17.98,7.59;2,317.99,140.61,239.98,7.59;2,317.99,150.59,155.92,7.59;2,474.29,148.91,13.39,4.80;2,491.64,150.59,66.38,7.59;2,317.99,160.62,240.03,7.59;2,317.99,170.60,183.33,7.59;2,513.13,170.60,44.84,7.59;2,317.99,180.01,239.98,8.86;2,317.99,190.05,240.05,8.80;2,317.99,200.59,203.94,7.59;2,522.25,198.80,12.79,5.16;2,537.28,200.59,20.74,7.59;2,317.99,210.63,240.04,7.59;2,317.99,220.60,200.25,7.59;2,518.57,218.92,13.39,4.80;2,537.68,220.60,20.31,7.59;2,317.99,229.96,239.61,8.91;2,317.99,240.62,220.97,7.59;2,550.03,240.62,7.99,7.59;2,317.99,250.59,73.38,7.59;2,391.69,248.80,12.79,5.16;2,406.37,250.60,151.63,7.59;2,317.99,260.57,122.13,7.59;2,440.45,258.95,13.39,4.80;2,456.32,259.96,101.68,8.21;2,317.99,270.04,231.19,8.80">In the Morris water maze, Bmal1 +/+ and Bmal1 2/2 mice were trained to navigate to a hidden platform for 8 d from ZT4 to ZT8. Throughout this training, Bmal1 2/2 mice consistently took longer to find the hidden platform compared to their wildtype littermates (Bonferroni post-hoc test) (Fig. <ref type="figure" target="#fig_1">2C</ref>). Two-way ANOVA revealed a significant effect of genotype (F (1,98) ¼ 34.25, P , 0.001) and day of training (F (7,98) ¼ 9.043, P , 0.001). When the platform was removed during the probe trial, Bmal1 +/+ littermates spent significantly more time in the quadrant where the platform was during training compared to Bmal1 2/2 mice, 45.4 + 3.9% vs. 20.3 + 5.0% of probe trial (F (3,52) ¼ 4.080, P , 0.01, two-way ANOVA with Bonferroni post-hoc test) (Fig. <ref type="figure" target="#fig_1">2D</ref>). Furthermore, Bmal1 +/+ mice crossed the platform's previous location more frequently than Bmal1 2/2 mice, 3.9 + 0.8 vs. 0.8 + 0.4 crossings (t (13) ¼ 2.964, P ¼ 0.0110, two-tailed unpaired t-test).</p><p coords="2,335.96,280.59,47.07,7.59;2,383.41,278.96,13.39,4.80;2,398.72,280.59,159.26,7.59;2,317.99,290.62,240.00,7.59;2,317.99,300.60,240.02,7.59;2,317.99,308.84,181.96,9.33;2,503.55,310.58,40.27,7.59;2,544.20,308.95,13.39,4.80;2,407.96,320.61,150.04,7.59;2,407.96,330.02,149.62,8.86;2,407.96,340.62,150.01,7.59;2,407.96,350.60,99.14,7.59;2,518.41,350.60,39.56,7.59;2,407.96,360.58,22.98,7.39;2,431.32,358.95,13.39,4.80;2,446.85,360.58,111.15,7.59;2,407.96,370.61,150.01,7.59;2,407.96,380.59,150.07,7.59;2,407.96,390.63,92.51,7.59;2,509.63,390.63,7.16,7.59">While Bmal1 2/2 mice showed impairment in contextual fear conditioning and the Morris water maze, they demonstrated no deficit in the novel object recognition task. Mice were exposed to object A for 5 min, three times. Both Bmal1 +/+ and Bmal1 2/2 mice spent more time exploring novel object B 30 min after training (F (3,22) ¼ 18.12, P , 0.001, one-way ANOVA, Tukey post-hoc test) (Fig. <ref type="figure" target="#fig_1">2E</ref>). In fact, Bmal1 2/2 mice even spent more time interacting with a novel object 24 h after exploring the original object (P , 0.001, Tukey post-hoc test) (Fig. <ref type="figure" target="#fig_1">2E</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,407.96,417.74,19.97,9.21;2,428.48,416.19,16.79,6.01;2,448.78,417.74,99.47,9.21">Bmal1 2/2 mice have impaired LTP</head><p coords="2,407.96,430.71,150.04,7.59;2,407.96,440.69,150.01,7.59;2,407.96,450.72,150.02,7.59;2,407.96,460.70,150.12,7.59;2,407.96,470.68,150.04,7.59;2,407.96,480.71,150.06,7.59;2,407.96,490.69,150.04,7.59;2,407.96,500.72,150.05,7.59;2,407.96,510.70,38.00,7.59;2,445.95,508.91,12.74,5.16;2,461.93,510.70,39.87,7.59;2,502.19,509.02,13.39,4.80;2,518.80,510.70,39.25,7.59;2,407.96,520.68,150.03,7.59;2,407.96,530.71,64.33,7.59;2,482.19,530.71,75.79,7.59;2,407.96,540.69,150.04,7.59;2,407.96,550.67,150.00,7.59;2,407.96,560.71,150.09,7.59;2,407.96,570.68,150.06,7.59;2,407.96,580.72,51.29,7.59;2,469.54,580.72,88.44,7.59;2,407.96,590.70,150.12,7.59;2,407.96,600.67,150.03,7.59;2,407.96,610.71,86.10,7.59;2,504.34,610.71,53.63,7.59;2,407.96,620.69,150.07,7.59;2,407.96,630.72,22.98,7.39;2,430.92,628.93,12.74,5.16;2,451.39,630.72,106.65,7.59;2,407.96,640.08,150.01,8.21;2,407.96,650.68,93.73,7.59;2,502.07,649.05,13.39,4.80;2,517.66,650.68,40.38,7.59;2,407.96,660.71,150.03,7.59;2,407.96,670.69,150.07,7.59;2,407.96,680.11,150.04,8.21;2,407.96,690.13,150.06,8.16;2,407.96,700.68,40.38,7.59;2,448.72,699.05,13.39,4.80;2,465.79,700.68,92.21,7.59;2,407.96,710.71,150.03,7.59;2,407.96,720.07,150.02,8.21;2,212.31,676.79,51.37,8.80;2,264.08,676.79,131.56,8.80;2,59.98,686.44,175.07,7.65;2,235.50,685.40,12.51,4.50;2,250.64,686.97,145.32,7.12;2,59.98,694.89,336.01,7.65;2,59.98,702.30,121.72,8.74;2,182.15,702.40,12.57,4.50;2,197.80,702.30,197.77,8.74;2,59.98,711.89,175.07,7.65;2,235.50,710.91,12.51,4.50;2,250.64,712.43,145.32,7.12;2,59.98,720.40,280.27,7.65">The Schaffer collateral efferent fibers in the stratum radiatum of hippocampal area CA1 were stimulated in the acute brain slice and the resulting fEPSPs recorded. Before inducing LTP, the input/ output (I/O) curve and paired-pulse facilitation were characterized. There was no significant difference between the Bmal1 +/+ and Bmal1 2/2 I/O values at each stimulus (Tukey's multiple comparison test) (Fig. <ref type="figure" target="#fig_2">3A</ref>). There was also no significant difference between the normalized slopes of the second fEPSP at each interpulse interval for paired-pulse facilitation (Tukey's multiple comparison test) (Fig. <ref type="figure" target="#fig_2">3B</ref>). To induce LTP, three tetanic stimuli separated by 5 min were delivered to the acute slice and fEPSPs monitored for 2 h (Fig. <ref type="figure" target="#fig_2">3C</ref>). For the first 30 min following LTP induction, the Bmal1 +/+ hippocampus mean fEPSP slope response was 251.50 + 3.43% of baseline, while the Bmal1 2/2 hippocampus demonstrated significantly reduced LTP with a mean fEPSP slope response of 152.20 + 2.51% of baseline (U ¼ 0.0, P , 0.0001, r ¼ 1.21, Mann-Whitney). The Bmal1 2/2 hippocampus continued to demonstrate a significantly reduced response (228.7 + 1.2% of baseline vs. +/+ and Bmal1 2/2 x-square periodograms. Bmal1 +/+ periodogram reveals t ¼ 1445 min, or 24.1 h. Bmal1 2/2 periodogram does not reveal a period of 24 h. For the one peak that does cross the line of significance, t ¼ 1085 min, or 18.1 h. (C ) Representative Bmal1 +/+ and Bmal1 2/2 double-plotted actograms in DD conditions. (D) Bmal1 +/+ periodogram reveals t ¼ 1410 min, or 23.5 h. Bmal1 2/2 periodogram does not reveal a period of 24 h. For the one peak that does cross the line of significance, t ¼ 1130 min, or 18.8 h.</p><p coords="3,56.30,558.56,239.59,8.27;3,56.30,568.64,239.99,8.16;3,56.30,579.19,240.04,7.59;3,56.30,589.22,69.11,7.59">133.3 + 1.1% of baseline) 60-90 min following induction (U ¼ 0.0, P , 0.0001, r ¼ 1.22, Mann-Whitney). These results are consistent with behavioral data, suggesting a reduction in long-term synaptic plasticity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,56.30,615.71,108.07,9.21;3,164.92,614.22,16.74,6.01;3,184.93,615.71,111.33,9.21;3,56.30,627.73,191.15,9.21">The hippocampus of Bmal1 2/2 mice does not demonstrate diurnal oscillation of MAPK activity or cAMP</head><p coords="3,56.30,640.70,239.99,7.59;3,56.30,650.68,240.00,7.59;3,56.30,660.71,166.10,7.59;3,75.85,670.69,74.29,7.59;3,150.52,668.89,12.74,5.16;3,168.49,670.69,41.91,7.59;3,210.73,669.01,13.39,4.80;3,229.32,670.69,67.04,7.59;3,56.30,680.72,240.03,7.59;3,56.30,690.70,240.09,7.59;3,56.30,700.11,239.99,8.86;3,56.30,710.15,239.96,8.80;3,56.30,720.69,49.39,7.59;3,106.07,718.90,12.74,5.16;3,122.85,720.69,173.43,7.59;3,404.28,70.60,149.99,7.59;3,404.28,80.58,150.10,7.59;3,404.28,90.61,16.14,7.59;3,429.97,90.61,32.55,7.59;3,462.84,88.93,13.39,4.80;3,478.88,90.61,75.48,7.59;3,404.28,100.59,149.99,7.59;3,404.28,110.62,150.00,7.59;3,404.28,120.60,150.00,7.59;3,404.28,128.84,51.97,9.33;3,464.77,130.58,89.53,7.59;3,404.28,140.61,127.66,7.59;3,546.98,140.61,7.32,7.59">Previous studies have shown that wild-type mice exhibit a diurnal oscillation in MAPK activity and cAMP that is required for long-term hippocampus-dependent memory <ref type="bibr" target="#b15">(Eckel-Mahan et al. 2008)</ref>. Therefore, Bmal1 +/+ and Bmal1 2/2 hippocampi were collected at ZT4 and ZT16, the peak and trough of the MAPK oscillation, and analyzed for MAPK activity. Two-way ANOVA revealed significant effects of genotype (F (1,26) ¼ 6.085, P , 0.05) and time of day (F (1,26) ¼ 6.875) on diurnal phospho-MAPK levels. Bmal1 +/+ hippocampi demonstrated increased levels of phospho-MAPK at ZT4 compared to ZT16 (P , 0.05, Bonferroni post-hoc test) (Fig. <ref type="figure" target="#fig_3">4B</ref>). Bmal1 2/2 hippocampi showed no diurnal change in phospho-MAPK at ZT4 and exhibited lower levels of phospho-MAPK at ZT4 compared to Bmal1 +/+ hippocampi (P , 0.05, Bonferroni post-hoc test) (Fig. <ref type="figure" target="#fig_3">4B</ref>).</p><p coords="3,404.28,150.59,150.01,7.59;3,404.28,160.06,149.62,8.80;3,404.28,170.60,150.00,7.59;3,404.28,180.01,150.05,8.86;3,404.28,190.61,83.47,7.59;3,488.13,188.82,12.74,5.16;3,509.33,190.61,44.95,7.59;3,404.28,200.59,150.06,7.59;3,404.28,210.63,150.02,7.59;3,404.28,220.60,126.92,7.59;3,546.46,220.60,7.82,7.59;3,404.28,230.58,22.98,7.39;3,427.58,228.96,13.39,4.80;3,444.36,230.58,109.94,7.59;3,404.28,240.62,150.04,7.59;3,404.28,250.59,150.00,7.59;3,404.28,258.84,50.44,9.33;3,461.71,260.57,92.58,7.59;3,404.28,270.61,111.16,7.59;3,525.49,270.61,7.82,7.59">Similarly, two-way ANOVA revealed a significant effect of genotype (F (1,54) ¼ 21.56, P , 0.0001) and time of day (F (1,54) ¼ 9.101, P ¼ 0.0039) on diurnal cAMP levels. Bmal1 +/+ hippocampi demonstrated increased levels of cAMP at ZT4 compared to ZT16 (P , 0.05, Bonferroni post-hoc test) (Fig. <ref type="figure" target="#fig_3">4C</ref>). Bmal1 2/2 hippocampi showed no diurnal change in cAMP at ZT4 and exhibited lower levels of cAMP at ZT4 compared to Bmal1 +/+ hippocampi (P , 0.001, Bonferroni post-hoc test) (Fig. <ref type="figure" target="#fig_3">4C</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,404.28,292.17,39.13,9.21;3,443.96,290.67,16.74,6.01;3,464.20,292.17,82.40,9.21;3,404.28,304.18,124.64,9.21;3,404.28,316.20,39.90,9.21">The Bmal1 2/2 hippocampus shows no training-induced activation of MAPK</head><p coords="3,404.28,329.17,150.02,7.59;3,404.28,339.15,150.02,7.59;3,404.28,349.13,149.99,7.59;3,404.28,359.16,115.30,7.59;3,444.64,369.14,77.52,7.59;3,522.54,367.35,12.74,5.16;3,540.11,369.14,14.16,7.59;3,404.28,379.17,22.98,7.39;3,427.58,377.49,13.39,4.80;3,443.91,379.18,110.47,7.59;3,404.28,389.15,150.05,7.59;3,404.28,399.13,150.03,7.59;3,404.28,409.17,149.99,7.59;3,404.28,419.14,45.09,7.59;3,449.69,417.35,12.79,5.16;3,467.38,419.14,86.97,7.59;3,404.28,429.18,150.09,7.59;3,404.28,439.16,149.98,7.59;3,404.28,449.13,150.05,7.59;3,404.28,459.17,150.03,7.59;3,404.28,469.15,150.06,7.59;3,404.28,479.13,108.75,7.59;3,513.35,477.39,12.79,5.16;3,529.51,479.12,24.82,7.59;3,404.28,488.59,150.06,8.80;3,404.28,499.14,80.83,7.59;3,492.05,499.14,62.25,7.59;3,404.28,509.17,105.41,7.59;3,510.07,507.49,13.39,4.80;3,531.10,509.17,23.17,7.59;3,404.28,518.58,150.01,8.86;3,404.28,528.56,150.10,8.16;3,404.28,539.16,16.14,7.59;3,427.71,539.16,126.62,7.59;3,404.28,549.14,114.02,7.59;3,518.68,547.46,13.39,4.80;3,536.31,549.14,17.98,7.59;3,314.25,559.17,152.45,7.59">When wild-type mice are trained for contextual fear memory, there is a measurable increase in MAPK activity in area CA1 of the hippocampus <ref type="bibr" target="#b39">(Sindreu et al. 2007</ref>). Therefore, Bmal1 +/+ and Bmal1 2/2 mice were exposed to a novel context (ZT4 to ZT6) and either immediately received a 0.7-mA foot shock or were first allowed to explore for 2 min. Bmal1 +/+ mice that experienced the paired association between the novel context and foot shock showed an increase in phospho-MAPK in the hippocampus 30 min after training compared to unpaired controls which were shocked immediately (Bmal1 +/+ hippocampi [t (16) ¼ 2, P ¼ 0.0121, two-tailed unpaired t-test]) (Fig. <ref type="figure" target="#fig_4">5</ref>). There was no difference between Bmal1 2/2 paired and unpaired hippocampi (t (15) ¼ 1.585, P ¼ 0.1339, two-tailed unpaired t-test) (Fig. <ref type="figure" target="#fig_4">5</ref>), indicating that MAPK activity did not increase when Bmal1 2/2 mice were trained for contextual fear memory.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,314.25,581.96,46.12,10.13">Discussion</head><p coords="3,314.25,600.67,22.98,7.39;3,337.61,599.05,13.39,4.80;3,353.71,600.67,200.59,7.59;3,314.25,610.71,240.01,7.59;3,314.25,620.69,77.12,7.59;3,391.69,619.06,13.39,4.80;3,410.63,620.69,143.66,7.59;3,314.25,630.72,240.05,7.59;3,314.25,640.70,90.95,7.59;3,405.58,639.02,13.39,4.80;3,420.94,640.70,133.38,7.59;3,314.25,650.68,225.88,7.59;3,540.45,649.05,13.39,4.80;3,314.25,660.71,240.06,7.59;3,314.25,670.69,240.08,7.59;3,314.25,680.72,113.29,7.59;3,427.86,679.04,13.44,4.80;3,443.91,680.72,110.41,7.59;3,314.25,690.70,240.05,7.59">Bmal1 2/2 mice offer the opportunity to investigate the relationship between a functional molecular clock and memory. We discovered that Bmal1 2/2 mice are impaired in hippocampusdependent memory tasks. At 24 h after training for contextual fear conditioning, Bmal1 2/2 mice freeze less than wild-type littermates when trained and tested during the day. While Bmal1 2/2 mice do learn and exhibit fear memory for the foot shock, their memory for contextual fear is similar to that of wild-type littermates during the night. Bmal1 2/2 mice are also impaired in spatial learning and memory, as measured by the Morris water maze.</p><p coords="3,332.28,700.68,222.01,7.59;3,314.25,710.71,197.53,7.59;3,512.16,709.03,13.39,4.80;3,529.51,710.72,24.82,7.59;3,314.25,720.69,72.70,7.59;3,387.27,719.01,13.39,4.80;3,403.43,720.69,150.83,7.59;4,59.98,480.66,240.03,7.59;4,59.98,490.63,23.23,7.59;4,184.14,490.63,115.85,7.59;4,59.98,500.67,240.04,7.59;4,59.98,510.65,22.98,7.39;4,83.28,508.96,13.39,4.80;4,99.27,510.65,200.75,7.59;4,59.98,520.62,240.08,7.59;4,59.98,530.66,146.53,7.59;4,276.32,530.66,23.69,7.59;4,59.98,540.64,190.33,7.59;4,250.64,538.95,13.39,4.80;4,267.70,540.64,32.36,7.59;4,59.98,550.61,240.03,7.59;4,59.98,560.65,240.06,7.59;4,59.98,570.63,239.98,7.59;4,59.98,580.66,240.03,7.59;4,59.98,590.64,61.07,7.59;4,121.44,588.96,13.39,4.80;4,137.93,590.64,162.09,7.59;4,59.98,600.62,239.99,7.59;4,59.98,610.65,240.07,7.59;4,59.98,620.63,239.98,7.59;4,59.98,630.66,143.02,7.59;4,296.10,630.66,3.91,7.59">Consistent with these memory deficits, LTP at the Schaffer-collateral pathway is reduced in the Bmal1 2/2 hippocampus. The Bmal1 2/2 hippocampus also does not demonstrate diurnal changes in cAMP or MAPK activity in the hippocampus, which <ref type="bibr" target="#b15">Eckel-Mahan et al. (2008)</ref> demonstrated are necessary for the maintenance of contextual fear learning. Furthermore, the Bmal1 2/2 hippocampus exhibits impaired training-induced activation of MAPK, which is normally seen when wild-type mice are trained for contextual fear conditioning <ref type="bibr" target="#b39">(Sindreu et al. 2007</ref>). The hippocampal memory deficits exhibited by Bmal1 2/2 mice are most likely due to deficiencies in key signaling events required for formation and maintenance of hippocampus-dependent memory, including activation of MAPK and diurnal oscillation of cAMP and MAPK activity. The dampened level of MAPK activity in the Bmal1 2/2 hippocampus may still be sufficient to permit learning and memory of contextual fear conditioning. Alternatively, other signaling pathways leading to the phosphorylation of CREB and CRE-mediated transcription could compensate for the reduction of MAPK activity <ref type="bibr" target="#b22">(Johannessen et al. 2004)</ref>.</p><p coords="4,77.95,640.64,138.57,7.59;4,216.85,638.96,13.39,4.80;4,233.12,640.64,66.87,7.59;4,59.98,650.62,240.02,7.59;4,59.98,660.66,240.03,7.59;4,59.98,670.63,239.99,7.59;4,59.98,680.67,240.01,7.59;4,59.98,690.65,68.25,7.59;4,191.33,700.62,7.82,7.59;4,267.65,700.62,32.38,7.59;4,59.98,710.66,240.01,7.59;4,59.98,720.64,240.01,7.59;4,407.96,70.60,150.01,7.59;4,514.32,80.58,43.65,7.59;4,407.96,90.61,22.98,7.39;4,431.32,88.93,13.39,4.80;4,449.35,90.61,108.64,7.59;4,407.96,100.59,150.03,7.59;4,407.96,110.62,150.09,7.59;4,407.96,120.60,87.95,7.59;4,496.29,118.92,13.39,4.80;4,512.28,120.60,45.72,7.59;4,407.96,130.58,150.02,7.59;4,407.96,140.61,105.17,7.59">We were surprised to find that Bmal1 2/2 mice demonstrate no deficits in novel object recognition, and even enhancement 24 h later compared to wild-type littermates. Though it is clear that the hippocampus is required for spatial memory, there exists debate as to the extent of the hippocampus' involvement for recognition memory <ref type="bibr" target="#b10">(Clark et al. 2000;</ref><ref type="bibr" target="#b6">Broadbent et al. 2004;</ref><ref type="bibr" target="#b48">Winters et al. 2004;</ref><ref type="bibr" target="#b19">Good et al. 2007</ref>). <ref type="bibr" target="#b33">Phan et al. (2011)</ref> similarly find that SCN lesioned mice demonstrate no deficit in novel object recognition, despite the impairment to both contextual fear and Morris water maze memory. <ref type="bibr" target="#b24">Kondratova et al. (2010)</ref> report that Bmal1 2/2 mice exhibit altered exploratory activity, which may explain their behavior in the novel object recognition task. Specifically, Bmal1 2/2 mice are hyperactive when exposed to novelty, as assessed by open field activity.</p><p coords="4,425.99,150.59,131.99,7.59;4,407.96,160.62,150.09,7.59;4,407.96,170.60,31.39,7.59;4,407.96,180.58,41.29,7.59;4,449.57,178.95,13.39,4.80;4,467.49,180.58,90.53,7.59;4,407.96,190.61,150.02,7.59;4,407.96,200.59,112.32,7.59;4,456.43,210.63,101.58,7.59;4,407.96,220.60,150.05,7.59;4,407.96,230.58,112.38,7.59;4,520.72,228.96,13.39,4.80;4,537.73,230.58,20.31,7.59;4,407.96,240.62,22.98,7.39;4,431.32,238.93,13.39,4.80;4,450.88,240.62,107.13,7.59;4,407.96,250.60,150.03,7.59;4,407.96,260.57,150.08,7.59;4,407.96,270.61,150.08,7.59;4,508.99,280.59,49.04,7.59;4,407.96,290.62,150.07,7.59;4,407.96,300.60,150.04,7.59;4,407.96,310.58,150.07,7.59;4,407.96,320.61,72.55,7.59;4,544.59,320.61,13.40,7.59;4,407.96,330.59,150.04,7.59;4,407.96,340.62,150.09,7.59;4,407.96,350.60,150.05,7.59;4,407.96,360.58,150.00,7.59;4,407.96,370.61,150.10,7.59;4,407.96,380.59,150.00,7.59;4,407.96,390.63,150.11,7.59;4,407.96,400.60,150.08,7.59;4,407.96,410.58,150.06,7.59;4,407.96,420.62,150.02,7.59;4,407.96,430.59,150.02,7.59;4,407.96,440.63,34.89,7.59;4,520.95,440.63,37.07,7.59;4,407.96,450.61,150.05,7.59;4,407.96,460.59,150.05,7.59;4,485.51,470.62,72.49,7.59;4,317.99,480.60,240.03,7.59;4,317.99,490.58,240.06,7.59;4,317.99,500.61,124.23,7.59;4,442.54,498.93,13.39,4.80;4,458.59,500.61,20.31,7.59">Given that sleep is also strongly associated with hippocampus-dependent memory <ref type="bibr" target="#b14">(Diekelmann and Born 2010)</ref> and Bmal1 2/2 mice have an impaired sleep architecture and diurnal distribution, even in LD conditions <ref type="bibr" target="#b25">(Laposky et al. 2005)</ref>, sleep disruption could contribute to impaired hippocampusdependent function in Bmal1 2/2 mice. Bmal1 2/2 mice spend more time in REM and NREM sleep, but this increase in sleep is not concentrated during the day as it is with wildtype mice. <ref type="bibr" target="#b15">Eckel-Mahan et al. (2008)</ref> find that the peak in MAPK signaling activity in the hippocampus occurs during the day in wild-type mice, when mice spend the most time sleeping. <ref type="bibr" target="#b27">Luo et al. (2013)</ref> further demonstrate that the cAMP/MAPK/ CREB transcriptional pathway is higher specifically during REM sleep compared to NREM and wake stages when evaluated at ZT4-ZT8 under 12-h LD conditions. Perturbing sleep can disrupt hippocampus-dependent memory, synaptic plasticity, and molecular signaling. In rats, sleep deprivation negatively effects consolidation of contextual fear conditioning, but not cued fear conditioning <ref type="bibr" target="#b20">(Graves et al. 2003)</ref>, and decreases LTP, synaptic transmission, and MAPK activation in the hippocampus <ref type="bibr" target="#b35">(Ravassard et al. 2009</ref>). Thus, alterations in sleep may contribute to the reduction of diurnal, hippocampal cAMP/MAPK signaling activity and impairments in hippocampus-dependent memory in Bmal1 2/2 mice.</p><p coords="4,335.96,510.59,222.07,7.59;4,317.99,520.62,240.04,7.59;4,317.99,530.60,215.54,7.59;4,360.22,540.58,197.78,7.59;4,317.99,550.61,80.67,7.59;4,536.14,550.61,21.86,7.59;4,317.99,560.59,240.01,7.59;4,317.99,570.63,240.01,7.59;4,317.99,580.61,240.02,7.59;4,317.99,590.58,240.04,7.59;4,317.99,600.62,128.26,7.59;4,518.00,600.62,40.00,7.59;4,317.99,610.60,165.97,7.59;4,400.02,620.63,55.60,7.59;4,531.50,620.63,26.47,7.59;4,317.99,630.61,239.98,7.59;4,317.99,640.59,79.71,7.59;4,337.54,650.62,220.47,7.59;4,317.99,660.60,240.01,7.59;4,317.99,670.58,13.74,7.59;4,400.13,670.58,157.84,7.59;4,317.99,680.61,240.00,7.59;4,317.99,690.59,22.98,7.39;4,341.29,688.96,13.39,4.80;4,358.07,690.59,199.93,7.59;4,317.99,700.62,215.58,7.59;4,382.50,710.60,175.53,7.59;4,317.99,720.58,91.02,7.59;4,483.02,720.58,74.94,7.59;5,56.30,364.78,240.01,7.59;5,56.30,374.75,239.97,7.59;5,56.30,384.79,239.97,7.59;5,56.30,394.77,239.98,7.59;5,56.30,404.74,9.91,7.59;5,131.92,404.74,164.41,7.59;5,56.30,414.78,240.09,7.59;5,56.30,424.76,240.02,7.59;5,56.30,434.79,239.98,7.59;5,56.30,444.77,165.95,7.59">Our data are consistent with the observation that lesioning the SCN impairs memory persistence and inhibits the diurnal oscillation of MAPK activity and cAMP in the hippocampus <ref type="bibr" target="#b33">(Phan et al. 2011)</ref>. There is no direct synaptic link between the SCN and the hippocampus <ref type="bibr" target="#b47">(Watts et al. 1987;</ref><ref type="bibr" target="#b29">Morin et al. 1994)</ref> thereby implicating indirect synaptic input and/or diffusible factors in entraining hippocampal rhythms. The SCN indirectly projects to the limbic system (including the amygdala and hippocampus) through the paraventricular nucleus, the lateral septum, and the bed nucleus of the stria terminalis <ref type="bibr" target="#b29">(Morin et al. 1994)</ref>. Potential diffusible candidates include glucocorticoids <ref type="bibr" target="#b18">(Girotti et al. 2009;</ref><ref type="bibr" target="#b13">Dickmeis et al. 2013)</ref> and melatonin <ref type="bibr" target="#b41">(Stehle et al. 2013)</ref> as they are susceptible to circadian influence from the SCN and also act on the hippocampus <ref type="bibr" target="#b36">(Reul and de Kloet 1985;</ref><ref type="bibr" target="#b31">Musshoff et al. 2002)</ref>. For example, melatonin is a night cue for mammals which inhibits the activity of type 1 adenylyl cyclase and compromises LTP <ref type="bibr" target="#b46">(Wang et al. 2005)</ref>. However, C57BL/6J mice, the most background in transgenic mouse strains, including the global Bmal1 2/2 mouse, have a natural melatonin knockdown due to a mutation in arylalkylamine-N-acetyltransferase (AANAT) <ref type="bibr" target="#b37">(Roseboom et al. 1998)</ref>. As C57BL/6J mice maintain circadian oscillations outside of the SCN <ref type="bibr" target="#b40">(Stehle et al. 2002)</ref> despite dramatically reduced melatonin signaling, melatonin is not essential. Similar to melatonin, glucocorticoids are not essential in entraining peripheral circadian rhythms. In adrenalectomized Per1:luciferase rats, only some peripheral tissues exhibited a phase shift of activity <ref type="bibr" target="#b32">(Pezuk et al. 2012)</ref>. The SCN likely contributes to the molecular oscillations of signaling activity in the hippocampus through redundant inputs rather than relying on a single mechanism. The connection between the SCN and signaling oscillations in the hippocampus warrants further investigation.</p><p coords="5,74.27,454.75,222.03,7.59;5,56.30,464.78,240.01,7.59;5,56.30,474.76,240.03,7.59;5,56.30,484.79,239.98,7.59;5,56.30,494.77,239.96,7.59;5,56.30,504.75,31.29,7.59;5,177.56,504.75,3.91,7.59">We find that genetically abolishing the molecular clock compromises hippocampus-dependent learning and memory tasks. This report extends our understanding of the relationship between diurnal rhythms and the hippocampus and is consistent with substantial literature implicating the circadian system in memory <ref type="bibr" target="#b17">(Gerstner and Yin 2010)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,56.30,528.50,104.62,10.13">Materials and Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,56.30,545.24,19.88,9.21">Mice</head><p coords="5,56.30,557.25,22.98,7.39;5,79.60,555.45,13.10,5.16;5,95.92,557.25,200.38,7.59;5,56.30,566.26,239.99,7.59;5,56.30,575.22,239.98,7.59;5,56.30,584.23,123.12,7.59;5,253.86,584.23,29.27,7.59;5,283.12,582.44,12.74,5.16;5,56.30,593.25,239.99,7.59;5,56.30,602.26,240.03,7.59;5,56.30,611.22,240.03,7.59;5,56.30,620.23,240.05,7.59;5,56.30,629.25,240.05,7.59;5,56.30,638.26,240.01,7.59;5,56.30,647.22,57.60,7.59">Bmal1 +/2 breeders in the C57/Bl6 background were generously provided by Dr. Christopher Bradfield from the University of Wisconsin Medical School, Madison, WI. Mice were genotyped with PCR as previously described <ref type="bibr" target="#b7">(Bunger et al. 2000)</ref>. Bmal1 +/+ littermates were used as controls. All experiments were performed on adult, male mice aged 3 -5 mo. Food and water were provided ab libitum and animals were maintained on a 12-h light:dark (LD) cycle, with light onset ZT0 at 8 a.m., unless otherwise specified. Experiments were in accordance with the Institutional Animal Care and Use Committee's recommendations at the University of Washington.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,56.30,672.74,83.29,9.21">Activity monitoring</head><p coords="5,56.30,684.69,239.97,7.59;5,56.30,693.71,239.98,7.59;5,56.30,702.72,239.99,7.59;5,56.30,711.68,240.06,7.59;5,56.30,720.69,239.99,7.59;5,404.28,70.60,149.99,7.59;5,404.28,79.61,150.03,7.59;5,404.28,88.63,150.02,7.59;5,404.28,97.59,149.99,7.59;5,404.28,106.60,122.10,7.59">Mice were individually housed and their voluntary activity data were acquired using QA-4 activity input modules coupled to infrared motion detectors and the VitalView Data Acquisition System (Mini Mitter, version 4.1). Actograms and periodograms were generated with the ImageJ plug-in ActogramJ (University of Wuerzburg). Mice were monitored for 7 d in 12-h LD conditions and 14 d in DD conditions. Only the last 7 d in DD conditions were included in depicted actograms and periodogram analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,404.28,128.89,119.53,9.21">Contextual fear conditioning</head><p coords="5,404.28,140.89,149.98,7.59;5,404.28,149.85,150.02,7.59;5,404.28,158.87,150.01,7.59;5,404.28,167.74,149.99,7.74;5,404.28,176.90,150.01,7.59;5,404.28,185.85,149.98,7.59;5,404.28,194.87,150.02,7.59;5,404.28,203.88,149.99,7.59;5,404.28,212.90,150.00,7.59;5,404.28,221.85,150.04,7.59;5,404.28,230.87,150.00,7.59;5,404.28,239.88,149.97,7.59;5,404.28,248.90,150.02,7.59;5,404.28,257.85,150.00,7.59;5,404.28,266.87,149.97,7.59;5,404.28,275.88,150.00,7.59;5,404.28,284.90,150.10,7.59;5,404.28,293.85,149.99,7.59;5,404.28,302.87,150.02,7.59;5,404.28,311.88,149.97,7.59;5,404.28,320.90,60.70,7.59">Mice were handled for at least 5 d before all behavioral testing. For contextual fear training, mice were exposed to a 10 (W) × 10 (D) × 16 (H)-inch Plexiglas chamber with a metal shock grid (Colbourn Instruments). Between each subject, the chamber was wiped with diluted acetic acid. Mice were allowed to explore the novel context for 2 min before receiving a 0.7-mA foot shock. They were returned to their home cage after a 1-min recovery. Behavior during testing was video recorded and the percentage of freezing activity was scored by a blinded investigator. Freezing was scored as all four paws on the ground and no movement other than respiration. Mice were trained and tested from ZT3 to ZT5, during the light phase, or under red light from ZT15 to ZT17, during the night phase.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,404.28,343.19,77.30,9.21">Morris water maze</head><p coords="5,404.28,355.14,150.03,7.59;5,314.25,364.15,172.37,7.59;5,486.60,364.53,12.49,11.39;5,502.75,364.15,51.55,7.59;5,314.25,373.17,240.00,7.59;5,314.25,382.12,240.04,7.59;5,314.25,391.14,240.02,7.59;5,314.25,400.15,240.04,7.59;5,314.25,409.17,240.01,7.59;5,314.25,418.12,240.03,7.59;5,314.25,427.14,240.03,7.59;5,314.25,436.15,240.05,7.59;5,314.25,445.17,240.09,7.59;5,314.25,454.12,240.01,7.59;5,314.25,463.14,103.84,7.59">Mice were placed in a 122-cm-diameter pool filled with room temperature water (22 ˚C) made opaque with nontoxic, white, tempera paint. They were trained for 8 d, four times a day, to locate the hidden and fixed platform (circular, 5-cm diameter) using visual cues to navigate. Mice were placed in randomized locations of the pool for each trial. During training, the mice were given 90 sec to find the platform and guided to the platform when they did not find it. They sat on the platform for 30 sec before removal. Their memory was tested using a probe trial, where the platform is removed, lasting 90 sec. The probe trial was video recorded and their swim behavior was analyzed using Ethovision (Noldus). Mice were trained and tested from ZT3 to ZT8, during the light phase.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,314.25,485.43,103.40,9.21">Novel object recognition</head><p coords="5,314.25,497.30,240.11,7.74;5,314.25,506.45,240.03,7.59;5,314.25,515.41,240.05,7.59;5,314.25,524.42,240.06,7.59;5,314.25,533.44,240.05,7.59;5,314.25,542.45,240.05,7.59;5,314.25,551.41,240.07,7.59;5,314.25,560.42,240.07,7.59;5,314.25,569.44,240.09,7.59;5,314.25,578.45,240.07,7.59;5,314.25,587.41,240.05,7.59;5,314.25,596.42,240.04,7.59;5,314.25,605.44,43.52,7.59">Mice were habituated to a 17 (W) × 8.5 (D) × 6 (H) cage overnight. After habituation, they explored two identical plastic objects (A) for 5 min, three times, in the habituated cage. Thirty minutes after training, they were presented with object A and a new object B for 5 min. Twenty-four hours after training, they were presented with object A and a new object C for 5 min. Objects were sprayed with ethanol in between animal subjects. Investigators video recorded each trial and later scored exploration time with each object. Exploration was defined as anytime a mouse's head was oriented toward the object and their nose was within 1 cm of the object. Time spent climbing on objects was eliminated from exploration time. Mice were trained and tested from ZT3 to ZT6, during the light phase.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,314.25,627.73,74.40,9.21">Electrophysiology</head><p coords="5,314.25,637.94,218.13,9.33;5,540.11,639.68,14.16,7.59;5,314.25,648.69,22.98,7.39;5,337.61,647.01,13.39,4.80;5,354.95,648.69,199.34,7.59;5,314.25,657.71,240.05,7.59;5,314.25,666.72,240.04,8.23;5,314.25,675.68,240.03,8.29;5,314.25,684.69,240.03,7.59;5,314.25,693.71,240.06,7.59;5,314.25,702.72,240.03,7.59;5,314.25,711.68,240.01,8.29;5,314.25,720.69,240.05,8.29;6,59.98,430.65,240.02,7.59;6,59.98,439.67,240.02,7.59;6,59.98,448.62,240.02,7.59;6,59.98,457.64,240.02,7.59;6,59.98,466.65,240.02,7.59;6,59.98,475.67,240.01,7.59;6,141.42,484.62,158.60,7.59;6,59.98,493.64,240.04,7.59;6,59.98,502.65,240.04,7.59;6,59.98,511.67,240.04,7.59;6,59.98,520.62,240.01,7.59;6,59.98,529.64,240.02,7.59;6,59.98,538.65,240.01,7.59;6,59.98,547.67,240.02,7.59;6,59.98,556.63,240.02,7.59;6,59.98,565.64,240.03,7.59;6,59.98,574.65,141.62,7.59">Hippocampal LTP was compared between Bmal1 +/+ and Bmal1 2/2 male mice at ages 2-3 mo. After dissection at ZT2, brains were put in ice-cold cutting aCSF (12.5 mM NaCl, 0.25 mM KCl, 0.6 mM MgCl 2 , 0.05 mM CaCl 2 , 0.125 mM NaH 2 PO 4 , 10 mM glucose, 25 mM NaHCO 3 ) containing APV (40 mM, obtained from Tocris) and then cut into 400-mm coronal sections using a vibratome (Leica VT1000S, Leica Microsystems). Slices recovered for 2 h in recording aCSF (12.5 mM NaCl, 0.25 mM KCl, 0.1 mM MgCl 2 , 0.25 mM CaCl 2 , 0.125 mM NaH 2 PO 4 , 10 mM glucose, 25 mM NaHCO 3 ). Slices were continuously oxygenated with a biological mix (95% oxygen, 5% carbon dioxide). After recovery, the Schaffer collateral efferent fibers in the stratum radiatum of hippocampal area CA1 were stimulated and the resulting fEPSPs recorded from ZT4 to ZT10. The slice was stimulated with the S88 Stimulator (Astro-Med Inc., Grass Instrument Division) using a concentric bipolar electrode <ref type="bibr">(Frederick Haer &amp; Co)</ref>. Electric responses were amplified by the Axopatch 200B (Axon Instruments) and digitized by the Digidata 1440A (Axon CNS). Before inducing LTP, the basal field responsiveness was characterized by generating an input/output (I/O) curve. The stimulus was varied from 10 to 150 mA in 10-mA increments. Paired pulse facilitation was also measured while varying the interpulse interval from 20 msec to 310 msec in steps of 30 msec. To induce LTP, three tetanic stimuli separated by 5 min were delivered. Each stimulus consisted of a 1-sec, 100-Hz train with a pulse length of 0.1 msec. fEPSPs were monitored for 2 h following LTP induction.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,59.98,600.74,68.59,9.21">Western analysis</head><p coords="6,59.98,612.69,240.03,7.59;6,59.98,621.71,240.02,7.59;6,59.98,630.72,239.99,7.59;6,59.98,639.68,239.99,7.59;6,59.98,648.69,240.03,7.59;6,59.98,657.71,240.02,8.23;6,59.98,666.72,239.98,7.59;6,59.98,675.68,239.98,7.59;6,59.98,684.69,240.06,7.59;6,59.98,693.71,239.98,7.59;6,59.98,702.72,240.03,7.59;6,59.98,711.68,240.08,7.59;6,59.98,720.69,240.04,7.59;6,317.99,70.60,240.00,7.59;6,317.99,79.61,240.04,7.59;6,317.99,88.63,240.01,7.59;6,317.99,97.59,240.03,7.59;6,317.99,106.60,240.07,7.59;6,317.99,115.61,240.02,7.59;6,317.99,124.63,240.04,7.59;6,317.99,133.59,240.04,7.59;6,317.99,142.60,240.01,7.59;6,317.99,151.61,240.02,7.59;6,317.99,160.63,240.04,7.59;6,317.99,169.59,240.01,7.59;6,317.99,178.60,240.03,7.59;6,317.99,187.61,29.41,7.59">Mice were cervically dislocated under dim, red light at ZT4 and ZT16. Both lobes of the hippocampus were dissected out and immediately frozen on liquid nitrogen. The hippocampi were homogenized in buffer containing 10 mM Tris base, pH 7.5, 100 mM NaCl, 1 mM EDTA, 1% sodium deoxycholate, 10% glycerol, 1% NP-40, 100 mM NaF, 1 mM Na 3 VO 4 , 1 mM PMSF, phosphatase inhibitor I and III diluted 1:100 (Sigma), and Complete Mini protease inhibitor tablet (Roche). Homogenates were centrifuged at 14,000g for 10 min. The supernatant was isolated and an equal volume of Laemmli Sample Buffer (BioRad) with b-mercaptoethanol (1:20) was added. The samples were sonicated for 10 sec. Samples were boiled and run on a 12.5% Tris-HCl polyacrylamide gel (BioRad). Proteins were transferred to a PVDF membrane (Millipore) and blocked with 5% milk in a phosphate-buffered saline (PBS) solution with 0.05% Tween. Proteins were detected with rabbit polyclonal antibody to phospho-p44/42 MAPK (Thr202/ Tyr204, 1:1000, Cell Signaling, RRID: AB_331775), mouse polyclonal antibody to pan-ERK (1:1000, BD Transduction Laboratories, RRID: AB_397447), and mouse antibody to actin (1:2000, Millipore, RRID:AB_94235). Blots were probed with alkaline phosphatase-conjugated goat to rabbit IgG (Sigma) and alkaline phosphatase-conjugated goat to mouse IgG (Sigma). Immunoreactivity was developed with the CDP-star western alkaline phosphatase detection system (Tropix). Blots were imaged with ChemiDoc XRS+ and analyzed with Image Lab (BioRad). pERK intensity was normalized to ERK intensity, which served as a loading control.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,317.99,211.66,53.83,9.21">cAMP ELISA</head><p coords="6,317.99,223.61,240.04,7.59;6,317.99,232.62,240.02,7.59;6,317.99,241.64,240.03,7.59;6,317.99,250.65,239.98,7.59;6,317.99,259.61,240.04,7.59;6,317.99,268.62,239.98,7.59;6,317.99,277.64,39.27,7.59;6,357.28,278.01,11.98,11.39;6,372.13,277.64,185.83,7.59;6,317.99,286.65,41.07,7.59;6,359.04,287.03,9.65,11.39;6,371.06,286.65,186.91,7.59;6,317.99,295.61,239.98,7.59;6,317.99,304.62,240.07,7.59;6,317.99,313.64,239.98,7.59;6,317.99,322.65,207.92,7.59">The ELISA-based cAMP Biotrak Enzyme immunoassay System protocol (Amersham Biosciences) was used with some minor deviations. Hippocampal tissue was collected and homogenized as described in the Western methods but with the addition of 1 mM of the PDE inhibitor IBMX. Ice-cold ethanol (100%) was added to the homogenate. Homogenates were spun for 2 min at a speed of 1000g at 4 ˚C. Resulting supernatants were evaporated in a heat block at 55 ˚C and precipitates were resuspended in 100 mL assay buffer. Competition binding was carried out according to the Enzyme Immunoassay System instructions. Extracts were diluted 1:30 to achieve concentrations in the linear range of the assay. cAMP levels were normalized to protein concentrations.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,317.99,346.70,72.67,9.21">Statistical analysis</head><p coords="6,317.99,358.65,240.02,7.59;6,317.99,367.67,205.91,7.59;6,59.98,316.48,240.00,7.12;6,59.98,324.99,240.04,7.12;6,59.98,333.49,239.95,7.12;6,59.98,342.00,239.98,7.12;6,59.98,350.50,239.98,7.12;6,59.98,359.00,240.01,7.12;6,59.98,365.83,239.61,8.80;6,59.98,375.48,239.96,8.27;6,59.98,384.51,157.10,7.12;6,217.47,382.94,12.57,4.50;6,233.35,383.98,66.24,8.27;6,59.98,392.49,239.95,7.65;6,59.98,400.97,76.49,7.67">Statistical tests were performed in GraphPad Prism. a value was set at 0.05. The specific tests used are reported with results. Western blot image depicts phosphorylated ERK and ERK intensities from isolated hippocampi of individual mice 30 min after contextual fear conditioning. Unpaired animals immediately received a 0.7-mA foot shock after placement in a novel cage. Paired animals explored the novel context for 2 min before receiving a foot shock. (B) Ratio of pERK to ERK intensities normalized to unpaired group for each genotype. pERK is higher for Bmal1 +/+ paired hippocampi compared to Bmal1 +/+ unpaired hippocampi (t (16) ¼ 2, P ¼ 0.0121). There is no change in pERK between the unpaired and paired Bmal1 2/2 hippocampi (t (15) ¼ 1.585, P ¼ 0.1339). Two-tailed unpaired t-tests. All values represent mean + SEM, n ¼ 8-9.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="2,59.98,652.95,60.89,7.12;2,121.32,651.38,12.51,4.50;2,136.57,652.95,259.41,7.12;2,59.98,661.46,336.05,7.12;2,59.98,668.28,180.97,8.80;2,241.40,668.39,12.57,4.50;2,256.31,669.96,139.65,7.12;2,59.98,676.79,203.70,8.80;2,264.08,676.79,131.56,8.80;2,59.98,686.44,175.07,7.65;2,235.50,685.40,12.51,4.50;2,250.64,686.97,145.32,7.12;2,59.98,694.89,336.01,7.65;2,59.98,702.30,121.72,8.74;2,182.15,702.40,12.57,4.50;2,197.80,702.30,197.77,8.74;2,59.98,711.89,175.07,7.65;2,235.50,710.91,12.51,4.50;2,250.64,712.43,145.32,7.12;2,59.98,720.40,280.27,7.65;2,83.74,337.38,288.69,304.55"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Bmal1 2/2 mice locomotor activity. Mice were monitored in 12-h LD conditions for 1 wk before exposed to DD conditions for 2 wk. Analysis of DD conditions is restricted to the second week of monitoring. (A) Representative Bmal1 +/+ and Bmal1 2/2 double-plotted actograms in 12-h LD conditions. Each line represents 48 h. (B) Bmal1 +/+ and Bmal1 2/2 x-square periodograms. Bmal1 +/+ periodogram reveals t ¼ 1445 min, or 24.1 h. Bmal1 2/2 periodogram does not reveal a period of 24 h. For the one peak that does cross the line of significance, t ¼ 1085 min, or 18.1 h. (C ) Representative Bmal1 +/+ and Bmal1 2/2 double-plotted actograms in DD conditions. (D) Bmal1 +/+ periodogram reveals t ¼ 1410 min, or 23.5 h. Bmal1 2/2 periodogram does not reveal a period of 24 h. For the one peak that does cross the line of significance, t ¼ 1130 min, or 18.8 h.</figDesc><graphic coords="2,83.74,337.38,288.69,304.55" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="3,56.30,412.97,60.67,7.12;3,117.41,411.40,12.51,4.50;3,132.49,412.97,259.79,7.12;3,56.30,421.48,201.83,7.12;3,258.58,419.90,12.51,4.50;3,275.07,421.48,117.13,7.12;3,56.30,429.45,335.90,8.27;3,56.30,438.43,335.89,7.12;3,56.30,446.40,335.58,8.27;3,56.30,455.44,305.69,7.12;3,362.44,453.92,12.51,4.50;3,377.52,455.44,14.75,7.12;3,56.30,463.94,335.99,7.12;3,56.30,471.91,335.88,8.27;3,56.30,479.27,335.90,8.80;3,56.30,489.45,335.95,7.12;3,56.30,497.96,53.41,7.12;3,110.10,496.38,12.57,4.50;3,125.29,497.42,267.00,8.27;3,56.30,506.46,272.58,7.12;3,329.33,504.89,12.51,4.50;3,344.52,504.78,47.37,8.80;3,56.30,514.43,322.64,8.27;3,379.33,513.39,12.57,4.50;3,56.30,523.47,335.88,7.12;3,56.30,531.42,277.05,7.67;3,59.13,70.58,330.81,328.14"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Bmal1 2/2 mice demonstrate impaired learning and memory in hippocampus-dependent tasks. (A) Contextual fear freezing behavior at ZT4. Bmal1 2/2 mice freeze significantly less 24 h (F (5,45) ¼ 31.44, P , 0.0001) after contextual fear conditioning training with a 0.7-mA foot shock. One-way ANOVA with Tukey post-hoc test. (B) Contextual fear freezing behavior at ZT16. Both groups demonstrate significant freezing behavior 30 min and 24 h after training (F (5,41) ¼ 17.49, P , 0.0001, one-way ANOVA, Tukey post-hoc test). (C) Morris water maze training curve. Bmal1 2/2 consistently took longer to find the platform for four trials of training per day over 8 d. There is a significant effect of genotype (F (1,98) ¼ 34.25, P , 0.001) and day of training (F (7,98) ¼ 9.043, P , 0.001). Two-way ANOVA with Bonferroni post-hoc test. (D) Morris water maze probe trial. Bmal1 +/+ mice spend significantly more time in quadrant 3, where the platform used to be, compared to other quadrants and Bmal1 2/2 mice (F (3,52) ¼ 4.080, P , 0.01). Two-way ANOVA with Bonferroni post-hoc test. (E) Novel object recognition. Thirty minutes after training to object A, both Bmal1 2/2 and Bmal1 +/+ mice spend significantly more time exploring novel object B (F (3,22) ¼ 18.12, P , 0.001). Bmal1 2/2 mice spent more time interacting with novel object C 24 h after exposure to object A (P , 0.001). One-way ANOVA, Tukey post-hoc test. All values represent mean + SEM, n ¼ 6 -10.</figDesc><graphic coords="3,59.13,70.58,330.81,328.14" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="4,59.98,340.24,239.25,7.12;4,299.68,338.66,12.51,4.50;4,314.25,340.24,81.70,7.12;4,59.98,348.74,336.03,7.12;4,59.98,355.57,315.44,8.80;4,375.87,355.67,12.51,4.50;4,390.27,357.24,5.73,7.12;4,59.98,365.22,335.93,7.65;4,59.98,374.25,335.98,7.12;4,59.98,382.22,335.95,7.65;4,59.98,391.26,335.96,7.12;4,59.98,399.77,335.96,7.12;4,59.98,408.27,179.55,7.12;4,239.92,406.69,12.57,4.50;4,257.05,408.27,138.88,7.12;4,59.98,416.24,335.63,7.65;4,59.98,424.69,154.89,7.65;4,215.26,423.70,12.57,4.50;4,230.68,425.22,165.26,7.12;4,59.98,433.19,335.23,7.65;4,59.98,442.23,335.97,7.12;4,59.98,450.18,244.01,7.67;4,59.70,70.58,336.57,258.63"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. LTP at the Schaffer-collateral synapse is impaired in the Bmal1 2/2 hippocampus. (A) Input/ output (I/O) relationship between stimulus (mA) and the slope of the postsynaptic evoked fEPSP (mV/ ms). Stimulus ranged from 20 to 150 mA. There is no difference between the Bmal1 +/+ and Bmal1 2/2 I/ O values at each stimulus. Tukey's multiple comparison test. n ¼ 10 -12. (B) Paired-pulse facilitation with interpulse interval ranging from 20 to 290 msec. There was no difference between the normalized slopes of the second fEPSP at each interpulse interval. Tukey's multiple comparison test. n ¼ 7 -9. (C) Averaged LTP response of the Schaffer-collateral fibers, represented by fEPSP slope and normalized to pretetanic baseline. To induce LTP, three tetanic stimuli (1-sec, 100-Hz train with 0.1-msec pulse length) separated by 5 min were delivered. Bmal1 2/2 hippocampus demonstrated significantly reduced LTP with a mean fEPSP slope response within first 30 min following induction (U ¼ 0.0, P , 0.0001, r ¼ 1.21, Mann-Whitney). The Bmal1 2/2 hippocampus continued to demonstrate a significantly reduced response 60 -90 min following induction (U ¼ 0.0, P , 0.0001, r ¼ 1.22, Mann -Whitney). (D) Representative LTP traces from individual slices. Black is 5 min after tetanic stimulations. Red is 60 min after tetanic stimulations. All values represent mean + SEM.</figDesc><graphic coords="4,59.70,70.58,336.57,258.63" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="5,56.30,216.48,239.64,7.12;5,296.33,214.90,12.57,4.50;5,310.79,216.48,81.51,7.12;5,56.30,224.98,335.97,7.12;5,56.30,233.48,335.97,7.12;5,56.30,240.31,335.97,9.42;5,56.29,248.81,335.94,9.42;5,56.30,259.00,191.80,7.12;5,248.49,257.42,12.57,4.50;5,266.68,259.00,125.56,7.12;5,56.30,267.50,335.95,7.12;5,56.30,274.32,335.93,8.80;5,56.30,283.95,335.98,7.67;5,56.30,291.33,335.97,9.42;5,56.30,299.84,335.91,9.42;5,56.30,309.96,278.54,7.12;5,335.28,308.45,12.51,4.50;5,352.52,309.96,39.72,7.12;5,56.30,318.47,335.91,7.12;5,56.30,325.35,335.93,8.74;5,56.30,334.92,101.02,7.67;5,80.05,70.58,288.69,133.91"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. There is no diurnal oscillation of ERK activity or cAMP in Bmal1 2/2 hippocampi. (A) Western blot image depicts representative phosphorylated ERK and ERK intensities from isolated hippocampi of individual mice at ZT4 or ZT16. (B) Ratio of pERK to ERK volume intensities normalized to control Bmal1 +/+ ZT4 levels. There is a significant effect of genotype (F (1,26) ¼ 6.085, P , 0.05) and time of day (F (1,26) ¼ 6.875) on diurnal phospho-MAPK levels. For Bmal1 +/+ hippocampi, phospho-MAPK is higher at ZT4 compared to ZT16 (P , 0.05). Bmal1 2/2 hippocampi showed no change in phospho-MAPK activity between ZT4 and ZT16 and exhibited lower levels of phospho-MAPK at ZT4 compared to Bmal1 +/+ hippocampi (P , 0.05). Two-way ANOVA with Bonferroni post-hoc test. All values represent mean + SEM, n ¼ 6 -9. (C ) Ratio of cAMP concentration (pmol) to protein (mg) normalized to Bmal1 +/+ ZT4 group. There are significant effects of genotype (F (1,54) ¼ 21.56, P , 0.0001) and time of day (F (1,54) ¼ 9.101, P ¼ 0.0039) on diurnal cAMP levels. Bmal1 +/+ hippocampi demonstrated increased levels of cAMP at ZT4 compared to ZT16 (P , 0.05). Bmal1 2/2 hippocampi showed no diurnal change in cAMP at ZT4 and exhibited lower levels of cAMP at ZT4 compared to Bmal1 +/+ hippocampi (P , 0.001). Two-way ANOVAs with Bonferroni post-hoc test. All values represent mean + SEM, n ¼ 12 -16.</figDesc><graphic coords="5,80.05,70.58,288.69,133.91" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="6,59.98,299.47,239.97,7.12;6,59.98,307.98,20.13,7.12;6,80.50,306.46,12.57,4.50;6,97.11,307.98,202.84,7.12;6,59.98,316.48,240.00,7.12;6,59.98,324.99,240.04,7.12;6,59.98,333.49,239.95,7.12;6,59.98,342.00,239.98,7.12;6,59.98,350.50,239.98,7.12;6,59.98,359.00,240.01,7.12;6,59.98,365.83,239.61,8.80;6,59.98,375.48,239.96,8.27;6,59.98,384.51,157.10,7.12;6,217.47,382.94,12.57,4.50;6,233.35,383.98,66.24,8.27;6,59.98,392.49,239.95,7.65;6,59.98,400.97,76.49,7.67;6,88.33,70.58,180.34,219.80"><head>Figure 5 .</head><label>5</label><figDesc>Figure5. There is no increase in phosphorylated ERK activity in Bmal1 2/2 hippocampi 30 min after contextual fear conditioning. (A) Western blot image depicts phosphorylated ERK and ERK intensities from isolated hippocampi of individual mice 30 min after contextual fear conditioning. Unpaired animals immediately received a 0.7-mA foot shock after placement in a novel cage. Paired animals explored the novel context for 2 min before receiving a foot shock. (B) Ratio of pERK to ERK intensities normalized to unpaired group for each genotype. pERK is higher for Bmal1 +/+ paired hippocampi compared to Bmal1 +/+ unpaired hippocampi (t (16) ¼ 2, P ¼ 0.0121). There is no change in pERK between the unpaired and paired Bmal1 2/2 hippocampi (t (15) ¼ 1.585, P ¼ 0.1339). Two-tailed unpaired t-tests. All values represent mean + SEM, n ¼ 8-9.</figDesc><graphic coords="6,88.33,70.58,180.34,219.80" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,59.98,745.48,60.20,6.68"><p>www.learnmem.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1" coords="3,493.68,745.48,60.54,6.68"><p>Learning &amp; Memory</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="6,317.99,392.95,83.76,10.13">Acknowledgments</head><p coords="6,317.99,407.69,240.02,7.59;6,317.99,416.65,100.03,7.59">This work was supported by <rs type="funder">National Institutes of Health</rs> Grants <rs type="grantNumber">NS 20498</rs> and <rs type="grantNumber">MH 073601</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_TfVM2Dv">
+					<idno type="grant-number">NS 20498</idno>
+				</org>
+				<org type="funding" xml:id="_3bUJ3nb">
+					<idno type="grant-number">MH 073601</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Molecular psychology: roles for the ERK MAP kinase cascade in memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Adams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Sweatt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Pharmacol Toxicol</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="135" to="163" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Orchestrating time: arrangements of the brain circadian clock</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Antle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Silver</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="145" to="151" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Hippocampal CRE-mediated gene expression is required for contextual memory formation</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Athos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Impey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">V</forename><surname>Pineda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="1119" to="1120" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The MAPK cascade is required for mammalian associative learning</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Atkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Selcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Petraits</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Trzaskos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Sweatt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="602" to="609" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Persistence of long-term memory storage requires a late protein synthesis-and BDNF-dependent phase in the hippocampus</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bekinschtein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cammarota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Igaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Bevilaqua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Izquierdo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Medina</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="261" to="277" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Deficient long-term memory in mice with a targeted mutation of the cAMP-responsive element-binding protein</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bourtchuladze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Frenguelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Blendy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Cioffi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Schutz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Silva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="59" to="68" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Spatial memory, recognition memory, and the hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Broadbent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Clark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="14515" to="14520" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Mop3 is an essential component of the master circadian pacemaker in mammals</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Bunger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Wilsbacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Moran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Clendenin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Radcliffe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Hogenesch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Simon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Bradfield</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="1009" to="1017" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Circadian modulation of learning and memory in fear-conditioned mice</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chaudhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Colwell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">133</biblScope>
+			<biblScope unit="page" from="95" to="108" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Circadian regulation of hippocampal long-term potentiation</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chaudhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Colwell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Rhythms</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="225" to="236" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Impaired recognition memory in rats after damage to the hippocampus</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Zola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Squire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="8853" to="8860" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A clock shock: Mouse CLOCK is not required for circadian oscillator function</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Debruyne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Noton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Lambert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Maywood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Weaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Reppert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="465" to="477" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Circadian phase-shifted rats show normal acquisition but impaired long-term retention of place information in the water task</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Devan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Goad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Petri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Antoniadis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Hong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Ko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Leblanc</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Lebovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Lo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Ralph</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page" from="51" to="62" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">The circadian clock and glucocorticoids-interactions across many time scales</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Dickmeis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Weger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Weger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Cell Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">380</biblScope>
+			<biblScope unit="page" from="2" to="15" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The memory function of sleep</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Diekelmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Born</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="114" to="126" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Circadian oscillation of hippocampal MAPK activity and cAmp: implications for memory persistence</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Eckel-Mahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Phan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">S</forename><surname>Scheiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="1074" to="1082" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Impaired cued and contextual memory in NPAS2-deficient mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Garcia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Estill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Michnoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rutter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Reick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Scott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Diaz-Arrastia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Mcknight</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">288</biblScope>
+			<biblScope unit="page" from="2226" to="2230" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Circadian rhythms and memory formation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Gerstner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Yin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="577" to="588" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Diurnal expression of functional and clock-related genes throughout the rat HPA axis: system-wide shifts in response to a restricted feeding schedule</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Girotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Weinberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Spencer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am J Physiol Endocrinol Metab</title>
+		<imprint>
+			<biblScope unit="volume">296</biblScope>
+			<biblScope unit="page" from="888" to="E897" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Context-but not familiarity-dependent forms of object recognition are impaired following excitotoxic hippocampal lesions in rats</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Good</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Staal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mcgregor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Honey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="page" from="218" to="223" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Sleep deprivation selectively impairs memory consolidation for contextual fear conditioning</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Graves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Heller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">I</forename><surname>Pack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="168" to="176" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Stimulation of cAMP response element (CRE)-mediated transcription during contextual learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Impey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Obrietan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Donahue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="595" to="601" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">What turns CREB on?</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Johannessen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Delghandi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Moens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Signal</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="1211" to="1217" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Molecular components of the mammalian circadian clock</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Ko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Takahashi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum Mol Genet</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="271" to="277" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Circadian clock proteins control adaptation to novel environment and memory formation</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Kondratova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">V</forename><surname>Dubrovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Antoch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">V</forename><surname>Kondratov</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aging</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="285" to="297" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Deletion of the mammalian circadian clock gene BMAL1/Mop3 alters baseline sleep architecture and the response to sleep deprivation</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Laposky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Easton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Dugovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Walisser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Bradfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Turek</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sleep</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="395" to="409" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Rapid changes in the light/dark cycle disrupt memory of conditioned fear in mice</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Loh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Navarro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hagopian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Deboer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Colwell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<date type="published" when="2010">2010. 12546</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Increases in cAMP, MAPK activity, and CREB phosphorylation during REM sleep: implications for REM sleep and memory consolidation</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Luo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Phan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Garelick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="6460" to="6468" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The circadian clock modulates core steps in long-term memory formation in Aplysia</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Lyons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Sol</forename><surname>Collado</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Khabour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Green</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Eskin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="8662" to="8671" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Projections of the suprachiasmatic nuclei, subparaventricular zone and retrochiasmatic area in the golden hamster</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">P</forename><surname>Morin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Goodless-Sanchez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Smale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">Y</forename><surname>Moore</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="391" to="410" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Selective impairment of learning and blockade of long-term potentiation by an N-methyl-D-aspartate receptor antagonist</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Lynch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="774" to="776" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+	<note>AP</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<author>
+			<persName><forename type="first">U</forename><surname>Musshoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Riewenherm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Fauteck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Speckmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Melatonin receptors in rat hippocampus: molecular and functional investigations</title>
+		<imprint>
+			<date type="published" when="2002">2002</date>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="165" to="173" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Glucocorticoids as entraining signals for peripheral circadian oscillators</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Pezuk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Mohawk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Menaker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">153</biblScope>
+			<biblScope unit="page" from="4775" to="4483" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">The diurnal oscillation of MAP (mitogen-activated protein) kinase and adenylyl cyclase activities in the hippocampus depends on the suprachiasmatic nucleus</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">X</forename><surname>Phan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Sindreu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Eckel-Mahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="10640" to="10647" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Reversible inhibition of CREB/ATF transcription factors in region CA1 of the dorsal hippocampus disrupts hippocampus-dependent spatial memory</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pittenger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Paletzki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bourtchouladze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Scanlin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vronskaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="447" to="462" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Paradoxical (REM) sleep deprivation causes a large and rapidly reversible decrease in long-term potentation, synaptic transmission, glutamate receptor protein levels, and ERK/MAPK activation in dorsal hippocampus</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ravassard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Pachoud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Comte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mejia-Perez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">´</forename><surname>Scote</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>-Blachon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Claustrat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Touret</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Luppi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Salin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sleep</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="227" to="240" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Two receptor systems for corticosterone in rat brain: microdistribution and differential occupation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Reul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>De Kloet</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Endocrinology</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page" from="2505" to="2511" />
+			<date type="published" when="1985">1985</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Natural melatonin &apos;knockdown&apos; in C57BL/6J mice: rare mechanism truncates serotonin N-acetyltransferase</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Roseboom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Aryan</forename><surname>Namboodiri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Zimonjic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Popescu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Rodriguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">R</forename><surname>Gastel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Klein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="189" to="197" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Hippocampal-dependent learning requires a functional circadian system</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Ruby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Hwang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wessells</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fernandez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sapolsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Heller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="15593" to="15598" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Ca 2+ -stimulated adenylyl cyclases regulate ERK-dependent activation of MSK1 during fear conditioning</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Sindreu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">S</forename><surname>Scheiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="79" to="89" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Organisation of the circadian system in melatonin-proficient CH3 and melatonin-deficient C57BL mice: a comparative investigation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Stehle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Von</forename><surname>Gall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Korf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Tissue Res</title>
+		<imprint>
+			<biblScope unit="volume">309</biblScope>
+			<biblScope unit="page" from="173" to="182" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Melatonin: a clock-output, a clock-input</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Stehle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Von</forename><surname>Gall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Korf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="383" to="389" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Phase shifting circadian rhythms produces retrograde amnesia</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">N</forename><surname>Tapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Holloway</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">211</biblScope>
+			<biblScope unit="page" from="1056" to="1058" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">The essential role of hippocampal CA1 NMDA receptor-dependent synaptic plasticity in spatial memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Tsien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Huerta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="1327" to="1338" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Circadian time-place learning in mice depends on Cry genes</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Van Der Zee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Barf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Hut</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">M</forename><surname>Nijholt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Jacobs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Gerkema</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Biol</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="844" to="848" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Calmodulin-regulated adenylyl cyclases: cross-talk and plasticity in the central nervous system</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="463" to="468" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Melatonin inhibits hippocampal long-term potentiation</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Suthana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chaudhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Weaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Colwell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="2231" to="2237" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Efferent projections of the suprachiasmatic nucleus: I. Studies using anterograde transport of Phaseolus vulgaris leucoagglutinin in the rat</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Watts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Swanson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sanchez-Watts</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Neurol</title>
+		<imprint>
+			<biblScope unit="volume">258</biblScope>
+			<biblScope unit="page" from="204" to="229" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Double disassociation between the effects of peri-postrhinal cortex and hippocampal lesions on tests of object recognition and spatial memory: heterogeneity of function in the temporal lobe</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Forwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Cowell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Saksida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Bussey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="5901" to="5908" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Calcium-stimulated adenylyl cyclase activity is critical for hippocampus-dependent long-term memory and late phase LTP</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Athos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">A</forename><surname>Figueroa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">V</forename><surname>Pineda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Schaefer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Chavkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Muglia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="787" to="798" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">mPer1 and mPer2 mutant mice show regular spatial and contextual learning in standardized tests for hippocampus-dependent learning</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zueger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Urani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chourbaji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">P</forename><surname>Lipp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Albrecht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Spanagel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Wolfer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gass</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neural Transm</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="347" to="356" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

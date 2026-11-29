@@ -1,0 +1,1447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Persistent activity during working memory maintenance predicts long-term memory formation in the human hippocampus</title>
+				<funder ref="#_WsZFnTG">
+					<orgName type="full">National Institute of Health</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Center for Neural Science and Medicine at Cedars-Sinai</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">German Academy of Sciences Leopoldina</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Jonathan</forename><surname>Daume</surname></persName>
+							<email>jonathan.daume@cshs.org</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neurosurgery</orgName>
+								<orgName type="department" key="dep2">Cedars-Sinai Medical Center</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Neurology</orgName>
+								<orgName type="department" key="dep2">Cedars-Sinai Medical Center</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Center for Neural Science and Medicine</orgName>
+								<orgName type="department" key="dep2">Cedars-Sinai Medical Center</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jan</forename><surname>Kamiński</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Center of Excellence for Neural Plasticity and Brain Disorders: BRAINCITY</orgName>
+								<orgName type="institution" key="instit1">Nencki Institute of Experimental Biology</orgName>
+								<orgName type="institution" key="instit2">Polish Academy of Sciences</orgName>
+								<address>
+									<settlement>Warsaw</settlement>
+									<country key="PL">Poland</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yousef</forename><surname>Salimpour</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Neurosurgery</orgName>
+								<orgName type="institution">Johns Hopkins School of Medicine</orgName>
+								<address>
+									<settlement>Baltimore</settlement>
+									<region>MD</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">William</forename><forename type="middle">S</forename><surname>Anderson</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Neurosurgery</orgName>
+								<orgName type="institution">Johns Hopkins School of Medicine</orgName>
+								<address>
+									<settlement>Baltimore</settlement>
+									<region>MD</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Taufik</forename><forename type="middle">A</forename><surname>Valiante</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="institution">Krembil Research Institute</orgName>
+								<address>
+									<settlement>Toronto</settlement>
+									<region>Ontario</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="department" key="dep1">Division of Neurosurgery</orgName>
+								<orgName type="department" key="dep2">Department of Surgery</orgName>
+								<orgName type="institution">University of Toronto</orgName>
+								<address>
+									<settlement>Toronto</settlement>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff7">
+								<orgName type="department">Institute of Biomaterials and Biomedical Engineering | Department of Electrical and Computer Engineering</orgName>
+								<orgName type="institution">University of Toronto</orgName>
+								<address>
+									<settlement>Toronto</settlement>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Adam</forename><forename type="middle">N</forename><surname>Mamelak</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neurosurgery</orgName>
+								<orgName type="department" key="dep2">Cedars-Sinai Medical Center</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ueli</forename><surname>Rutishauser</surname></persName>
+							<email>ueli.rutishauser@cshs.org</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neurosurgery</orgName>
+								<orgName type="department" key="dep2">Cedars-Sinai Medical Center</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Neurology</orgName>
+								<orgName type="department" key="dep2">Cedars-Sinai Medical Center</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Center for Neural Science and Medicine</orgName>
+								<orgName type="department" key="dep2">Cedars-Sinai Medical Center</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff9">
+								<orgName type="department">Division of Biology and Biological Engineering</orgName>
+								<orgName type="institution">California Institute of Technology</orgName>
+								<address>
+									<settlement>Pasadena</settlement>
+									<region>CA</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff8">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">Johns Hopkins School of Medicine</orgName>
+								<address>
+									<settlement>Baltimore</settlement>
+									<region>MD</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Persistent activity during working memory maintenance predicts long-term memory formation in the human hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">9D25BE8EB83686EA1D5D44074B444E12</idno>
+					<idno type="DOI">10.1101/2024.07.15.603630</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:27+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Working Memory (WM) and Long-Term Memory (LTM) are often viewed as separate cognitive systems. Little is known about how these systems interact when forming memories. We recorded single neurons in the human medial temporal lobe while patients maintained novel items in WM and a subsequent recognition memory test for the same items. In the hippocampus but not the amygdala, the level of WM content-selective persist activity during WM maintenance was predictive of whether the item was later recognized with high confidence or forgotten. In contrast, visually evoked activity in the same cells was not predictive of LTM formation. During LTM retrieval, memory-selective neurons responded more strongly to familiar stimuli for which persistent activity was high while they were maintained in WM. Our study suggests that hippocampal persistent activity of the same cell supports both WM maintenance and LTM encoding, thereby revealing a common single-neuron component of these two memory systems.</p><p>.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Working Memory (WM) is the ability to hold and manipulate a small amount of information "in mind", an ability that is fundamental to many aspects of cognition <ref type="bibr" target="#b5">(Baddeley 2012)</ref>.</p><p>Since at least the 1960s, when Atkinson and Shiffrin's first proposed their model of memory <ref type="bibr" target="#b0">(Atkinson and Shiffrin 1968)</ref>, it has been theorized that WM (then called Short-Term Memory) and Long-Term Memory are two separated but connected systems. This model and later theories of WM suggest that WM acts as intermediary between perception and LTM <ref type="bibr" target="#b6">(Baddeley 2003)</ref>, a relationship that has been studied extensively for decades. Indeed, in many instances, information held in WM is encoded better into LTM compared to information not held in WM. Behaviorally, this relationship has been shown in many studies <ref type="bibr" target="#b16">(Hartshorne and Makovski 2019)</ref>. For instance, words which are maintained longer in WM were later recalled better <ref type="bibr" target="#b43">(Souza and Oberauer 2017)</ref>, and items stored in WM were better remembered in a surprise recognition test compared to items only attended or passively viewed <ref type="bibr" target="#b11">(Daume et al. 2017)</ref>. A recent meta-analysis and new experiments show that the impact of holding information in WM on the quality of LTM is especially strong in the visual domain <ref type="bibr" target="#b16">(Hartshorne and Makovski 2019)</ref>.</p><p>Despite the ubiquity of WM-LTM interactions seen behaviorally, little is known about the mechanisms by which the two memory systems interact. fMRI <ref type="bibr" target="#b13">(Davachi et al. 2001;</ref><ref type="bibr" target="#b42">Schon et al. 2004;</ref><ref type="bibr" target="#b36">Ranganath et al. 2005;</ref><ref type="bibr" target="#b8">Blumenfeld and Ranganath 2006;</ref><ref type="bibr" target="#b4">Axmacher et al. 2008)</ref>, scalp M/EEG <ref type="bibr" target="#b23">(Khader et al. 2007</ref><ref type="bibr" target="#b24">(Khader et al. , 2010;;</ref><ref type="bibr" target="#b11">Daume et al. 2017)</ref>, and intracranial EEG studies <ref type="bibr" target="#b1">(Axmacher et al. 2009</ref><ref type="bibr" target="#b3">(Axmacher et al. , 2010b) )</ref> indicate that the extent of activation of a given part of the brain as assessed by BOLD-fMRI or oscillatory power during WM maintenance can be predictive of both WM maintenance success and LTM encoding success. Further, in dual task paradigms <ref type="bibr" target="#b1">(Axmacher et al. 2009</ref><ref type="bibr" target="#b3">(Axmacher et al. , 2010b))</ref>, high WM demands disrupt LTM encoding processes, arguing that they are not independent. Overall, these findings indicate that the neuronal substrate of the two processes are at least partially overlapping or shared, and are located in the same areas of the brain. However, it remains unclear what exactly is shared in terms of the neuronal substrate. One possibility, motivated by theoretical models (see below), is that the two processes of WM encoding and LTM encoding engage the same cells, but this prediction has not been tested experimentally so far.</p><p>A hypothesis that has motivated a large body of work is that the sustained maintenance of memoranda in WM enables the gradual strengthening of LTM traces through synaptic plasticity <ref type="bibr" target="#b17">(Hebb, 1949)</ref>. A key prediction from this model is that the stronger the activation of the neurons that represent memory content during WM maintenance, the stronger the resulting LTM. Here we test this hypothesis directly by recording from WM memorycontent selective neurons and assess their relationship to LTM encoding in a task with trial-unique novel stimuli for which we later test memory strength. We note that this design is different from most WM studies, in which the items held in WM are re-used throughout an experiment.</p><p>Neuroimaging, iEEG, and behavioral studies indicate that the medial temporal lobe, and in particular the hippocampus, are strong candidates for shared WM-LTM processes <ref type="bibr" target="#b44">(Squire 2004)</ref>. Indeed, recent studies indicate that the MTL, particularly the hippocampus, is critical for both WM and LTM in many circumstances as assessed by behavior and neural activity <ref type="bibr" target="#b30">(Nichols et al. 2006;</ref><ref type="bibr" target="#b32">Piekema et al. 2006;</ref><ref type="bibr">Axmacher et al. 2010a;</ref><ref type="bibr" target="#b18">Jeneson and Squire 2012;</ref><ref type="bibr" target="#b27">Libby et al. 2014;</ref><ref type="bibr" target="#b26">Leszczyński et al. 2015)</ref>. The MTL has therefore emerged as a key candidate for the area where the WM and LTM system might interact.</p><p>Transient maintenance can only strengthen LTM through synaptic plasticity as proposed by <ref type="bibr">Hebb</ref>  <ref type="bibr" target="#b17">(Hebb 1949)</ref> if the neurons involved in WM maintenance are also part of the circuit that encodes LTM. A candidate substrate that fulfills these criteria is memorandaselective persistently active neurons. Such cells, which constitute a relatively well understood cellular substrate for maintaining information in WM, have been documented for highly familiar stimuli <ref type="bibr" target="#b15">(Funahashi et al. 1989;</ref><ref type="bibr" target="#b10">Chafee and Goldman-Rakic 1998;</ref><ref type="bibr" target="#b35">Rainer et al. 1998;</ref><ref type="bibr" target="#b22">Kamiński et al. 2017;</ref><ref type="bibr" target="#b25">Kornblith et al. 2017;</ref><ref type="bibr" target="#b12">Daume et al. 2024)</ref>. In humans, WM-content selective persistently active neurons have been described in the MTL. The activity of these cells is behaviorally relevant and scales with memory load during maintenance of their preferred stimuli <ref type="bibr" target="#b22">(Kamiński et al. 2017;</ref><ref type="bibr" target="#b25">Kornblith et al. 2017;</ref><ref type="bibr" target="#b9">Boran et al. 2019;</ref><ref type="bibr" target="#b12">Daume et al. 2024)</ref>. We hypothesize that these cells might contribute to both WM maintenance and LTM encoding, thereby allowing the transient maintenance of activity to translate into structural changes through synaptic plasticity. If so, the extent of persistent activity should be indicative of later LTM memory strength as assessed behaviorally and/or neuronally. Here, we used the opportunity to invasively record single neurons in the human MTL in patients undergoing invasive epilepsy monitoring with depth electrodes to test this hypothesis. Patients performed both a WM and an LTM task in the same recording sessions, with a shared stimulus set between the two tasks. This design allowed us to assess whether maintaining a given trial-unique item in WM influences how well that item will later be remembered in a recognition memory test.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="41">patients (48 sessions; 1 non-binary; 20 females; 20 males) performed a modified</head><p>Sternberg WM task with novel images, followed by a subsequent LTM recognition test. In the WM task, patients were asked to hold either one (load 1) or three (load 3) sequentially presented images in their mind until a probe picture appeared 2.5 -2.8 s later (Fig. <ref type="figure">1a</ref> top) <ref type="bibr" target="#b12">(Daume et al. 2024)</ref>. The task was to indicate whether the probe picture was identical to one of the encoding pictures just presented before the delay period or not. All pictures shown during encoding were novel, i.e. never shown to the subject before. The images shown during the probe were always familiar to the subject, either from having seen them in the current trial during encoding or during a previous trial (an image is shown twice at most, if used as probe; see Methods). Images are drawn from five different picture categories (people, animals, cars (or tools depending on version), food, landscapes).</p><p>After a delay of 10-30 min, patients performed a LTM recognition task in which half of the images shown were the same as those shown during the WM task (familiar items) and half were novel (Fig. <ref type="figure">1a</ref> bottom). In this part of the task, subjects indicated whether a given picture was "old" (i.e., seen in the earlier performed WM task) or "new". Patients were also asked to indicate the confidence in their response, i.e., how confident they were that a given item was old or new ("sure", "unsure", "guessing").</p><p>Patients performed well in both parts of the task, with an average accuracy of 93.3 ± 7.6 % (mean ± SD) in the WM task and 70.3 ± 9.8 % in the LTM task, respectively (both p &lt; 0.0001 as compared to 50% chance; permutation-based t-test; 2 sessions from two different patients were excluded from all analyses due to an accuracy of less than 55% in at least one of the tasks; see Table <ref type="table">S1</ref>; see Fig. <ref type="figure">S1</ref> for behavior results of 100 healthy participants). In the WM task, patients performed with higher accuracy (Fig. <ref type="figure">1c</ref>; load 1load 3: t(45) = 4.89, p &lt; 0.0001; permutation-based paired t-tests were used throughout the manuscript unless stated otherwise; t-values are provided as reference only; see Methods) and faster (Fig. <ref type="figure">1d</ref>; t(45) = -4.29, p &lt; 0.0001) in load 1 than load 3 trials. In the LTM task, retrieval was more accurate (Fig. <ref type="figure">1e</ref>; t(44) = 8.66, p &lt; 0.0001; one patient did not use confidence ratings and was therefore excluded from all confidence-related analyses) and faster (mean RT high: 1.83 ± 0.57 s; mean RT low: 2.62 ± 0.66 s; t(44) = -11.13, p &lt; 0.0001) when patients indicated high confidence in their responses. Low confidence was defined as an average of "unsure" and "guessing" responses. Items that were encoded in load 1 trials in the previous WM task were remembered better than items encoded during load 3 trials (Fig. <ref type="figure">1f</ref>; t(45) = 2.42; p = 0.018). Moreover, items that were also used as the probe and therefore presented twice were remembered better than items not used as the probe (Fig. <ref type="figure">1g</ref>; t(45) = 7.25, p &lt; 0.0001).</p><p>We recorded single neuron activity from the hippocampus and the amygdala while patients performed the two tasks (Fig. <ref type="figure">1b</ref>). In total, 883 single units across both brain areas were included in our analyses, 351 from the hippocampus and 532 from the amygdala (see Methods). The same units were recorded for both tasks. The analysis presented here is partly based on a previously published dataset <ref type="bibr" target="#b12">(Daume et al. 2024</ref>), but in that report only the WM task was analyzed. Further, more subjects were added in the present manuscript. The LTM part that is the focus of this paper is unpublished. Spike sorting results were assessed quantitatively (Fig. <ref type="figure">S2</ref>). We use the terms neuron, unit, and cell interchangeably to refer to a putative single neuron.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Category neurons remain persistently active when their preferred category is held in WM</head><p>We first selected for neurons whose response following stimulus onset differed significantly between the category of the images shown. We refer to such neurons as 'category neurons' throughout (we note that this type of cell is also referred to as visually selective (VS) in other papers <ref type="bibr" target="#b41">(Rutishauser et al. 2015</ref><ref type="bibr" target="#b38">(Rutishauser et al. , 2021;;</ref><ref type="bibr" target="#b7">Bausch et al. 2021)</ref>; The two terms are equivalent for purpose of this study). To select category neurons, we assessed whether the firing rate (FR) in a 200 -1200 ms window following picture onset (encoding 1-3 &amp; probe) was significantly correlated with the five possible picture categories (1x5 ANOVA, followed by a right-sided permutation-based t-test between the category with maximal average spike count and all other categories; if both tests were p &lt; 0.05, we classified a neuron as a category neuron with the preferred category being the one with maximal average spike count; see Methods). As shown previously, category neurons remain persistently active during the maintenance period of the WM task when their preferred picture is held in WM <ref type="bibr" target="#b12">(Daume et al. 2024)</ref>. Selecting for category neurons during picture presentation leaves their FRs during the maintenance period of the task independent for subsequent statistical analyses. In the hippocampus, 104 (29.65 %) neurons qualified as category neurons, and in the amygdala 220 (41.35 %) neurons qualified as category neurons (see Fig. <ref type="figure">2a</ref>,<ref type="figure">d</ref> for example neurons from each area).</p><p>To confirm that category neurons remained persistently active during the maintenance period, we computed a mixed-effects generalized linear model (GLM) using preferred category (2 levels, true/untrue, categorical) as fixed effect and neuron ID nested into patient ID as random intercept in each area (these random intercept terms were used for all GLMs; see Methods). We used baseline-normalized FRs from all correct WM trials during the maintenance period (0-2.5 s after last encoding picture offset) for this analysis.</p><p>In the hippocampus, category neurons remained persistently active throughout the maintenance period (intercept: beta = 17.86, p = 1.38 x 10 -3 ; mixed-effects GLM) and had significantly higher FRs during trials in which images from the preferred category were maintained in WM (Fig. <ref type="figure">2b</ref>; preferred category: beta = 12.47, p = 8.82 x 10 -7 ). Using only preferred trials and modelling WM accuracy (2 levels, WM correct/incorrect, categorical) as well as load (2 levels, load 1/load 3, categorical) as fixed effects, we further observed that category neurons in the hippocampus had higher FRs in (1) correct than incorrect trials (beta = 16.22, p = 0.046) and (2) in load 1 than in load 3 trials (Fig. <ref type="figure">2c</ref>; beta = 13.769, p = 0.0023).</p><p>In the amygdala, category neurons also remained persistently active throughout the maintenance period across all correct trials (intercept: beta = 9.78, p = 6.76 x 10 -4 ) with FRs higher for preferred than unpreferred categories (Fig. <ref type="figure">2e</ref>; preferred category: beta = 6.91, p = 9.38 x 10 -7 ). However, unlike in the hippocampus, using only preferred trials category neurons in the amygdala showed a significant main effect only for load (Fig. <ref type="figure">2f</ref>; load 1 -load 3; beta = 12.309; p = 2.46 x 10 -7 ), but the effect for WM accuracy (correctincorrect: beta = -6.13; p = 0.24) was not significant.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Persistent activity of category neurons in the hippocampus -not the amygdala -predicts LTM formation</head><p>We next sought to investigate whether the activity of category neurons during the maintenance period of the WM task predicted the success of LTM formation. To that end, we computed a mixed-effects GLM with baseline-normalized FRs from the maintenance period. For a given neuron, we used the subset of trials for which the subject answered the WM question correctly and for which images of the preferred category were tested in the LTM recognition task (not all images seen during WM were shown during the LTM test). We modelled LTM accuracy of each image (2 levels, remembered/forgotten, categorical), confidence (3 levels, sure/unsure/guessing, continuous), brain area (2 levels, hippocampus/amygdala, categorical), as well as their interactions as fixed effects.</p><p>We did not observe any significant main effects nor was the interaction between LTM accuracy and confidence significant (Fig. <ref type="figure" target="#fig_1">3a</ref>; all p &gt; 0.26). However, all interaction terms including area showed significant modulations (confidence x area: beta = 16.88, p = 0.025; LTM accuracy x area: beta = 59.78, p = 0.0030; confidence x LTM accuracy x area: beta = -28.64, p = 0.0029), suggesting that the relationship between FR and LTM accuracy and confidence differed between the hippocampus and the amygdala. We therefore repeated the analysis in each area separately. This revealed a significant main effect of confidence (Fig. <ref type="figure" target="#fig_1">3b</ref>; beta = 20.30, p = 4.17 x 10 -3 ) and LTM accuracy (beta = 67.90, p = 4.43 x 10 -4 ), as well as a significant interaction between the two terms (beta = -30.80, p = 7.74 x 10 -4 ) in the hippocampus but not in the amygdala (confidence: beta = 1.54, p = 0.69; LTM accuracy: beta = -2.27, p = 0.82; confidence x LTM accuracy: beta = 1.02, p = 0.83). These results suggest that activity during the maintenance period of the WM task of category neurons from the hippocampus were higher for later remembered than forgotten trials and therefore predictive of later LTM retrieval performance. This was not the case for persistent WM activity of category neurons from the amygdala.</p><p>In each area, we next tested FRs across all category neurons from the maintenance period of the WM task between later remembered and forgotten separately for high and low LTM retrieval confidence. In the hippocampus, FRs were higher for remembered than forgotten trials for high confidence (Fig. <ref type="figure" target="#fig_1">3c</ref>; t(82) = 2.16, p = 0.028; some neurons were removed due to insufficient data in at least one of the conditions or since they differed ±3 SD from the mean across all neurons and conditions; see Methods), but not low confidence trials (t(68) = -1.38, p = 0.17). In the amygdala, we neither observed a significant effect for high (Fig. <ref type="figure" target="#fig_1">3d</ref>; t(158) = 0.84, p = 0.41) nor low confidence trials (t(152) = 1.15, p = 0.26).</p><p>To observe when during the maintenance period of the WM task the effect between later remembered and forgotten trials was present, we tested time-resolved FRs between remembered and forgotten trials for all high-confident trials separately for category neurons from hippocampus and amygdala. In the hippocampus, FRs during the beginning of the maintenance period (0 -650 ms) differed significantly between the two conditions (Fig. <ref type="figure" target="#fig_1">3e</ref>; cluster-p = 0.0042; cluster-based permutation test). In the amygdala, we did not observe any significant cluster throughout the entire maintenance period of the WM task (Fig. <ref type="figure" target="#fig_1">3f</ref>; cluster-p = 0.16).</p><p>Lastly, we tested whether we observe a relationship between neural activity and LTM formation also for neuronal activity during the maintenance of stimuli from the nonpreferred categories of cells (Fig. <ref type="figure" target="#fig_1">3g</ref>) or for the visually evoked response of neurons when images were shown on the screen during encoding (Fig. <ref type="figure" target="#fig_1">3h</ref>; encoding 1; 0 -2s after picture onset; preferred trials only). However, none of the main effects nor interactions in either of the mixed-effects GLMs showed any significant relationship between FR and the factors tested (all p &gt; 0.06).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Activity during WM maintenance is linked to subsequent memory signal</head><p>During recognition memory tasks, a common observation in the MTL is that 'memory selective' (MS) cells differ in their response between novel and familiar images <ref type="bibr" target="#b41">(Rutishauser et al. 2015)</ref>. These cells are thought to represent a memory strength signal <ref type="bibr" target="#b41">(Rutishauser et al. 2015)</ref>, with stronger responses associated with stronger memories.</p><p>We therefore next asked whether MS cells are present in the present experiment, and if so, whether there is a relationship between the activity of MS cells during LTM retrieval and that of category neurons during WM maintenance. Since we only observed a relationship between persistent activity of category neurons and successful LTM formation in the hippocampus, we restricted this analysis to the hippocampus.</p><p>We selected for MS neurons during all correct trials in the LTM recognition part (permutation-based t-test comparing response between correct familiar and novel images, that is, true positives with true negatives, 200-1200 ms after picture onset, p &lt; 0.05). Out of the 351 recorded cells, n = 53 (15.10 %) were MS cells. Of these, 25 (47%) responded more to familiar than novel items, with the remaining responding more to novel than to familiar items. Fig. <ref type="figure" target="#fig_2">4a</ref> shows an example neuron that increased its firing rate more for familiar than novel pictures (old &gt; new). To assess whether MS cells, as expected, carry a memory strength signal, we next compared their response strength between trials retrieved with high and low confidence. We used receiver operating characteristics (ROC) analysis to do so (comparing old vs. new trials; see Methods). The response of MS neurons differed significantly more for high-as compared to low-confidence trials (Fig. <ref type="figure" target="#fig_2">4b</ref>; t(40) = 2.89, p = 0.0039; 12 neurons excluded due to insufficient data in either one of the conditions, see Methods). This data shows that MS cells are present and signal memory strength in our experiment.</p><p>We next examined whether the overlap between the group of category neurons and MS neurons is significantly higher than chance, possibly hinting towards an involvement of category neurons also in LTM retrieval processes. Of the 53 MS neurons and the 104 category neurons, 20 neurons (37.8% of MS cells; 19.2 % of category neurons) were part of both groups. We determined whether this overlap is significantly higher that what would be expected by chance. We did so by randomly selecting the same number of neurons as we found for category neurons from the population of all hippocampal cells and determined how many neurons of those randomly selected neurons were also MS cells. This procedure was repeated for 1000 times to obtain a null distribution, used to determine the statistical significance of the originally observed overlap. This revealed that the overlap between category neurons and MS cells was not significantly higher than chance (Fig. <ref type="figure" target="#fig_2">4c</ref>; p = 0.11), suggesting that category and MS cells were statistically independent populations of neurons (as expected <ref type="bibr" target="#b41">(Rutishauser et al. 2015)</ref>).</p><p>To further examine whether, as a group, category neurons carried a memory signal during LTM retrieval, we computed a mixed-effects GLM with FRs of category neurons during all correct trials in the LTM recognition task (0.2 -1.2 s after picture onset) in which the preferred category of a neuron was shown. We modelled confidence (3 levels, sure/unsure/guessing, continuous), familiarity (2 levels, old/new, categorical), and their interaction as fixed effects. None of the effects revealed significant modulations of FRs (Fig. <ref type="figure" target="#fig_2">4d</ref> top; confidence: beta = 6.05, p = 0.28; familiarity: beta = 4.49, p = 0.71; confidence x familiarity: beta = -4.32, p = 0.57). To further confirm this result, we directly compared FRs of category neurons between preferred old and new items and did not observe a significant difference (Fig. <ref type="figure" target="#fig_2">4d</ref> bottom; t(94) = -0.28, p = 0.78).</p><p>Finally, we tested whether the response of MS cells in the recognition task to a given image was correlated with the activity of simultaneously recorded category cells during WM maintenance earlier in the same session while the same picture was held in mind.</p><p>To do so, we examined all possible pairs of simultaneously recorded MS and category cells <ref type="bibr">(n = 198)</ref>. For each pair, we examined the trials during which images of the preferred category of the category cell were shown both in the WM and in the LTM task (i.e., preferred familiar trials; see Methods). We split the familiar trials in the LTM recognition task into two groups based on the level of activity of the category cell during WM maintenance for the same images (low vs. high maintenance activity, median split). We used a mixed-effects GLM to model FRs of the MS cells as a function of the fixed effect Maintenance FR of category cells (2 levels, high/low, categorical; based on simultaneously recorded FR of category neurons in the earlier WM task). We computed separate models for familiarity-selective (old &gt; new) and novelty-selective (new &gt; old) MS neurons as we hypothesized effects to be specific to neurons signaling familiarity <ref type="bibr" target="#b41">(Rutishauser et al. 2015)</ref>. This analysis revealed that FRs of familiarity-selective MS cells during LTM retrieval of items that were previously accompanied by high persistent activity in the WM task were higher than those previously accompanied by low persistent activity (Fig. <ref type="figure" target="#fig_2">4e</ref>; Maintenance FR: beta = 14.63, p = 1.38 x 10 -3 ). No significant relationship was observed for the activity of novelty-selective MS neurons (Fig. <ref type="figure" target="#fig_2">4f</ref>; Maintenance FR: beta = 14.63, p = 1.38 x 10 -3 ). This result suggests that the strength of category-selective WM maintenance activity is correlated with a neuronal measure of long-term memory strength (the activity of MS cells). This result is in addition to the correlation of WM maintenance activity and later behaviorally assessed long-term memory strength (previous paragraph).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Our results reveal that the activity of hippocampal category cells during WM maintenance was predictive of the success of LTM encoding. This relationship was specific for activity during the maintenance period and to trials in which the preferred category of categoryselective cells was maintained in WM. In contrast, there was no significant correlation between neural activity of category cells during maintenance of stimuli from the nonpreferred categories and LTM strength. There was no correlation between activity of the same category cells during the encoding period with later LTM memory strength, indicating specificity to activity during WM maintenance. Further, this effect was specific to the hippocampus as the activity of category neurons in the amygdala was not predictive of successful memory formation. Together, our findings reveal that the neural code used for maintaining items in WM is at least partially overlapping with the neural code that facilitates LTM encoding.</p><p>We also observed a relationship with a neuronal measure of LTM memory strength: the stronger the level of persistent activity for a given image, the larger was the response to that same image of memory-selective cells during the recognition memory test (Fig. <ref type="figure" target="#fig_2">4</ref>).</p><p>This reveals a direct neuronal-neuronal relationship between activity related to WM maintenance and LTM retrieval. Notably, this neuronal-neuronal relationship was only the case for the MS cells that increased their firing rate to familiar stimuli. In contrast, the MS cells that increased their firing rate to novel stimuli showed no significant correlation (for familiar stimuli). This result further supports the argument that what we observed is a signature of memory, because the activity of memory-selective cells scales with memory strength (and declared confidence) <ref type="bibr" target="#b41">(Rutishauser et al. 2015)</ref>.</p><p>Lesion studies indicate that the MTL is not necessary to perform simple WM tasks <ref type="bibr" target="#b18">(Jeneson and Squire 2012)</ref>, which has led to the long-standing idea of parallel memory systems, with the MTL not involved in WM. But if so, why is there persistent activity in the MTL during WM maintenance? One hypothesis is that the purpose of persistent activity is to engage mechanism used in encoding new memories in order be able to utilize synaptic plasticity to recover information in case it drops from the focus of attention <ref type="bibr" target="#b21">(Kamiński and Rutishauser 2020)</ref>. Under this framework, persistent activity would enhance the strength of items in LTM <ref type="bibr" target="#b17">(Huang and Kandel 1994)</ref>. This hypothesis is supported by more recent lesion studies, which show that subjects without a functional MTL do exhibit WM deficits in three situations: (1) in the presence of distractors (2), when memory load is high, or (3) when maintenance time is long <ref type="bibr" target="#b18">(Jeneson and Squire 2012)</ref>.</p><p>In each of these scenarios, the probability that an item will drop out from the focus of attention is high and thus the network needs a mechanism for recovering this information.</p><p>Here, we show that the extent of persistent activity in the hippocampus predicts whether items were encoded into LTM, thus revealing a specific example of a neural mechanism within the hippocampus that is engaged by both the WM and LTM system. We hypothesize that the role of persistent activity in the hippocampus is to augment the encoding of new information into LTM through repetition of the firing pattern throughout the maintenance period, thereby strengthening long-lasting long-term potentiation <ref type="bibr" target="#b17">(Huang and Kandel 1994)</ref>. This hypothesis is supported by theoretical work that indicates that the repetition provided by prolonged activity facilitates the modification of synapses <ref type="bibr">(Jensen and Lisman 1996;</ref><ref type="bibr">Jensen et al. 1996)</ref>.</p><p>The response properties of category cells in the amygdala and hippocampus were similar during WM processing but were remarkably different with respect to LTM encoding. In contrast to the hippocampus, activity of category cells from the amygdala did not predict LTM encoding success (Fig. <ref type="figure" target="#fig_1">3</ref>). The relatively similar tuning properties of neurons in these two areas during encoding is not surprising in the context of prior work. For example, both brain areas contain concept cells <ref type="bibr" target="#b34">(Quiroga et al. 2005</ref><ref type="bibr" target="#b33">(Quiroga et al. , 2009) )</ref> as well as MS cells <ref type="bibr" target="#b39">(Rutishauser et al. 2008</ref><ref type="bibr" target="#b41">(Rutishauser et al. , 2015))</ref>. Here, we now find that the relationship between short-term memory maintenance and its impact on later LTM is specific to the hippocampus. This is congruent with the fact that the hippocampus is particularly crucial for encoding new memories <ref type="bibr" target="#b45">(Squire et al. 2004)</ref>.</p><p>Our findings provide evidence for an interaction between WM and LTM where WM maintenance serves as a gating mechanism for LTM formation. In contrast, earlier research has shown that existing long-term memories can also be retrieved to and maintained in WM <ref type="bibr" target="#b14">(Fukuda and Woodman 2017)</ref>. In the current study, we used complex visual stimuli that are novel to the participants but could have pre-existing LTM associations for a specific person, animal, or object. It is thus possible that in our study such associations have been retrieved into WM to support the successful maintenance of these images. Since we didn't make use of neutral images, such as fractals, without pre-existing associations or haven't measured such associations for the current pictures on an individual basis, it is not possible for us to assess how LTM retrieval supported successful WM maintenance. We note, however, that even if this were the case, this would not explain our effect because regardless of whether WM maintenance engaged retrieval of existing images or not, encoding of a new memory was required to solve our task. We therefore interpret our findings as indicating that WM maintenance supported LTM formation. On a behavioral level, we observed that WM load had an influence on the successful formation of newly stored long-term memories, since images maintained in load 3 trials were less well remembered than images maintained in load 1 trials. Moreover, the strength of persistent activity during the maintenance period predicted successful encoding into LTM, but not the neural activity observed during encoding (see Fig. <ref type="figure" target="#fig_1">3</ref>).</p><p>These observations cannot be explained by LTM retrieval processes during the WM maintenance period. Nevertheless, we hypothesize that interactions between the systems likely go in both directions: persistent activity during WM maintenance predicts LTM formation, and, in turn, WM is supported by the retrieval of pre-existing LTM associations, presumably enhancing content-selective persistent activity during WM maintenance. However, future research is needed to shed more light on these interesting questions.</p><p>Our findings further suggest that the neural mechanisms of successful LTM formation overlap with those of WM maintenance. However, we emphasize that this does not mean that the two processes share exactly the same mechanisms such that the distinction between WM and LTM could eventually be discarded. Instead, our findings should be interpreted within a Hebbian view of two distinct memory systems: a short-term memory system that depends on reverberatory activity of cell assemblies and a long-term storage system that involves strengthening of synaptic connectivity between neurons <ref type="bibr" target="#b31">(Nobre 2022)</ref>. Our findings suggest that processes of LTM formation, which ultimately lead to successful LTM storage, become enhanced through interactions with persistent activity of WM-selective neurons. The exact mechanistic consequences of such interactions, however, remain the subject of future investigations. It also remains unclear whether other forms of WM maintenance, like activity-silent WM <ref type="bibr" target="#b46">(Stokes 2015)</ref>, interact with LTM formation in the same way as persistent neural activity. Activity-silent WM maintenance has mainly been observed for WM content outside the focus of attention <ref type="bibr" target="#b37">(Rose et al. 2016;</ref><ref type="bibr" target="#b48">Wolff et al. 2017)</ref>, which is an important difference from our study in which the focus of attention was not manipulated per item. Earlier research, however, indicated that attention to WM items enhances successful LTM formation (Hartshorne and Makovski 2019) which indicates that persistent activity plays a special role in interactions with LTM formation.</p><p>In conclusion, our study reveals that the activity of hippocampal category-selective cells during WM maintenance is predictive of LTM encoding success. This relationship is unique to the hippocampus and the WM maintenance period, with no similar predictive activity observed in the amygdala or during encoding periods. Our findings suggest that persistent activity of category cells in the hippocampus contributes to the encoding of declarative memories, reinforcing the role of Hebbian-type plasticity. They further show that WM-and LTM-specific neural populations interact on a local level with stronger persistent activity predicting stronger memory-related activity during retrieval. These results provide significant insights into the neural mechanisms involved in interactions between WM and LTM with single-cellular resolution. compared to load 3 trials. (e-g) LTM behavior. (e) LTM was more accurate in high than 428 low confidence trials. (f) Items previously maintained in load 1 trials were remembered 429 more accurately than when maintained in load 3 trials. (g) Pictures that were used as 430 probe and therefore presented twice were remembered better than items not shown as 431 probe. In (c-g) we used permutation-based t-tests. Center lines represent mean ± s.e.m. 432   novelty-selective (NS) MS cells (n = 122). The response of novelty-selective MS cells to familiar images did not differ significantly between whether the WM maintenance activity was low or high for an image. In (b,d,e,f) each dot is a neuron. In (b,d(bottom)) we used permutation-based t-tests. Center lines represent mean ± s.e.m. In (d(top),e,f) error bars represent standard error of the coefficients. MS = memory-selective; Cat = categoryselective; FS = familiarity-selective; NS = novelty-selective; ** p &lt; 0.01, ns = not significant.</p><note type="other">Figure Legends</note><p>appearing in white matter or outside of the target area is due to usage of a template brain.</p><p>Electrodes that were localized outside of the target area in native space were excluded from analysis (4 out of a total of 149 recording sites).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Method Details</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Task</head><p>The study consisted of two separate tasks: a modified Sternberg WM task followed by a subsequent LTM recognition task. The WM task has been described elsewhere <ref type="bibr" target="#b12">(Daume et al. 2024)</ref>. It consisted of 140 trials and 280 novel pictures. In each trial, the onset of a fixation cross presented for 0.9 to 1.2 s (see Fig. <ref type="figure">1a</ref> top) indicated the start of the trial. The fixation cross was followed by either one (load 1; 70 trials) or three (load 3; 70 trials) consecutively presented pictures, each presented for 2 s. A maintenance period of 2.55 to 2.85 s length followed the picture presentation, during which only the word "HOLD" was shown on the screen. Then, a probe picture was presented, which was either one of the pictures shown earlier in the same trial (match) or a picture already presented in one of the previous trials (non-match). The task was to indicate whether the probe picture matched on of the pictures shown earlier in the same trial or not. Note that the probe image shown was always one that had been shown before and thus familiar, with the answer 'Yes' if the image was shown in this particular trial and 'No' if it was shown in a previous trial. For trials where the correct answer was 'No' (i.e. the probe image was not shown during encoding in this trial), we used images that were presented in a previous trial to assure that all probe images were equally familiar, thereby preventing the use of novelty as a signal to answer the probe question. Probe images in the 'No' category were chosen from one of the categories for which no images were shown during encoding in a given trial. The probe picture was shown until patients provided their response via button press. All pictures shown during encoding were novel (i.e., the patient had never seen this particular image) and were drawn from five different visual categories: faces, animals, cars (or tools depending on the version), fruits, and landscapes. In load 3 trials, each image shown during encoding was from a different category.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Selection of neurons</head><p>To select for category neurons whose firing rate differed systematically between the picture categories during image presentation (encoding) in the WM task, we counted the number of spikes a given neuron fired in a window between 200 to 1,200 ms after picture onset across all trials in each category (all encoding periods and the probe period). We then then computed a 1x5 permutation-based ANOVA with visual category as the grouping variable. In addition, we computed a post-hoc right-sided permutation-based ttest between the category with maximum spike count and all other categories combined.</p><p>We classified a given neuron as a category neuron if both tests were significant (both p &lt; 0.05) <ref type="bibr" target="#b12">(Daume et al. 2024)</ref>. We refer to the category with the maximum average spike count as the preferred category of the cell. We note that category cells are selected only using spiking activity from the encoding period, leaving the firing rates during the maintenance period independent for later analyses.</p><p>In the recognition task, we selected for neurons that were memory-selective by comparing the number of spikes fired following image onset (window of 0.2-1.2 seconds after image onset) between correct familiar and novel trials using a permutation-based t-test (p&lt;0.05, two-sided). Neurons with higher firing rates for familiar than novel items (old &gt; new) were classified as familiarity-selective, the other way round (new &gt; old) as novelty-selective.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Relating WM maintenance activity to LTM formation</head><p>We tested whether category-selective WM maintenance activity predicted LTM formation using a mixed-effects GLM across all category-selective cells. The analysis was performed on baseline-normalized firing rates during the maintenance period (0-2.5 s) of the WM task in trials in which the preferred category of a given neuron was held in WM.</p><p>We only considered WM trials for which the probe question was answered correctly, and which contained an image that appeared in the subsequent LTM recognition test. We We hypothesized that firing rates during the WM maintenance period should be lower for pictures that were later forgotten (i.e., rated by mistake as "novel") with high confidence (that is, "high-confidence wrong" trials) than those forgotten with low confidence ("lowconfidence wrong" trials). The reason for this hypothesis is that for items that were forgotten with high confidence, there should be a weaker memory trace than for items for which patients were unsure whether they have seen the image before. We therefore labeled the confidence ratings for forgotten trials as high = 1, medium = 2, low = 3. This way the confidence labeling was consistent with our hypothesis. For remembered trials, in turn, we hypothesized that firing rates should be higher for high compared to low confidence trials, so we used the confidence labels high = 3, medium = 2, low = 1. To test whether category-selective activity predicted LTM formation during the encoding window, we based our GLM analysis on firing rates determined during the picture 1 window of preferred images (0-2 s).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Single-neuron AUC analysis</head><p>For MS neurons, we performed ROC analysis to assess how well the firing rate of individual cells distinguished between novel and familiar trials <ref type="bibr" target="#b41">(Rutishauser et al. 2015)</ref>.</p><p>Spike counts between 200 and 1,200 ms after stimulus onset in the LTM recognition task were used for each neuron's ROC analysis. We varied the detection threshold between the minimal and maximal spike count observed, linearly spaced in 25 steps. Only neurons with at least ten correct novel and familiar trials each were included. A separate ROC analysis was performed for high and low confidence trials. Only one of the two groups used for the ROC analysis was modified according to confidence while the other was kept constant. For familiarity-selective neurons, the fixed group was all true-negative trials (regardless of confidence) which was compared with high-confident true-positive and lowconfident true-positive trials separately. For novelty-selective neurons, the fixed group was all true-positive trials which were compared with high-confident true-negative and low-confident true-negative trials separately.</p><p>permutations and an alpha level of 0.025 for each one-sided cluster. Lastly, error bars shown in figures reflect standard errors of the mean for permutation-based t-tests or standard errors of the coefficient for mixed-effect GLM results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Key Resources</head><p>Table See separate file. shown as probe not shown as probe 0 0.2 0.4 0.6 0.8 1 LTM true positive rate load 1 load 3 WM load 0 0.2 0.4 0.6 0.8 1 LTM true positive rate load 1 load 3 WM load 0.5 0.6 0.7 0.8 0.9 1 WM accuracy *** * *** until response YES NO ?? 2.5 -2.8 s Hold + 0.9 -1.2 s 2 s + 0.9 -1.2 s until response OLD NEW ?? Baseline Encoding (load 1 / load 3) Maintenance Probe Baseline Retrieval Working Memory Long-term Memory ------+ ++ +++ New, sure New, unsure New, guessing Old, sure Old, unsure Old, guessing</p><p>a b -80 -40 0 40 MNI y Coordinate (mm) -40 0 40 80 MNI z Coordinate (mm) Hippocampus Amygdala -80 -40 0 40 80 MNI y Coordinate (mm) -80 -40 0 40 80 MNI x Coordinate (mm) c f c g load 1 load 3 WM load 0 0.5 1 1.5 2 2.5 3 WM reaction times (s) *** d High Low LTM confidence 0 0.2 0.4 0.6 0.8 1 LTM accuracy *** e -0.5 0 0.5 1 1.5 2 Time (s) 0 50 100 Trials (re-ordered) spike raster -0.5 0 0.5 1 1.5 2 0 5 10 15 20 Firing rate (Hz) Encoding 0 0.5 1 1.5 2 2.5 Time (s) 0 50 100 spike raster 0 0.5 1 1.5 2 2.5 0 5 10 15 20 Maintenance Pref NonPref -0.5 0 0.5 1 1.5 2 Time (s) 0 50 100 Trials (re-ordered) spike raster -0.5 0 0.5 1 1.5 2 0 1 2 3 4 Firing rate (Hz) Encoding 0 0.5 1 1.5 2 2.5 Time (s) 0 50 100 spike raster 0 0.5 1 1.5 2 2.5 0 1 2 3 4 Maintenance Pref NonPref a b d e f c Hippocampus Amygdala 0 10 20 beta *** Pref 1-0 *** *** WM acc 1-0 load 1-3 Pref 1-0 -200 -100 0 100 200 300 400 Firing rate (bsl-normalized in %) WM acc 1-0 load 1-3 Predictors WM acc 1-0 load 1-3 Predictors Pref 1-0 -600 -400 -200 0 200 400 Firing rate (bsl-normalized in %) ns ** WM acc 1-0 load 1-3 -10 0 10 beta *** Pref 1-0 stim on stim off 0 0.5 1 1.5 2 2.5 Time (s) 0 50 100 150 FR (bsl-normalized in %) remembered forgotten ** c o n f L T M a c c 1 c o n f : a c c 1 Predictors -50 0 50 100 beta ** *** *** c o n f L T M a c c 1 a r e a H c o n f : a c c 1 c o n f : a r e a H a c c 1 : a r e a H c o n f : a c c 1 : a r e a H Predictors -50 0 50 100 beta ns ns ns ns * ** ** a b d e c c o n f L T M a c c 1 c o n f : a c c 1 Predictors -50 0 50 100 ns ns ns Rem Forg LTM -100 0 100 200 300 FR (bsl-normalized in %) High confidence * Rem Forg LTM -100 0 100 200 300 FR (bsl-normalized in %) Low confidence ns Hippocampus Rem Forg LTM -100 0 100 200 300 FR (bsl-normalized in %) High confidence ns Rem Forg LTM -100 0 100 200 300 FR (bsl-normalized in %) Low confidence ns Amygdala 0 0.5 1 1.5 2 2.5 Time (s) 0 50 100 150 FR (bsl-normalized in %) c o n f L T M a c c 1 a r e a H c o n f : a c c 1 c o n f : a r e a H a c c 1 : a r e a H c o n f : a c c 1 : a r e a H Predictors -50 0 50 100 beta Non-preferred (Hippo + Amy) ns ns ns ns ns ns ns c o n f L T M a c c 1 a r e a H c o n f : a c c 1 c o n f : a r e a H a c c 1 : a r e a H c o n f : a c c 1 : a r e a H Predictors -50 0 50 100 beta Encoding (Hippo + Amy) ns ns ns ns ns ns ns g h Hippocampus Amygdala Hippocampus Amygdala f Hippocampus + Amygdala 5 10 15 20 25 # cells both MS &amp; Cat 0 50 100 150 counts 0 20 beta 0 20 beta ns ** c o n f o l d 1 c o n f : o l d 1 Predictors -10 0 10 20 beta ns ns ns -0.5 0 0.5 1 1.5 2 Time (s) 0 100 200 300 Trials (re-ordered) spike raster -0.5 0 0.5 1 1.5 2 2 4 6 8 10 Firing rate (Hz) Familiar (old) Novel (new) stim on a b c Old New -200 0 200 400 600 FR (bsl-normalized in %) ns Trial type e FS (old &gt; new) NS (new &gt; old) WM FR High-Low Predictors -100 0 100 LTM FR (%) High Low LTM confidence 0.4 0.5 0.6 0.7 0.8 AUC ** ns d f WM FR High-Low -100 0 100 LTM FR (%) MS Cat 20 84 33</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .Figure 2 .</head><label>12</label><figDesc>Figure 1. Experimental design and behavioral analysis. (a) The study contained a WM part (top) and a subsequent LTM recognition part (bottom). In the WM task, patients had to encode either one (load 1) or three (load 3) pictures in their WM and to maintain these items until a probe picture appeared a few seconds later. Their task was to indicate whether the probe was part of the encoded items in a given trial or not. All encoding pictures were novel and drawn from five different picture categories. In the LTM task, occurring after a 10-30 min break, patients had to answer whether each presented item on the screen was old (i.e., seen in the previous WM task) or new while indicating their confidence in their response. (b) We recorded single neuron activity from the hippocampus and the amygdala of 41 patients across 48 sessions. Each dot is a patient. (c,d) WM behavior. Patients performed (c) more accurate and (d) faster in load 1</figDesc><graphic coords="16,72.00,104.70,465.39,371.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. Relationship between WM maintenance activity and LTM formation. (a) Mixed-effects model using the FR obtained during the WM maintenance period in correct and preferred trials of all category cells across both regions, modelling confidence, subsequent LTM accuracy (remembered vs forgotten), area, and their interactions as fixed effects and neuron ID nested into patient ID as random intercepts. We found significant modulations of FR by interactions of confidence and LTM accuracy with area, suggesting differences in FR modulations by LTM accuracy and confidence per area. (b) Mixed-effects GLM results separately for the hippocampus (left) and the amygdala (right). Only in the hippocampus, we observed that persistent activity during the WM maintenance period predicted later LTM accuracy as well as confidence. (c,d) Comparison of FRs during the maintenance period between later remembered and forgotten images, separately for high (left) and low confidence trials (right) for category neurons from (c) the hippocampus and (d) the amygdala. Statistics are permutationbased t-tests, each dot is a neuron. FRs differed significantly between remembered and forgotten images in the hippocampus for high but not low confidence trials. (e,f) Timeresolved FR differences between later high-confident remembered and forgotten trials in (e) the hippocampus and (f) the amygdala for the maintenance period. FR differences between remembered and forgotten trials in the hippocampus were strongest in the first section of the WM delay period (0 -650 ms). Cluster-based permutation t-test. Colored areas represent ± s.e.m. t=0 marks the onset of the maintenance period. (g) Mixed-effects model results using the WM maintenance period FRs of non-preferred trials across all category neurons from both regions. (h) Mixed-effects model results using the FRs during the first picture presentation (encoding 1; 0-2 s after picture onset; preferred images and correct trials only) across all category neurons from both regions. In (a,b,g,h) error bars represent standard errors of the coefficients. Betas are shown in units of baselinenormalized FRs (percent change to baseline, -900 --300 ms before first picture onset). In (c,d) center lines represent mean ± s.e.m. * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, ns = not significant.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Relationship between memory-selective and category-selective neurons in the hippocampus. (a) Example of a memory-selective cell that had significantly higher FRs during correct old than new trials in the LTM recognition task. Colored areas in the PSTH plot (top) represent ± s.e.m. t=0 is stimulus onset. (b) ROC analysis comparing neuronal response of MS cells between new and old trials separately for low and high confidence. AUC was significantly higher for high than low confidence trials. Permutationbased t-test. Each dot is a neuron. (c) Null distribution of randomly selecting the same number of cells from the entire hippocampal population as category neurons for 1000 times and determining the overlap with MS cells. The overlap between category cells and MS cells (red bar) was not significantly higher than expected by chance. (d) Top: Mixedeffects GLM model testing for a relationship between FR of category neurons and confidence or familiarity ("old1-0"). FR is estimated during picture presentation in the LTM task and only trials of the preferred category of a given cell are used. Bottom: Permutation-based t-test comparing FRs of category neurons during picture presentation between old and new items (preferred category only). Category neurons neither coded for familiarity nor novelty in the LTM task. (e) Response of familiarity-selective (FS) MS cells during familiar trials in the LTM task was stronger if maintenance activity for the same image was high during WM maintenance. Mixed-effects GLM. Top: Beta extracted from GLM result. Bottom: Distribution of FR differences between high and low maintenance trials. Each dot is a FS-category cell pair (n = 76). (f) Same as (e), but for</figDesc><graphic coords="22,72.00,72.00,468.00,208.65" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc>used LTM accuracy (2 levels, correct (remembered)/forgotten (wrong), categorical), LTM confidence (3 levels, high/medium/low, continuous), and area (2 levels, hippocampus / amygdala, categorical) as fixed effects and neuronID nested into patientID as random intercepts. 𝐹𝑅 ~ 1 + 𝑎𝑐𝑐 * 𝑐𝑜𝑛𝑓 * 𝑎𝑟𝑒𝑎 + (1 | 𝑝𝑎𝑡𝑖𝑒𝑛𝑡𝐼𝐷) + (1 | 𝑝𝑎𝑡𝑖𝑒𝑛𝑡𝐼𝐷: 𝑛𝑒𝑢𝑟𝑜𝑛𝐼𝐷)</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><graphic coords="18,72.00,72.00,467.54,389.25" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>The copyright holder for this preprint (which this version posted July 16, 2024. ; https://doi.org/10.1101/2024.07.15.603630 doi: bioRxiv preprint</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgments</head><p>We thank the staff and physicians of the <rs type="affiliation">Epilepsy Monitoring Unit at Cedars-Sinai Medical Center</rs> for assistance, all patients and their families for their participation, <rs type="person">Michael Kyzar</rs>, <rs type="person">Nand Chandravadia</rs>, <rs type="person">Andrea Schjetnan</rs>, and <rs type="person">Ian Reucroft</rs> for spike sorting, data management, and data acquisition, <rs type="person">Matthew Chen</rs> for behavioral prototyping, and <rs type="person">Chrystal M. Reed</rs> and <rs type="person">Jeffrey Chung</rs> for patient care. This work was supported by the <rs type="funder">National Institute of Health</rs> (<rs type="grantNumber">U01NS117839</rs> to U.R.), a Postdoctoral Fellowship by the <rs type="funder">German Academy of Sciences Leopoldina</rs> (to J.D.) and a Postdoctoral Award by the <rs type="funder">Center for Neural Science and Medicine at Cedars-Sinai</rs> (to J.D.).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_WsZFnTG">
+					<idno type="grant-number">U01NS117839</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of interests</head><p>The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>Conceptualization, J.D., J.K. and U.R.; Writing -Original Draft, J.D., J.K., and U.R..; Writing -Review &amp; Editing, all authors. Investigation: J.D., J.K., Y.S.; Formal analysis: J.D. and U.R.; Methodology, J.D., J.K., and U.R.; Funding Acquisition, Resources, and Supervision, J.D., U.R. and A.N.M.; Performed surgery, A.N.M., T.A.V., and W.A.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>STAR Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Resource availability</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Lead Contact and Materials Availability</head><p>Further information and requests for resources should be directed to the Lead Contact, Ueli Rutishauser (ueli.rutishauser@cshs.org).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data and Code Availability</head><p>Data will be made available publicly upon acceptance in the NWB format, similar to DANDI #673 (which contains only the WM part; we will add the LTM part). Example code will accompany the data release.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experimental Model and Study Participant Details</head><p>41 patients (48 sessions; 1 binary; 20 females; 20 males; age: 39.9 ± 12.9 years; Table <ref type="table">S1</ref>; note of these, 38 sessions are also included in <ref type="bibr" target="#b12">(Daume et al. 2024</ref>) and 10 were added here), undergoing invasive monitoring to assess treatment options for drugresistant epilepsy, participated in the study. Two patients with task performance lower than 55% correct in either the WM or the LTM task were excluded from further analyses (see Table <ref type="table">S1</ref>). All patients had Behnke-Fried hybrid electrodes (AdTech Inc.) implanted for intracranial seizure monitoring, gave their informed consent, and participated voluntarily. This study was part of an NIH Brain consortium between three institutions <ref type="bibr">(Cedars-Sinai Medical Center, Toronto Western Hospital, and Johns Hopkins Hospital)</ref> and approved by the Institutional Review Board of the institution at which the patient was enrolled. Electrode localization was performed using a pre-operative MRI together with either MRI or CT post-operative images and Freesurfer as previously described <ref type="bibr" target="#b29">(Minxha et al. 2020)</ref>. Electrode positions are plotted on the CITI168 Atlas Brain <ref type="bibr" target="#b47">(Tyszka and Pauli 2016)</ref> in MNI152 coordinates for the sole purpose of visualization (Fig. <ref type="figure">1b</ref>). Coordinates</p><p><ref type="url" target="http://creativecommons.org/licenses/by-nc/4.0/">.  CC-BY-NC 4.0 International license</ref> available under a was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made The copyright holder for this preprint (which this version posted July 16, 2024. ; <ref type="url" target="https://doi.org/10.1101/2024.07.15.603630">https://doi.org/10.1101/2024.07.15.603630</ref> doi: bioRxiv preprint</p><p>After a brief delay (lasting 10 -30min), patients completed a LTM recognition task. During this task, 400 images were shown one at a time. 200 of these images were new (not used in the WM task), whereas 200 were old (previously shown in the WM task). Each trial started with a fixation cross (Fig. <ref type="figure">1a</ref>, bottom), followed by a single image for which the subject was asked to decide whether they had seen this image before (during the WM task) and to indicate the confidence in their response (sure, unsure, guessing). The image stayed on the screen until a response was given (no timeout). The 'new' images (foils) were chosen from the same 5 visual categories as the 'old' images. Note that due to this design, solving the recognition memory task required remembering the specific stimuli seen because the new images used were similar to the old images.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Quantification and Statistical Analysis</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spike sorting</head><p>For each hybrid depth electrode, we recorded the broadband LFP signal between 0.1 and 8,000 Hz at a sampling rate of 32 kHz (ATLAS system, Neuralynx Inc.; Cedars-Sinai Medical Center and Toronto Western Hospital) or 30 kHz (Blackrock Neurotech Inc.; Johns Hopkins Hospital) from a total of eight microwires. All recordings were locally referenced within each recording site by using either one of the eight available micro channels or a dedicated reference channel with lower impedance provided in the bundle, especially when all channels contained recordings of neuronal spiking. We used the semiautomated template-matching algorithm OSort (version: 4.1) <ref type="bibr" target="#b40">(Rutishauser et al. 2006</ref>) to detect and sort spikes from putative single neurons in each wire. Spikes were detected after bandpass filtering the raw signal in the 300 -3,000 Hz band (see Fig. <ref type="figure">S2</ref> for single cell quality metrics). The two tasks (WM and LTM) were acquired in a single recording and all neurons were jointly sorted for both tasks. In total, we isolated 950 neurons across both areas of the MTL. Neurons with a firing rate lower than 0.1 Hz in either the WM or the LTM tasks were excluded from analysis (67 neurons (7.1%)).</p><p>Analyses are based on 351 isolated neurons in the hippocampus and 532 in the amygdala (a total of 883 neurons across both areas).</p><p><ref type="url" target="http://creativecommons.org/licenses/by-nc/4.0/">.  CC-BY-NC 4.0 International license</ref> available under a was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made The copyright holder for this preprint (which this version posted July 16, 2024. ; <ref type="url" target="https://doi.org/10.1101/2024.07.15.603630">https://doi.org/10.1101/2024.07.15.603630</ref> doi: bioRxiv preprint</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Interaction between simultaneously recorded category-and memory-selective neurons</head><p>We determined whether MS neurons were more active during LTM retrieval of a familiar picture when the persistent activity of a simultaneously recorded category-selective neuron for that same picture was also high during the earlier WM maintenance period in the same session. To do so, we median-split the FRs of each category neuron during the maintenance period of correct trials that contained a preferred picture later tested in the LTM task into low and high FR trials (separately for load 1 and 3 trials to avoid a bias in FRs across loads). We then tested FRs of simultaneously recorded MS cells during LTM retrieval (determined during 0.2-1.2s after picture onset) between items that have been previously maintained with high vs low persistent activity. For that we used a mixedeffects GLM with Maintenance FR (2 levels, high vs low, categorical) as fixed effect and neuronID nested into patientID as random intercept.</p><formula xml:id="formula_0">𝐹𝑅 !"#$%"&amp;'( ~ 1 + 𝑀𝑎𝑖𝑛𝑡. 𝐹𝑅 + (1 | 𝑝𝑎𝑡𝑖𝑒𝑛𝑡𝐼𝐷) + (1 | 𝑝𝑎𝑡𝑖𝑒𝑛𝑡𝐼𝐷: 𝑛𝑒𝑢𝑟𝑜𝑛𝐼𝐷)</formula><p>We performed this analysis separately for familiarity-selective (old &gt; new) and noveltyselective (new &gt; old) cells.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics</head><p>For all statistical tests, we use (cluster-based) non-parametric permutation tests (statcond.m as implemented in EEGLab, using option 'perm', or ft_freqstatistics.m in FieldTrip), i.e., tests that do not make assumptions about the underlying distributions, or mixed-effects GLMs (fitglme.m in MATLAB) to assess statistical differences between conditions. Before each test, we removed neurons that differed ±3 SD from the mean across all neurons and all tested conditions. In the permutation-based tests, random permutations of condition labels were performed to estimate an underlying null distribution, which was then used to assess the statistical significance of the effect. All permutations statistics used 10,000 permutations, and t-tests were tested two-sided unless stated otherwise. The corresponding t estimates, which are computed based on a normal distribution, are provided as reference only. Cluster-based permutation statistics were performed as implemented in FieldTrip <ref type="bibr" target="#b28">(Maris and Oostenveld 2007)</ref> with 10,000</p><p><ref type="url" target="http://creativecommons.org/licenses/by-nc/4.0/">.  CC-BY-NC 4.0 International license</ref> available under a was not certified by peer review) is the author/funder, who has granted bioRxiv a license to display the preprint in perpetuity. It is made The copyright holder for this preprint (which this version posted July 16, 2024. ; <ref type="url" target="https://doi.org/10.1101/2024.07.15.603630">https://doi.org/10.1101/2024.07.15.603630</ref> doi: bioRxiv preprint</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Human Memory: A Proposed System and its Control Processes</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Atkinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Shiffrin</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0079-7421(08)60422-3</idno>
+		<ptr target="https://doi.org/10.1016/s0079-7421(08)60422-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychol Learn Motiv</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="89" to="195" />
+			<date type="published" when="1968">1968</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Working Memory-Related Hippocampal Deactivation Interferes with Long-Term Memory Formation</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Elger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fell</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.5277-08.2009</idno>
+		<ptr target="https://doi.org/10.1523/jneurosci.5277-08.2009" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="1052" to="1060" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">a) Cross-frequency coupling supports multiitem working memory in the human hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Henseler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jensen</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0911531107</idno>
+		<ptr target="https://doi.org/10.1073/pnas.0911531107" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc National Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="3228" to="3233" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Electrophysiological signature of working and longterm memory interaction in the human hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lenz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Haupt</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1460-9568.2009.07041.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1460-9568.2009.07041.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="177" to="188" />
+			<date type="published" when="2010">2010b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Interaction of Working Memory and Long-Term Memory in the Medial Temporal Lobe</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Schmitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Weinreich</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhn045</idno>
+		<ptr target="https://doi.org/10.1093/cercor/bhn045" />
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="2868" to="2878" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Working Memory: Theories, Models, and Controversies</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Baddeley</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev-psych-120710-100422</idno>
+		<ptr target="https://doi.org/10.1146/annurev-psych-120710-100422" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychology</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="1" to="29" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Working memory: looking back and looking forward</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Baddeley</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn1201</idno>
+		<ptr target="https://doi.org/10.1038/nrn1201" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="829" to="839" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Concept neurons in the human medial temporal lobe flexibly represent abstract relations between concepts</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bausch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Niediek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Reber</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-021-26327-3</idno>
+		<ptr target="https://doi.org/10.1038/s41467-021-26327-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat Commun</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">6164</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Dorsolateral Prefrontal Cortex Promotes Long-Term Memory Formation through Its Role in Working Memory Organization</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Blumenfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ranganath</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.2353-05.2006</idno>
+		<ptr target="https://doi.org/10.1523/jneurosci.2353-05.2006" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="916" to="925" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Persistent hippocampal neural firing and hippocampalcortical coupling predict verbal working memory load</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Boran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fedele</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Klaver</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/sciadv.aav3687</idno>
+		<ptr target="https://doi.org/10.1126/sciadv.aav3687" />
+	</analytic>
+	<monogr>
+		<title level="j">Sci Adv</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">3687</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Matching patterns of activity in primate prefrontal area 8a and parietal area 7ip neurons during a spatial working memory task</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Chafee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Goldman-Rakic</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/jn.1998.79.6.2919</idno>
+		<ptr target="https://doi.org/10.1152/jn.1998.79.6.2919" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="2919" to="2940" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Phase-Amplitude Coupling and Long-Range Phase Synchronization Reveal Frontotemporal Interactions during Visual Working Memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daume</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gruber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Engel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Friese</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.2130-16.2017</idno>
+		<ptr target="https://doi.org/10.1523/jneurosci.2130-16.2017" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="313" to="322" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Control of working memory by phaseamplitude coupling of human hippocampal neurons</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Daume</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kamiński</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Agp</forename><surname>Schjetnan</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41586-024-07309-z</idno>
+		<ptr target="https://doi.org/10.1038/s41586-024-07309-z" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">When Keeping in Mind Supports Later Bringing to Mind: Neural Markers of Phonological Rehearsal Predict Subsequent Remembering</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Davachi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Maril</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/089892901753294356</idno>
+		<ptr target="https://doi.org/10.1162/089892901753294356" />
+	</analytic>
+	<monogr>
+		<title level="j">J Cogn Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1059" to="1070" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Visual working memory buffers information retrieved from visual long-term memory</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Fukuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Woodman</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1617874114</idno>
+		<ptr target="https://doi.org/10.1073/pnas.1617874114" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc National Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="page" from="5306" to="5311" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Mnemonic coding of visual space in the monkey&apos;s dorsolateral prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Funahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Bruce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Goldman-Rakic</surname></persName>
+		</author>
+		<idno type="DOI">10.1152/jn.1989.61.2.331</idno>
+		<ptr target="https://doi.org/10.1152/jn.1989.61.2.331" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="331" to="349" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">The effect of working memory maintenance on long-term memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Hartshorne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Makovski</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/s13421-019-00908-6</idno>
+		<ptr target="https://doi.org/10.3758/s13421-019-00908-6" />
+	</analytic>
+	<monogr>
+		<title level="j">Mem Cogn</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="749" to="763" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Recruitment of long-lasting and protein kinase A-dependent longterm potentiation in the CA1 region of hippocampus requires repeated tetanization</title>
+		<author>
+			<persName><forename type="first">Do ;</forename><surname>Hebb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.1.1.74</idno>
+		<ptr target="https://doi.org/10.1101/lm.1.1.74" />
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="74" to="82" />
+			<date type="published" when="1949">1949. 1994</date>
+			<publisher>Wiley</publisher>
+		</imprint>
+	</monogr>
+	<note>The Organization of Behavior: A Neuropsychological Theory</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Working memory, long-term memory, and medial temporal lobe function</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jeneson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.024018.111</idno>
+		<ptr target="https://doi.org/10.1101/lm.024018.111" />
+	</analytic>
+	<monogr>
+		<title level="j">Learn Memory</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="15" to="25" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Physiologically realistic formation of autoassociative memory in networks with theta/gamma oscillations: role of fast NMDA channels</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Idiart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Lisman</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.3.2-3.243</idno>
+		<ptr target="https://doi.org/10.1101/lm.3.2-3.243" />
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="243" to="256" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Theta/gamma networks with slow NMDA channels learn sequences and encode episodic memory: role of NMDA channels in recall</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Lisman</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.3.2-3.264</idno>
+		<ptr target="https://doi.org/10.1101/lm.3.2-3.264" />
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="264" to="278" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Between persistently active and activity-silent frameworks: novel vistas on the cellular basis of working memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kamiński</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rutishauser</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/nyas.14213</idno>
+		<ptr target="https://doi.org/10.1111/nyas.14213" />
+	</analytic>
+	<monogr>
+		<title level="j">Ann Ny Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">1464</biblScope>
+			<biblScope unit="page" from="64" to="75" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Persistently active neurons in human medial frontal and medial temporal lobe support working memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kamiński</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sullivan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Chung</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.4509</idno>
+		<ptr target="https://doi.org/10.1038/nn.4509" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="590" to="601" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Working memory maintenance contributes to long-term memory formation: Evidence from slow event-related brain potentials</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Khader</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ranganath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Seemüller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rösler</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/cabn.7.3.212</idno>
+		<ptr target="https://doi.org/10.3758/cabn.7.3.212" />
+	</analytic>
+	<monogr>
+		<title level="j">Cogn, Affect, Behav Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="212" to="224" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Theta and alpha oscillations during workingmemory maintenance predict successful long-term memory encoding</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Khader</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Jost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ranganath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rösler</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neulet.2009.11.028</idno>
+		<ptr target="https://doi.org/10.1016/j.neulet.2009.11.028" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Lett</title>
+		<imprint>
+			<biblScope unit="volume">468</biblScope>
+			<biblScope unit="page" from="339" to="343" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Persistent Single-Neuron Activity during Working Memory in the Human Medial Temporal Lobe</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kornblith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">Q</forename><surname>Quiroga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Koch</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cub.2017.02.013</idno>
+		<ptr target="https://doi.org/10.1016/j.cub.2017.02.013" />
+	</analytic>
+	<monogr>
+		<title level="j">Curr Biol</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="1026" to="1032" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Rhythmic Working Memory Activation in the Human Hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Leszczyński</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Axmacher</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.celrep.2015.09.081</idno>
+		<ptr target="https://doi.org/10.1016/j.celrep.2015.09.081" />
+	</analytic>
+	<monogr>
+		<title level="j">Cell Reports</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1272" to="1282" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Medial Temporal Lobe Coding of Item and Spatial Information during Relational Binding in Working Memory</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Libby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Hannula</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ranganath</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.0655-14.2014</idno>
+		<ptr target="https://doi.org/10.1523/jneurosci.0655-14.2014" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="14233" to="14242" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Nonparametric statistical testing of EEG-and MEG-data</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Maris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Oostenveld</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jneumeth.2007.03.024</idno>
+		<ptr target="https://doi.org/10.1016/j.jneumeth.2007.03.024" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci Meth</title>
+		<imprint>
+			<biblScope unit="volume">164</biblScope>
+			<biblScope unit="page" from="177" to="190" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Flexible recruitment of memory-based choice representations by the human medial frontal cortex</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Minxha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Adolphs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.aba3313</idno>
+		<ptr target="https://doi.org/10.1126/science.aba3313" />
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">368</biblScope>
+			<biblScope unit="page">3313</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Working memory and long-term memory for faces: Evidence from fMRI and global amnesia for involvement of the medial temporal lobes</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Nichols</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Verfaellie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jde</forename><surname>Gabrieli</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20190</idno>
+		<ptr target="https://doi.org/10.1002/hipo.20190" />
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="604" to="616" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Opening Questions in Visual Working Memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Nobre</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn_a_01920</idno>
+		<ptr target="https://doi.org/10.1162/jocn_a_01920" />
+	</analytic>
+	<monogr>
+		<title level="j">J Cogn Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="49" to="59" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">The right hippocampus participates in shortterm memory maintenance of object-location associations</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Piekema</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rpc</forename><surname>Kessels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Mars</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2006.06.035</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2006.06.035" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="374" to="382" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Explicit Encoding of Multimodal Percepts by Single Neurons in the Human Brain</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">Q</forename><surname>Quiroga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kraskov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Koch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fried</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cub.2009.06.060</idno>
+		<ptr target="https://doi.org/10.1016/j.cub.2009.06.060" />
+	</analytic>
+	<monogr>
+		<title level="j">Curr Biol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1308" to="1313" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Invariant visual representation by single neurons in the human brain</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">Q</forename><surname>Quiroga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Reddy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kreiman</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature03687</idno>
+		<ptr target="https://doi.org/10.1038/nature03687" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">435</biblScope>
+			<biblScope unit="page" from="1102" to="1107" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Selective representation of relevant information by neurons in the primate prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rainer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">F</forename><surname>Asaad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Miller</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/31235</idno>
+		<ptr target="https://doi.org/10.1038/31235" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">393</biblScope>
+			<biblScope unit="page" from="577" to="579" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Working Memory Maintenance Contributes to Long-term Memory Formation: Neural and Behavioral Evidence</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ranganath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">X</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Brozinsky</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/0898929054475118</idno>
+		<ptr target="https://doi.org/10.1162/0898929054475118" />
+	</analytic>
+	<monogr>
+		<title level="j">J Cognitive Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="994" to="1010" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Reactivation of latent working memories with transcranial magnetic stimulation</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Rose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Larocque</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Riggall</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.aah7011</idno>
+		<ptr target="https://doi.org/10.1126/science.aah7011" />
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">354</biblScope>
+			<biblScope unit="page" from="1136" to="1139" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">The Architecture of Human Memory: Insights from Human Single-Neuron Recordings</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rutishauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Reddy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Mormann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sarnthein</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.1648-20.2020</idno>
+		<ptr target="https://doi.org/10.1523/jneurosci.1648-20.2020" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="883" to="890" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Activity of human hippocampal and amygdala neurons during retrieval of declarative memories</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rutishauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Schuman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Mamelak</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0706015105</idno>
+		<ptr target="https://doi.org/10.1073/pnas.0706015105" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc National Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="329" to="334" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Online detection and sorting of extracellularly recorded action potentials in human medial temporal lobe recordings, in vivo</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rutishauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Schuman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Mamelak</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jneumeth.2005.12.033</idno>
+		<ptr target="https://doi.org/10.1016/j.jneumeth.2005.12.033" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci Meth</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="page" from="204" to="224" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Representation of retrieval confidence by single neurons in the human medial temporal lobe</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Rutishauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Koroma</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.4041</idno>
+		<ptr target="https://doi.org/10.1038/nn.4041" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="1041" to="1050" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Persistence of Parahippocampal Representation in the Absence of Stimulus Input Enhances Long-Term Encoding: A Functional Magnetic Resonance Imaging Study of Subsequent Memory after a Delayed Match-to-Sample Task</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Schon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Lopresti</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.3807-04</idno>
+		<ptr target="https://doi.org/10.1523/jneurosci.3807-04" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="11088" to="11097" />
+			<date type="published" when="2004">2004. 2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Time to process information in working memory improves episodic memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Souza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Oberauer</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jml.2017.07.002</idno>
+		<ptr target="https://doi.org/10.1016/j.jml.2017.07.002" />
+	</analytic>
+	<monogr>
+		<title level="j">J Mem Lang</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="155" to="167" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Memory systems of the brain: A brief history and current perspective</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nlm.2004.06.005</idno>
+		<ptr target="https://doi.org/10.1016/j.nlm.2004.06.005" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="171" to="177" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">The Medial Temporal Lobe</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Cel</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Clark</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev.neuro.27.070203.144130</idno>
+		<ptr target="https://doi.org/10.1146/annurev.neuro.27.070203.144130" />
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="279" to="306" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Activity-silent&quot; working memory in prefrontal cortex: a dynamic coding framework</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Stokes</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tics.2015.05.004</idno>
+		<ptr target="https://doi.org/10.1016/j.tics.2015.05.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn Sci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="394" to="405" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">In vivo delineation of subdivisions of the human amygdaloid complex in a high-resolution group template</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Tyszka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Pauli</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.23289</idno>
+		<ptr target="https://doi.org/10.1002/hbm.23289" />
+	</analytic>
+	<monogr>
+		<title level="j">Hum Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="3979" to="3998" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Dynamic hidden states underlying working-memory-guided behavior</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Wolff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jochim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Akyürek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Stokes</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.4546</idno>
+		<ptr target="https://doi.org/10.1038/nn.4546" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="864" to="871" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

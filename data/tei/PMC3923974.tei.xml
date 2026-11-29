@@ -1,0 +1,1227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">An automated maze task for assessing hippocampus-sensitive memory in mice</title>
+				<funder ref="#_pZTSkb2">
+					<orgName type="full">Telos Discovery Systems (Lafayette, IN, USA</orgName>
+				</funder>
+				<funder ref="#_5P4DNAr">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2013-12-12">12 December 2013</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Elsa</forename><forename type="middle">Y</forename><surname>Pioli</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Lilly Centre for Cognitive Neuroscience</orgName>
+								<orgName type="institution" key="instit1">Eli Lilly &amp; Co Ltd</orgName>
+								<orgName type="institution" key="instit2">Erl Wood Manor</orgName>
+								<address>
+									<settlement>Windlesham</settlement>
+									<region>Surrey</region>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Animal Sciences</orgName>
+								<orgName type="institution">Purdue University</orgName>
+								<address>
+									<settlement>West Lafayette</settlement>
+									<region>IN</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Brianna</forename><forename type="middle">N</forename><surname>Gaskill</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Animal Sciences</orgName>
+								<orgName type="institution">Purdue University</orgName>
+								<address>
+									<settlement>West Lafayette</settlement>
+									<region>IN</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Gary</forename><surname>Gilmour</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Lilly Centre for Cognitive Neuroscience</orgName>
+								<orgName type="institution" key="instit1">Eli Lilly &amp; Co Ltd</orgName>
+								<orgName type="institution" key="instit2">Erl Wood Manor</orgName>
+								<address>
+									<settlement>Windlesham</settlement>
+									<region>Surrey</region>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mark</forename><forename type="middle">D</forename><surname>Tricklebank</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Lilly Centre for Cognitive Neuroscience</orgName>
+								<orgName type="institution" key="instit1">Eli Lilly &amp; Co Ltd</orgName>
+								<orgName type="institution" key="instit2">Erl Wood Manor</orgName>
+								<address>
+									<settlement>Windlesham</settlement>
+									<region>Surrey</region>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Sophie</forename><forename type="middle">L</forename><surname>Dix</surname></persName>
+							<email>sophie@lilly.com</email>
+							<affiliation key="aff0">
+								<orgName type="laboratory">Lilly Centre for Cognitive Neuroscience</orgName>
+								<orgName type="institution" key="instit1">Eli Lilly &amp; Co Ltd</orgName>
+								<orgName type="institution" key="instit2">Erl Wood Manor</orgName>
+								<address>
+									<settlement>Windlesham</settlement>
+									<region>Surrey</region>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">David</forename><surname>Bannerman</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University of Oxford</orgName>
+								<address>
+									<addrLine>South Parks Road</addrLine>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Lilly Centre for Cognitive Neuroscience</orgName>
+								<orgName type="institution" key="instit1">Eli Lilly &amp; Co Ltd</orgName>
+								<orgName type="institution" key="instit2">Erl Wood Manor</orgName>
+								<address>
+									<settlement>Windlesham</settlement>
+									<region>Surrey, UK</region>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joseph</forename><forename type="middle">P</forename><surname>Garner</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department" key="dep1">Department of Comparative Medicine</orgName>
+								<orgName type="department" key="dep2">Department of Psychiatry and Behavioral Sciences</orgName>
+								<orgName type="institution">Stanford University</orgName>
+								<address>
+									<addrLine>287 Campus Drive</addrLine>
+									<postCode>94305-5410</postCode>
+									<settlement>Stanford</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">An automated maze task for assessing hippocampus-sensitive memory in mice</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2013-12-12">12 December 2013</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">E564052FA3CAD80CE6721804100B885E</idno>
+					<idno type="DOI">10.1016/j.bbr.2013.12.009</idno>
+					<note type="submission">Received 24 July 2013 Received in revised form 26 November 2013 Accepted 3 December 2013</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>Automated Hippocampus Maze Mouse</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,42.73,307.23,82.70,5.13">h i g h l i g h t s</p><p coords="1,42.33,324.91,324.12,8.63">• Alternation procedures in rodents are highly sensitive to manipulations of the hippocampus.</p><p coords="1,42.33,334.47,321.35,8.63">• However as they require hand testing, they are low throughput and stressful for the animal.</p><p coords="1,42.33,344.04,289.16,8.63">• An automated maze was developed for assessing alternation performance in mice.</p><p coords="1,42.33,353.60,327.28,8.63">• Alternation performance was shown to be impaired in mice with lesions to the hippocampus.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="595.3" lry="793.7"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1." coords="1,312.22,625.76,63.32,7.52">Introduction</head><p coords="1,324.18,646.68,239.59,7.52;1,312.22,657.14,251.54,7.53;1,312.22,667.60,106.41,7.53;1,444.55,667.60,119.21,7.52;1,312.22,678.06,121.70,7.53;1,445.83,678.06,117.93,7.52;1,312.22,688.52,251.55,7.53;1,312.22,698.98,251.54,7.53;1,312.22,709.44,112.47,7.53;1,436.30,709.45,3.18,7.52">The discrete trial rewarded alternation task has been widely used to study hippocampal function. The task is sensitive to lesions of the hippocampus <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref> and to subtle manipulations of hippocampal synaptic plasticity <ref type="bibr" target="#b3">[4]</ref>. Performance is relatively stable across repeated test sessions, hence the task is suitable for longitudinal designs such as those used to track progression of neurodegenerative pathology <ref type="bibr" target="#b4">[5]</ref>.</p><p coords="2,43.88,56.56,239.59,7.52;2,31.92,67.02,176.25,7.52;2,226.20,67.02,57.26,7.52;2,31.92,77.48,251.54,7.52;2,31.92,87.94,251.54,7.52;2,31.92,98.40,251.55,7.52;2,31.92,108.86,251.54,7.52;2,31.92,119.33,251.55,7.52;2,31.92,129.79,251.54,7.52;2,31.92,140.25,251.54,7.52;2,31.92,150.71,251.54,7.52;2,31.92,161.17,251.54,7.52;2,31.92,171.63,251.54,7.52;2,31.92,182.09,124.52,7.52;2,174.78,182.09,108.68,7.52;2,31.92,192.55,251.55,7.52;2,31.92,203.01,170.10,7.52">Alternation paradigms in rodents are based on win-shift behaviour that may reflect foraging in the wild <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b6">7]</ref>. In the T-maze discrete trial rewarded alternation task, each trial consists of a sample run and a choice run. In the sample run, the mouse can only enter one of two goal arms to obtain a reward as the other arm is blocked. In the choice run, the mouse is allowed a free choice of either arm, but only the previously non-visited arm is baited (i.e. alternation is rewarded). One potential concern with maze protocols such as this is that they are manually run: the mouse is removed from the maze and returned to either the start box or a holding cage after each run. This intensive handling could alter the affective state of the mouse, producing effects on stress, anxiety and arousal that may alter cognitive performance <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b8">9]</ref>. In addition, hand-run tasks are labour-intensive and therefore unsuitable for high-throughput studies such as those used in drug discovery.</p><p coords="2,43.88,213.47,239.59,7.52;2,31.92,223.93,251.54,7.52;2,31.92,234.39,251.55,7.52;2,31.92,244.85,251.55,7.52;2,31.92,255.32,251.54,7.52;2,31.92,265.78,251.55,7.52;2,31.92,276.24,251.55,7.52;2,31.92,286.70,251.55,7.52;2,31.92,297.16,251.55,7.52;2,31.92,307.62,230.98,7.52;2,279.97,307.62,3.50,7.52;2,31.92,318.08,251.55,7.52;2,31.92,328.54,151.83,7.52;2,201.13,328.54,82.33,7.52;2,31.92,339.00,251.55,7.52;2,31.92,349.46,251.54,7.52;2,31.92,359.92,251.55,7.52;2,31.92,370.38,76.28,7.52;2,138.19,370.38,3.99,7.52">Decreasing the level of human intervention would allow alternation performance to be assessed without the confound of stress and anxiety induced by handling. Previous attempts to develop alternation procedures that do not require human intervention have often resulted in a loss of hippocampal sensitivity. For example, in a continuous alternation procedure in a T-maze, in which the goal arms were connected to the start arm, complete bilateral hippocampal lesions had no effect on alternation performance. However, the requirement of the hippocampus was re-instated if the experimenter manually added a delay between trials <ref type="bibr" target="#b9">[10]</ref>. Attempts have also been made to develop non-match or match to sample paradigms in operant boxes <ref type="bibr" target="#b10">[11]</ref>. Unfortunately, sensitivity of these tests to hippocampal lesions in rats has proved difficult to confirm as animals may use alternative strategies to solve the tasks other than those requiring hippocampus-sensitive short-term memory <ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref>.</p><p coords="2,43.88,380.84,239.59,7.52;2,31.92,391.31,251.55,7.52;2,31.92,401.77,191.27,7.52;2,240.84,401.77,42.63,7.52;2,31.92,412.23,251.55,7.52;2,31.92,422.69,251.54,7.52;2,31.92,433.15,251.55,7.52;2,31.92,443.61,251.55,7.52;2,31.92,454.07,251.55,7.52;2,31.92,464.53,93.75,7.52">A mouse automated modular maze apparatus, with independently computer controlled doors connecting the different compartments of the maze, has been developed <ref type="bibr" target="#b15">[16]</ref>. Mice can run through the maze without any human intervention, hence eliminating the stress induced by handling. As the maze is fully automated, it can be run during the night when mice are most active. The purpose of this study was to establish an automated rewarded alternation paradigm and test whether it was sensitive to hippocampal damage.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2." coords="2,31.92,490.93,104.00,7.52">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1." coords="2,31.92,511.85,47.72,7.52">Subjects</head><p coords="2,43.88,532.78,239.59,7.52;2,31.92,543.24,251.55,7.52;2,31.92,553.70,92.34,7.52;2,143.57,553.57,139.90,7.97;2,31.92,564.16,251.55,7.52;2,31.92,574.62,251.55,7.52;2,31.92,585.08,251.54,7.52;2,31.92,595.54,251.55,7.52;2,31.92,604.47,251.55,9.37;2,31.92,616.46,251.54,7.52;2,31.92,626.92,251.55,7.52;2,31.92,637.38,251.54,7.52;2,31.92,647.84,251.54,7.52;2,31.92,658.30,251.55,7.52;2,31.92,668.77,251.54,7.52;2,31.92,679.23,201.87,7.52">Eighteen adult (11 weeks old at the time of surgery) C57BL/6J male mice (Jax, ME, USA) were used in this study. They were housed in pairs in plastic cages <ref type="bibr">(18.</ref>41 cm × 29.21 cm × 12.7 cm; Alternative Design, Siloam Springs, AR, USA) with aspen bedding material (Harlan Teklad, Madison, WI, USA) and 10 g of nesting material (Enviro-dri Eco-bedding, Fibercore, Cleveland, OH). The mice were kept on a 14:10 Light:Dark photoperiod (lights on at 06:00 am), at 20 • C ± 1 • C with 60 ± 10% relative humidity with food (Harlan Teklad, Madison, WI USA; Mouse diet 2019) and water given ad libitum. They were acclimatised to the laboratory for one week before surgery. Housing, care and experimental procedures were approved by the Institutional Animal Care and Use Committee of Purdue University. Experiments were carried out in accordance with the Guidelines laid down by the NIH in the US regarding the care and use of animals for experimental procedures.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2." coords="2,31.92,705.13,91.73,7.52">Experimental design</head><p coords="2,43.88,726.05,239.59,7.52;2,31.92,736.51,251.54,7.52">Many features of the mouse and its environment cluster at the cage level (e.g. rack position, date of surgery, or testing order), and</p><p coords="2,353.69,143.61,39.20,7.94;2,338.85,162.75,69.47,7.94;2,452.08,143.61,65.83,7.94;2,449.18,163.53,69.47,7.94;2,413.24,265.43,36.24,7.94;2,389.02,72.01,69.47,7.94;2,406.15,61.68,30.54,7.94;2,378.30,115.98,89.22,8.29;2,338.85,211.58,69.47,7.94;2,449.18,212.36,69.47,7.94;2,301.41,307.23,251.55,7.52;2,301.41,317.69,251.55,7.52;2,301.41,328.15,198.61,7.52;2,527.85,328.15,25.11,7.52;2,301.41,338.61,251.54,7.52;2,301.41,349.07,251.54,7.52;2,301.41,359.53,251.55,7.52;2,301.41,369.99,251.55,7.52;2,301.41,380.45,251.54,7.52;2,301.41,390.78,239.95,7.97;2,546.42,390.91,6.54,7.52">AutoMaze 5 HPC + 5 Sha ms Standa rd T-maze 4 HPC + 4 Sha ms Histolog y 9 HPC + 9 Sha ms Surgery Rewarded Alternation 4 HPC + 4 Sha ms 5 HPC + 5 Sha ms can have a strong effect on behavioural measures. A matched-pair design, with one sham and one lesion animal per cage, was used to minimise the impact of such confounding factors <ref type="bibr" target="#b16">[17,</ref><ref type="bibr" target="#b17">18]</ref>. After habituation to the animal facility, mice from the same home cage were operated on the same day. They either received multiple bilateral injections of N-methyl-d-aspartic acid into the hippocampus (HPC) or multiple sham injections (SHAM). The mice were randomly assigned to each group. After recovery from surgery, mice were tested in each apparatus using a 2 × 2 factorial design (Fig. <ref type="figure" target="#fig_0">1</ref>).</p><p coords="2,301.41,401.37,251.55,7.52;2,301.41,411.83,251.55,7.52;2,301.41,422.29,251.54,7.52;2,301.41,432.76,251.55,7.52;2,301.41,443.22,251.54,7.52;2,301.41,453.68,251.54,7.52;2,301.41,464.14,251.55,7.52;2,301.41,474.60,251.54,7.52;2,301.41,485.06,210.05,7.52">One group started with the hand-run, discrete trial rewarded alternation task in the standard T-maze and then moved to the automated maze, whereas the other group did the opposite. To ensure that the order of left/right arm visits during the sample run of each task did not bias the comparison of performance, the same pseudorandom sequence (with no more than three consecutive visits in the same arm) was assigned to mice from the same cage. After completion of both tasks, mice were euthanized and their brains were removed and processed for histology.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3." coords="2,301.41,506.37,45.96,7.52">Surgery</head><p coords="2,313.37,527.30,174.25,7.52;2,346.22,537.76,206.74,7.52;2,301.41,548.22,251.54,7.52;2,301.41,558.68,251.54,7.52;2,301.41,569.14,251.55,7.52;2,301.41,579.60,251.55,7.52;2,301.41,590.06,251.55,8.62;2,301.41,600.52,251.55,7.52;2,301.41,610.98,251.54,7.52;2,301.41,621.44,251.54,7.52;2,301.41,631.90,251.54,7.52;2,301.41,642.36,251.54,7.52;2,301.41,652.83,173.12,7.52;2,479.13,652.83,73.82,7.52;2,301.41,663.16,251.55,7.97;2,301.41,673.75,251.54,7.52;2,301.41,684.21,251.55,7.52;2,301.41,694.67,251.54,7.52;2,301.41,705.13,251.55,7.52;2,301.41,715.59,251.55,7.52;2,301.41,726.05,251.55,7.52;2,301.41,736.51,251.54,7.52;3,42.73,181.39,251.55,7.52;3,42.73,191.85,251.55,7.52;3,42.73,202.32,85.92,7.52">Surgery was performed as described by <ref type="bibr" target="#b18">Deacon et al. (2002)</ref>  <ref type="bibr" target="#b18">[19]</ref>. Before anaesthesia, mice were pre-treated with the non-steroidal anti-inflammatory drug Metacam (1 mg/kg, sc, Boehringer Ingheim, St Joseph, MO, USA), atropine (0.04 mg/kg, sc), and a benzodiazepine (10 mg/kg, sc, chlordiazepoxide hydrochloride, Sigma, UK). The mice were anaesthetised with isoflurane (1-3% in O 2 , with a rate of 2 L/min, Abbott, Chicago, IL, USA), their heads shaved and placed in a stereotaxic frame (Kopf Instruments, Tujunga, CA, USA) in a flat skull position. The scalp was incised and the skull exposed. Four microinjections of 10 mg/ml N-methyl-daspartic acid solution (Sigma, UK) were made per hemisphere to target the hippocampus. The stereotaxic coordinates used and the volumes of each injection are reported in Table <ref type="table" target="#tab_0">1</ref>. Each injection was made at a rate of 0.1 l/min with a 5 l Hamilton syringe mounted on the stereotaxic frame. Following injection, the needle was left in position for 3 min to allow absorption of the bolus and to minimise spread of the toxin along the needle track. Finally, the scalp was sutured and the mice put in a recovery chamber. SHAM-operated controls received an identical treatment and procedure with the exception that saline was injected instead of NMDA. To prevent seizures occurring during the recovery phase, the mice received an injection of chlordiazopexide (total of 10 mg/kg, sc in three bolus': before, during and after surgery). There were 9 HPC-and 9 SHAMoperated mice in total.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4." coords="3,42.73,224.61,146.17,7.52">Discrete trial, rewarded alternation</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.1." coords="3,42.73,245.54,86.56,7.52;3,54.69,256.00,39.36,7.52">Standard T-maze Apparatus.</head><p coords="3,98.49,256.00,195.79,7.52;3,42.73,266.46,251.55,7.52;3,42.73,276.79,251.55,7.97;3,42.73,287.25,108.39,7.97;3,163.52,287.38,130.76,7.52;3,42.73,297.84,102.32,7.52">The T-maze was made of black opaque Perspex (constructed in-house at Eli Lilly &amp; Co., IN, USA). It consisted of a start arm (45 cm × 10 cm × 10 cm) and two goal arms (30 cm × 10 cm × 10 cm, Fig. <ref type="figure">2A</ref>). Each arm could be manually closed by a guillotine door.</p><p coords="3,54.69,308.30,239.59,7.52;3,42.73,318.76,251.54,7.52;3,42.73,329.22,251.55,7.52;3,42.73,339.68,251.54,7.52;3,42.73,350.14,251.55,7.52;3,42.73,360.60,251.55,7.52;3,42.73,371.07,251.55,7.52;3,42.73,381.53,251.54,7.52;3,42.73,391.99,251.55,7.52;3,42.73,402.45,251.54,7.52;3,42.73,412.91,251.54,7.52;3,42.73,423.37,251.55,7.52;3,42.73,433.83,251.55,7.52;3,42.73,444.29,173.12,7.52">Habituation. Mice were put on a restricted feeding schedule and maintained at 85% of their free-feeding weight during testing on the T-maze. The mice were weighed and handled by the experimenter on a daily basis. For the first 2 days, cage-mate paired mice were placed into the goal arm of the T-maze and left to explore freely and collect food rewards for 5 min. The pellets (25 mg, Test Diet TUM, Richmond, IN, USA) were scattered over the arms and were continuously supplied by the experimenter. The number of pellets supplied was progressively reduced until food was only available in the food well at the end of each arm. During the third day of habituation, subjects were individually placed into the goal arm of the T-maze and allowed to explore freely for 5 min. By this stage, all mice were eating from the food wells at the end of the arms. Experiments were performed from 2 to 6 pm.</p><p coords="3,54.69,454.75,239.59,7.52;3,42.73,465.21,251.55,7.52;3,42.73,475.67,251.54,7.52;3,42.73,486.13,251.54,7.52;3,312.22,56.56,251.55,7.52;3,312.22,67.02,27.37,7.52">Forced trial training. The mice were placed into the start arm and forced to visit a baited arm by blocking the access to the other arm. The order of left-right forced choices was determined by a pseudorandom sequence. Only one pellet was available at the end of the baited arm. A total of 20 forced trials were performed by each mouse.</p><p coords="3,324.18,77.48,239.59,7.52;3,312.22,87.94,251.54,7.52;3,312.22,98.40,251.55,7.52;3,312.22,108.86,251.54,7.52;3,312.22,119.33,251.54,7.52;3,312.22,129.79,251.54,7.52;3,312.22,140.25,251.54,7.52;3,312.22,150.71,251.55,7.52;3,312.22,161.17,251.55,7.52;3,312.22,171.63,251.54,7.52;3,312.22,182.09,251.55,7.52;3,312.22,192.55,251.54,7.52;3,312.22,203.01,251.54,7.52;3,312.22,213.47,251.55,7.52;3,312.22,223.93,251.55,7.52;3,312.22,234.39,251.55,7.52;3,312.22,244.85,251.55,7.52;3,312.22,255.32,251.55,7.52;3,312.22,265.78,251.54,7.52;3,312.22,276.24,251.54,7.52;3,312.22,286.70,251.54,7.52;3,312.22,297.16,251.54,7.52;3,312.22,307.62,27.37,7.52">Discrete trial rewarded alternation testing. The sample run began with the mouse being placed into the start arm. One goal arm of the T-maze was blocked with a guillotine door, and a single reward was available in the food cup at the end of the open arm. After the mouse had obtained the reward, the experimenter removed the mouse from the maze. The guillotine door was then removed and the experimenter returned the mouse to the start arm of the Tmaze for the choice run of the trial. There was no additional delay hence the intra-trial interval was approximately 10 s. The mouse was rewarded with two pellets for choosing the previously unvisited arm (i.e., for alternating). The mouse was considered to have made a choice once its whole body had entered an arm. After an incorrect response, the mouse was immediately removed from the maze and returned to its holding cage. Each mouse ran one trial at a time with an inter trial interval (ITI) of 10-20 min, for a total of 10 trials per session (short sessions are essential in mice, which satiate quickly and lose motivation to solve the task). Each mouse was tested over 6 sessions on 6 days, resulting in a total of 60 trials. The apparatus was cleaned between mice with alcohol and rinsed with water and then dried. Typically, the completion of the hand task (from the start of habituation to the end of discrete trial rewarded alternation testing) required 13 experimental days per mouse.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4.2." coords="3,312.22,329.22,86.03,7.52">Automated maze</head><p coords="3,324.18,339.68,56.45,7.52;3,398.32,339.68,165.45,7.52;3,312.22,350.14,251.54,7.52;3,312.22,360.61,251.55,7.52;3,312.22,371.07,52.32,7.52;3,381.01,371.07,182.75,7.52;3,312.22,381.53,251.55,7.52;3,312.22,391.99,251.55,7.52;3,312.22,402.45,251.55,7.52;3,312.22,412.91,251.55,7.52;3,312.22,423.37,251.54,7.52;3,312.22,433.83,251.55,7.52;3,312.22,444.29,251.55,7.52;3,312.22,454.75,251.55,7.52;3,312.22,465.21,251.55,7.52;3,312.22,475.67,251.55,7.52;3,312.22,486.13,91.30,7.52">Apparatus. Fig. <ref type="figure">2B</ref> illustrates the automated T-shaped maze, connected to a home cage (constructed in-house at Purdue University, IN, USA). The maze was constructed of aluminium and plastic tubing <ref type="bibr" target="#b15">[16]</ref>. The start arm (12.7 cm), goal arms (19.0 cm to feeding chamber and 19.8 cm return to test chamber) and different compartments were connected by one-way doors controlled by a computer. Both goal arms contained a computer-controlled feeder, which delivered food pellets. Infrared beams were positioned throughout the maze to locate the mouse and to record the times spent in different compartments of the maze. A computer equipped with custom-written software controlled the automated T-maze and recorded the data. All events (e.g. unlocking/locking a door, infrared beam breaks and pellet deliveries) were timestamped to an accuracy of at least 0.01 s and collated in a database for subsequent analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,123.25,519.32,8.80,14.53">A</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,173.91,646.37,34.07,7.47">Star t Arm</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,174.52,513.67,34.13,7.47">Goal Ar m</head><p coords="3,138.59,591.19,33.64,7.47;3,146.83,600.66,16.18,7.47">Guillotine door</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,265.38,519.27,8.15,14.53">B</head><p coords="3,355.77,609.83,32.74,7.47;3,343.31,636.34,58.31,7.47;3,322.98,569.93,32.29,7.47;3,330.03,579.35,16.18,7.47">Test si de Compan ion s ide Entrance door</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,455.68,513.42,25.55,7.47;3,360.04,510.84,25.11,7.47;3,361.79,520.31,20.21,7.47">Feeder Choice doors</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,467.52,564.38,13.48,7.47;3,466.38,573.79,16.13,7.47">Exit door</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,267.13,564.38,13.48,7.47;3,265.38,573.79,16.18,7.47">Exit door</head><p coords="3,42.73,669.48,11.27,6.02;3,58.24,669.48,505.52,6.02;3,42.73,678.04,521.02,6.02;3,42.73,686.61,521.02,6.02;3,42.73,695.08,521.02,6.38;3,42.73,703.75,521.02,6.02;3,42.73,712.32,521.02,6.02;3,42.73,720.88,521.02,6.02;3,42.73,729.45,521.02,6.02;3,42.73,738.02,482.73,6.02">Fig. <ref type="figure">2</ref>. Schematic representation of (A) the standard T-maze and (B) the automated maze. The automated maze was T-shaped and attached to a plastic home cage. Each door of the maze allowed access in one direction only (i.e. a mouse could not turn back through a door) and each could be independently controlled by a computer. This home cage was subdivided into a "test side" which was connected to a "companion side" via a perforated barrier (holes: 0.6 cm diameter). There was no access to the maze from the companion side. Each compartment measured 35 cm wide × 24 cm deep × 20 cm high. The partition allowed physical, auditory, and olfactory contact with the animal's cage mate (the companion mouse). This was to minimise disruption to the social organisation of the group, and to minimise distress. The companion mouse was provided with ad libitum food and water. The test mouse was provided with free access to water only. The test mouse earned all of its food by running through the maze during the night. The maze was closed during the day when mice are normally inactive and do not eat, thus imposing a naturalistic food deprivation. During the night the maze was opened according to different schedules. For example during the single trial training, the state of the maze alternated from being active for 15 min to being inactivate for 15 min; whereas during the rewarded alternation paradigm the maze was closed between the end of the test phase and the next sample phase for 10 min (ITI).</p><p coords="4,43.88,56.56,239.59,7.52;4,31.92,67.02,251.54,7.52;4,31.92,77.48,251.55,7.52;4,31.92,87.94,251.54,7.52;4,31.92,98.40,251.55,7.52;4,31.92,108.86,251.54,7.52;4,31.92,119.33,251.55,7.52;4,31.92,129.79,251.54,7.52;4,31.92,140.25,251.55,7.52;4,31.92,150.71,251.54,7.52;4,31.92,161.17,207.33,7.52">At the start of testing, the mouse was placed into the test compartment while the maze was switched off. The mouse could only obtain food whilst running into the maze. The maze was switched on between 6 pm and 6 am. During this time window, access to the maze was controlled automatically, to impose a session and/or trial timing structure (see below for details in the habituation, single trial or discrete trial rewarded alternation testing paragraph). When the maze was open, the mouse entered through the central tunnel and then ran to either the left hand or right hand reward chamber via one-way doors which prevented the mouse from returning to the previously visited compartment.</p><p coords="4,43.88,171.63,239.59,7.52;4,31.92,182.09,251.55,7.52;4,31.92,192.55,251.54,7.52;4,31.92,203.01,32.24,7.52">Habituation To reduce neophobia to food and the door system within the apparatus, a one-way door from the maze and some pellets were placed within the home cage for two days prior to training.</p><p coords="4,43.88,213.47,239.59,7.52;4,31.92,223.93,251.54,7.52;4,31.92,234.39,251.54,7.52;4,31.92,244.85,251.55,7.52;4,31.92,255.32,251.54,7.52;4,31.92,265.78,44.02,7.52;4,95.66,265.78,30.70,7.52;4,135.83,265.78,7.40,7.52">Single trial training. Initially 20 shaping trials were conducted in which a visit to either goal arm was rewarded. To maximise the motivation of the mouse to run through the maze, mice could access the maze in 15-min sessions, separated by 15 min inter-session intervals (in which the mouse was confined to the test side of the home cage) <ref type="bibr" target="#b15">[16]</ref> (see Fig. <ref type="figure">2B</ref>).</p><p coords="4,43.88,276.24,239.59,7.52;4,31.92,286.70,251.54,7.52;4,31.92,297.16,251.54,7.52;4,31.92,307.62,251.55,7.52;4,31.92,318.08,251.54,7.52;4,31.92,328.54,251.55,7.52;4,31.92,339.00,251.55,7.52;4,31.92,349.46,251.54,7.52;4,31.92,359.92,251.54,7.52;4,31.92,370.38,251.54,7.52;4,31.92,380.84,251.54,7.52;4,31.92,391.31,251.55,7.52;4,31.92,401.77,251.54,7.52;4,31.92,412.23,251.54,7.52;4,31.92,422.69,251.54,7.52;4,31.92,433.15,251.55,7.52;4,31.92,443.61,251.54,7.52;4,31.92,454.07,251.54,7.52;4,31.92,464.53,251.54,7.52;4,31.92,474.99,251.55,7.52;4,31.92,485.45,251.55,7.52;4,31.92,495.91,251.55,7.52;4,31.92,506.37,251.55,7.52;4,31.92,516.83,251.54,7.52;4,31.92,527.30,251.55,7.52;4,31.92,537.76,191.12,7.52">Discrete trial rewarded alternation testing. After completion of the pre-training, the maze automatically switched to the discrete trial rewarded alternation task. Each trial comprised a sample run and a choice run. The sample run began with the opening of the entrance door. When the maze was active this was signalled with an auditory cue and a light at the entrance to the maze was lit. The mouse was forced to go left or right: i.e. only one of the choice/one-way doors was unlocked. After the mouse had passed through the choice doors, it was able to consume a one-pellet reward. As soon as the mouse returned to the test compartment and hence completed the sample run, the test run started. For this, both choice one-way doors were unlocked but only the previously unvisited arm was baited. There was no additional delay imposed between the end of the sample run and the beginning of the test run; hence the automated task was performed at the pace of the mouse. On completion of a sample run and test run, the trial ended, and the maze locked the animal in the test side of the home cage for 10 min, before beginning the sample run of the next trial. Thus the mice could transition immediately from sample to trial runs, but experienced a forced 10 min ITI between two consecutive trials. The task ran continuously between 6pm and 6am. As with the standard T-maze, 60 trials were completed in total (which typically required 1-2 nights in the maze). The mice stayed in the automated maze throughout the training on this task. They were weighed before and after testing within the automated maze. If an animal only performed a few trials overnight, supplementary pellets were given in the test cage.</p><p coords="4,43.88,548.22,239.59,7.52;4,31.92,558.68,251.54,7.52;4,31.92,569.14,251.54,7.52;4,31.92,579.60,251.55,7.52;4,31.92,590.06,251.54,7.52;4,31.92,600.52,251.55,7.52;4,31.92,610.98,251.54,7.52;4,31.92,621.44,251.55,7.52;4,31.92,631.90,251.54,7.52;4,31.92,642.36,251.54,7.52;4,31.92,652.82,251.54,7.52;4,31.92,663.29,195.98,7.52;4,236.59,663.29,46.88,7.52;4,31.92,673.75,251.54,7.52;4,31.92,684.21,251.54,7.52;4,31.92,694.67,251.55,7.52;4,31.92,705.13,251.55,7.52;4,31.92,715.59,95.37,7.52;4,136.77,715.59,7.40,7.52">In addition to the percentage alternation measure, the automated maze could record time between events happening in the maze. As infrared beam break detectors were situated after each door, it was possible to record the time taken for the mouse to move around the maze. Three latency periods were defined: The entrance latency was the time taken for the mouse to enter the start arm. During the sample phase this was defined as the time from when the maze opened, signalled by a mechanical sound, to the point at which the mouse entered the maze through the entrance door. During the test phase, the entrance latency was defined as the time from passing through the exit door following the sample phase to re-entering the maze through the entrance door (Fig. <ref type="figure">2B</ref>). The choice latency was defined during both phases as the time from when the animal passed through the entrance door to when it passed through the choice door. Finally, the run duration was the total time spent in the maze (i.e. from passing through the entrance door to passing out the exit door, see Fig. <ref type="figure">2B</ref>).</p><p coords="4,43.88,726.05,239.59,7.52;4,31.92,736.51,251.55,7.52;4,301.41,56.56,251.55,7.52;4,301.41,67.02,251.55,7.52;4,301.41,77.48,251.55,7.52;4,301.41,87.94,251.54,7.52;4,301.41,98.40,251.55,7.52;4,301.41,108.86,175.02,7.52">The latencies were analysed to make sure that the lesions were not affecting performance indirectly -for example via motivation for reward or as a result of differences in the delay experienced between sample and test phases for the two groups. These confounds might be apparent in the time taken to enter the maze on sample and/or test runs. An additional analysis including the response (correct vs incorrect) was made to test how the HPC-lesion was impairing performance in the maze itself.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5." coords="4,301.41,129.79,52.26,7.52">Histology</head><p coords="4,313.37,150.71,239.59,7.52;4,301.41,161.17,251.55,7.52;4,301.41,171.63,251.55,7.52;4,301.41,182.09,251.54,7.52;4,301.41,192.42,251.55,7.97;4,301.41,202.88,251.55,7.97;4,301.41,213.47,223.04,7.52;4,541.22,213.47,11.73,7.52;4,301.41,223.93,251.54,7.52;4,301.41,234.27,251.54,7.97;4,301.41,244.85,251.54,7.52;4,301.41,255.32,251.55,7.52;4,301.41,265.78,251.55,7.52;4,301.41,276.24,251.55,7.52;4,301.41,286.70,251.54,7.52;4,301.41,297.16,205.88,7.52;4,537.84,297.16,15.11,7.52;4,301.41,307.62,251.54,7.52;4,301.41,318.08,251.54,7.52;4,301.41,328.54,17.86,7.52;4,335.67,328.54,217.28,7.52;4,311.93,339.00,241.03,7.52;4,301.41,349.46,251.55,7.52;4,301.41,359.92,251.55,7.52;4,301.41,370.38,124.64,7.52;4,441.20,370.38,111.76,7.52;4,301.41,380.84,143.03,7.52">The mice were euthanized with a lethal dose of Pentobarbital (200 mg/kg, ip) and intracardially perfused with phosphate buffered saline (PBS) followed by 4% formalin in PBS. The brains were processed using MultiBrain Technology (NeuroScience Associates, Knoxville, TN, USA) and coronally sectioned at 35 m thickness from bregma -0.10 mm to -5.34 mm according to the stereotaxic coordinates adapted from a mouse brain atlas <ref type="bibr" target="#b19">[20]</ref>. A series of approximately 40 sections per mouse, equally spaced at 105 m intervals across the entire hippocampus, were retained and mounted onto slides. The mounted tissue was stained with thionin for Nissl substance and coverslipped. Thionine Nissl stain is widely used in the histological assessment of neurotoxic lesions. Slides were scanned with a SanScopeXT (Aperio, Vista, CA) and analysed by the Cavalieri principle. An unbiased method based on serial section analysis and a uniform random systematic sample <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b21">22]</ref> was used to assess the lesion. At alternate sections, the boundaries of the hippocampus were determined using the stereotaxic mouse atlas <ref type="bibr" target="#b19">[20]</ref>. The volume was calculated by using the formula: V = td S; where S is the sum of the surface areas; t is the average section thickness; and d is the distance between two consecutive analysed sections. Examples of sections used to evaluate hippocampal volume are illustrated in Fig. <ref type="figure" target="#fig_1">3A</ref> (SHAM) and B (HPC). At least 11 sections were assessed per mouse.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6." coords="4,301.41,401.77,50.44,7.52">Statistics</head><p coords="4,313.37,422.69,239.59,7.52;4,301.41,433.15,251.54,7.52;4,301.41,443.61,251.55,7.52;4,301.41,454.07,251.55,7.52;4,301.41,464.53,251.54,7.52;4,301.41,474.99,251.54,7.52;4,301.41,485.45,251.54,7.52;4,301.41,495.91,113.63,7.52;4,432.55,495.91,120.41,7.52;4,301.41,506.37,133.92,7.52">Between-mouse variation was explicitly quantified and controlled using a repeated measures REML mixed model (JMP version 8: SAS Inc., Cary, NC). This method is more robust than a traditional least squares ANOVA. Like ANOVA or GLM, this approach statistically eliminates the influence of known and unknown environmental and intrinsic factors. For all mixed model analyses the assumptions of a mixed model, i.e. homogeneity of variance, normality of error, and linearity <ref type="bibr" target="#b22">[23]</ref>, were confirmed and suitable transformations applied as needed.</p><p coords="4,313.37,516.83,239.59,7.52;4,301.41,527.30,251.55,7.52;4,301.41,537.76,251.55,7.52;4,301.41,548.22,251.55,7.52;4,301.41,558.68,202.75,7.52;4,520.34,558.68,32.61,7.52;4,301.41,569.14,251.54,7.52;4,301.41,579.60,251.55,7.52;4,301.41,590.06,251.55,7.52;4,301.41,600.52,251.55,7.52;4,301.41,610.98,251.55,7.52;4,301.41,621.44,251.55,7.52;4,301.41,631.90,251.54,7.52;4,301.41,642.36,251.55,7.52;4,301.41,652.82,251.54,7.52;4,301.41,663.29,251.55,7.52;4,301.41,673.75,251.54,7.52;4,301.41,684.21,251.55,7.52;4,301.41,694.67,251.54,7.52;4,301.41,705.13,251.54,7.52;4,301.41,715.59,251.55,7.52;4,301.41,726.05,251.54,7.52;4,301.41,736.51,251.55,7.52;5,42.73,586.51,251.55,7.52;5,42.73,596.97,251.54,7.52;5,42.73,607.43,251.55,7.52;5,42.73,617.89,251.55,7.52;5,42.73,628.35,229.66,7.52">Different outcome variables used the same basic mixed model, which included mouse as a random effect, nested in group and order. Further relevant between and within subject factors were crossed with group, maze and order, and all suitable error terms for a mixed model included, following Newman et al. <ref type="bibr" target="#b23">[24]</ref>. For the histology data this basic model also included side (hemisphere) as a within-subjects measure. For the discrete trial rewarded alternation paradigm, performance was expressed as the percentage alternation, both as a total across the whole of the session and per block of 10 trials. Latencies tend to have a strong skew, which typically become normal if log transformed. Thus, for the mixed model analysis of the latency data, each latency value was log transformed, and for each animal the mean for correct and incorrect choices calculated (the arithmetic mean of logged data = the log of the geometric mean of the same data). These data were then analysed, with response (correct vs. incorrect) added as a factor to the model which determines whether correct or incorrect trials differ on average in their preceding latencies. Therefore, to test whether individual latencies predict whether a trial will be correct or incorrect (i.e. whether latencies are reflecting processes causal to choice), a logistic regression implemented as a GLM was performed. This analysis was blocked for animal nested within group (to accommodate repeated measures) and included logged duration of the sample trial, and the trial number. The effect of treatment, logged entrance and choice latencies, and their interactions with treatment were also tested. Post hoc tests were performed with custom likelihood ratio tests, and Bonferroni corrected.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3." coords="5,42.73,652.82,40.81,7.52">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1." coords="5,42.73,673.75,52.26,7.52">Histology</head><p coords="5,54.69,694.67,13.14,7.52;5,106.18,694.67,188.10,7.52;5,42.73,705.13,251.55,7.52;5,42.73,715.59,251.54,7.52;5,42.73,726.05,251.55,8.88;5,42.73,736.51,54.53,7.52;5,106.43,736.51,187.84,7.52;5,312.22,586.51,251.54,7.52;5,312.22,596.97,152.28,8.88;5,512.83,596.97,50.94,7.52;5,312.22,607.43,251.55,7.52;5,312.22,617.89,251.54,7.52;5,312.22,628.35,248.21,7.52">Fig. <ref type="figure" target="#fig_1">3A</ref> and <ref type="figure">B</ref> illustrate serial hippocampal sections from a representative SHAM-operated or HPC-lesioned mouse, respectively. Bilateral NMDA injections into the hippocampus induced a significant decrease in the volume of this structure (F (1,14) = 454.24, p &lt; 0.0001, Fig. <ref type="figure" target="#fig_1">3C</ref>). The lesions were bilaterally homogeneous with no difference in hippocampal volume found between the two hemispheres (F (1,14) = 0.02, p = 0.90, Fig. <ref type="figure" target="#fig_1">3A</ref>, <ref type="figure">B</ref> and <ref type="figure">C</ref>). The dorsal hippocampus was completely lesioned. However, a small portion of the caudal part of the ventral hippocampus remained. There was minimal extra-hippocampal damage resulting from the injection.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2." coords="5,312.22,652.82,207.92,7.52;5,312.22,663.29,57.71,7.52">Percentage alternation in the discrete trial rewarded alternation task</head><p coords="5,324.18,684.21,239.59,7.52;5,312.22,694.67,110.80,7.52;5,429.86,694.67,133.91,7.52;5,312.22,705.13,251.55,8.88;5,312.22,715.59,251.54,7.52;5,312.22,726.05,251.55,7.52;5,312.22,736.51,251.55,8.88;6,31.92,303.63,151.61,7.52;6,194.78,303.63,88.69,7.52;6,31.92,314.09,251.55,8.88;6,31.92,324.55,251.55,7.52;6,31.92,335.01,251.54,8.88;6,31.92,345.47,251.55,7.52;6,31.92,355.93,251.55,7.52;6,31.92,366.39,251.54,7.52;6,31.92,376.85,102.76,7.52;6,140.37,376.85,143.10,7.52;6,31.92,387.31,251.54,7.52;6,31.92,397.77,37.89,7.52">The percentage alternation of SHAM and HPC groups in both mazes is represented in Fig. <ref type="figure" target="#fig_2">4</ref>. HPC mice showed lower performance than SHAM mice in both mazes (group effect: F (1,14) = 52.50, p &lt; 0.0001). However, both groups showed significantly higher levels of performance in the automated maze than in the standard T-maze (maze: F (1,14) = 62.18, p &lt; 0.0001). Group differences per block of 10 trials are illustrated in Fig. <ref type="figure">5</ref> for the automated and standard T-maze (block effect: F (5,70) = 4.28, p &lt; 0.002). Notably, there was also a significant interaction between maze and order (F (1,14) = 7.42, p &lt; 0.05): mice showed higher levels of alternation in the standard maze if they had experienced the automated maze first. In contrast, whether or not the mice had experienced the standard maze before the automated maze had no influence on performance in the latter (Fig. <ref type="figure" target="#fig_3">6</ref>). Thus, the automated maze showed less variability as a function of previous experience than the hand run maze.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3." coords="6,31.92,419.93,163.44,7.52">Latency analysis in the automated maze</head><p coords="6,43.88,440.86,239.59,7.52;6,31.92,451.32,251.54,7.52;6,31.92,461.78,251.55,8.62;6,31.92,472.11,251.55,8.75;6,31.92,482.70,251.54,7.52;6,31.92,493.16,251.55,7.52;6,31.92,503.62,167.01,8.62">The first analysis tested whether correct or incorrect choices, and treatment group were associated with mean log latency to enter the maze. Neither group (REML mixed model: F 1,14 = 0.05, p &gt; 0.1), nor the group × response interaction (F 1,14 = 2.20, p &gt; 0.1) were significant. However, correct choices were on average associated with shorter mean log entry latencies than incorrect choices (response main effect: F 1,14 = 9.50, p = 0.008).</p><p coords="6,43.88,514.08,239.59,7.52;6,31.92,524.54,251.54,7.52;6,301.41,283.82,251.55,7.97;6,301.41,294.40,251.55,8.62;6,301.41,304.87,193.60,7.52;6,512.02,304.87,40.94,7.52;6,301.41,315.33,251.54,7.52;6,301.41,325.79,251.55,7.52;6,301.41,336.25,251.55,8.62;6,301.41,346.71,251.55,7.52;6,301.41,357.17,251.55,7.52;6,301.41,367.63,232.65,8.62;6,539.40,367.63,6.54,7.52">The next analysis was to determine whether correct or incorrect choices, and treatment group were associated with mean log latency to choose (choice latency). The group × response interaction (F 1,14 = 6.16, p &lt; 0.05) was significant (therefore no further testing of the marginal main effects was appropriate <ref type="bibr" target="#b20">[21]</ref>). Planned orthogonal contrasts on the interaction showed that SHAM animals required a shorter time to choose a correct goal arm than an incorrect one (F 1,14 = 30.65, p &lt; 0.0001; Bonferroni critical alpha = 0.025). In contrast, the difference in choice latency between correct and incorrect responses was not significant for the HPC animals (F 1,14 = 4.10, p = 0.06; Bonferroni critical alpha = 0.025, see Fig. <ref type="figure">7</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,415.02,211.22,27.11,7.39">T-maze</head><p coords="6,313.37,378.09,239.59,7.52;6,301.41,388.55,251.55,7.52;6,301.41,399.01,251.55,7.52;6,301.41,409.47,251.54,7.52;6,307.04,418.50,245.92,8.95;6,301.41,430.39,251.54,7.52;6,307.04,439.42,245.92,8.95;6,301.41,451.32,251.54,7.52;6,301.41,460.35,251.55,8.95;6,301.41,472.24,251.54,7.52;6,301.41,481.27,251.55,8.95;6,301.41,493.16,251.55,7.52;6,301.41,502.19,251.55,8.95;6,301.41,514.08,251.55,7.52;6,301.41,523.11,84.03,8.95;7,187.70,214.08,31.63,7.51;7,119.13,214.08,26.65,7.51;7,52.86,203.34,4.52,7.51;7,48.51,57.00,8.88,7.51;7,263.86,61.91,18.30,6.44;7,263.86,70.62,14.64,6.44;7,132.50,79.08,3.16,7.51;7,155.17,68.61,9.28,7.51;7,42.73,233.40,251.55,6.02;7,42.73,241.97,251.55,6.02;7,42.73,250.53,251.55,6.02;7,42.73,259.10,251.55,6.02;7,42.73,267.67,251.55,6.02;7,42.73,276.24,251.55,6.02;7,42.73,284.70,140.72,6.38">To test whether log latencies were predictive of individual correct or incorrect choices a repeated measures logistic regression was performed. Confirming other analyses, on any given trial, SHAM mice were more likely to choose correctly (Likelihood Ratio 2 = 49.48; p &lt; 0.0001), and for both groups the chance of choosing correctly increased with the number of trials completed (LR 2 = 11.99; p &lt; 0.001). For both groups, the longer the mice took to enter the maze following the sample phase, the less likely they were to choose correctly (LR 2 = 6.50; p = 0.01). Finally, the choice latency (the time between entering the maze and making a choice) affected the two groups differently (LR 2 = 4.033; p &lt; 0.05) -for HPC animals this latency had no effect on the chance of choosing correctly ( 2 = 2.073; p &gt; 0.1), while for SHAM animals, the longer the choice latency, the less likely they were to choose correctly ( 2 = 13.52; p &lt; 0.001). Incorrect Correct 1 10 Sham HPC * *** Fig. 7. Effect of the HPC lesion on the time to choose the goal arm depending on the response type. A correct response refers to trials when the mouse had alternated; while an incorrect response refers to trials when the mouse had not alternated. Black filled bars depict the SHAM group, whereas white filled bars depict the HPC group. Statistical significance was determined by a repeated measures mixed model GLM followed by orthogonal contrasts. Data are expressed as least square mean ± standard error. *p &lt; 0.05; ***p &lt; 0.0001.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,179.85,549.90,34.06,7.62">Stand ard</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4." coords="7,42.73,306.97,54.63,7.52">Discussion</head><p coords="7,54.69,327.89,239.59,7.52;7,42.73,338.35,251.55,7.52;7,42.73,348.81,251.54,7.52;7,42.73,359.27,251.55,7.52;7,42.73,369.73,251.55,7.52;7,42.73,380.19,251.55,7.52;7,42.73,390.65,251.55,7.52;7,42.73,401.12,251.55,7.52;7,42.73,411.58,251.55,7.52;7,42.73,422.04,251.54,7.52;7,42.73,432.50,251.55,7.52;7,42.73,442.96,251.55,7.52;7,42.73,453.42,35.64,7.52">The aim of this study was to evaluate a novel automated maze task and to contrast performance in this maze directly to performance using a traditional, discrete-trial rewarded alternation task in a hand-run T-maze. The protocol used in the automated version was designed to be as analogous as possible to the traditional T-maze for the purposes of validation. To this aim, mice received either complete lesions to the HPC or were SHAM-operated control animals. These animals then underwent testing in both versions of the maze in a counterbalanced order. SHAM animals showed significantly higher performance than HPC-lesioned animals in both versions of the task. Thus, the automated version of the non-matching to place paradigm was shown to be hippocampussensitive.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1." coords="7,42.73,474.99,51.44,7.52">Latencies</head><p coords="7,54.69,495.91,239.59,7.52;7,42.73,506.37,251.54,7.52;7,42.73,516.83,219.36,7.52;7,278.85,516.83,15.43,7.52;7,42.73,527.30,251.54,7.52;7,42.73,537.76,251.55,7.52;7,42.73,548.22,251.54,7.52;7,42.73,558.68,251.54,7.52;7,42.73,569.14,251.54,7.52;7,42.73,579.60,251.54,7.52;7,42.73,590.06,251.54,7.52;7,42.73,600.52,251.54,7.52;7,42.73,610.98,251.54,7.52;7,42.73,621.44,251.54,7.52;7,42.73,631.90,251.54,7.52;7,42.73,642.36,251.55,7.52;7,42.73,652.82,251.54,7.52;7,42.73,663.29,251.55,7.52;7,42.73,673.75,251.55,7.52;7,42.73,684.21,251.55,7.52;7,42.73,694.67,14.72,7.52">It has been reported that HPC-lesioned animals are particularly impaired in spatial non-match to place procedures when the interval between sample run and test/choice run is increased <ref type="bibr" target="#b9">[10]</ref>. As the automated maze was subject-paced it was important to run further analyses to ensure that the deficit in the HPC group was not attributable to differences in the running speeds of the two cohorts of animals. This might be apparent in all the latencies as the mice ran in the maze. However, this pattern was not seen, and HPC mice were only slower specifically when making a correct choice. The test phase entrance latency was not different between the two groups, which is important for eliminating other explanations. This latency is influenced by several processes, including general incentive motivation, arousal and on-task attention. Overall, the longer this latency, the less likely mice were to choose correctly. This could presumably reflect the memory trace decay between the sample run and the point at which the mouse chooses which arm to enter on the choice/test run, or the confidence or certainty of the animal when making its choice. However, as there was no difference between HPC and SHAM animals, these confounds can be ruled out.</p><p coords="7,54.69,705.13,239.59,7.52;7,42.73,715.59,251.55,7.52;7,42.73,726.05,251.55,7.52;7,42.73,736.51,251.55,7.52;7,312.22,56.56,251.55,7.52;7,312.22,67.02,251.54,7.52;7,312.22,77.48,251.55,7.52;7,312.22,87.94,251.55,7.52;7,312.22,98.40,251.55,7.52;7,312.22,108.86,152.30,7.52;7,482.43,108.86,81.34,7.52;7,312.22,119.33,251.54,7.52;7,312.22,129.79,251.55,7.52;7,312.22,140.25,251.55,7.52;7,312.22,150.71,251.55,7.52;7,312.22,161.17,251.54,7.52;7,312.22,171.63,251.55,7.52;7,312.22,182.09,251.55,7.52;7,312.22,192.55,251.55,7.52;7,326.23,203.01,78.96,7.52;7,423.66,203.01,140.11,7.52;7,312.22,213.47,154.13,7.52;7,483.94,213.47,79.83,7.52;7,312.22,223.93,83.32,7.52;7,411.33,223.93,152.44,7.52;7,312.22,234.39,251.55,7.52;7,312.22,244.85,251.55,7.52;7,312.22,255.32,71.00,7.52">The relationship between choice latency and the likelihood of choosing correctly was lost in HPC animals. As mentioned above, the latency data revealed an additional subtlety -HPC and SHAM animals differed only in their latency to make correct choices and did not differ in latencies on incorrect choices. SHAM animals made correct choices faster than incorrect ones. Their correct choice latency was also shorter than the correct choice latency of the HPC mice. These data are potentially consistent with earlier suggestions that distinct mechanisms exist for making correct choices, versus avoiding incorrect ones <ref type="bibr" target="#b24">[25]</ref>; and that these two mechanisms learn independently and at different rates. HPC animals made correct choices at a similar speed to incorrect choices. One explanation for this is that the HPC lesioned mice are unable to rapidly engage a correct response. This potentially contrasts with other effects of hippocampal manipulations which have been described in terms of an inability to withhold or inhibit inappropriate responses (e.g. approach/avoidance behaviours on ethological, unconditioned tests of anxiety such as the elevated plus maze) <ref type="bibr" target="#b25">[26]</ref>, passive avoidance <ref type="bibr" target="#b26">[27]</ref>, differential reinforcement of low rates of responding (DRL) operant task <ref type="bibr" target="#b27">[28]</ref>, spatial discrimination in the watermaze <ref type="bibr" target="#b28">[29]</ref>. This suggests that hippocampal lesions could impair performance on cognitive tasks for different reasons, although it is important to be cautious and not to over-interpret these latency data.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2." coords="7,312.22,276.24,178.05,7.52;7,312.22,286.70,124.18,7.52">Comparison of the automated maze to other hippocampus-sensitive paradigms</head><p coords="7,324.18,307.62,239.59,7.52;7,312.22,318.08,251.54,7.52;7,312.22,328.54,251.55,7.52;7,312.22,339.00,251.54,7.52;7,312.22,349.46,251.54,7.52;7,312.22,359.92,31.72,7.52;7,371.71,359.92,192.06,7.52;7,312.22,370.38,251.55,7.52;7,312.22,380.84,125.40,7.52;7,449.71,380.84,114.05,7.52;7,312.22,391.31,251.54,7.52;7,312.22,401.77,251.55,7.52;7,312.22,412.23,251.54,7.52;7,312.22,422.69,251.54,7.52;7,312.22,433.15,113.02,7.52;7,437.78,433.15,125.99,7.52;7,312.22,443.61,251.54,7.52;7,312.22,454.07,251.55,7.52;7,312.22,464.53,251.54,7.52;7,312.22,474.99,251.55,7.52;7,312.22,485.45,203.38,7.52">The exponential increase in the use of transgenic mice in cognitive research into disorders such Alzheimer's disease or schizophrenia has increased the need for higher throughput hippocampus-sensitive tasks. While the Morris Water maze is widely employed it is not necessarily the most appropriated test for mice <ref type="bibr" target="#b29">[30,</ref><ref type="bibr" target="#b30">31]</ref>. In contrast, the non-matching to place paradigm in the standard T-maze is well established as a behavioural task sensitive to hippocampal lesions <ref type="bibr" target="#b3">[4]</ref>, and to subtle manipulations of hippocampal function. Indeed, the effect size for complete hippocampal lesions in rats is much higher for T-maze rewarded alternation (2.01) than for watermaze performance (1.51 for % time in training quadrant during probe tests; 0.24 for path lengths during acquisition training trials <ref type="bibr" target="#b2">[3]</ref>). However, the low-throughput nature of T-maze-based procedures has proved a limiting factor for its widespread use in, for example, drug discovery. The automated maze combines the hippocampal lesion sensitivity afforded by a Tmaze-based task with the potential for high throughput required for screening transgenic mice and novel therapeutics.</p><p coords="7,324.18,495.91,239.59,7.52;7,312.22,506.37,251.55,7.52;7,312.22,516.83,251.55,7.52;7,312.22,527.30,251.54,7.52;7,312.22,537.76,251.55,7.52;7,312.22,548.22,251.55,7.52;7,312.22,558.68,251.54,7.52;7,312.22,569.14,251.55,7.52;7,312.22,579.60,159.60,7.52;7,512.57,579.60,51.19,7.52;7,312.22,590.06,251.55,7.52;7,312.22,600.52,17.10,7.52;7,346.08,600.52,217.69,7.52;7,312.22,610.98,251.55,7.52;7,312.22,621.44,16.25,7.52;7,366.99,621.44,196.77,7.52;7,312.22,631.90,251.55,7.52;7,312.22,642.36,251.54,7.52;7,312.22,652.82,251.55,7.52;7,312.22,663.29,194.32,7.52;7,523.17,663.29,40.60,7.52;7,312.22,673.75,251.54,7.52;7,312.22,684.21,251.54,7.52;7,312.22,694.67,251.54,7.52;7,312.22,705.13,251.55,7.52;7,312.22,715.59,251.54,7.52;7,312.22,726.05,251.55,7.52;7,312.22,736.51,251.55,7.52;8,31.92,56.56,251.55,7.52;8,31.92,67.02,251.54,7.52;8,31.92,77.48,251.55,7.52;8,31.92,87.94,251.54,7.52;8,31.92,98.40,251.55,7.52;8,31.92,108.86,251.54,7.52;8,31.92,119.33,100.33,7.52;8,148.73,119.33,134.73,7.52;8,31.92,129.79,251.54,7.52;8,31.92,140.25,79.32,7.52">Previous attempts to improve the specificity and throughput of rodent hippocampus-sensitive tasks have proved somewhat problematic. Operant or 'Skinner' boxes allow the development and running of automated paradigms where the animal can perform tasks without direct human intervention, typically via lever or touchscreen responses. However, automated spatial match/non match to position protocols in traditional operant chambers have been hampered by the fact that rodents often adopt mediating strategies to improve their performance <ref type="bibr" target="#b11">[12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b31">32]</ref>, even when a supplementary task is included between the sample and test runs <ref type="bibr" target="#b32">[33]</ref>. Indeed, the non-match to location paradigm has failed to show clear hippocampus-dependency in rats in operant chambers <ref type="bibr" target="#b13">[14,</ref><ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b32">33]</ref>. Maze-based continuous procedures have also been developed and deployed, such as continuous spontaneous alternation in a Y-maze and the continuous rewarded alternation task in a T-maze. Whilst the continuous Y-maze spontaneous alternation task has been shown to be hippocampus-sensitive <ref type="bibr" target="#b33">[34]</ref>, interpretation can be confounded by changes in locomotor activity and the total number of arm entries made by the animals, although it is possible to control for the number of arm entries in both the automated and standard mazes, and measure latencies in the former. Notably, however, animals can obtain a high alternation score in the continuous spontaneous alternation Y-maze task by adopting a consistent turn strategy (e.g. always turn left) which does not necessarily reflect their ability to remember which arms they have already visited. This is not possible in either the automated or standard T-maze. Furthermore, the continuous rewarded alternation T-maze paradigm is not hippocampus-sensitive unless delays are introduced to prevent mediating strategies (e.g. wall hugging) which could also mask the need for the mice to remember which arm they have just visited <ref type="bibr" target="#b9">[10]</ref>. Therefore, the automated T-maze described in the present study represents a clear advance over these existing alternatives.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3." coords="8,31.92,161.17,123.17,7.52">Stress and circadian rhythms</head><p coords="8,43.88,182.09,239.59,7.52;8,31.92,192.55,251.54,7.52;8,31.92,203.01,251.55,7.52;8,31.92,213.47,251.54,7.52;8,31.92,223.93,51.21,7.52">Performance levels in the automated maze were higher than in the standard maze for the SHAM and HPC lesioned groups. There are a number of possible explanations for this, including circadian differences or handling-induced stress effects on animals' performance levels.</p><p coords="8,43.88,234.39,239.59,7.52;8,31.92,244.85,251.54,7.52;8,31.92,255.32,251.55,7.52;8,31.92,265.78,125.69,7.52;8,175.85,265.78,107.62,7.52;8,31.92,276.24,251.55,7.52;8,31.92,286.70,251.54,7.52;8,31.92,297.16,217.76,7.52;8,265.67,297.16,17.80,7.52;8,31.92,307.62,251.54,7.52;8,31.92,318.08,251.54,7.52;8,31.92,328.54,251.55,7.52;8,45.93,339.00,237.54,7.52;8,31.92,349.46,251.54,7.52;8,31.92,359.92,52.39,7.52;8,112.41,359.92,171.06,7.52;8,31.92,370.38,251.54,7.52;8,31.92,380.84,251.55,7.52;8,31.92,391.31,251.55,7.52;8,31.92,401.77,251.55,7.52;8,31.92,412.23,251.55,7.52;8,31.92,422.69,251.54,7.52;8,31.92,433.15,251.54,7.52;8,31.92,443.61,251.54,7.52;8,31.92,454.07,251.55,7.52;8,45.94,464.53,3.50,7.52">The standard maze is usually run during the daylight. Mice show an increase in global activity during the dark period of their circadian cycle presumably reflecting the fact that they are predominantly a nocturnal species <ref type="bibr" target="#b34">[35]</ref>. Mice naturally sleep and fast during the day, and forage at night. Consequently, the time of the day at which cognitive and behavioural tasks are run, is likely to have an important impact on performance levels <ref type="bibr" target="#b34">[35]</ref>. For example, it has been shown that mice perform extremely well on certain complex cognitive tasks when they are presented at dusk (when they are most hungry, and foraging is highly motivated) <ref type="bibr" target="#b36">[37]</ref>, although whether running during subjective night increases or decreases performance levels may depend on the nature of the task itself <ref type="bibr" target="#b34">[35,</ref><ref type="bibr" target="#b35">36]</ref>. However, this highlights one of the potential advantages of the automated maze: studies can easily be run at any time of the circadian cycle without the need for lengthy experimenter hours or for reverse light cycles to be employed. Furthermore, time of day can also have an important impact on the outcome of studies when comparing different experimental groups. For example, transgenic mice expressing the human amyloid precursor protein, a mouse model of amyloid pathology in Alzheimer's disease, showed a deficit in operant conditioning only when tested during the light phase but not during the dark phase <ref type="bibr" target="#b35">[36]</ref>.</p><p coords="8,43.88,474.99,239.59,7.52;8,31.92,485.45,251.55,7.52;8,31.92,495.91,251.54,7.52;8,31.92,506.37,251.55,7.52;8,31.92,516.83,124.42,7.52;8,167.40,516.83,116.06,7.52;8,31.92,527.30,251.55,7.52;8,31.92,537.76,42.24,7.52;8,85.40,537.76,198.06,7.52;8,31.92,548.22,251.54,7.52;8,31.92,558.68,251.55,7.52;8,31.92,569.14,251.55,7.52;8,31.92,579.60,22.42,7.52">Stress may also contribute to the lower performance levels on the hand-run, standard T-maze task. It is possible that the animals experienced a higher level of stress/arousal during the hand-tested standard alternation task as opposed to the automated maze. Handling can induce stress <ref type="bibr" target="#b7">[8]</ref>, and stress may impact an animals' cognitive performance, including during T-maze rewarded alternation <ref type="bibr" target="#b8">[9]</ref>. Therefore, another potential advantage of the automated maze is that the animals are not handled between trials. This may contribute to the overall higher level of accuracy and stability of performance across both groups of animals in the automated maze.</p><p coords="8,43.88,590.06,239.59,7.52;8,31.92,600.52,251.55,7.52;8,31.92,610.98,251.54,7.52;8,31.92,621.44,251.54,7.52;8,31.92,631.90,251.55,7.52;8,31.92,642.36,251.55,7.52;8,31.92,652.82,48.90,7.52;8,97.29,652.82,186.18,7.52;8,31.92,663.29,251.55,7.52;8,31.92,673.75,251.55,7.52;8,31.92,684.21,251.54,7.52;8,31.92,694.67,251.55,7.52;8,31.92,705.13,251.55,7.52;8,31.92,715.59,251.55,7.52;8,31.92,726.05,251.55,7.52;8,31.92,736.51,193.53,7.52">The control of stress is particularly important in the study of many cognitive disorders where the affective state of the animal models may be impacted, such as depression, Alzheimer's disease and schizophrenia. The introduction of a companion animal in the home cage compartment of the automated maze may also have reduced the possible impact of any social isolation on cognitive performance <ref type="bibr" target="#b37">[38]</ref>. Stress may also account for the impact of prior testing history in the present study. Prior experience in the automated maze enhanced subsequent performance in the standard maze compared to experimentally naïve animals tested first in the standard maze. In contrast, performance in the automated maze was not affected by the presence or absence of prior maze experience. This stability of performance, regardless of prior experience, allows for reliable and reproducible data within or across laboratories with the use of automated maze procedures.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.4." coords="8,301.41,56.56,61.05,7.52">Conclusions</head><p coords="8,313.37,77.48,239.59,7.52;8,301.41,87.94,251.54,7.52;8,301.41,98.40,135.07,7.52;8,457.46,98.40,95.50,7.52;8,301.41,108.86,251.55,7.52;8,301.41,119.33,251.55,7.52;8,301.41,129.79,251.54,7.52;8,301.41,140.25,251.55,7.52;8,301.41,150.71,251.54,7.52;8,301.41,161.17,251.55,7.52;8,301.41,171.63,251.54,7.52;8,301.41,182.09,251.55,7.52;8,301.41,192.55,251.54,7.52;8,301.41,203.01,251.54,7.52;8,301.41,213.47,251.54,7.52;8,301.41,223.93,251.54,7.52">The automated maze confers many of the advantages of operant chambers, avoids the disadvantages of hand test maze-based procedures, or semi-automated mazes <ref type="bibr" target="#b38">[39]</ref> while providing a robust and reliable test of hippocampus-sensitive short-term memory. A broader range of measures such as latencies can be accurately collected and analysed. Measurements are fully automated, and are not reliant on subjective measures such as judging the point at which the animal makes a choice. The maze is attached to a homecage hence the animals may be run remotely without the experimenter being present. This potentially allows animals to be run at any time during the 24 h of the day. Furthermore, a number of mazes can potentially be run simultaneously and over long periods. This provides a significant increase in throughput and a major advance over alternative HPC-sensitive maze-based tasks such as the standard T-maze, Morris watermaze or radial arm maze.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="2,361.88,285.40,130.61,6.02"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Schema of the experimental design.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="5,42.73,540.40,521.02,6.02;5,42.73,548.97,521.02,6.02;5,42.73,557.43,366.96,6.38;5,123.26,55.64,360.00,473.90"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. Photomicrographs of thionine Nissl stained section from representative (A) SHAM or (B) HPC lesion of the hippocampus. (C) Effect of intra-hippocampal NMDA micro-injections on the HPC volume. The two bars per group represent the two hemispheres. Statistical significance was determined by a repeated measure mixed model GLM approach followed by orthogonal contrasts. Data are expressed as least square mean ± standard error. ***p &lt; 0.0001.</figDesc><graphic coords="5,123.26,55.64,360.00,473.90" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="6,31.92,246.40,251.55,6.02;6,31.92,254.97,251.55,6.02;6,31.92,263.53,251.55,6.02;6,31.92,272.10,251.55,6.02;6,31.92,280.57,217.02,6.38"><head>Fig. 4 .</head><label>4</label><figDesc>Fig. 4. Effect of the HPC lesion on the percentage alternation on the total number of trials broken down by maze and group. Black filled bars depict the SHAM group, whereas white filled bars depict the HPC group. Statistical significance was determined by a repeated measures mixed model GLM followed by orthogonal contrasts. Data are expressed as least square mean ± standard error. ***p &lt; 0.0001.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="6,301.41,230.40,251.55,6.02;6,301.41,238.97,251.55,6.02;6,301.41,247.53,251.55,6.02;6,301.41,256.00,98.22,6.38"><head>Fig. 6 .</head><label>6</label><figDesc>Fig.6. Effect of the running order of the mazes on the percentage alternation. Black filled bars depict that the animals experience the maze first, whereas white filled bars depict that the maze was run second. Data are expressed as least square mean ± standard error. *p &lt; 0.05.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="6,31.92,721.01,521.02,6.02;6,31.92,729.58,521.02,6.02;6,31.92,738.04,270.17,6.38"><head>Fig. 5 .Fig. 7 .</head><label>57</label><figDesc>Fig. 5. Effect of the HPC lesion on the percentage alternation broken down by block of 10 trials in the automated T-maze (left) and in the standard T-maze (right). Black filled circles depict the SHAM group, whereas empty circles depict the HPC group. Statistical significance was determined by a repeated measures mixed model GLM followed by orthogonal contrasts. Data are expressed as least square mean ± standard error. *p &lt; 0.05.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0" coords="3,42.73,55.88,251.55,106.70"><head>Table 1</head><label>1</label><figDesc>Stereotaxic coordinates for hippocampal lesions.</figDesc><table coords="3,42.73,78.97,251.55,83.61"><row><cell>Site</cell><cell>AP (mm)</cell><cell>ML (mm)</cell><cell>DV (mm)</cell><cell>Volume (l)</cell></row><row><cell>1</cell><cell>+2.1</cell><cell>±1.2</cell><cell>-1.9</cell><cell>0.10</cell></row><row><cell>2</cell><cell>+1.5</cell><cell>±1.7</cell><cell>-1.9</cell><cell>0.15</cell></row><row><cell>3</cell><cell>+1.0</cell><cell>±2.2</cell><cell>-2.0</cell><cell>0.10</cell></row><row><cell>4</cell><cell>+0.7</cell><cell>±2.8</cell><cell>-4.0</cell><cell>0.20</cell></row><row><cell cols="5">Microinjections of NMDA into the hippocampus were performed at the stereotaxic</cell></row><row><cell cols="5">coordinates above (Franklin &amp; Paxinos). The antero-posterior values (AP) were mea-</cell></row><row><cell cols="5">sured from the interaural line; the medio-lateral values (ML) from the midline; and</cell></row><row><cell cols="5">the dorso-ventral values (DV) from the surface of the skull at bregma.</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="8,301.41,246.47,79.10,7.52">Acknowledgements</head><p coords="8,313.37,267.39,239.59,7.52;8,301.41,277.85,251.55,7.52;8,301.41,288.31,251.55,7.52;8,301.41,298.77,251.54,7.52;8,301.41,309.23,251.55,7.52;8,301.41,319.70,222.27,7.52;8,313.37,267.39,239.59,7.52;8,301.41,277.85,251.55,7.52;8,301.41,288.31,251.55,7.52;8,301.41,298.77,251.54,7.52;8,301.41,309.23,93.17,7.52;8,518.58,309.23,34.38,7.52;8,301.41,319.70,222.27,7.52">J.P.G. received a <rs type="grantName">Purdue Research Trask Foundation Award</rs> to construct the automated T-maze. J.P.G. was employed at <rs type="affiliation">Purdue University</rs> for a portion of this study. Further details of an updated version of this apparatus can be acquired from <rs type="funder">Telos Discovery Systems (Lafayette, IN, USA</rs>; <ref type="url" target="mailto:info@telosdiscoverysystems.com">info@telosdiscoverysystems.com</ref>). D.M.B. was supported by the <rs type="funder">Wellcome Trust</rs> (Grant No. <rs type="grantNumber">087736</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_pZTSkb2">
+					<orgName type="grant-name">Purdue Research Trask Foundation Award</orgName>
+				</org>
+				<org type="funding" xml:id="_5P4DNAr">
+					<idno type="grant-number">087736</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The septo-hippocampal system and cognitive mapping</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Olton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="331" to="358" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Differential effects of dorsal and ventral hippocampal lesions</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Hock</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Bunsey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="7027" to="7032" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Double dissociation of function within the hippocampus: a comparison of dorsal, ventral, and complete hippocampal cytotoxic lesions</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Yee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Good</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Heupel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Iversen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="1170" to="1188" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Dorsal hippocampal N-methyl-d-aspartate receptors underlie spatial working memory performance during non-matching to place testing on the T-maze</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Niewoehner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">186</biblScope>
+			<biblScope unit="page" from="41" to="47" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Impaired synaptic plasticity and learning in aged amyloid precursor protein transgenic mice</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Chapman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Cooper-Blacketer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">J</forename><surname>Marshall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Irizarry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Younkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Good</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T</forename><surname>Hyman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Younkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Hsiao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="271" to="276" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Studies of working memory in the pigeon</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">K</forename><surname>Honig</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Cognitive processes in animal behavior</title>
+		<editor>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Hulse</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">H</forename><surname>Fowler</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">W</forename><forename type="middle">K</forename><surname>Honig</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Hillsdale, NJ</addrLine></address></meeting>
+		<imprint>
+			<publisher>Erlbaum</publisher>
+			<date type="published" when="1978">1978</date>
+			<biblScope unit="page" from="211" to="248" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The role of habituation in hippocampusdependent spatial working memory tasks: evidence from GluA1 AMPA receptor subunit knockout mice</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Sanderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="981" to="994" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Taming anxiety in laboratory mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Hurst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>West</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Methods</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="825" to="826" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Fractionation of spatial memory in GRM2/3 (mGlu2/mGlu3) double knockout mice reveals a role for group II metabotropic glutamate receptors at the interface between arousal and cognition</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lyon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Burnet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Kew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Corti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">B</forename><surname>De</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Harrison</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="2616" to="2628" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Exploring the role of contextdependent hippocampal activity in spatial alternation behavior</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Ainge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Van Der Meer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Langston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Wood</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="988" to="1002" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Effects of nucleus basalis magnocellularis lesions in rats on delayed matching and non-matching to position tasks</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Dunnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">H</forename><surname>Jones</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="395" to="406" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Effects of infusion of cholinergic drugs into the prefrontal cortex area on delayed matching to position performance in the rat</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Herremans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Hijzen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Welborn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Olivier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Slangen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">711</biblScope>
+			<biblScope unit="page" from="102" to="111" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A behavioural analysis of the delayed non-matching to position task: the effects of scopolamine, lesions of the fornix and of the prelimbic region on mediating behaviours by rats</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chudasama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Muir</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology (Berl)</title>
+		<imprint>
+			<biblScope unit="volume">134</biblScope>
+			<biblScope unit="page" from="73" to="82" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Hippocampal lesions impair performance on a conditional delayed matching and non-matching to position task in the rat</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Sloan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dobrossy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Dunnett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">171</biblScope>
+			<biblScope unit="page" from="240" to="250" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Double dissociation between hippocampal and prefrontal lesions on an operant delayed matching task and a water maze reference memory task</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Sloan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Good</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Dunnett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">171</biblScope>
+			<biblScope unit="page" from="116" to="126" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Little and often? Maintaining continued performance in an automated T-maze for mice</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Gaskill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Lucas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Pajor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Garner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Processes</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="page" from="272" to="278" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Systematic variation improves reproducibility of animal experiments</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Richter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Garner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Auer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kunert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wurbel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Methods</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="167" to="168" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Environmental standardization: cure or cause of poor reproducibility in animal experiments?</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Richter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Garner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wurbel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Methods</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="257" to="261" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Effects of cytotoxic hippocampal lesions in mice on a cognitive test battery</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Deacon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Kirby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Croucher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">133</biblScope>
+			<biblScope unit="page" from="57" to="68" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<monogr>
+		<title level="m" type="main">The mouse brain in stereotoxic coordinates</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Paxinos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Franklin</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2001">2001</date>
+			<publisher>Academic Press</publisher>
+			<pubPlace>San Diego</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Stereological methods for estimating the total number of neurons and synapses: issues of precision and bias</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>West</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="51" to="61" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Unbiased stereological estimation of the number of neurons in the human hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>West</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Gundersen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Neurol</title>
+		<imprint>
+			<biblScope unit="volume">296</biblScope>
+			<biblScope unit="page" from="1" to="22" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<monogr>
+		<title level="m" type="main">Modern statistics for the life sciences</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Grafen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hails</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2002">2002</date>
+			<publisher>Oxford University Press</publisher>
+			<pubPlace>Oxford/New York</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Blocking factors and hypothesis tests in ecology: is your statistics text wrong?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Newman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bergelson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Grafen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ecology</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1312" to="1320" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note>Ecology</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Behavioral and neuroanatomical differentiation of responsesuppression and response-shift mechanisms in the rat</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Olton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol Psychol</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="450" to="456" />
+			<date type="published" when="1972">1972</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<monogr>
+		<title level="m" type="main">The neuropsychology of anxiety: an enquiry in to the functions of the septo-hippocampal system</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2010">2010</date>
+			<publisher>Oxford University Press</publisher>
+			<pubPlace>Oxford</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Hippocampal lesions and inhibition of avoidance behavior</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Lovely</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">E</forename><surname>Grossen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Moot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Bauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Peterson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Physiol Psychol</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="345" to="352" />
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Selective cytotoxic lesions of the hippocampal formation and DRL performance in rats</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Sinden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Gray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Jarrard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="320" to="329" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Dissecting spatial knowledge from spatial choice by hippocampal NMDA receptor deletion</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Sanderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Schwarz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Hvalby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Seeburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sprengel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="1153" to="1159" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">A new continuous alternation task in T-maze detects hippocampal dysfunction in mice. A strain comparison and lesion study</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gerlai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="page" from="91" to="101" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">The influence of visual ability on learning and memory performance in 13 strains of mice</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Brown</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Wong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="134" to="144" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">The delayed-conditional-discrimination task improves measurement of working memory in rats</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Herremans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">H</forename><surname>Hijzen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Biobehav Rev</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="371" to="379" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">A comparison of temporal decay in place memory tasks in rats (Rattus norvegicus) with lesions affecting thalamus, frontal cortex, or the hippocampal system</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Stevens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Converse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Mair</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="1244" to="1260" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Excitotoxic lesions restricted to the dorsal CA1 field of the hippocampus impair spatial memory and extinction learning in C57BL/6 mice</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Dillon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Qu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Marcus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Dodart</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="page" from="426" to="433" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">The dark phase improves genetic discrimination for some high throughput mouse behavioral phenotyping</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Hossain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Simpson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Brain Behav</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="167" to="177" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Cognitive abilities of Alzheimer&apos;s disease transgenic mice are modulated by social context and circadian rhythm</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kiryk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Mochol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">K</forename><surname>Filipkowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wawrzyniak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Lioudyno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Knapska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Gorkiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Balcerzyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">V</forename><surname>Leuven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">P</forename><surname>Lipp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Wojcik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kaczmarek</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Alzheimer Res</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="883" to="892" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Animal neuropsychology: validation of the Intra-Dimensional Extra-Dimensional set shifting task for mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Garner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Thogerson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wurbel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Mench</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">173</biblScope>
+			<biblScope unit="page" from="53" to="61" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">More than numbers matter: the effect of social factors on behaviour and welfare of laboratory rodents and non-human primates</title>
+		<author>
+			<persName><forename type="first">Ias</forename><surname>Olsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Westlund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appl Anim Behav Sci</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="229" to="254" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Rapid task acquisition of spatial-delayed alternation in an automated T-maze by mice</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Schaefers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Winter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">225</biblScope>
+			<biblScope unit="page" from="56" to="62" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

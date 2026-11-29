@@ -1,0 +1,1334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Mind Bomb-2 Regulates Hippocampus-dependent Memory Formation and Synaptic Plasticity</title>
+				<funder>
+					<orgName type="full">National Research Foundation of Korea</orgName>
+					<orgName type="abbreviated">NRF</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">POSCO TJ Park Foundation</orgName>
+				</funder>
+				<funder ref="#_zSGBDUr">
+					<orgName type="full">Korean Government</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Bong-Kiun</forename><surname>Kaang</surname></persName>
+							<email>kaang@snu.ac.kr</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biological Sciences</orgName>
+								<orgName type="department" key="dep2">College of Natural Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<addrLine>1-Gwanak-ro Gwanak-gu</addrLine>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Somi</forename><surname>Kim</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Biological Sciences</orgName>
+								<orgName type="department" key="dep2">College of Natural Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Taehyun</forename><surname>Kim</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Biological Sciences</orgName>
+								<orgName type="department" key="dep2">College of Natural Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hye-Ryeon</forename><surname>Lee</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Biological Sciences</orgName>
+								<orgName type="department" key="dep2">College of Natural Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Young-Yun</forename><surname>Kong</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department" key="dep1">Department of Biological Sciences</orgName>
+								<orgName type="department" key="dep2">College of Natural Sciences</orgName>
+								<orgName type="institution">Seoul National University</orgName>
+								<address>
+									<postCode>08826</postCode>
+									<settlement>Seoul</settlement>
+									<country key="KR">Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Mind Bomb-2 Regulates Hippocampus-dependent Memory Formation and Synaptic Plasticity</title>
+					</analytic>
+					<monogr>
+						<idno type="ISSN">p 1226-4512</idno>
+					</monogr>
+					<idno type="MD5">BA140FE0334EF9214009503D5A18F4B0</idno>
+					<idno type="DOI">10.4196/kjpp.2015.19.6.515</idno>
+					<note type="submission">Received May 18, 2015, Revised July 3, 2015, Accepted July 15, 2015</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Hippocampus</term>
+					<term>Memory</term>
+					<term>Mind bomb-2</term>
+					<term>Notch signaling</term>
+					<term>Synaptic plasticity</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,76.20,224.11,453.80,10.16;1,66.60,234.25,462.52,10.16;1,66.60,244.45,462.22,10.16;1,66.60,254.59,462.68,10.16;1,66.60,264.73,462.56,10.16;1,66.60,274.93,463.25,10.16;1,66.60,285.07,462.81,10.16;1,66.60,295.21,462.41,10.16;1,66.60,305.41,463.17,10.16;1,66.60,315.55,462.72,10.16;1,66.60,325.69,274.76,10.16">Notch signaling is a key regulator of neuronal fate during embryonic development, but its function in the adult brain is still largely unknown. Mind bomb-2 (Mib2) is an essential positive regulator of the Notch pathway, which acts in the Notch signal-sending cells. Therefore, genetic deletion of Mib2 in the mouse brain might help understand Notch signaling-mediated cell-cell interactions between neurons and their physiological function. Here we show that deletion of Mib2 in the mouse brain results in impaired hippocampal spatial memory and contextual fear memory. Accordingly, we found impaired hippocampal synaptic plasticity in Mib2 knock-out (KO) mice; however, basal synaptic transmission did not change at the Schaffer collateral-CA1 synapses. Using western blot analysis, we found that the level of cleaved Notch1 was lower in Mib2 KO mice than in wild type (WT) littermates after mild foot shock. Taken together, these data suggest that Mib2 plays a critical role in synaptic plasticity and spatial memory through the Notch signaling pathway.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="595.22" lry="842.0"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,126.12,402.74,86.62,11.39">INTRODUCTION</head><p coords="1,60.90,422.89,225.47,10.16;1,52.44,432.91,233.85,10.16;1,52.44,442.93,139.23,10.16;1,204.28,442.93,82.07,10.16;1,52.44,452.89,233.89,10.16;1,52.44,462.91,233.86,10.16;1,52.44,472.93,234.23,10.16;1,52.44,482.89,54.05,10.16;1,119.48,482.89,166.81,10.16;1,52.44,492.91,234.38,10.16;1,52.44,502.93,233.85,10.16;1,52.44,512.89,16.87,10.16;1,89.17,512.89,197.48,10.16;1,52.44,522.91,233.84,10.16;1,52.44,532.93,218.18,10.16;1,283.27,532.93,3.12,10.16;1,52.44,542.89,234.17,10.16;1,52.44,552.91,234.17,10.16;1,52.44,562.93,234.15,10.16;1,73.80,572.89,212.51,10.16;1,52.44,582.91,234.03,10.16;1,52.44,592.93,234.19,10.16;1,308.94,402.91,234.28,10.16;1,321.84,412.93,221.41,10.16;1,308.94,422.89,233.94,10.16;1,308.94,432.91,233.96,10.16;1,308.94,442.93,234.17,10.16;1,308.94,452.89,129.84,10.16;1,457.08,452.89,3.50,10.16">The Notch signaling pathway is an intracellular signal transduction mechanism, which is highly conserved throughout multicellular eukaryotic species <ref type="bibr" target="#b0">[1]</ref>. To date, five Notch ligands and four Notch receptors have been identified in mammalian cells. As these are all type 1 transmembrane proteins, Notch signaling can occur only between physically adjacent cells <ref type="bibr" target="#b1">[2]</ref>. During the development of invertebrate and vertebrate species, Notch signaling plays a critical role in regulating cell fate and integrating other developmental cues <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref>. During the development of the mammalian central nervous system (CNS), Notch signaling maintains the progenitor cell population and regulates its maturation <ref type="bibr" target="#b6">[7]</ref>. Besides the well-known developmental role of Notch signaling, recent studies report that Notch signaling in the CNS is also involved in synaptic plasticity, learning, and memory <ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref>. These studies show that LTP and LTD were both impaired in hippocampal slices from transgenic mice with reduced Notch level, suggesting that Notch signaling is in-volved in modification of CA 1 synapses during stimulation <ref type="bibr" target="#b10">[11]</ref>. Not only Notch 1 itself but also its ligand Jagged 1 were found at the synapse and activated by neuronal activity. When Notch 1 was conditionally deleted in postnatal hippocampus, LTP and LTD were impaired, leading to learning and short-term memory deficits <ref type="bibr" target="#b11">[12]</ref>.</p><p coords="1,317.46,462.91,225.40,10.16;1,308.94,472.93,233.84,10.16;1,308.94,482.89,234.24,10.16;1,308.94,492.91,86.83,10.16;1,412.66,492.91,130.31,10.16;1,308.94,502.93,233.88,10.16;1,308.94,512.89,233.75,10.16;1,308.94,522.91,132.89,10.16;1,469.61,522.91,73.32,10.16;1,308.94,532.93,233.79,10.16;1,308.94,542.89,233.92,10.16;1,308.94,552.91,233.88,10.16;1,308.94,562.93,96.06,10.16;1,423.11,562.93,119.75,10.16;1,308.94,572.89,234.22,10.16;1,308.94,582.91,233.97,10.16;1,308.94,592.93,188.62,10.16;1,515.40,592.93,27.45,10.16;1,308.94,602.89,233.89,10.16;1,308.94,612.91,233.86,10.16;1,308.94,622.93,48.79,10.16;1,374.62,622.93,168.22,10.16;1,308.94,632.89,233.96,10.16;1,308.94,642.91,59.43,10.16">The mib gene was originally found in zebrafish; it encodes the protein Mind bomb (Mib), which mediates Notch signaling by ubiquitinating the Notch ligand Delta and promoting its endocytosis <ref type="bibr" target="#b12">[13]</ref>. Kong and his colleagues identified the mouse homologue of mib, and created knock-out (KO) transgenic mouse lines for Mind bomb-1 (Mib1) and its paralogue Mind bomb-2 (Mib2) <ref type="bibr" target="#b13">[14,</ref><ref type="bibr" target="#b14">15]</ref>. The E3 ubiquitin ligase activity of both Mib1 and Mib2 is mediated by the C-terminal Really Interesting New Gene (RING) domain, and Mib1 and Mib2 interact with Xenopus Delta (XD) via their N-terminal region <ref type="bibr" target="#b12">[13]</ref>. When expression levels are compared in mice, Mib2 is highly expressed in adult tissues and is less abundant in embryos; however, Mib1 is highly expressed in both adult and embryotic tissues <ref type="bibr" target="#b15">[16]</ref>. Even though zebrafish Mib and Mib2, which are orthologous to mouse Mib1 and Mib2, have redundant roles in zebrafish development <ref type="bibr" target="#b16">[17]</ref>, the different expression patterns of Mib1 and Mib2 suggest that mouse Mib1 and Mib2 may have different roles.</p><p coords="1,317.46,652.93,225.52,10.16;1,308.94,662.89,166.19,10.16;1,492.94,662.89,49.91,10.16;2,265.50,76.33,50.76,10.16;2,52.44,106.57,233.91,10.16;2,52.44,116.59,233.91,10.16;2,52.44,126.61,233.73,10.16;2,52.44,136.57,198.63,10.16;2,268.95,136.57,17.33,10.16;2,52.44,146.59,233.81,10.16;2,52.44,156.61,233.86,10.16;2,52.44,166.57,234.07,10.16;2,52.44,176.59,233.87,10.16;2,52.44,186.61,233.98,10.16;2,52.44,196.57,233.78,10.16;2,52.44,206.59,234.01,10.16;2,52.44,216.61,233.79,10.16;2,52.44,226.57,234.27,10.16;2,52.44,236.59,234.08,10.16;2,52.44,246.61,233.75,10.16;2,52.44,256.57,233.89,10.16;2,52.44,266.59,233.96,10.16">Even though the role of Notch signaling in development and synaptic plasticity is already known <ref type="bibr" target="#b11">[12]</ref>, the role of S Kim, et al Mib2 in learning and memory is still unclear. In our previous study, we reported that conditional knockout of Mib1 in mature neurons of the mouse forebrain result in impaired synaptic plasticity, learning, and memory <ref type="bibr" target="#b17">[18]</ref>. To assess whether Mib2 has a different function compared with Mib1, we used Mib2 KO mice and examined their learning and memory functions. We found impaired hippocampus-dependent long-term memory, such as contextual fear memory, in the Mib2 KO mice compared with their WT littermates. Similarly, acute hippocampal slices prepared from Mib2 KO mice exhibited impairments in various forms of LTP. When we measured protein levels in the hippocampus of these mice, we found that the level of cleaved Notch1 was lower in Mib2 KO mice than in their WT littermates after mild foot shock. These results suggest that Mib2-mediated Notch signaling is essential for regulating synaptic plasticity and memory formation in the hippocampus.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,141.78,296.42,55.52,11.39">METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,52.44,316.57,20.41,10.16">Mice</head><p coords="2,60.90,336.61,225.40,10.16;2,52.44,346.57,233.93,10.16;2,52.44,356.59,233.84,10.16;2,52.44,366.61,233.88,10.16;2,52.44,376.57,233.89,10.16;2,52.44,386.59,233.85,10.16;2,52.44,396.61,234.06,10.16;2,52.44,406.57,43.49,10.16">We used 8∼15-week-old male Mib2 KO and wild type (WT) littermates on the C57BL/6N genetic background for behavioral experiments. Mice were kept on a 12-h light: dark cycle, and behavioral experiments were performed during the light phase. Food and water were provided ad libitum. The Animal Care and Use Committee of Seoul National University approved the animal protocols used in this study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,52.44,426.61,70.72,10.16">Behavioral tests</head><p coords="2,60.90,446.59,225.72,10.16;2,52.44,456.61,233.89,10.16;2,52.44,466.57,201.86,10.16">For all behavioral tasks, 8∼15 weeks old male mice were used. Before performing the task, mice were placed on a shelf for at least 40 minutes for accommodation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,52.44,486.61,107.59,10.16">Morris water maze task</head><p coords="2,60.90,506.59,225.76,10.16;2,52.44,516.61,233.89,10.16;2,52.44,526.57,233.89,10.16;2,52.44,536.59,233.88,10.16;2,52.44,546.61,233.84,10.16;2,52.44,556.57,233.96,10.16;2,52.44,566.59,234.14,10.16;2,52.44,576.61,234.12,10.16;2,52.44,586.57,9.32,10.16;2,61.62,585.32,2.73,6.56;2,64.20,586.57,222.07,10.16;2,52.44,596.59,233.80,10.16;2,52.44,606.61,233.84,10.16;2,52.44,616.57,234.19,10.16;2,52.44,626.59,233.86,10.16;2,52.44,636.61,233.75,10.16;2,52.44,646.57,233.87,10.16;2,52.44,656.59,233.94,10.16;2,52.44,666.61,233.93,10.16;2,52.44,676.57,234.12,10.16;2,52.44,686.59,234.17,10.16;2,52.44,696.61,233.76,10.16;2,52.44,706.57,234.18,10.16;2,52.44,716.59,233.82,10.16;2,52.44,726.61,234.27,10.16;2,52.44,736.57,233.95,10.16;2,52.44,746.59,233.91,10.16;2,308.94,106.57,233.87,10.16">Mice were handled for 3 minutes 7 consecutive days before the task. After the handling, mice were put into a gray opaque cylinder-shaped tank (140 cm diameter, 100 cm height) in a room with multiple spatial cues including a water tap and a computer desk, where the experimenter sat. The tank was divided into 4 virtual quadrants, and a Perspex platform (10 cm diameter) was placed at the center of a quadrant (TQ). The tank was filled with water (20∼ 22 o C), until the water level was 1 cm higher than the platform, and white paint was added to make the water opaque. Before the 1st trial on training day 1, mice were placed on the platform for 30 seconds. On the training days, mice were released at the edge of the maze facing towards the inner wall of the tank, and were trained to reach the platform. If mice were not able to reach the platform in 60 seconds, they were taken out of the maze. The releasing point was chosen randomly in every trial. When the mice failed to reach the platform, they were guided to or placed on the platform, and were rescued from the maze after 10 seconds. When the mouse successfully reached the platform, and stayed on it for more than 1 second, it was rescued from the maze after 10 seconds. Each mouse performed 4 trials per training day. The interval between trials 1 and 2 or trials 3 and 4 was 1 minute, and the interval between trials 2 and 3 was 30∼45 minutes. Each mouse performed 4 training trials per day for 5 consecutive days.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,308.94,126.61,126.83,10.16">Contextual fear conditioning</head><p coords="2,317.46,146.59,225.32,10.16;2,308.94,156.61,233.89,10.16;2,308.94,166.57,233.99,10.16;2,308.94,176.59,234.30,10.16;2,308.94,186.61,233.91,10.16;2,308.94,196.57,233.90,10.16;2,308.94,206.59,234.15,10.16;2,308.94,216.61,233.96,10.16;2,308.94,226.57,132.84,10.16">Prior to contextual fear conditioning, we handled each mouse for 3 minutes on 4 consecutive days. For contextual fear conditioning, the mice were placed in a chamber for 3 minutes. After 148 seconds, they were presented with an unexpected foot shock for 2 seconds (0.4 mA). Mice were returned to the chamber for testing their fear memories after 24 hours. Freezing (immobile posture except for respiration) level was measured automatically by a computer program (FreezeFrame; Coulbourn).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,308.94,246.61,109.99,10.16">Elevated plus maze task</head><p coords="2,317.46,266.59,225.38,10.16;2,308.94,276.61,233.93,10.16;2,308.94,286.57,234.04,10.16;2,308.94,296.59,233.79,10.16;2,308.94,306.61,234.13,10.16;2,308.94,316.57,187.01,10.16">During the test, mice were placed at the center of the plus maze, and their movement was tracked for 5 minutes by a tracking program (EthoVision 3.1; Nodulus) under fluorescent light. The maze was made of white Plexiglas, and its arms were 150-cm long. The two opposing closed arms had additional walls with a height of 20 cm.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,308.94,336.61,69.26,10.16">Open field task</head><p coords="2,317.46,356.59,225.35,10.16;2,308.94,366.61,234.11,10.16;2,308.94,376.57,233.99,10.16;2,308.94,386.59,63.19,10.16">Mice were put in a square opaque box (40×40×40 cm). The tasks were performed under dim light, and mice were tracked with a tracking program (EthoVision 3.1; Nodulus) for 10 minutes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,308.94,406.57,75.03,10.16">Electrophysiology</head><p coords="2,317.46,426.61,225.40,10.16;2,308.94,436.57,132.33,10.16;2,458.00,436.57,85.25,10.16;2,308.94,446.59,234.05,10.16;2,308.94,456.61,234.11,10.16;2,308.94,466.57,233.80,10.16;2,308.94,476.59,233.95,10.16;2,308.94,486.61,233.80,10.16;2,308.94,496.57,233.88,10.16;2,308.94,506.59,234.13,10.16;2,308.94,516.61,205.63,10.16;2,514.56,515.30,2.73,6.56;2,517.26,516.61,25.61,10.16;2,308.94,526.57,234.30,10.16;2,308.94,536.59,233.97,10.16;2,308.94,546.61,234.02,10.16;2,308.94,556.57,233.88,10.16;2,308.94,566.59,234.30,10.16;2,308.94,576.61,234.23,10.16;2,308.94,586.57,233.78,10.16;2,308.94,596.59,234.04,10.16;2,308.94,606.61,233.94,10.16;2,308.94,616.57,234.30,10.16;2,308.94,626.59,234.04,10.16;2,308.94,636.61,234.30,10.16;2,308.94,646.57,234.03,10.16;2,308.94,656.59,233.89,10.16;2,308.94,666.61,233.84,10.16;2,308.94,676.57,234.11,10.16;2,308.94,686.59,233.85,10.16;2,308.94,696.61,233.92,10.16;2,308.94,706.57,234.21,10.16;2,308.94,716.59,234.23,10.16;2,308.94,726.61,233.92,10.16;2,308.94,736.57,234.00,10.16;2,308.94,746.59,233.79,10.16;3,52.44,106.57,233.84,10.16;3,52.44,116.59,234.09,10.16;3,52.44,126.61,234.06,10.16;3,52.44,136.57,233.91,10.16;3,52.44,146.59,233.79,10.16;3,52.44,156.61,35.81,10.16">Field excitatory postsynaptic potential recordings were performed as described previously <ref type="bibr" target="#b18">[19]</ref>. Using a manual tissue chopper, transverse hippocampal slices (400-μm thick) were prepared from 4∼5-week-old mice for measuring the N-methyl-D-aspartate receptor (NMDAR) mediated long-term depression (LTD) or from 8∼12-week-old mice (male and female) for other protocols. Animals were deeply anesthetized with isoflurane (Hana Medical), decapitated, and their brains were removed and sectioned. Hippocampal slices were maintained in an interface chamber at 28 o C oxygenated with 95% O2 and 5% CO2 and perfused (1∼1.5 ml/min) with artificial cerebrospinal fluid (ACSF; 124 mM NaCl, 2.5 mM KCl, 1 mM NaH2PO4, 25 mM NaHCO3, 10 mM glucose, 2 mM CaCl2, 2 mM MgSO4). Slices were incubated in the interface chamber for at least 2 hours. After this recovery period, extracellular field excitatory postsynaptic potentials (fEPSPs) were recorded from the Schaffer collaterals (SC) of the CA1 region using a glass pipette electrode filled with ACSF (1 MΩ). The SC were stimulated every 30 seconds using concentric bipolar electrodes (MCE-100; Kopf Instruments) placed at the CA1 region. Field potentials were amplified, low-pass filtered (GeneClamp 500; Axon Instruments), and then digitized (NI PCI-6221; National Instruments) for measurement. Data were monitored, analyzed online, and reanalyzed offline using the WinLTP program (WinLTP Ltd., winltp.com, The University of Bristol, UK). For measuring long-term potentiation (LTP) and LTD, stimulation intensity was adjusted to produce a fEPSP slope that is approximately 40% of the slice's maximum slope. Two successive responses elicited twice per minute at this test stimulation intensity were averaged, and then expressed relative to the normalized baseline. After a stable baseline was recorded, we induced LTP by high-frequency stimulation (HFS; 100 Hz stimulation, 1 second, test intensity), LTD by low-frequency stimulation (LFS; 900 stimuli, 1 Hz, test intensity), and LTP by theta burst stimulation (TBS; 3×TBS, 1 second each, test intensity). Data were monitored, analyzed online, and reanalyzed offline using the WinLTP program.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,52.44,176.59,55.22,10.16">Western blot</head><p coords="3,60.90,196.57,225.79,10.16;3,52.44,206.59,233.88,10.16;3,52.44,216.61,233.80,10.16;3,52.44,226.57,233.79,10.16;3,52.44,236.59,57.50,10.16;3,109.92,235.28,2.73,6.56;3,112.62,236.59,173.77,10.16;3,52.44,246.61,233.90,10.16;3,52.44,256.57,233.90,10.16;3,52.44,266.59,233.89,10.16;3,52.44,276.61,233.93,10.16;3,52.44,286.57,234.24,10.16;3,52.44,296.59,233.91,10.16;3,52.44,306.61,233.85,10.16;3,52.44,316.57,233.90,10.16;3,52.44,326.59,234.04,10.16;3,52.44,336.61,234.06,10.16;3,52.44,346.57,234.08,10.16;3,52.44,356.59,234.25,10.16;3,52.44,366.61,234.24,10.16;3,308.94,106.57,233.83,10.16;3,308.94,116.59,70.68,10.16">For western blot analysis, hippocampi of 8∼12 weeks old mice were used. Mice were deeply anesthetized with isoflurane and decapitated; then, their hippocampi were removed and frozen immediately in liquid nitrogen and stored at -80 o C until lysis with a lysis buffer (1.6% SDS, 10 mM TrisCl; pH 6.8). Protease inhibitor cocktail (Roche 11873580001) and protein phosphatase inhibitor cocktail (Roche 04906845001) were also added to the lysis buffer. Hippocampal tissue was lysed in 400 μl lysis buffer with the QIAGEN TissueLyser LT (50 Hz, 3 min). For analysis of cleaved Notch1, mice were given a mild foot shock (0.5 mA, 2 sec) using the same protocol as for contextual fear conditioning. Fifteen micrograms of the protein samples were run by electrophoresis, and the blotted membranes were immunolabeled with antibodies against phospho-GluRepsilon2 (pGluN2B, Sigma-Aldrich, M2442), GluRepsilon2 (GluN2B, Neuromab, 75-097), Actin (Sigma-Aldrich, A2066), Tubulin (NeuroMab 75-330), cleaved Notch1 (CST, 2421) and Mib2 (Abnova H00142678-M01A). Mib1 antibody was gift from Dr. P. Gallagher.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,400.92,146.42,50.30,11.39">RESULTS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,308.94,166.57,234.50,10.16;3,308.94,176.59,65.83,10.16">Hippocampus-dependent memory was abnormal in Mib2 KO mice</head><p coords="3,317.46,196.57,225.34,10.16;3,308.94,206.59,234.19,10.16;3,308.94,216.61,233.94,10.16;3,308.94,226.57,233.87,10.16;3,308.94,236.59,137.98,10.16;3,469.96,236.59,72.92,10.16;3,308.94,246.61,233.92,10.16;3,308.94,256.57,88.59,10.16;3,413.95,256.57,129.24,10.16;3,308.94,266.59,233.90,10.16;3,308.94,276.61,233.87,10.16;3,308.94,286.57,233.82,10.16;3,308.94,296.59,234.26,10.16;3,308.94,306.61,43.42,10.16;3,363.48,306.61,179.35,10.16;3,308.94,316.57,135.52,10.16">Before examining whether Mib2 deletion affects learning and memory, we tested if Mib2 KO mice exhibit abnormal anxiety. In the open field and elevated plus maze tasks, locomotive activity and anxiety level were comparable between Mib2 KO and WT mice (Fig. <ref type="figure" target="#fig_0">1A∼C</ref>). Then we tested whether mice have an intact hippocampal function using the Morris water maze <ref type="bibr" target="#b19">[20]</ref>. In this task, mice have to learn and remember the location of a hidden platform beneath the water surface using spatial cues in the room. In the training trials, the latency to reach the hidden platform was significantly longer in the KOs than in their WT littermates (Fig. <ref type="figure" target="#fig_0">1D</ref>). These results suggest that deletion of Mib2 impairs spatial learning in mice.</p><p coords="3,317.46,326.59,225.30,10.16;3,308.94,336.61,233.83,10.16;3,308.94,346.57,234.33,10.16;3,308.94,356.59,234.34,10.16;3,308.94,366.61,234.29,10.16;4,52.44,106.57,233.90,10.16;4,52.44,116.59,234.14,10.16;4,52.44,126.61,233.90,10.16;4,52.44,136.57,115.66,10.16;4,179.38,136.57,107.11,10.16;4,52.44,146.59,233.86,10.16;4,52.44,156.61,20.59,10.16">Next, we examined the mice using contextual fear conditioning test, which is another hippocampus-dependent memory task. In the training session, mice were placed in a conditioning chamber, where mild foot shocks were delivered. Then, the trained mice were exposed to the same condition- ing chamber to assess their freezing behavior 24 hours after the training. Consistent with the result of the Morris water maze, Mib2 KO mice exhibited significantly less freezing behavior than WT mice (Fig. <ref type="figure" target="#fig_0">1E</ref>), demonstrating that hippocampal learning and memory are impaired in Mib2 KO mice.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,52.44,176.59,234.49,10.16;4,52.44,186.61,65.83,10.16">Basal synaptic transmission and LTD was normal in Mib2 KO mice</head><p coords="4,60.90,206.59,225.37,10.16;4,52.44,216.61,234.09,10.16;4,52.44,226.57,233.97,10.16;4,52.44,236.59,233.78,10.16;4,52.44,246.61,234.04,10.16;4,52.44,256.57,234.22,10.16;4,93.04,266.59,193.30,10.16;4,52.44,276.61,233.96,10.16;4,52.44,286.57,234.13,10.16;4,70.35,296.59,215.97,10.16;4,52.44,306.61,233.95,10.16;4,52.44,316.57,233.98,10.16;4,52.44,326.59,233.90,10.16;4,52.44,336.61,17.82,10.16;4,81.50,336.61,204.79,10.16;4,52.44,346.57,99.77,10.16">To identify the mechanism responsible for the memory deficits caused by Mib2 deletion, we examined the electrophysiological properties of Mib2 KO mice with extracellular field recordings at the SC-CA1 synapses in acute hippocampal slices. The input-output relationship and paired-pulse ratio were indistinguishable in WT and Mib2 KO mice (Fig. <ref type="figure" target="#fig_1">2A</ref> and <ref type="figure" target="#fig_1">2B</ref>), demonstrating that the basal synaptic transmission is intact in Mib2 KO mice. Since spatial memory of Mib2 KO mice was impaired in the NMDAR-dependent <ref type="bibr" target="#b20">[21]</ref> water maze task, we examined the NMDAR-dependent LTD at the SC-CA1 pathway by delivering LFS (900 pulses at 1 Hz) using acute hippocampal slices. We found no significant difference in the level of LTD between genotypes (Fig. <ref type="figure" target="#fig_1">2C</ref>), indicating that the genetic deletion of Mib2 does not affect NMDAR-LTD.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,52.44,366.61,234.25,10.16;4,52.44,376.57,131.76,10.16">M ib2 KO mice had stimulation protocol dependent deficits in E-LTP and L-LTP</head><p coords="4,60.90,396.61,225.79,10.16;4,52.44,406.57,233.87,10.16;4,52.44,416.59,233.83,10.16;4,308.94,106.57,84.06,10.16;4,405.49,106.57,137.62,10.16;4,308.94,116.59,234.08,10.16;4,308.94,126.61,234.26,10.16;4,308.94,136.57,126.38,10.16;4,448.08,136.57,94.62,10.16;4,308.94,146.59,234.01,10.16;4,308.94,156.61,233.86,10.16;4,308.94,166.57,54.34,10.16;4,375.55,166.57,8.00,10.16">LTP at the SC-CA1 synapses plays an important role in spatial learning and memory. Mutant mice with impaired LTP often exhibit deficits in the hippocampus-dependent learning and memory <ref type="bibr" target="#b8">[9]</ref>. Consistent with the results of behavioral tasks, which investigated the hippocampus-dependent memory, Mib2 KO mice had an abnormal TBS-induced early-phase LTP (E-LTP) (Fig. <ref type="figure" target="#fig_2">3A</ref>). In contrast, the potentiation level of HFS (100 Hz) induced E-LTP was normal in Mib2 KO mice compared to WT controls in the last 5 minutes (Fig. <ref type="figure" target="#fig_2">3B</ref>).</p><p coords="4,317.46,176.59,225.34,10.16;4,308.94,186.61,233.92,10.16;4,308.94,196.57,234.20,10.16;4,308.94,206.59,123.72,10.16;4,462.66,206.59,80.17,10.16;4,308.94,216.61,233.87,10.16;4,308.94,226.57,234.01,10.16;4,308.94,236.59,234.28,10.16;4,308.94,246.61,103.31,10.16;4,423.42,246.61,119.64,10.16;4,308.94,256.57,234.00,10.16;4,308.94,266.59,234.00,10.16;4,308.94,276.61,189.37,10.16;4,509.47,276.61,33.69,10.16;4,308.94,286.57,234.19,10.16;4,308.94,296.59,234.19,10.16;4,308.94,306.61,37.03,10.16">Interestingly, this protocol-dependent deficit of synaptic plasticity in Mib2 KO mice reversed during the late-phase LTP (L-LTP), which is a de novo protein synthesis dependent form of synaptic plasticity <ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref>. When we induced L-LTP in the hippocampal slices by delivering four pulses of high frequency tetanus with 5 minutes intervals, L-LTP was significantly decreased in Mib2 KO mice compared to their WT littermates (Fig. <ref type="figure" target="#fig_2">3C</ref>). However, when we induced L-LTP by delivering TBS three times with 10 minutes intervals, the potentiation level during the last 5 minutes was similar in theMib2 KO and WT littermates (Fig. <ref type="figure" target="#fig_2">3D</ref>). These results suggest that Mib2 selectively regulates E-LTP and protein synthesis-dependent L-LTP at hippocampal SC-CA1 synapses.</p><p coords="4,317.46,316.57,225.54,10.16;4,308.94,326.59,234.10,10.16;4,308.94,336.61,233.92,10.16;4,308.94,346.57,233.84,10.16;4,308.94,356.59,234.21,10.16;4,308.94,366.61,233.86,10.16;4,308.94,376.57,233.99,10.16;4,308.94,386.59,233.94,10.16;4,322.91,396.61,219.90,10.16;4,308.94,406.57,233.88,10.16;4,308.94,416.59,136.65,10.16;4,467.17,416.59,75.62,10.16;5,52.44,400.15,53.44,10.16;5,123.19,400.15,163.39,10.16;5,52.44,410.17,234.21,10.16;5,52.44,420.13,233.83,10.16;5,52.44,430.15,233.98,10.16;5,52.44,440.17,234.25,10.16;5,52.44,450.13,233.75,10.16;5,52.44,460.15,18.34,10.16;5,88.71,460.15,197.53,10.16;5,52.44,470.17,234.28,10.16;5,52.44,480.13,233.98,10.16;5,52.44,490.15,31.05,10.16;5,101.65,490.15,184.60,10.16;5,52.44,500.17,233.84,10.16;5,52.44,510.13,201.91,10.16">These protocol-dependent deficits of synaptic plasticity in Mib2 KO mice may be explained by the difference between the two stimulation protocols. TBS and HFS both induce LTP, but they resemble two separate prominent rhythms in the brain: theta rhythm of 5 to 7 Hz and high frequency gamma rhythm of 50 to 100 Hz. While TBS is known to more accurately replicate the stimulus pattern of the naturally occurring rhythmic activity in hippocampus in vivo <ref type="bibr" target="#b24">[25]</ref>, increasing evidences show that they do not share intracellular mechanisms when inducing LTP. TBS-induced LTP requires ERK MAPK activity <ref type="bibr" target="#b25">[26]</ref> while HFS-induced LTP does not <ref type="bibr" target="#b26">[27]</ref>. A more recent study compared the two protocols and showed that although they share mechanisms like actin polymerization, TBS-induced LTP involves calpain-1 activation and suprachiasmatic nucleus circadian oscillatory protein degradation, while HFS-induced LTP does not. Instead, HFS requires adenosine A2 receptors and PKA <ref type="bibr" target="#b27">[28]</ref>. TBS and HFS may represent different physiological conditions of learning and some cases have been reported where transgenic mice show LTP deficits in only one protocol <ref type="bibr" target="#b28">[29]</ref>. Therefore, the protocol-dependent LTP and L-LTP deficit in Mib2 KO mice suggests that Mib2 is important in selective synaptic plasticity pathways.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,52.44,530.17,234.52,10.16;5,52.44,540.13,123.77,10.16">Mib2 KO mice had a normal GluN2B level, but a diminished Notch signaling</head><p coords="5,60.90,560.17,225.43,10.16;5,52.44,570.13,233.86,10.16;5,52.44,580.15,233.90,10.16;5,52.44,590.17,233.83,10.16;5,52.44,600.13,233.86,10.16;5,52.44,610.15,233.84,10.16;5,52.44,620.17,47.65,10.16;5,110.97,620.17,175.73,10.16;5,52.44,630.13,214.69,10.16;5,283.35,630.13,3.23,10.16;5,52.44,640.15,234.09,10.16;5,52.44,650.17,211.56,10.16;5,56.37,660.13,230.02,10.16;5,52.44,670.15,234.09,10.16;5,52.44,680.17,134.93,10.16;5,198.81,680.17,87.90,10.16;5,52.44,690.13,233.93,10.16;5,52.44,700.15,214.47,10.16;5,278.56,700.15,7.80,10.16;5,52.44,710.17,233.88,10.16;5,52.44,720.13,234.20,10.16">What is the molecular mechanism that caused memory impairments and synaptic plasticity deficits in Mib2 KO mice? To answer this question, we prepared hippocampal lysates from Mib2 KO and WT littermates. In the hippocampus of Mib2 KO mice, compared to the hippocampi of their WT littermates, Mib2, but not Mib1 was specifically deleted (Fig. <ref type="figure" target="#fig_3">4A</ref>). A previous study reported that Mib2 ubiquitinates the GluN2B subunit of the NMDAR receptor <ref type="bibr" target="#b29">[30]</ref>. However, we found no difference in the levels of pGluN2B and GluN2B between Mib2 KO and WT littermates (Fig. <ref type="figure" target="#fig_3">4B∼  D</ref>). Next, we measured the level of cleaved Notch1 in the hippocampi of Mib2 KO and WT mice without foot shock and 1 hour after mild foot shock (Fig. <ref type="figure" target="#fig_3">4E</ref>). Mib2 KO mice had a reduced level of hippocampal cleaved Notch1 after mild foot shock compared with their WT littermates (Fig. <ref type="figure" target="#fig_3">4F</ref>). These results show that the deficits in Mib2 KO mice might be a result of impaired activity-dependent Notch signaling.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,391.80,399.98,68.32,11.39">DISCUSSION</head><p coords="5,317.46,420.13,225.72,10.16;5,308.94,430.15,233.89,10.16;5,308.94,440.17,99.10,10.16;5,427.66,440.17,115.09,10.16;5,308.94,450.13,233.97,10.16;5,308.94,460.15,233.92,10.16;5,308.94,470.17,234.28,10.16;5,308.94,480.13,233.82,10.16;5,308.94,490.15,38.48,10.16">In the early developmental stages of Drosophila and zebrafish, Mib2 mediates Notch signaling by ubiquitinating the Notch ligand Delta <ref type="bibr" target="#b15">[16]</ref>. Despite its abundant expression, the function of Mib2 in the adult mouse brain was previously unknown. In this study, we report that Mib2 plays an important role in hippocampus-dependent memory formation and synaptic plasticity by regulating Notch signaling.</p><p coords="5,317.46,500.17,225.35,10.16;5,308.94,510.13,172.52,10.16;5,518.40,510.13,24.36,10.16;5,308.94,520.15,155.01,10.16;5,481.77,520.15,61.09,10.16;5,308.94,530.17,212.07,10.16;5,539.27,530.17,3.50,10.16;5,308.94,540.13,234.00,10.16;5,308.94,550.15,233.91,10.16;5,308.94,560.17,31.29,10.16;5,368.43,560.17,174.56,10.16;5,308.94,570.13,233.92,10.16;5,308.94,580.15,17.17,10.16">Previous studies suggested that Notch signaling is involved in learning and memory formation <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b31">31]</ref>, synaptic plasticity such as LTP and LTD <ref type="bibr" target="#b10">[11]</ref>, and neuronal activity-dependent immediate early gene expression <ref type="bibr" target="#b11">[12]</ref>. Notch1 null heterozygous knockout and conditional knockout mice exhibit normal locomotion, but impaired spatial memory <ref type="bibr" target="#b11">[12,</ref><ref type="bibr" target="#b31">31]</ref>. Similarly, our study showed impaired spatial learning of Mib2 KO mice in the Morris water maze test.</p><p coords="5,317.46,590.17,225.40,10.16;5,308.94,600.13,234.25,10.16;5,308.94,610.15,234.14,10.16;5,308.94,620.17,233.95,10.16;5,308.94,630.13,233.81,10.16;5,308.94,640.15,234.02,10.16;5,308.94,650.17,233.97,10.16;5,308.94,660.13,234.20,10.16;5,308.94,670.15,234.09,10.16;5,308.94,680.17,53.62,10.16;5,379.59,680.17,163.74,10.16;5,308.94,690.13,234.26,10.16;5,308.94,700.15,106.34,10.16">Are these defects in the hippocampus-dependent behavioral tasks and synaptic plasticity of Mib2 KO mice caused by impaired Notch signaling in the hippocampus? The basal level of cleaved Notch1 was similar in WT and Mib2 KO littermates, suggesting that Mib2 does not mediate basal Notch signaling. However, Mib2 KO mice had a lower level of cleaved Notch1 compared to WT mice 1 hour after a mild foot shock. Considering that hippocampal neuronal activity and synaptic plasticity are critical for contextual fear memory formation <ref type="bibr" target="#b32">[32]</ref>, Mib2 might mediate Notch signaling in the adult hippocampus during hippocampus-dependent learning and neuronal activity.</p><p coords="5,317.46,710.17,225.71,10.16;5,308.94,720.13,233.97,10.16;5,308.94,730.15,233.96,10.16;5,308.94,740.17,233.91,10.16;6,52.44,534.43,233.90,10.16;6,52.44,544.45,133.54,10.16;6,202.55,544.45,84.10,10.16;6,52.44,554.47,233.94,10.16;6,52.44,564.43,233.97,10.16;6,52.44,574.45,233.82,10.16;6,52.44,584.47,233.80,10.16;6,52.44,594.43,41.50,10.16;6,110.78,594.43,175.61,10.16;6,52.44,604.45,204.12,10.16">The input-output curve and paired pulse ratio confirmed that the basal transmission is not impaired in Mib2 KO mice. However, Mib2 KO mice clearly showed deficits in two different forms of LTP in a stimulation protocol depend- ent manner. As Notch is a transcription co-activator, and Mib2 ubiquitinates a Notch ligand <ref type="bibr" target="#b15">[16]</ref>, the deficit in L-LTP in Mib2 KO mice suggests that Mib2 might regulate L-LTP via transcription. Additionally, the deficient E-LTP in Mib2 KO mice suggests that potentiation of glutamate receptor responses might be disrupted in synapses occurring in these mice <ref type="bibr" target="#b33">[33]</ref>. Therefore, Mib2 might be important in the formation and maintenance of synaptic plasticity.</p><p coords="6,60.90,614.47,225.45,10.16;6,52.44,624.43,213.28,10.16;6,283.08,624.43,3.49,10.16;6,52.44,634.45,234.18,10.16;6,52.44,644.47,234.24,10.16;6,52.44,654.43,233.88,10.16;6,52.44,664.45,233.96,10.16;6,52.44,674.47,234.16,10.16;6,52.44,684.43,234.31,10.16;6,52.44,694.45,233.86,10.16;6,52.44,704.47,234.36,10.16;6,52.44,714.43,233.88,10.16;6,52.44,724.45,233.91,10.16;6,52.44,734.47,56.85,10.16;6,126.14,734.47,160.26,10.16;6,52.44,744.43,233.82,10.16;6,308.94,534.43,233.90,10.16;6,308.94,544.45,66.98,10.16;6,392.84,544.45,150.41,10.16;6,308.94,554.47,234.42,10.16;6,308.94,564.43,19.94,10.16;6,345.95,564.43,196.87,10.16;6,308.94,574.45,169.58,10.16;6,507.07,574.45,35.90,10.16;6,308.94,584.47,233.97,10.16;6,308.94,594.43,233.78,10.16;6,308.94,604.45,233.84,10.16;6,308.94,614.47,233.92,10.16;6,308.94,624.43,233.99,10.16;6,308.94,634.45,24.03,10.16;6,349.67,634.45,193.54,10.16;6,308.94,644.47,233.79,10.16;6,308.94,654.43,233.84,10.16;6,308.94,664.45,187.93,10.16;6,515.08,664.45,27.82,10.16;6,308.94,674.47,233.85,10.16;6,308.94,684.43,234.18,10.16;6,308.94,694.45,233.90,10.16;6,308.94,704.47,234.20,10.16;6,308.94,714.43,233.89,10.16;6,308.94,724.45,233.90,10.16;6,308.94,734.47,233.81,10.16;6,308.94,744.43,39.84,10.16;6,366.57,744.43,176.24,10.16;7,52.44,106.57,234.30,10.16;7,52.44,116.59,233.85,10.16;7,52.44,126.61,233.91,10.16;7,52.44,136.57,233.91,10.16;7,52.44,146.59,233.93,10.16;7,52.44,156.61,100.76,10.16">Mib2 has been reported to ubiquitinate the GluN2B subunit of the NMDAR receptor in the postsynaptic site <ref type="bibr" target="#b29">[30]</ref>. Therefore, we investigated if deficits observed in Mib2 mice during behavioral experiments and electrophysiological recordings were due to the dysregulation of GluN2B caused by the absence of Mib2. However, we found similar levels of pGluN2B and GluN2B in Mib2 KO and WT mouse hippocampi. In our study, we used whole hippocampal lysates. If Mib2 ubiquitinates GluN2B subunits only at the postsynaptic, but not at the extrasynaptic site, the misregulation of postsynaptic GluN2B ubiquitination could be obscured by the non-affected extrasynaptic GluN2B population. In another report <ref type="bibr" target="#b15">[16]</ref>, Mib2 was shown to regulate the Notch signaling pathway by ubiquitinating the ligand protein Delta. Although Notch signaling is mainly known to regulate development <ref type="bibr" target="#b34">[34]</ref>, recent studies showed that it is also activated by neuronal activity and regulates synaptic plasticity <ref type="bibr" target="#b11">[12]</ref>. Because Notch signaling in neuronal cells regulates activity-dependent synaptic plasticity <ref type="bibr" target="#b10">[11,</ref><ref type="bibr" target="#b35">35]</ref>, the impaired memory and synaptic plasticity in Mib2 KO mice might be due to a decreased Notch signaling. More importantly, our previous report showed that conditional knock-out (cKO) of Mib1, a Mib2 paralogue, in mature neurons of the mouse forebrain results in impaired Notch signaling <ref type="bibr" target="#b17">[18]</ref>. To test if Mib2 is also involved in Notch signaling in the adult mouse brain, we measured the level of cleaved Notch1 in the hippocampi of Mib2 KO and WT mice. Unlike the forebrain of Mib1 cKO mice <ref type="bibr" target="#b17">[18]</ref>, Mib2 KO and WT mouse hippocampi had a comparable level of cleaved Notch1. However, when cleaved Notch1 levels were measured 1 hour after mild foot shock, Mib2 KO mouse hippocampi contained a lower level of cleaved Notch1 than WT hippocampi. Mib2 is highly expressed in adult brain tissues, but shows a lower expression level in embryonic brain tissues; however, Mib1 is constantly expressed at a high level <ref type="bibr" target="#b15">[16]</ref>. Therefore, our data indicate that Mib1 is involved in basal Notch signaling in the adult brain, while Mib2 is involved in neural activity-dependent Notch signaling. However, since Mib2 KO mice are conventional KO mice line, the possibility that normal levels of basal Notch signaling was maintained by a compensatory mechanism in Mib2 mice still remains.</p><p coords="7,60.90,166.57,225.43,10.16;7,52.44,176.59,234.01,10.16;7,52.44,186.61,233.87,10.16;7,52.44,196.57,234.20,10.16;7,52.44,206.59,233.92,10.16;7,52.44,216.61,233.85,10.16;7,52.44,226.57,233.78,10.16;7,52.44,236.59,233.84,10.16;7,52.44,246.61,20.59,10.16">The lower level of cleaved Notch1 after fear conditioning and the impaired synaptic plasticity in Mib2 KO mice implicates that Mib2 might mediate Notch signaling during activity-dependent synaptic plasticity in the hippocampus. Our study suggests that the absence of Mib2 leads to decreased hippocampal Notch signaling during learning, and thus causes impaired hippocampus-dependent learning, memory formation, and synaptic plasticity in Mib2 KO mice.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="3,415.26,478.07,127.11,9.01;3,415.26,487.07,127.39,9.01;3,415.26,496.01,127.15,9.01;3,415.26,504.95,127.22,9.01;3,415.26,513.95,127.29,9.01;3,415.26,522.89,127.07,9.01;3,415.26,531.83,127.07,9.01;3,415.26,540.83,127.41,9.01;3,415.26,549.77,127.20,9.01;3,415.26,558.71,127.07,9.01;3,415.26,567.71,127.25,9.01;3,415.26,576.65,127.30,9.01;3,415.26,585.59,127.09,9.01;3,415.26,594.59,127.09,9.01;3,415.26,603.53,127.07,9.01;3,415.26,612.47,127.07,9.01;3,415.26,621.47,127.08,9.01;3,415.26,630.41,127.06,9.01;3,415.26,639.35,127.10,9.01;3,415.26,648.35,127.06,9.01;3,415.26,657.29,127.13,9.01;3,415.26,666.23,127.14,9.01;3,415.26,675.23,127.25,9.01;3,415.26,684.17,127.14,9.01;3,415.26,693.11,127.12,9.01;3,415.26,702.11,127.13,9.01;3,415.26,711.05,127.35,9.01;3,415.26,719.99,127.13,9.01;3,415.26,728.99,127.12,9.01;3,415.26,737.93,127.20,9.01;3,415.26,746.87,91.95,9.01;3,53.70,392.58,354.30,370.92"><head>Fig. 1 .</head><label>1</label><figDesc>Fig. 1. Mib2 KO mice show impaired hippocampus-dependent learning and memory. (A) WT and Mib2 KO mice showed normal levels of basal anxietyin the open field test (WT, n=8; KO, n=11; two-way ANOVA, interaction between genotype and zone, F2,17= 1.082, p=0.350). (B) The total distance moved during the open field test was similar in WT and Mib2 KO mice (WT, n=8; KO, n=11; unpaired t-test, p=0.562). (C) Mib2 KO mice showed a normal level of anxiety in the elevated plus maze (WT, n=7; KO, n=8; two-way ANOVA, interaction between genotype and arms, F1,13= 0.002, p=0.966). (D) Learning curve during 5 training days of the Morris water maze task shows the latency required for the mice to reach the platform (WT, n=9; KO, n=9; two-way ANOVA, genotype, F1,16=7.191, *p＜ 0.05). (E) Freezing levels of WT and Mib2 KO mice before (pre-training) and after (retrieval) contextual fear conditioning (WT, n=8; KO, n=11; two-way ANOVA, interaction between genotype and conditioning, F1,17= 14.39, **p＜0.01). All graphs represent mean±SEM. Abbreviations: WT, wild type; KO, Knockout.</figDesc><graphic coords="3,53.70,392.58,354.30,370.92" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="4,415.26,603.53,127.11,9.01;4,415.26,612.47,127.05,9.01;4,415.26,621.47,127.18,9.01;4,415.26,630.41,127.12,9.01;4,415.26,639.35,127.31,9.01;4,415.26,648.35,127.32,9.01;4,415.26,657.29,127.32,9.01;4,415.26,666.23,127.16,9.01;4,415.26,675.23,127.25,9.01;4,415.26,684.17,127.21,9.01;4,415.26,693.11,127.07,9.01;4,415.26,702.11,127.22,9.01;4,415.26,711.05,127.09,9.01;4,415.26,719.99,127.04,9.01;4,415.26,728.99,127.14,9.01;4,415.26,737.93,127.12,9.01;4,415.26,746.87,23.44,9.01;4,59.88,451.44,354.30,307.80"><head>Fig. 2 .</head><label>2</label><figDesc>Fig. 2. General electrophysiological characteristics of Mib2 KO mice. (A) Input-output relationship at the SC-CA1 synapses was not different between Mib2 KO and WT littermates (WT, n=8; KO, n=8; two-way ANOVA, p=0.9993). (B) Paired pulse ratio was normal in Mib2 KO mice (WT, n=9; KO, n=8; two-way ANOVA, p=0.8546). (C) NMDAR-dependent LTD was similar in WT and Mib2 KO mice (WT, n=6; KO, n=9; unpaired t-test, p=0.8788). Abbreviations: SC, Schaffer collaterals; WT, wild type; KO, knock-out; LTD, long-term depression; NMDAR, N-methyl-D-aspartate receptor.</figDesc><graphic coords="4,59.88,451.44,354.30,307.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="5,415.26,155.03,127.07,9.01;5,415.26,163.97,127.18,9.01;5,415.26,172.97,127.37,9.01;5,415.26,181.91,127.25,9.01;5,415.26,190.85,127.05,9.01;5,415.26,199.85,127.05,9.01;5,415.26,208.79,127.13,9.01;5,415.26,217.73,127.06,9.01;5,415.26,226.73,127.08,9.01;5,415.26,235.67,127.10,9.01;5,415.26,244.61,127.31,9.01;5,415.26,253.61,127.06,9.01;5,415.26,262.55,127.33,9.01;5,415.26,271.49,127.34,9.01;5,415.26,280.49,127.34,9.01;5,415.26,289.43,127.22,9.01;5,415.26,298.37,127.34,9.01;5,415.26,307.37,127.13,9.01;5,415.26,316.31,127.11,9.01;5,415.26,325.25,127.13,9.01;5,415.26,334.25,127.32,9.01;5,415.26,343.19,127.06,9.01;5,415.26,352.13,127.08,9.01;5,415.26,361.13,127.13,9.01;5,415.26,370.07,118.72,9.01;5,51.84,101.70,363.06,280.80"><head>Fig. 3 .</head><label>3</label><figDesc>Fig. 3. E-LTP and L-LTP are selectively impaired in Mib2 KO mouse depending on the induction protocol. (A) TBS-induced E-LTP was impaired in Mib2 KO mice (WT, n=12; KO, n=9; unpaired t-test, *p＜0.05). (B) HFS-induced E-LTP at the SC-CA1 synapses was not different in WT and Mib2 KO mice (WT, n=7; KO, n=8; unpaired t-test, p=0.9001). (C) The potentiation level of HFS-induced L-LTP was different during the last 5 minutes in WT and Mib2 KO mice (WT, n=3; KO, n=4; unpaired t-test, *p＜0.05). (D) The potentiation level of TBS-induced L-LTP was different during the last 5 minutes in WT and Mib2 KO mice (WT, n=11; KO, n=9; unpaired t-test, p=0.2498). Abbreviations: SC, Schaffer collaterals; WT, wild type; KO, knock-out; E-LTP, early-phase long-term potentiation; L-LTP, late-phase long-term potentiation; TBS, theta burst stimulation; HFS, high frequency stimulation</figDesc><graphic coords="5,51.84,101.70,363.06,280.80" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="6,415.26,298.31,127.18,9.01;6,415.26,307.25,127.13,9.01;6,415.26,316.19,127.12,9.01;6,415.26,325.19,127.23,9.01;6,415.26,334.13,127.26,9.01;6,415.26,343.07,127.18,9.01;6,415.26,352.07,127.14,9.01;6,415.26,361.01,127.34,9.01;6,415.26,369.95,127.14,9.01;6,415.26,378.95,127.30,9.01;6,415.26,387.89,127.20,9.01;6,415.26,396.83,127.08,9.01;6,415.26,405.83,127.41,9.01;6,415.26,414.77,127.12,9.01;6,415.26,423.71,127.13,9.01;6,415.26,432.71,127.07,9.01;6,415.26,441.65,127.17,9.01;6,415.26,450.59,127.05,9.01;6,415.26,459.59,127.07,9.01;6,415.26,468.53,127.17,9.01;6,415.26,477.47,127.10,9.01;6,415.26,486.47,127.25,9.01;6,415.26,495.41,127.13,9.01;6,415.26,504.35,27.76,9.01;6,54.24,100.50,354.30,422.10"><head>Fig. 4 .</head><label>4</label><figDesc>Fig. 4. Mib2 KO mice have a normal GluN2B level, but a reduced Notch signaling. (A) Protein expression of Mib2, but not Mib1, was downregulated in Mib2 KO mouse hippocampi. (B∼D) pGluN2B and GluN2B levels were comparable in Mib2 KO and WT littermates. (C) pGluN2B levels normalized to the total GluN2B levels (WT, n=5; KO, n=4; unpaired t-test, p=0.490). (D) GluN2B levels normalized with tubulin (WT, n=5; KO, n=4; unpaired t-test, p=0.494). (E, F) Cleaved Notch1 level in the hippocampus was comparable in WT and Mib2 KO littermates in the home cage condition. Mib2 KO mice had a lower level of cleaved Notch1 than their WT littermates after a mild foot shock (WT, n=5; KO, n=4; unpaired t-test, *p＜0.05). Abbreviations: WT, wild type; KO, knock-out; GluN2B, GluRepsilon2; SM, size marker.</figDesc><graphic coords="6,54.24,100.50,354.30,422.10" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="7,105.96,366.44,127.17,11.39">ACKNOWLEDGEMENTS</head><p coords="7,60.90,386.59,225.43,10.16;7,52.44,396.61,234.27,10.16;7,52.44,406.57,233.75,10.16;7,52.44,416.59,226.20,10.16">This work was supported by the grant of <rs type="funder">National Research Foundation of Korea (NRF)</rs> funded by the <rs type="funder">Korean Government</rs> (<rs type="affiliation">MSIP</rs>, <rs type="programName">National Honor Scientist Program</rs>). T.K. is supported by the <rs type="funder">POSCO TJ Park Foundation</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_zSGBDUr">
+					<orgName type="program" subtype="full">National Honor Scientist Program</orgName>
+				</org>
+			</listOrg>
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,100.20,276.44,138.52,11.39">AUTHOR CONTRIBUTION</head><p coords="7,60.90,296.59,225.50,10.16;7,52.44,306.61,233.82,10.16;7,52.44,316.57,234.14,10.16;7,52.44,326.59,233.99,10.16;7,52.44,336.61,187.74,10.16">H.L. and B.K.K. designed the experiments. H.L. and S.M. conducted the electrophysiological experiments; H.L. and T.K. performed the behavioral experiments; T.K. performed the western blot experiments; T.K., S.M., Y.Y.K, and B.K.K. analyzed the data and wrote the manuscript.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Origin and evolution of the Notch signalling pathway: an overview from eukaryotic genomes</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gazave</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lapébie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Richards</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Brunet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Ereskovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Degnan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Borchiellini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Vervoort</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Renard</forename><forename type="middle">E</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Evol Biol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">249</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Signal transduction and endocytosis: close encounters of many kinds</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sorkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Von</forename><surname>Zastrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Mol Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="600" to="614" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">LIN-12/Notch signaling: lessons from worms and flies</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Greenwald</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Dev</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1751" to="1762" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Notch signaling: cell fate control and signal integration in development</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Artavanis-Tsakonas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Rand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Lake</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">284</biblScope>
+			<biblScope unit="page" from="770" to="776" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Notch signaling: from the outside in</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Mumm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kopan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dev Biol</title>
+		<imprint>
+			<biblScope unit="volume">228</biblScope>
+			<biblScope unit="page" from="151" to="165" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">An overview of the Notch signalling pathway</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baron</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Semin Cell Dev Biol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="113" to="119" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Notch signaling in the mammalian central nervous system: insights from mouse mutants</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gaiano</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="709" to="715" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Notch signaling in Drosophila long-term memory formation</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Ge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Hannan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tully</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Xie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="10172" to="10176" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Impaired long-term potentiation, spatial learning, and hippocampal development in fyn mutant mice</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Grant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Dell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Karl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Stein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Soriano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kandel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">258</biblScope>
+			<biblScope unit="page" from="1903" to="1910" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Reprint of: disrupting Jagged1-Notch signaling impairs spatial memory formation in adult mice</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sargin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Botly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Higgs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Marsolais</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Egan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Josselyn</forename><surname>Sa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="20" to="30" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Involvement of Notch signaling in hippocampal synaptic plasticity</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Miele</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Yao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Mackes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Ingram</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Mattson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Furukawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="9458" to="9462" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Activity-induced Notch signaling in neurons requires Arc/Arg3.1 and is essential for synaptic plasticity in hippocampal networks</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Alberi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Badie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Smith-Hicks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Pierfelice</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Abazyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Mattson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kuhl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pletnikov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Worley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gaiano</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="437" to="444" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Mind bomb is a ubiquitin ligase that is essential for efficient activation of Notch signaling by Delta</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Itoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Palardy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Oda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">J</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Maust</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Yeo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lorick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Wright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ariza-Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Weissman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lewis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Chandrasekharappa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Chitnis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dev Cell</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="67" to="82" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Mind bomb 1 is essential for generating functional Notch ligands to activate Notch</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Koo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Moon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">W</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Kwon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Yoo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Kong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Chitnis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Kong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Development</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page" from="3459" to="3470" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">An obligatory role of mind bomb-1 in notch signaling of mammalian development</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Koo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Im</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Suh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">N</forename><surname>Jan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Kong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">1221</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Mind bomb-2 is an E3 ligase for Notch ligand</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Koo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Yoo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>So</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Kong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">280</biblScope>
+			<biblScope unit="page" from="22335" to="22342" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">The characterization of zebrafish antimorphic mib alleles reveals that Mib and Mind bomb-2 (Mib2) function redundantly</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Qiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">J</forename><surname>Jiang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Dev Biol</title>
+		<imprint>
+			<biblScope unit="volume">305</biblScope>
+			<biblScope unit="page" from="14" to="27" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Mind bomb-1 is an essential modulator of long-term memory and synaptic plasticity via the Notch signaling pathway</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Jo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">An</forename><forename type="middle">K</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Jeong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Kwon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Jeong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Ahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kaang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Kong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Brain</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">40</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Effects of PI3Kγ overexpression in the hippocampus on synaptic plasticity and spatial learning</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Baek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Sim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Ahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Lim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Collingridge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Kaang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Brain</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">78</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Morris water maze: procedures for assessing spatial and related forms of learning and memory</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">V</forename><surname>Vorhees</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Williams</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Protoc</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="848" to="858" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Enhanced stability of hippocampal place representation caused by reduced magnesium block of NMDA receptors in the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nabeshima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kobayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Miyakawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Tanda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Takao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Suzuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Esumi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Noguchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Matsuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sasaoka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Noda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Miyazaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mishina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Funabiki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nabeshima</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Brain</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">44</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Involvement of protein synthesis and degradation in long-term potentiation of Schaffer collateral CA1 synapses</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Karpova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mikhaylova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Thomas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Knöpfel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Behnisch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="4949" to="4955" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">The CaMKII/NMDAR complex as a molecular memory</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sanhueza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lisman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Brain</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">10</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Expression of NMDA receptordependent LTP in the hippocampus: bridging the divide</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Collingridge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Brain</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">5</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Long-term potentiation and memory</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Lynch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol Rev</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="87" to="136" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Altered signaling pathways underlying abnormal hippocampal synaptic plasticity in the Ts65Dn mouse model of Down syndrome</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Siarey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kline-Burgess</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Balbo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">K</forename><surname>Best</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Harashima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Klann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Galdzicki</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="1266" to="1277" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">A role for ERK MAP kinase in physiologic temporal integration in hippocampal area CA1</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Selcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Weeber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Christian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nekrasova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Landreth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Sweatt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="26" to="39" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Different patterns of electrical activity lead to long-term potentiation by activating different intracellular pathways</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Bi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baudry</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="621" to="633" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Deficits in hippocampal CA1 LTP induced by TBS but not HFS in the Ts65Dn mouse: a model of Down syndrome</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Grybko</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci Lett</title>
+		<imprint>
+			<biblScope unit="volume">382</biblScope>
+			<biblScope unit="page" from="317" to="322" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jurd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Thornton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Luong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Phamluong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kharazia</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Kim</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Mind bomb-2 is an E3 ligase that ubiquitinates the N-methyl-D-aspartate receptor NR2B subunit in a phosphorylation-dependent manner</title>
+		<author>
+			<persName><forename type="first">V</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Gibb</forename><forename type="middle">Sl</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ron</forename><forename type="middle">D</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">283</biblScope>
+			<biblScope unit="page" from="301" to="310" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Learning and memory deficits in Notch mutant mice</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Honjo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Silva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Biol</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1348" to="1354" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Regulation of synaptic plasticity genes during consolidation of fear conditioning</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Ressler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Paschall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">L</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Davis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="7892" to="7902" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Translational regulatory mechanisms in persistent forms of synaptic plasticity</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Kelleher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Govindarajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="59" to="73" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Complementary and combinatorial patterns of Notch gene family expression during early mouse development</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Lendahl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lardelli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mech Dev</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="357" to="368" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Notch signaling is required for activity-dependent synaptic plasticity at the Drosophila neuromuscular junction</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>De Bivort</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">F</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurogenet</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="395" to="404" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

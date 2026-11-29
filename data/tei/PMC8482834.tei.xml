@@ -1,0 +1,744 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Memory Modulation Factors in Hippocampus Exposed to Radiation</title>
+				<funder ref="#_9KTs4UZ">
+					<orgName type="full">Russian Science Foundation</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<affiliation key="aff0">
+								<orgName type="department">N.N. Burdenko National Medical Research Center for Neurosurgery</orgName>
+								<orgName type="institution">Ministry of Health of the Russian Federation</orgName>
+								<address>
+									<addrLine>16, 4 th Tverskaya-Yamskaya St.</addrLine>
+									<postCode>125047</postCode>
+									<settlement>Moscow</settlement>
+									<country>Russia;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<affiliation key="aff1">
+								<orgName type="department">Institute of Higher Nervous Activity and Neurophysiology</orgName>
+								<orgName type="institution">Russian Academy of Sciences</orgName>
+								<address>
+									<addrLine>5A Butlerova St.</addrLine>
+									<postCode>117485</postCode>
+									<settlement>Moscow</settlement>
+									<country key="RU">Russia</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Memory Modulation Factors in Hippocampus Exposed to Radiation</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">DC250F008D2578FBFCED6BE1233CE03A</idno>
+					<idno type="DOI">10.17691/stm2021.13.4.01</idno>
+					<note type="submission">Received December 3, 2020</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:42+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>hippocampus</term>
+					<term>neurogenesis</term>
+					<term>memory impairment</term>
+					<term>attention</term>
+					<term>radiotherapy of parasellar meningiomas</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,73.70,404.83,473.51,9.68;1,56.69,415.99,428.43,9.68">Although the key scene of the hippocampus in memory processes is obvious, the specificity of its participation in information processing is far from being established. Current advanced neuroimaging enables to operate with precise morphometric parameters.</p><p coords="1,73.70,427.15,473.43,10.16;1,56.69,438.31,153.76,9.68">The aim of the study was to reveal fine memory rearrangements under mechanical impact on the hippocampus by a neoplasm and radiation exposure in the course of therapy.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,73.70,449.47,87.83,10.16">Materials and Methods.</head><p coords="1,163.70,449.47,383.48,9.68;1,56.69,460.63,490.49,9.68;1,56.69,471.79,490.53,9.68;1,56.69,482.95,490.52,9.68;1,56.69,494.11,490.51,9.68;1,56.69,505.27,286.40,9.68">We used a homogeneous sample of 28 patients with parasellar meningiomas adjacent to hippocampus. In 10 patients (5 with left-sided and 5 with right-sided meningiomas), the tumor was located near the hippocampus but exhibited no mechanical effect on it. In 18 patients (10 with left-sided and 8 with right-sided tumors), the neoplasm compressed the adjacent hippocampus. The control group consisted of 39 healthy subjects. All three groups were comparable in age, education, and gender characteristics. In order to control tumor growth, the patients underwent radiotherapy when the hippocampus involuntary was exposed to a dose comparable to that in the tumor (30 sessions with a single focal dose of 1.8 Gy, total dose -54.0 Gy).</p><p coords="1,73.70,516.43,473.46,9.68;1,56.69,527.59,490.56,9.68;1,56.69,538.75,270.76,9.68">Based on the literature data on hippocampus involved in mnestic processes, a special methodology to investigate memory was developed. Incorrect responses the subjects made when identifying previously memorized images were classified as neutralizing the novelty factor of an identified stimulus or as wrongly emphasizing its novelty.</p><p coords="1,73.70,549.91,473.49,10.16;1,56.69,561.07,490.53,9.68;1,56.69,572.23,490.52,9.68;1,56.69,583.39,490.56,9.68;1,56.69,594.55,470.45,9.68">Results. At the first observation point (before radiation therapy) all groups underwent a complete standardized neuropsychological examination and performed a battery of cognitive tests. The overall results of the tests assessing attention, memory, thinking processes, and neurodynamic indicators corresponded to standard values. A mild brain compression by the tumor without brain tissue destruction was not accompanied by focal neuropsychological symptoms and deficit manifestations in the cognitive sphere. However, as early as in the first observation point, the number of "pattern separation" errors in the clinical group was significantly higher than that in healthy subjects.</p><p coords="1,73.70,605.71,473.52,9.68;1,56.69,616.87,490.52,9.68;1,56.69,628.03,490.50,9.68;1,56.69,639.19,490.52,9.68;1,56.69,650.35,393.13,9.68">The second observation point (immediately after radiotherapy) and the third observation point -6 months after the treatmentshowed that, in general, the patients' cognitive sphere condition was not deteriorating, and in a number of parameters was characterized by positive dynamics, apparently associated with some tumor reduction due to the therapy provided. However, the distribution of errors in the original method significantly changed. When previously memorized stimuli were recognized, the errors neutralizing the novelty factor of the evaluated stimulus increased, while the number of errors with overestimating the stimuli novelty decreased.</p><p coords="1,73.70,661.51,473.51,9.68;1,56.69,672.67,372.91,9.68">All tendencies hypothetically (according to the published data) associated with the changes in functional activity of the hippocampus were more pronounced in the subgroup of patients with mechanical impact of the tumor on hippocampus.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,73.70,683.83,45.48,10.16">Conclusion.</head><p coords="1,120.92,683.83,426.29,9.68;1,56.69,694.99,490.52,9.68;1,56.69,706.15,406.36,9.68">The continuous flow of impressions any person has at any moment of his activity is most likely marked by the hippocampus in a continuum "old-similar-new". The present study has shown that mechanical impact on the hippocampus combined with radiation exposure changes the range of assessments towards the prevailing labeling "old, previously seen, already known".</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="595.276" lry="850.394"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,48.19,154.49,58.18,12.04">Introduction</head><p coords="2,59.53,178.32,226.76,10.41;2,48.19,190.08,238.09,10.41;2,48.19,201.84,238.09,10.41;2,48.19,213.60,238.11,10.41;2,48.19,225.36,238.09,10.41;2,48.19,237.12,238.11,10.41;2,48.19,248.88,238.11,10.41;2,48.19,260.64,238.09,10.41;2,48.19,272.40,238.11,10.41;2,48.19,284.16,238.11,10.41;2,48.19,295.92,238.10,10.41;2,48.19,307.68,238.11,10.41;2,48.19,319.44,238.11,10.41;2,48.19,331.20,238.10,10.41;2,48.19,342.96,238.12,10.41;2,48.19,354.72,143.91,10.41;2,208.40,354.72,77.88,10.41;2,48.19,366.48,238.11,10.41;2,48.19,378.24,238.10,10.41;2,48.19,390.00,238.10,10.41;2,48.19,401.76,238.11,10.41;2,48.19,413.52,238.12,10.41;2,48.19,425.28,156.56,10.41;2,218.11,425.28,68.16,10.41;2,48.19,437.04,238.10,10.41;2,48.19,448.80,238.10,10.41;2,48.19,460.56,238.10,10.41;2,48.19,472.32,238.11,10.41;2,48.19,484.08,147.33,10.41;2,208.06,484.08,3.30,10.41">Current knowledge on brain arrangement of mnestic processes are related to the data on memory as the function provided by all parts of a distributed brain neural network assuming that different divisions contribute to information imprinting and preservation, their contribution being specific. Research in the sphere provides basic knowledge for further solution of memory modulation problems including those using new neurocognitive technologies. Mnestic processes are not unitary by their nature; however, they include many parameters and elements, which are differently responsive to the changes of the functional brain condition. One of the key roles is played by the hippocampus. Close connection of the hippocampus with mnestic processes was established long ago and has never been disputed. The presentation of the patient <ref type="bibr" target="#b0">[1]</ref>, who underwent hippocampus bisection in order to treat epilepsy, showed almost complete failure to memorize current impressions. Further clinical observations more than once have confirmed the data, and unilateral damage of this brain structure was reported not to result in global memory impairments, as a rule (e.g. <ref type="bibr" target="#b2">[2]</ref>). Hippocampus impairment in animal models demonstrated behavioral alterations indicating the hippocampus functions like "comparator" filtrating fresh information by comparing it to the previous information, the storage of which is provided by other parts of the brain <ref type="bibr" target="#b3">[3]</ref>.</p><p coords="2,59.53,495.84,226.75,10.41;2,48.19,507.60,238.11,10.41;2,48.19,519.36,238.09,10.41;2,48.19,531.12,238.09,10.41;2,48.19,542.88,238.10,10.41;2,48.19,554.64,31.68,10.41;2,93.93,554.64,192.37,10.41;2,48.19,566.40,238.11,10.41;2,48.19,578.16,238.09,10.41;2,48.19,589.92,238.11,10.41;2,48.19,601.68,238.09,10.41;2,48.19,613.44,238.11,10.41;2,48.19,625.20,238.11,10.41;2,48.19,636.96,156.28,10.41">The capabilities of high-resolution multivoxel magnetic resonance spectroscopy enabled to take steps in understanding hippocampus functional involvement in mnestic processes. The terms -pattern separation and patterns completion -appeared to be the most popular <ref type="bibr" target="#b4">[4]</ref>. Any impressions of current experience are compared to those of the previous experience. They can be assessed as crucially new, can be evaluated as similar, but being different in key features, or being those completely repeating the previous experience (being different in insignificant characteristics). Such assessment of impressions is likely to happen at hippocampus functional activity level.</p><p coords="2,59.53,648.72,226.77,10.41;2,48.19,660.48,238.09,10.41;2,48.19,672.24,238.10,10.41;2,48.19,684.00,238.11,10.41;2,48.19,695.76,238.10,10.41;2,48.19,707.52,238.09,10.41;2,48.19,719.28,40.33,10.41;2,104.42,719.28,181.87,10.41;2,48.19,731.04,238.09,10.41;2,48.19,742.80,238.11,10.41;2,48.19,754.56,238.09,10.41;2,300.47,154.86,238.10,10.41;2,300.47,166.62,238.09,10.41;2,300.47,178.38,238.11,10.41;2,300.47,190.14,238.11,10.41;2,300.47,201.90,238.08,10.41;2,310.38,213.66,228.21,10.41;2,300.47,225.42,238.11,10.41;2,300.47,237.18,195.24,10.41">Hypothetically, neurogenesis processes appear to participate in solving such complex task. Hippocampus is neurogenic structure -the area, where new neurons are produced from progenitor cells. The formed neurons migrating from the hippocampus are embedded in brain network parts forming new functional systems of the brain <ref type="bibr" target="#b5">[5]</ref>. The process of differentiating patterns of information -pattern separation and pattern completion of impressions from current experienceconsiderably changes with age. It was proved experimentally that at elderly age compared to younger age to assess two stimuli as similar rather than identical, a significantly larger degree of difference between these stimuli is required at both: at the level of behavioral responses, and by multivoxel pattern in the hippocampus <ref type="bibr" target="#b6">[6]</ref>. In the context of neurogenesis decreasing with age, these data also indirectly confirm the importance of the hippocampus in the analyzed phenomenology.</p><p coords="2,311.81,248.94,226.77,10.41;2,300.47,260.70,238.10,10.41;2,300.47,272.46,238.11,10.41;2,300.47,284.22,59.14,10.41">In the direction of these studies, a fundamentally new step could be the observation of a homogeneous sample of patients under the influence of different factors on the hippocampus.</p><p coords="2,311.81,295.98,226.75,10.41;2,300.47,307.74,238.06,10.41;2,300.47,319.50,238.08,10.41;2,300.47,331.26,238.07,10.41;2,300.47,343.02,238.08,10.41;2,300.47,354.78,238.09,10.41;2,300.47,366.54,238.08,10.41;2,300.47,378.30,238.07,10.41;2,300.47,390.06,238.08,10.41;2,300.47,401.82,238.08,10.41;2,300.47,413.58,80.90,10.41;2,404.93,413.58,133.65,10.41;2,300.47,425.34,238.07,10.41;2,300.47,437.10,238.11,10.41;2,300.47,448.86,23.90,10.41;2,336.52,448.86,3.23,10.41">The implementation of the conditions has become possible when following up the patients with parasellar meningiomas adjacent to the hippocampus. These extracerebral benign tumors locate at basal brain surface in close proximity to mediobasal parts of the left and the right temporal lobe. A tumor compresses the structures of "its" hemisphere without infiltrating the brain matter (without destroying it). Slow growth of such neoplasms accompanied by compensatory reconstructions is one more explanation of no marked clinical presentation in the described sampling <ref type="bibr" target="#b7">[7,</ref><ref type="bibr" target="#b9">8]</ref>. To stop tumor growth, patients undergo radiation therapy, in which the hippocampus is forced to receive a dose comparable to the dose in the tumor <ref type="bibr" target="#b10">[9]</ref>.</p><p coords="2,311.81,460.62,226.77,10.92;2,300.47,472.38,238.12,10.41;2,300.47,484.14,238.10,10.41;2,300.47,495.90,238.10,10.41;2,300.47,507.66,228.31,10.41">The study aimed at establishing the relation between the factors of mechanic impact on the hippocampus by a lesion, the radiotherapy effect on the hippocampus, and the changes in patients' memory corresponding to these two factors, at different points of the longitudinal study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,300.47,535.69,107.53,12.04">Materials and Methods</head><p coords="2,311.81,554.99,226.76,10.41;2,300.47,566.75,238.08,10.41;2,300.47,578.51,238.09,10.41;2,300.47,590.27,238.11,10.41;2,300.47,602.03,238.10,10.41;2,300.47,613.79,238.09,10.41;2,300.47,625.55,238.10,10.41;2,300.47,637.31,238.10,10.41;2,300.47,649.07,238.11,10.41;2,300.47,660.83,238.09,10.41;2,300.47,672.59,238.10,10.41;2,300.47,684.35,238.10,10.41;2,300.47,696.11,238.10,10.41;2,300.47,707.87,238.11,10.41;2,300.47,719.63,137.79,10.41">The investigation involved 39 healthy subjects (mean age -51±21 years), among them there were 29 women (74.4%) and 10 men (25.6%), as well as 28 patients with parasellar meningiomas (mean age -51±10 years), among them: 24 women (85.7%), 4 men (14.3%). Later, the patients with meningiomas were divided into two subgroups: those with tumors compressing the temporal lobe without the hippocampus displacement; and the patients with tumors compressing the hippocampus. All the groups were comparable in age, education, and gender characteristics. The present study was carried out in accordance with the Declaration of Helsinki (2013) and was approved by the Ethics Committee of N.N. Burdenko National Medical Research Center for Neurosurgery (Moscow, Russia).</p><p coords="2,311.81,731.39,226.76,10.41;2,300.47,743.15,238.08,10.41;2,300.47,754.91,238.09,10.41;3,56.69,85.16,238.06,10.41;3,56.69,96.92,238.08,10.41;3,56.69,108.68,238.08,10.41;3,56.69,120.44,238.09,10.41;3,56.69,132.20,238.11,10.41;3,56.69,143.96,238.08,10.41;3,56.69,155.72,238.07,10.41;3,56.69,167.48,238.08,10.41;3,56.69,179.24,238.08,10.41;3,56.69,191.00,238.09,10.41;3,56.69,202.76,181.70,10.41;3,261.44,202.76,33.36,10.41;3,56.69,214.52,238.08,10.41;3,56.69,226.28,114.22,10.41;3,197.50,226.28,97.26,10.41;3,56.69,238.04,222.72,10.41">None of the patients with meningiomas had radiotherapy and neurosurgeries in past medical history. All cases of benign meningiomas were diagnosed based on typical clinical presentation and neuroimaging data. All patients underwent head MRI in axial view, in 3D SPGR mode (before and after contrast administration, section thickness -1.0 mm), and in Т2 mode (before contrast administration, section thickness -2.0 mm). Tumors and hippocampuses were contoured using a radiation planning system iPlan (Brainlab, Germany) for precise assessment of a tumor volume, its special location, and the hippocampus compression degree. Hippocampuses were contoured according to the radiotherapy protocol RTOG 0933 and the study by Chera et al. <ref type="bibr" target="#b11">[10]</ref> on axial images, successively, manually, on each section using all available modalities. Figure <ref type="figure" target="#fig_0">1 (a)</ref> shows the examples of the hippocampus and tumor layer-by-layer contouring.</p><p coords="3,68.03,249.80,226.74,10.41;3,56.69,261.56,238.07,10.41;3,56.69,273.32,238.07,10.41;3,56.69,285.08,238.06,10.41;3,56.69,296.84,238.09,10.41;3,56.69,308.60,238.06,10.41;3,56.69,320.36,135.02,10.41">All patients underwent stereotactic conformal radiation therapy using a photon beam according to a standard method on the linear electron accelerator (6 MeV) Novalis (Brainlab) equipped with a micro-multi-leaf collimator. The treatment was provided in the Radiotherapy Department in N.N. Burdenko National Medical Research Center for Neurosurgery (Moscow, Russia).</p><p coords="3,68.03,332.12,226.75,10.41;3,56.69,343.88,238.08,10.41;3,308.98,85.16,238.08,10.41;3,308.98,96.92,238.09,10.41;3,308.98,108.68,238.08,10.41;3,308.98,120.44,238.09,10.41;3,308.98,132.20,238.07,10.41;3,308.98,143.96,238.10,10.41;3,308.98,155.72,238.11,10.41;3,308.98,167.48,238.07,10.41;3,308.98,179.24,238.06,10.41;3,308.98,191.00,238.10,10.41;3,308.98,202.76,238.09,10.41;3,308.98,214.52,224.40,10.41">At the first stage, the head was immobilized using an individual thermoplastic mask. Then, under the conditions of mask fixation, topographometric helical computed tomography was performed. The data of the previous MRI and topographometric helical computed tomography were transmitted on a planning system iPlan, where they were fused and localized in coordinates of a medical device. After that, the contours of the target and critical structures were determined and dosimetric planning was carried out. An individual radiotherapy program suggested detecting an optimum relationship of a medical dose to a tumor and the radiation exposure to adjacent critical structures. After approval, the program was sent to a medical device.</p><p coords="3,320.32,226.28,226.77,10.41;3,308.98,238.04,238.10,10.41;3,308.98,249.80,238.10,10.41;3,308.98,261.56,238.12,10.41;3,308.98,273.32,122.16,10.41;3,431.14,272.53,3.43,6.77;3,434.57,273.32,112.51,10.41;3,308.98,285.08,238.10,10.41;3,308.98,296.84,238.11,10.41;3,308.98,308.60,114.30,10.41">The course of treatment consisted of 30 daily (except for day-offs and public holidays) radiotherapy sessions in the mode of standard fractionation, with a single basic dose of 1.8 Gy, total dose: 54.0 Gy. The radiation dose on healthy tissues (15 cm 3 ) averaged 47.0±4.0 Gy. Radiation doses on 10, 30, and 50% of ipsilateral hippocampus volume, respectively, were 40.0±8.0, 29.0±8.0, and 21.0±8.0 Gy.</p><p coords="3,320.32,320.36,226.76,10.41;3,308.98,332.12,238.10,10.41;3,308.98,343.88,238.10,10.41;3,272.29,798.41,274.80,9.67;4,414.07,799.60,124.52,11.19;4,422.35,50.60,113.40,10.17;4,48.19,85.16,238.10,10.41;4,48.19,96.92,238.12,10.41;4,48.19,108.68,238.11,10.41;4,48.19,120.44,141.51,10.41">A day for memory testing was marked as some time point. The first point corresponded to the examination carried out before the radiation therapy. The second О.А. Krotkova, А.Y. Kuleva, М.V. Galkin, М.Y. Kaverina, Y.V. Strunina, G.V. Danilov СТМ ∫ 2021 ∫ vol. 13 ∫ No.4 9 ADVANCED RESEARCHES point corresponded to the examination performed immediately after the treatment (generally, 45 days after the first point). The third point corresponded to 6 months after radiation therapy completed.</p><p coords="4,59.53,132.20,226.74,10.41;4,48.19,143.96,238.11,10.41;4,48.19,155.72,238.09,10.41;4,48.19,167.48,238.10,10.41;4,48.19,179.24,238.12,10.41;4,48.19,191.00,238.11,10.41;4,48.19,202.76,238.11,10.41;4,48.19,214.52,238.10,10.41;4,48.19,226.28,238.12,10.41;4,48.19,238.04,238.10,10.41;4,48.19,249.80,238.09,10.41;4,48.19,261.56,238.10,10.41;4,48.19,273.32,238.11,10.41;4,48.19,285.08,238.09,10.41;4,48.19,296.84,238.12,10.41;4,48.19,308.60,238.10,10.41;4,48.19,320.36,238.08,10.41;4,48.19,332.12,238.10,10.41;4,48.19,343.88,101.90,10.41">Based on literature data on the hippocampus involvement in mnestic processes, we developed an original EAM method (eye tracking-attention-memory). A subject under investigation was successively shown on the monitor 5 stimuli and instructed "to look at them carefully and remember". Each stimulus included three color pictures in a row (a triplet). Exposure time for a triplet was 10 s. Before the presentation and during the pauses between the triplets a research subject was shown a grey display (it was reported beforehand that "when a grey display is demonstrated one should rest doing nothing"). The total duration of the presentation was 110 s, being accompanied by recording the subject's eye movement. Subjects received no instructions on the screen place where their gaze should settle before the stimulus material being displayed and during the pauses. Strategies of visual attention distribution were regulated only by the spontaneous activity of the participants themselves.</p><p coords="4,59.53,355.64,226.75,10.41;4,48.19,367.40,238.09,10.41;4,48.19,379.16,238.09,10.41;4,48.19,390.92,238.07,10.41;4,48.19,402.68,238.08,10.41;4,48.19,414.44,238.08,10.41;4,48.19,426.20,238.09,10.41;4,48.19,437.96,238.09,10.41;4,48.19,449.72,238.09,10.41;4,48.19,461.48,238.06,10.41;4,48.19,473.24,238.07,10.41;4,48.19,485.00,238.08,10.41;4,48.19,496.76,238.06,10.41;4,48.19,508.52,238.11,10.41;4,48.19,520.28,238.09,10.41;4,48.19,532.04,238.11,10.41;4,48.19,543.80,238.08,10.41;4,48.19,555.56,238.08,10.41;4,48.19,567.32,237.78,10.41">Ten minutes after the presentation, the procedure of free reproduction of the stimuli keep in mind was carried out. A research subject was to recall and name in any order the pictures having been demonstrated on display. The answer records were taken. In another 15 min, a subject underwent a recognition of stimulus material procedure. On a computer monitor, single pictures appeared in a pseudorandom order. Among them, there were those completely identical to the original sample, as well as those somewhat different from it in small details, color, spatial arrangement. In addition, completely new pictures appeared in a pseudorandom order. They had no relation to the original image. When a subject was shown a picture, he was to say if he had seen it before, or if he had seen a similar one, or if there had been no such a picture at all. Moreover, before the experiment, the differences in answers: "the same" and "the similar" were demonstrated using examples. The study involved the subjects who understood the meaning of these words.</p><p coords="4,59.53,579.08,226.76,10.41;4,48.19,590.84,238.11,10.41;4,48.19,602.60,238.09,10.41;4,48.19,614.36,238.10,10.41;4,48.19,626.12,238.10,10.41;4,48.19,637.88,238.09,10.41;4,48.19,649.64,238.11,10.41;4,48.19,661.40,238.11,10.41;4,48.19,673.16,203.29,10.41">Stimulus material at a recognition stage consisted of 30 pictures: 15 pictures identical to the sample; 10 pictures similar to the lateral stimuli in triplets; 5 new distracters. Three sets of stimulus material in the EAM technique in the course of a preliminary approval on healthy subjects were set equal in perception complexity and difficulty in retention. Each time, a new set of stimulus material was demonstrated to a subject under study during the experiment at three time points.</p><p coords="4,59.53,684.92,226.77,10.41;4,48.19,696.68,238.08,10.41;4,48.19,708.44,190.30,10.41;4,261.31,708.44,24.97,10.41;4,48.19,720.20,238.11,10.41;4,48.19,731.96,187.45,10.41">At each point, in addition to EAM testing, we performed a complete standard neuropsychological examination according to the Luriya method <ref type="bibr" target="#b12">[11]</ref> and a battery of cognitive tests (tests from Wechsler Memory Scale, dichotic listening, a tapping test, etc.).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,59.53,743.72,87.78,10.92">Statistical analysis.</head><p coords="4,150.76,743.72,135.51,10.41;4,48.19,755.48,238.11,10.41;4,300.47,85.16,238.08,10.41;4,300.47,96.92,238.07,10.41;4,300.47,108.68,238.09,10.41;4,300.47,120.44,238.08,10.41;4,300.47,132.20,238.08,10.41;4,300.47,143.96,238.07,10.41;4,300.47,155.72,238.07,10.41;4,300.47,167.48,238.10,10.41;4,300.47,179.24,238.11,10.41;4,300.47,191.00,238.11,10.41;4,300.47,202.76,238.06,10.41;4,300.47,214.52,238.07,10.41;4,300.47,226.28,238.08,10.41;4,300.47,238.04,238.10,10.41;4,300.47,249.80,238.07,10.41;4,300.47,261.56,38.92,10.41">The data were processed using the statistical programming language R v. 3.6.1 in IDE RStudio v. 1.2.1335. The distribution of continuous and discrete qualitative variables in the sampling was represented as the arithmetic mean and standard deviation (M±σ) for normally distributed random variables; median and quartiles (Me [Q1; Q3]) for variables with the distribution different from normal. Categorical variables are represented as an absolute number and percentage ratio (n (%)). Shapiro-Wilk test was used to test distribution normality. Mann-Whitney U test was applied to test statistical hypotheses on the difference in quantitative variables distributions in independent samples. The Wilcoxon test for paired comparisons was used for dependent samples. Fisher's exact test was used to test the difference in categorical variables. Null-hypothesis in statistical tests was rejected if p&lt;0.05.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,300.47,289.59,36.03,12.04">Results</head><p coords="4,311.81,308.89,6.34,10.41;4,338.50,308.89,38.87,10.41;4,398.26,308.89,37.30,10.41;4,456.44,308.89,82.12,10.41;4,300.47,320.65,238.08,10.41;4,300.47,332.41,238.09,10.41;4,300.47,344.17,238.06,10.41;4,300.47,355.93,238.09,10.41;4,300.47,367.69,238.09,10.41;4,300.47,379.45,238.09,10.41;4,300.47,391.21,238.08,10.41;4,300.47,402.97,238.09,10.41;4,300.47,414.73,238.10,10.41;4,300.47,426.49,238.08,10.41;4,300.47,438.25,238.10,10.41;4,300.47,450.01,238.07,10.41;4,300.47,461.77,238.08,10.41;4,300.47,473.53,238.09,10.41;4,300.47,485.29,141.53,10.41">A complete standard neuropsychological examination and a battery of cognitive tests carried out along with the EAM technique at the first observation point (before radiation therapy) showed no evident impairments in patients' cognitive sphere. Total results of tests assessing attention, memory, thinking processes, neurodynamic characteristics corresponded to standards. Slowly progression of a tumor compressing effect, which caused no destructions of brain macrostructures, was not accompanied by focal neuropsychological symptoms and deficit manifestations in the cognitive sphere. A total number of errors in free reproduction and recognition according to the EAM technique at the first observation point in the patients under study was no different from the number of errors recorded in the controls.</p><p coords="4,311.81,497.05,226.76,10.41;4,300.47,508.81,238.10,10.41;4,300.47,520.57,238.08,10.41;4,300.47,532.33,238.11,10.41;4,300.47,544.09,238.11,10.41;4,300.47,555.85,238.09,10.41;4,300.47,567.61,238.10,10.41;4,300.47,579.37,159.15,10.41;4,480.07,579.37,58.50,10.41;4,300.47,591.13,238.10,10.41;4,300.47,602.89,238.10,10.41;4,300.47,614.65,238.10,10.41;4,300.47,626.41,49.10,10.41;4,371.63,626.41,166.94,10.41;4,300.47,638.17,238.10,10.41;4,300.47,649.93,238.10,10.41;4,300.47,661.69,238.10,10.41;4,300.47,673.45,238.11,10.41;4,300.47,685.21,238.11,10.41;4,300.47,696.97,238.12,10.41;4,300.47,708.73,238.10,10.41;4,300.47,720.49,238.11,10.41;4,300.47,732.25,238.10,10.41;4,300.47,744.01,119.07,10.41">Based on MRI, the degree of a mechanical effect the tumor had on the temporal lobe and the hippocampus was determined in patients. Based on this characteristic, the sample was divided into two subgroups. The first subgroup included patients in whom the tumor compressed the temporal lobe, although the ipsilateral hippocampus was not displaced and was symmetrical to the contralateral hippocampus (Figure <ref type="figure" target="#fig_1">2 (а)</ref>). The second subgroup consisted of the patients with compression of the hippocampus by the tumor, the latter being displaced and located asymmetrically relating to the contralateral one (Figure <ref type="figure" target="#fig_1">2 (b)</ref>). In the end, a sampling of 28 patients with parasellar meningiomas was divided as follows: in 10 patients (5 with left-sided meningiomas and 5 with right-sided meningiomas), tumors were adjacent to the hippocampus but had no mechanical impact on the hippocampus (the first subgroup). In 18 patients (10 with left-sided meningiomas and 8 with rightsided meningiomas), the mass lesion compressed the hippocampus (the second subgroup). The subgroups appeared to be compatible in age, gender, education, and tumor location (p&gt;0.05).</p><p coords="4,311.81,755.77,226.76,10.41;5,56.53,672.93,238.10,10.41;5,56.53,684.69,87.33,10.41">By a total number of free recall errors according to the EAM technique, the subgroups had no differences at the first point.</p><p coords="5,152.56,684.69,142.07,10.41;5,56.53,696.45,238.12,10.41;5,56.53,708.21,238.10,10.41;5,56.53,719.97,238.11,10.41;5,56.53,731.73,238.10,10.41;5,56.53,743.49,238.10,10.41;5,56.53,755.25,238.10,10.41;5,337.32,309.28,209.76,10.41;5,337.32,321.04,209.75,10.41;5,337.32,332.80,209.75,10.41;5,337.32,344.56,197.77,10.41">After radiation therapy, which involuntarily affected a part of the hippocampus, some memory impairment was recorded in the subgroup with hippocampus compression: the median of the number of free recall errors increased from 4 [3; 6] at the first point to 6 [5; 9] at the second point (р=0.066). At the third point (6 months after therapy) positive changes were recorded in the subgroup without a mechanical effect on the hippocampus: the median of the number of recognition errors decreased from 8 [4; 12] at the first point to 6 [4; 8] at the third point (р=0.082).</p><p coords="5,348.66,356.32,198.42,10.41;5,337.32,368.08,209.76,10.41;5,337.32,379.84,209.76,10.41;5,337.32,391.60,209.76,10.41;5,337.32,403.36,47.48,10.41;5,391.99,403.36,155.07,10.41;5,337.32,415.12,147.83,10.41;5,491.49,415.12,7.39,10.41">However, the errors of recognition modeling the hippocampus functional activity were of greater interest for analysis. All possible errors according to the EAM technique are represented in the Table . Bar charts show the dynamics of the errors at observation points (Figure <ref type="figure" target="#fig_2">3</ref>).</p><p coords="5,348.66,426.88,198.43,10.41;5,337.32,438.64,209.75,10.41;5,337.32,450.40,209.75,10.41;5,337.32,462.16,209.76,10.41;5,337.32,473.92,125.68,10.41">An error "similar/was" was the most common. Only this error type significantly prevailed in patients compared to healthy subjects (p=0.0007 -at the second point, and р=0.038at the third observation point).</p><p coords="5,348.66,485.68,26.92,10.41;5,388.77,485.68,158.31,10.41;5,337.32,497.44,209.76,10.41;5,337.32,509.20,209.75,10.41;5,337.32,520.96,209.76,10.41;5,337.32,532.72,209.76,10.41;5,337.32,544.48,209.74,10.41;5,337.32,556.24,102.70,10.41">Figure <ref type="figure" target="#fig_2">3</ref> (а) shows the dynamics of this error type in a longitudinal study. A significant increase in "similar/was" errors was recorded between the first and the second observation points (p=0.047), being more evident in the subgroup with a mechanical effect of the tumor on the hippocampus (р=0.055).</p><p coords="5,348.66,568.00,198.42,10.41;5,337.32,579.76,209.76,10.41;5,337.32,591.52,209.76,10.41;5,337.32,603.28,209.76,10.41;5,337.32,615.04,209.76,10.41;5,337.32,626.80,209.75,10.41;5,337.32,638.56,154.46,10.41">"Similar/was not" errors showed different dynamics. This error type regressed, to a larger degree, in the subgroup without the mechanical impact of the tumor on the hippocampus (the first subgroup), decreasing significantly at the second point (р=0.034). In contrast, no such errors were recorded at the third point (p=0.034).</p><p coords="5,348.66,650.32,198.39,10.41;5,337.32,662.08,209.76,10.41;5,308.98,673.84,238.12,10.41;5,308.98,685.60,238.11,10.41;5,308.98,697.36,238.11,10.41;5,308.98,709.12,43.57,10.41">There were no "was not/similar" errors in the second subgroup of patients at the first point. At the second point, there were few errors of this type, while at the third point, they differed significantly from those at the first point (р=0.008) and at the second point (р=0.025).</p><p coords="5,320.32,720.88,226.77,10.41;5,308.98,732.64,238.09,10.41;5,308.98,744.40,168.70,10.41">"Was/was not" errors in the subgroup with a mechanical effect on the hippocampus regressed significantly from point to point (p&lt;0.01).</p><p coords="5,320.32,756.16,226.76,10.41;5,116.34,88.48,4.75,9.83;5,311.13,88.48,5.22,9.83;5,56.69,309.27,221.42,10.16;5,56.69,320.43,204.73,10.16;5,115.02,351.13,107.33,10.81;5,64.40,378.61,72.23,10.81;5,77.41,389.41,46.21,10.81;5,71.64,400.21,57.75,10.81;5,158.48,384.01,24.12,10.81;5,158.86,394.81,23.36,10.81;5,216.11,384.01,16.58,10.81;5,212.72,394.81,23.36,10.81;5,271.03,389.41,32.63,10.81;5,159.54,429.63,22.01,9.68;5,214.94,429.63,18.91,9.68;5,266.53,429.63,41.63,9.68;5,159.54,473.66,22.01,9.68;5,208.83,473.66,31.14,9.68;5,260.42,473.66,53.85,9.68;5,163.49,518.30,14.10,9.68;5,208.83,518.30,31.14,9.68;5,264.38,518.30,45.94,9.68;5,163.49,564.08,14.10,9.68;5,210.99,564.08,26.82,9.68;5,266.47,564.08,41.75,9.68;5,157.38,603.77,26.32,9.68;5,214.94,603.77,18.91,9.68;5,264.38,603.77,45.94,9.68;5,157.38,637.03,26.32,9.68;5,210.99,637.03,26.82,9.68;5,260.36,637.03,53.98,9.68;5,272.29,798.41,274.80,9.67">"Was not/was" errors somewhat grew in both а b Six possible errors during the recognition procedure (examples for one of the stimuli are represented) Initial stimulus when memorizing Three kinds of images in recognizing an initial stimulus Correct answer Error answer Error type Similar "Was" "Similar/was" Similar "Was not" "Similar/was not" Was "Was not" "Was/was not" Was "Similar" "Was/similar" Was not "Was" "Was not/was" Was not "Similar" "Was not/similar" О.А. Krotkova, А.Y. Kuleva, М.V. Galkin, М.Y. Kaverina, Y.V. Strunina, G.V. Danilov</p><p coords="6,48.19,601.65,238.09,10.41;6,48.19,613.41,171.61,10.41;6,59.53,625.17,226.77,10.41;6,48.19,636.93,238.11,10.41;6,48.19,648.69,238.09,10.41;6,48.19,660.45,121.44,10.41">subgroups by the third point, but due to the fact they were few, the tendency was insignificant. Both groups had "was/similar" errors, the number of errors being the same compared to healthy subjects. They were not different in two subgroups and showed no dynamics from point to point.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,48.19,688.48,53.22,12.04">Discussion</head><p coords="6,59.53,707.78,226.76,10.41;6,48.19,719.54,238.10,10.41;6,48.19,731.30,238.10,10.41;6,48.19,743.06,238.10,10.41;6,48.19,754.82,238.09,10.41;6,300.47,601.65,238.09,10.41;6,300.47,613.41,238.10,10.41;6,300.47,625.17,238.10,10.41;6,300.47,636.93,238.10,10.41;6,300.47,648.69,238.09,10.41;6,300.47,660.45,238.11,10.41;6,300.47,672.21,238.11,10.41;6,300.47,683.97,238.10,10.41;6,300.47,695.73,238.10,10.41;6,300.47,707.49,238.09,10.41;6,300.47,719.25,238.10,10.41;6,300.47,731.01,238.09,10.41;6,300.47,742.77,238.10,10.41;6,300.47,754.53,238.10,10.41">The findings of the neuropsychological examination and the testing modeled to solve the assigned tasks confirmed our clinical observations that benign parasellar meningiomas are unlikely to be accompanied by marked cognitive deficiency and evident neuropsychological presentation due to their location and slow growth. A longitudinal study of the patients demonstrated that generally their cognitive condition was not deteriorating, and in a number of characteristics, it showed positive changes, probably due to the decrease in some tumor volume and the degree of its compression effect on adjacent structures after the therapy provided. The findings, on the one hand, confirm the relative safety of the applied radiotherapy protocol for the cognitive sphere, but on the other hand, they enable to study fine rearrangements in mental processes when the hippocampus is affected by two factors: soft compression by extracerebral lesion and the radiation factor, which can result in a complex of negative</p><p coords="6,145.41,204.08,14.77,8.33;6,144.56,212.08,16.48,8.33;6,194.91,204.08,25.77,8.33;6,199.56,212.08,16.48,8.33;6,254.14,204.08,17.31,8.33;6,254.56,212.08,16.48,8.33;6,332.41,204.08,14.77,8.33;6,331.56,212.08,16.48,8.33;6,381.91,204.08,25.77,8.33;6,386.56,212.08,16.48,8.33;6,441.14,204.08,17.31,8.33;6,441.56,212.08,16.48,8.33;6,145.41,327.08,14.77,8.33;6,144.56,335.08,16.48,8.33;6,194.91,327.08,25.77,8.33;6,199.56,335.08,16.48,8.33;6,254.14,327.08,17.31,8.33;6,254.56,335.08,16.48,8.33;6,332.41,325.08,14.77,8.33;6,331.56,333.08,16.48,8.33;6,381.91,325.08,25.77,8.33;6,386.56,333.08,16.48,8.33;6,441.14,325.08,17.31,8.33;6,441.56,333.08,16.48,8.33;6,145.41,454.08,14.77,8.33;6,144.56,462.08,16.48,8.33;6,194.91,454.08,25.77,8.33;6,199.56,462.08,16.48,8.33;6,254.14,454.08,17.31,8.33;6,254.56,462.08,16.48,8.33;6,332.41,454.08,14.77,8.33;6,331.56,462.08,16.48,8.33;6,381.91,454.08,25.77,8.33;6,386.56,462.08,16.48,8.33;6,441.14,454.08,17.31,8.33;6,441.56,462.08,16.48,8.33;7,56.69,85.16,238.10,10.41;7,56.69,96.92,238.09,10.41;7,56.69,108.68,238.08,10.41;7,56.69,120.44,68.72,10.41;7,162.83,120.44,131.98,10.41;7,56.69,132.20,238.12,10.41;7,56.69,143.96,238.11,10.41;7,56.69,155.72,238.10,10.41;7,56.69,167.48,197.51,10.41;7,68.03,179.24,110.95,10.41;7,255.40,179.24,39.37,10.41;7,56.69,191.00,238.08,10.41;7,56.69,202.76,238.07,10.41;7,56.69,214.52,238.10,10.41;7,56.69,226.28,238.06,10.41;7,56.69,238.04,238.11,10.41;7,56.69,249.80,238.08,10.41;7,56.69,261.56,238.08,10.41;7,56.69,273.32,238.07,10.41;7,56.69,285.08,238.11,10.41;7,56.69,296.84,238.05,10.41;7,56.69,308.60,238.07,10.41;7,56.69,320.36,238.09,10.41;7,56.69,332.12,238.07,10.41;7,56.69,343.88,238.06,10.41;7,56.69,355.64,238.07,10.41;7,56.69,367.40,238.09,10.41;7,56.69,379.16,238.09,10.41;7,56.69,390.92,238.10,10.41;7,56.69,402.68,238.08,10.41;7,56.69,414.44,159.28,10.41">First point Second point Third point First point Second point Third point First point Second point Third point First point Second point Third point First point Second point Third point First point Second point Third point alterations in the brain (chronic inflammation, dystrophic and apoptotic changes in glial, endothelial and nervous cells) and have an inhibitory effect on neurogenesis in hippocampus <ref type="bibr">[12,</ref><ref type="bibr" target="#b13">13]</ref>. These two factors had their effect in different patients and at different time points. In addition, the first factor appeared to be significant only in the second subgroup of patients. The second factor was present only at the second and the third points. Numerous medical reports <ref type="bibr" target="#b3">[3,</ref><ref type="bibr" target="#b4">4,</ref><ref type="bibr" target="#b14">14,</ref><ref type="bibr" target="#b15">[15]</ref><ref type="bibr" target="#b16">[16]</ref><ref type="bibr" target="#b17">[17]</ref> represent indirect data on the hippocampus functional activity and its participation in information processing in humans. In general, its participation could be described as follows: a continuous flow of impressions occurring in an individual at any time of his active waking should be marked in a certain way. The resource-saving principle suggests that some part of impressions should be immediately forgotten (eliminated) as that already existing in the experience. A little part of the current experience should be taken as similar to that an individual has had before, although different by some important characteristics. And a minor part of impressions can be marked as principally new information of the current functioning. Impressions being marked at the hippocampus level cause different changes in the neuronal network. Further processing of continuous information streams depends on the value (old/similar/ new) assigned by the hippocampus. An experimental model of the EAM technique, to some extent, reproduces these complex aspects of hippocampus activity. Let us consider the study finding theoretically.</p><p coords="7,68.03,426.20,226.76,10.41;7,56.69,437.96,238.10,10.41;7,56.69,449.72,238.12,10.41;7,56.69,461.48,238.10,10.41;7,56.69,473.24,238.11,10.41;7,56.69,485.00,238.11,10.41;7,56.69,496.76,238.08,10.41;7,56.69,508.52,218.58,10.41;7,84.63,520.28,210.17,10.41;7,56.69,532.04,238.10,10.41;7,56.69,543.80,238.11,10.41;7,56.69,555.56,238.09,10.41;7,56.69,567.32,238.11,10.41;7,56.69,579.08,238.11,10.41;7,56.69,590.84,238.10,10.41;7,56.69,602.60,238.09,10.41;7,56.69,614.36,238.10,10.41;7,56.69,626.12,238.10,10.41;7,56.69,637.88,86.60,10.41">"Similar/was" error is an error a test subject makes when perceiving a similar image he cannot collate from memory, the features of the stimulus he had seen before, with the current one. The stimulus is marked as old, previously seen. This is the so-called pattern separation error. Differentiation of information patterns is rather rough. Precisely these errors are related to the deterioration of the hippocampus functional activity <ref type="bibr" target="#b14">[14,</ref><ref type="bibr">18,</ref><ref type="bibr" target="#b19">19]</ref>. In the present study, at the first point, only these errors significantly prevailed in a clinical group compared to the healthy subjects. The fact can be considered as one more characteristic indicating the relation between such errors and the hippocampus. In dynamics, immediately after radiation therapy, the growth of "similar/was" errors was more significant in the second subgroup. It can be assumed that just a synchronizing action of two pathological factors -hippocampus compression and exposure to radiation -could result in such consequences.</p><p coords="7,68.03,649.64,226.76,10.41;7,56.69,661.40,238.09,10.41;7,56.69,673.16,238.11,10.41;7,56.69,684.92,238.12,10.41;7,56.69,696.68,238.12,10.41;7,56.69,708.44,238.11,10.41;7,56.69,720.20,238.11,10.41;7,56.69,731.96,115.11,10.41">Two relatively rare errors "was not/was" and "was not/similar" are incorrect marking of new stimuli as previously seen, old, or similar. Probably, these errors are of the same kind. However, in literature, they are not termed as pattern separation. The number of errors of both types also increased at the third point, being more evident in the patients with a mechanical impact of the tumor on the hippocampus.</p><p coords="7,68.03,743.72,226.76,10.41;7,56.69,755.48,238.09,10.41;7,308.98,85.16,238.09,10.41;7,308.98,96.92,238.09,10.41;7,308.98,108.68,238.11,10.41;7,308.98,120.44,238.11,10.41;7,308.98,132.20,238.10,10.41;7,308.98,143.96,238.11,10.41;7,308.98,155.72,185.19,10.41">The errors "was/was not" and "similar/was not" have another mechanism: here, on the contrary, an old stimulus marked as "old, has already been" is perceived as a new one, not seen before. Marking towards novelty is increasing. Both error types were regressing from point to point in both subgroups: the frequency of errors "was/was not" significantly decreased in the subgroup with a mechanical effect, the errors "similar/was not"in the subgroup without a mechanical effect.</p><p coords="7,320.32,167.48,226.75,10.41;7,308.98,179.24,238.06,10.41;7,308.98,191.00,238.09,10.41;7,308.98,202.76,238.07,10.41;7,308.98,214.52,238.08,10.41;7,308.98,226.28,238.11,10.41;7,308.98,238.04,206.01,10.41">And, finally, the last error type -"was/similar". This marking also increases the stimulus novelty: it is perceived as not an old one, already seen, but as a somewhat modified and having some distinguishing features. Both healthy subjects and the patients of both subgroups had this type of error, the frequency being equal. In addition, quantitatively, it did not change from point to point.</p><p coords="7,320.32,249.80,226.77,10.41;7,308.98,261.56,238.09,10.41;7,308.98,273.32,238.10,10.41;7,308.98,285.08,238.09,10.41;7,308.98,296.84,238.11,10.41;7,308.98,308.60,238.10,10.41;7,308.98,320.36,238.11,10.41;7,308.98,332.12,238.11,10.41;7,308.98,343.88,72.34,10.41;7,393.86,343.88,3.30,10.41">Thus, the patients with parasellar meningiomas during radiation therapy demonstrated the increase in the errors neutralizing the novelty factor in the stimuli presented, and on the contrary -there was a regress of the errors emphasizing the novelty factor. Such tendencies when a greater degree of differences between the stimuli was needed to assess two stimuli as similar rather than identical were recorded in decreasing neurogenesis in the hippocampus <ref type="bibr" target="#b6">[6]</ref>.</p><p coords="7,320.32,355.64,226.79,10.41;7,308.98,367.40,238.10,10.41;7,308.98,379.16,238.10,10.41;7,308.98,390.92,238.11,10.41;7,308.98,402.68,238.11,10.41;7,308.98,414.44,238.10,10.41;7,308.98,426.20,238.10,10.41;7,308.98,437.96,238.11,10.41;7,308.98,449.72,238.11,10.41;7,308.98,461.48,238.09,10.41;7,308.98,473.24,238.10,10.41;7,308.98,485.00,238.10,10.41;7,308.98,496.76,81.85,10.41">In general, the study showed that the errors in recognizing the stimuli related to the hippocampus functional activity can sensitively respond to different factors the hippocampus is exposed to; and the combination of two factors is accompanied by the more evident manifestation of these regularities. In addition, no decrease in the total efficiency of the cognitive and neuropsychological testing characteristics, safe social adaptation of the patients after radiotherapy suggests that benign extracerebral parasellar tumors exposed to 50-54 Gy in the mode of standard functioning do not cause significant cognitive changes deteriorating patients' life quality.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,308.98,521.03,54.31,12.04">Conclusion</head><p coords="7,320.32,540.33,226.75,10.41;7,308.98,552.09,238.11,10.41;7,308.98,563.85,238.11,10.41;7,308.98,575.61,238.10,10.41;7,308.98,587.37,238.10,10.41;7,308.98,599.13,238.10,10.41;7,308.98,610.89,238.10,10.41;7,308.98,622.65,238.11,10.41;7,308.98,634.41,166.70,10.41">The factors of the hippocampus mechanical compression and its therapeutical radiation result in the growth of errors neutralizing the novelty of an information stream. And there is a reversed tendency for markings, which wrongly enhance stimuli novelty. The memory modulation factors reveal the fundamental role of the hippocampus in differentiating impressions of the current experience and can serve as the theoretical basis for subsequent effects on mnestic function.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="3,308.98,713.42,232.14,9.83;3,308.98,724.22,238.11,9.37;3,308.98,735.02,238.10,9.37;3,308.98,745.82,238.09,9.37;3,308.98,756.62,85.04,9.37;3,56.09,610.58,241.26,155.71"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Tomogram of patient Z. from the first subgroup: (a) layer-by-layer contouring of hippocampuses (violet contours) and the tumor (red contours) on axial T1 images with contrast enhancement; (b) 3D reconstruction of the tumor and main critical structures</figDesc><graphic coords="3,56.09,610.58,241.26,155.71" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="5,110.48,230.18,382.86,9.83;5,110.48,240.98,138.71,9.83;5,110.48,251.78,382.79,9.37;5,110.48,262.58,382.75,9.37;5,110.48,273.38,352.16,9.37;5,111.02,85.54,185.97,134.47"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Topographometric MRI, coronal view, demonstrating the mechanical effect degree of the tumor on the hippocampus: (a) patient Z., the first subgroup, the hippocampuses are symmetric with respect to midline; (b) patient M., the second subgroup, the hippocampus on the tumor side is displaced upward and outside; violet contours -the hippocampus contouring; red contours -the tumor contouring</figDesc><graphic coords="5,111.02,85.54,185.97,134.47" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="6,48.19,516.01,490.41,9.83;6,48.19,526.81,58.43,9.83;6,48.19,537.61,490.34,9.37;6,48.19,548.41,490.35,9.37;6,48.19,559.21,160.50,9.37;6,114.18,84.36,366.82,418.98"><head>0Figure 3 .</head><label>3</label><figDesc>Figure 3. Dynamics of different errors in subgroups of patients with and without mechanic effect of the tumor on hippocampus: the errors neutralizing the novelty factor: (a) "similar/was"; (b) "was not/similar"; (c) "was not/was"; the errors enhancing a novelty factor: (d) "similar/was not"; (e) "was/was not"; (f) "was/similar". Y-direction -average percentage of errors made in the subgroup. Significant differences: * p&lt;0.05; ** p&lt;0.01</figDesc><graphic coords="6,114.18,84.36,366.82,418.98" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p coords="7,320.32,654.17,226.77,10.92;7,308.98,665.93,204.35,10.41">Research funding. The study was supported by <rs type="funder">Russian Science Foundation</rs> grant <rs type="grantNumber">17-15-01426</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_9KTs4UZ">
+					<idno type="grant-number">17-15-01426</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,320.32,677.69,103.37,10.92">Conflicts of interest.</head><p coords="7,432.09,677.69,114.99,10.41;7,308.98,689.45,198.37,10.41">The authors declare no conflicts of interest related to the present study.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Loss of recent memory after bilateral hippocampal lesions</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Scoville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Milner</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.20.1.11</idno>
+		<ptr target="https://doi.org/10.1136/jnnp.20.1.11" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurol Neurosurg Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="11" to="21" />
+			<date type="published" when="1957">1957</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">О</forename><forename type="middle">А</forename><surname>Krotkova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">А</forename><forename type="middle">Y</forename><surname>Kuleva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">М</forename><forename type="middle">V</forename><surname>Galkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">М</forename><forename type="middle">Y</forename><surname>Kaverina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">V</forename><surname>Strunina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">V</forename><surname>Danilov</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<monogr>
+		<title level="m" type="main">Narusheniya vysshikh psikhicheskikh funktsiy pri porazhenii glubinnykh i stvolovykh struktur mozga [Violations of higher mental functions with damage to the deep and stem structures of the brain]</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Buklina</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<publisher>MEDpress-inform</publisher>
+			<pubPlace>Moscow</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title level="m" type="main">Gippokamp i pamyat&apos; [Hippocampus and memory]</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">S</forename><surname>Vinogradova</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1975">1975</date>
+			<publisher>Nauka</publisher>
+			<pubPlace>Moscow</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Pattern separation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E L</forename><surname>Stark</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tins.2011.06.006</idno>
+		<ptr target="https://doi.org/10.1016/j.tins.2011.06.006" />
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="515" to="525" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Division-coupled astrocytic differentiation and age-related depletion of neural stem cells in the adult hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Encinas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Michurina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Peunova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fishell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Koulakov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Enikolopov</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.stem.2011.03.010</idno>
+		<ptr target="https://doi.org/10.1016/j.stem.2011.03.010" />
+	</analytic>
+	<monogr>
+		<title level="j">Cell Stem Cell</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="566" to="579" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The effect of interference on temporal order memory for random and fixed sequences in nondemented older adults</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Tolentino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Pirogovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Luu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Toner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Gilbert</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.026062.112</idno>
+		<ptr target="https://doi.org/10.1101/lm.026062.112" />
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="251" to="255" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Volumetric growth rates of meningioma and its correlation with histological diagnosis and clinical outcome: a systematic review</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Fountain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">C</forename><surname>Soon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Matys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Guilfoyle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kirollos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Santarius</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neurochir</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<pubPlace>Wien</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<monogr>
+		<title/>
+		<idno type="DOI">10.1007/s00701-016-3071-2</idno>
+		<ptr target="https://doi.org/10.1007/s00701-016-3071-2" />
+		<imprint>
+			<biblScope unit="page" from="435" to="445" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Dynamics of cognitive functions in patients with parasellar meningiomas undergoing radiotherapy</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Alekseeva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Enikolopova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Krotkova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Danilov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Galkin</surname></persName>
+		</author>
+		<idno type="DOI">10.18502/kls.v4i8.3261</idno>
+		<ptr target="https://doi.org/10.18502/kls.v4i8.3261" />
+	</analytic>
+	<monogr>
+		<title level="m">The Fifth International Luria Memorial Congress &quot;Lurian Approach in International Psychological Science</title>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Glozman</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">O</forename><surname>Vindeker</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Netherlands</addrLine></address></meeting>
+		<imprint>
+			<publisher>KnE Life Sciences</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="42" to="48" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Meningiomas: knowledge base, treatment outcomes, and uncertainties. A RANO review</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Rogers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Barani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chamberlain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Kaley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mcdermott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Raizer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Schiff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Weber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">Y</forename><surname>Wen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Vogelbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.3171/2014.7.jns131644</idno>
+		<ptr target="https://doi.org/10.3171/2014.7.jns131644" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosurg</title>
+		<imprint>
+			<biblScope unit="volume">122</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="4" to="23" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A radiation oncologist&apos;s guide to contouring the hippocampus</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Chera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Amdur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Mendenhall</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/coc</idno>
+		<ptr target="https://doi.org/10.1097/coc" />
+	</analytic>
+	<monogr>
+		<title level="j">Am J Clin Oncol</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="20" to="22" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+	<note>b013e318178e4e8</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Vysshie korkovye funktsii cheloveka i ikh narusheniya pri lokal&apos;nykh porazheniyakh mozga [Human higher cortical functions and their disorders in local brain lesions</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Luriya</surname></persName>
+		</author>
+		<idno type="DOI">10.3390/ijms161126068</idno>
+		<ptr target="https://doi.org/10.3390/ijms161126068" />
+	</analytic>
+	<monogr>
+		<title level="j">Moscow: Izdatel&apos;stvo MGU</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="27796" to="27815" />
+			<date type="published" when="1969">1969. 2015</date>
+		</imprint>
+	</monogr>
+	<note>Balentova S., Adamkov M. Molecular, cellular and functional effects of radiation-induced brain injury: a review Int J Mol Sci</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Mechanisms of radiotherapy-associated cognitive disability in patients with brain tumours</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Makale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Mcdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hattangadi-Gluth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kesari</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrneurol.2016.185</idno>
+		<ptr target="https://doi.org/10.1038/nrneurol.2016.185" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Neurol</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="52" to="64" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Pattern separation and source memory engage distinct hippocampal and neocortical regions during retrieval</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Stevenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">M</forename><surname>Reagh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Chun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci</idno>
+		<ptr target="https://doi.org/10.1523/jneurosci" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="564" to="583" />
+			<date type="published" when="2019">2020. 2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Consciousness in a multilevel architecture: evidence from the right side of the brain</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">M</forename><surname>Velichkovsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">A</forename><surname>Krotkova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Kotov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">A</forename><surname>Orlov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Verkhlyutov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">L</forename><surname>Ushakov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Sharaev</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2018.06.004</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2018.06.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Conscious Cogn</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="page" from="227" to="239" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">No pattern separation in the human hippocampus</title>
+		<author>
+			<persName><forename type="first">Quian</forename><surname>Quiroga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tics.2020.09.012</idno>
+		<ptr target="https://doi.org/10.1016/j.tics.2020.09.012" />
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn Sci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="994" to="1007" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tavakol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Royer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Larivière</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Vos</forename><surname>De</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Multiplexing of theta and alpha rhythms in the amygdala-hippocampal circuit supports pattern separation of emotional information</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Wael</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Paquola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zeng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Caldairou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Bassett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bernasconi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bernasconi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Frauscher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Caciagli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Bernhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Stevenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Mander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mnatsakanyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P K</forename><surname>Hsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vadera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Knight</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Lin</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2020.06.22.165290.18</idno>
+		<ptr target="https://doi.org/10.1016/j.neuron.2019.03.025" />
+	</analytic>
+	<monogr>
+		<title level="j">bioRxiv</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="887" to="898" />
+			<date type="published" when="2019">2020. 2019</date>
+		</imprint>
+	</monogr>
+	<note>Human brain function during pattern separation follows hippocampal and neocortical connectivity gradients Neuron</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Associations between pattern separation and hippocampal subfield structure and function vary along the lifespan: a 7 T imaging study</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Riphagen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Schmiedek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H B M</forename><surname>Gronenschild</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Priovoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Sack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">R J</forename><surname>Verhey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">I L</forename><surname>Jacobs</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-020-64595-z</idno>
+		<ptr target="https://doi.org/10.1038/s41598-020-64595-z" />
+	</analytic>
+	<monogr>
+		<title level="j">Sci Rep</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">7572</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

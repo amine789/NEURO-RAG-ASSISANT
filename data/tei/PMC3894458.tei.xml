@@ -1,0 +1,2908 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Identification and optogenetic manipulation of memory engrams in the hippocampus</title>
+				<funder>
+					<orgName type="full">RIKEN Brain Science Institute</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Howard Hughes Medical Institute</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2014-01-17">17 January 2014.</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Steve</forename><surname>Ramirez</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biology and Department of Brain and Cognitive Sciences</orgName>
+								<orgName type="department" key="dep2">RIKEN-MIT Center for Neural Circuit Genetics</orgName>
+								<orgName type="department" key="dep3">Picower Institute for Learning and Memory</orgName>
+								<orgName type="institution">Massachusetts Institute of Technology</orgName>
+								<address>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Susumu</forename><surname>Tonegawa</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biology and Department of Brain and Cognitive Sciences</orgName>
+								<orgName type="department" key="dep2">RIKEN-MIT Center for Neural Circuit Genetics</orgName>
+								<orgName type="department" key="dep3">Picower Institute for Learning and Memory</orgName>
+								<orgName type="institution">Massachusetts Institute of Technology</orgName>
+								<address>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Howard Hughes Medical Institute</orgName>
+								<orgName type="institution" key="instit2">Massachusetts Institute of Technology</orgName>
+								<address>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Xu</forename><surname>Liu</surname></persName>
+							<email>xuliu@mit.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biology and Department of Brain and Cognitive Sciences</orgName>
+								<orgName type="department" key="dep2">RIKEN-MIT Center for Neural Circuit Genetics</orgName>
+								<orgName type="department" key="dep3">Picower Institute for Learning and Memory</orgName>
+								<orgName type="institution">Massachusetts Institute of Technology</orgName>
+								<address>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Howard Hughes Medical Institute</orgName>
+								<orgName type="institution" key="instit2">Massachusetts Institute of Technology</orgName>
+								<address>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mazahir</forename><forename type="middle">T</forename><surname>Hasan</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="institution">Charité-Universitätsmedizin</orgName>
+								<address>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">National Institutes of Health</orgName>
+								<address>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution" key="instit1">Yu Zhou</orgName>
+								<orgName type="institution" key="instit2">Medical College of Qingdao University</orgName>
+								<address>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department" key="dep1">Department of Biology and Department of Brain and Cognitive Sciences</orgName>
+								<orgName type="department" key="dep2">RIKEN-MIT Center for Neural Circuit Genetics</orgName>
+								<orgName type="institution">Picower Institute for Learning and Memory and Howard Hughes Medical Institute</orgName>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="institution">Massachusetts Institute of Technology</orgName>
+								<address>
+									<addrLine>77 Massachusetts Avenue, Building 46-5261</addrLine>
+									<postCode>02139</postCode>
+									<settlement>Cambridge</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Identification and optogenetic manipulation of memory engrams in the hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2014-01-17">17 January 2014.</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">2DF8A8737ECA306E459AAE2DED4F24D8</idno>
+					<idno type="DOI">10.3389/fnbeh.2013.00226</idno>
+					<note type="submission">Received: 22 November 2013; paper pending published: 06 December 2013; accepted: 27 December 2013;</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>optogenetics</term>
+					<term>memory engram</term>
+					<term>IEG</term>
+					<term>ChR2</term>
+					<term>false memory</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,177.07,177.12,372.74,8.52;1,177.07,189.07,372.74,8.52;1,177.07,201.03,372.74,8.52;1,177.07,212.98,372.74,8.52;1,177.07,224.94,372.74,8.52;1,177.07,236.89,372.74,8.52;1,177.07,248.85,372.74,8.52;1,177.07,260.81,372.74,8.52;1,177.07,272.76,372.74,8.52;1,177.07,284.72,372.74,8.52;1,177.07,296.67,372.74,8.52;1,177.07,308.63,372.74,8.52;1,177.07,320.58,39.45,8.52">With the accumulation of our knowledge about how memories are formed, consolidated, retrieved, and updated, neuroscience is now reaching a point where discrete memories can be identified and manipulated at rapid timescales. Here, we start with historical studies that lead to the modern memory engram theory. Then, we will review recent advances in memory engram research that combine transgenic and optogenetic approaches to reveal the underlying neuronal substrates sufficient for activating mnemonic processes. We will focus on three concepts: (1) isolating memory engrams at the level of single cells to tag them for subsequent manipulation; (2) testing the sufficiency of these engrams for memory recall by artificially activating them; and (3) presenting new stimuli during the artificial activation of these engrams to induce an association between the two to form a false memory. We propose that hippocampal cells that show activitydependent changes during learning construct a cellular basis for contextual memory engrams.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="595.276" lry="779.528"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,45.40,404.08,147.62,12.14">A BIOLOGICAL LOCUS FOR MEMORY</head><p coords="1,45.40,419.61,246.31,8.32;1,45.40,431.07,246.31,8.32;1,45.40,442.53,246.31,8.32;1,45.40,453.99,246.31,8.32;1,45.40,465.44,246.31,8.32;1,45.40,476.90,246.31,8.32;1,45.40,488.36,246.31,8.32;1,45.40,499.81,246.31,8.32;1,45.40,511.27,28.52,8.32;1,182.74,511.27,108.97,8.32;1,45.40,522.73,246.31,8.32;1,45.40,534.18,246.31,8.32;1,45.40,545.64,246.31,8.32;1,45.40,557.10,140.17,8.32;1,87.69,568.56,3.99,8.32">Memories thread and unify our overall personal narrative. Disruption of the putative neural correlates for memories in humans leads to devastating maladies and dramatically impairs cognition. Even when they are not subject to experimenter manipulations or natural insults, memories are not fully veridical representations of past experiences. Recalling a memory makes it labile, which can distort the mental representation of an event, incorporate misinformation, and sometimes even fabricate illusory episodes entirely <ref type="bibr" target="#b79">(Schacter and Loftus, 2013)</ref>. Despite the importance of memories in our daily lives and the comprehensive studies on this subject, the process by which memories emerge through the interactions of neurons distributed across various brain regions is a poorly understood phenomenon <ref type="bibr" target="#b19">(Eichenbaum, 2004;</ref><ref type="bibr" target="#b85">Squire et al., 2007)</ref>.</p><p coords="1,57.36,580.01,234.36,8.32;1,45.40,591.47,246.31,8.32;1,45.40,602.93,18.17,8.32;1,122.01,602.93,169.70,8.32;1,129.86,614.38,161.85,8.32;1,45.40,625.84,246.31,8.32;1,45.40,637.30,246.31,8.32;1,45.40,648.76,246.31,8.32;1,45.40,660.21,246.32,8.35;1,45.40,671.67,246.31,8.32;1,45.40,683.13,85.99,8.32;1,219.21,683.13,72.50,8.32;1,45.40,694.58,246.31,8.32;1,303.18,407.47,126.76,8.32;1,303.18,418.93,246.31,8.32;1,303.18,430.38,246.31,8.32;1,303.18,441.84,246.31,8.32;1,303.18,453.30,246.31,8.32;1,303.18,464.76,246.31,8.32;1,303.18,476.21,246.31,8.32;1,303.18,487.67,116.81,8.32;1,545.50,487.67,3.99,8.32;1,303.18,499.13,246.31,8.32;1,303.18,510.58,102.63,8.32">The biological conceptualization of a memory was given a name-an "engram", by the German Zoologist Richard Semon in 1921 <ref type="bibr" target="#b84">(Semon, 1921)</ref>. A decade later, the American Psychologist <ref type="bibr" target="#b48">Lashley et al. (1932)</ref> pioneered a systematic hunt for engrams in the rodent brain by lesioning various parts of cerebral cortex and relating the size and the location of the lesion to behavioral performance on a maze task. His experiments lead him to formulate the mass action principle, which posits that memories are spread throughout the cortex and not localized to discrete brain regions <ref type="bibr" target="#b48">(Lashley et al., 1932)</ref>. For Lashley, the biological locus for a single memory remained elusive. Years later, the Canadian Neurosurgeon <ref type="bibr" target="#b67">Penfield and Rasmussen (1950)</ref> observed the first tantalizing hint that certain memories could be localized in defined brain regions. During his surgeries for patients with epilepsy, Penfield applied small jolts of electricity to the brain to reveal which regions were centers for causing seizures. Remarkably, while stimulating parts of the medial temporal lobe (MTL), he observed that 8% of his patients reported vivid recall of random episodic memories <ref type="bibr" target="#b67">(Penfield and Rasmussen, 1950)</ref>. This finding suggests that the MTL region harbors the biological locus for episodic memory.</p><p coords="1,315.14,522.04,234.36,8.32;1,303.18,533.50,246.31,8.32;1,303.18,544.95,246.31,8.32;1,303.18,556.41,37.84,8.32;1,458.10,556.41,91.39,8.32;1,303.18,567.87,246.31,8.32;1,303.18,579.33,29.53,8.32;1,435.30,579.33,19.76,8.32;1,326.71,590.78,222.79,8.32;1,303.18,602.24,246.31,8.32;1,303.18,613.70,246.31,8.32;1,303.18,625.15,246.31,8.32;1,303.18,636.61,246.31,8.32;1,303.18,648.07,246.31,8.32;1,303.18,659.52,115.16,8.32;1,530.16,659.52,19.34,8.32;1,303.18,670.98,246.31,8.32;1,303.18,682.44,246.31,8.32;1,303.18,693.90,34.05,8.32">Then in 1953, the American Neurosurgeon William Scoville and British Neuropsychologist Brenda Milner tested the conjecture that the MTL had distinct contributions to episodic memories <ref type="bibr" target="#b83">(Scoville and Milner, 1957)</ref>. To treat the epileptic convulsions that incapacitated his patient Henry Molaison (H.M.), <ref type="bibr" target="#b83">Scoville and Milner (1957)</ref>, like <ref type="bibr" target="#b67">Penfield and Rasmussen (1950)</ref>, resected the problematic neural tissue, which involved removal of large sections of the hippocampus and adjacent areas in this case. For the decades to come, H.M. lost his ability to form new memories-to bridge personal events across large spans of time (anterograde amnesia)-while simultaneously failing to recall events for years leading up to his surgery (retrograde amnesia). <ref type="bibr" target="#b83">Scoville and Milner (1957)</ref> work on H.M. also pointed to the MTL in general and to the hippocampus in particular as an essential locus for episodic memory.</p><p coords="2,57.36,61.16,234.37,8.32;2,246.84,72.61,44.89,8.32;2,45.40,84.07,145.88,8.32;2,96.47,95.53,195.25,8.32;2,45.40,106.98,246.32,8.32;2,45.40,118.44,246.32,8.32;2,45.40,129.90,159.90,8.32;2,287.73,129.90,3.99,8.32;2,45.40,141.35,246.32,8.32;2,45.40,152.81,246.32,8.32;2,45.40,164.27,246.32,8.32;2,45.40,175.73,103.69,8.32;2,226.82,175.73,3.99,8.32">Since then, a large number of subsequent studies in humans <ref type="bibr" target="#b73">(Rempel-Clower et al., 1996;</ref><ref type="bibr" target="#b82">Schmolck et al., 2002)</ref>, as well as in non-human primates and rodents <ref type="bibr" target="#b39">(Jarrard, 1993;</ref><ref type="bibr" target="#b101">Zola and Squire, 2001)</ref>, have established that the hippocampus is crucial for the formation of memories that include "what-wherewhen" components, or context-temporal-informational domains, which are known as episodic memories <ref type="bibr" target="#b19">(Eichenbaum, 2004)</ref>. Additionally, the hippocampus' structure and function has been extraordinarily conserved across mammalian clades, permitting a thorough experimental interrogation and deconstruction of its functions in animal models <ref type="bibr" target="#b18">(Eichenbaum, 2003)</ref>.</p><p coords="2,57.36,187.18,234.37,8.32;2,45.40,198.64,246.32,8.32;2,45.40,210.10,246.32,8.32;2,45.40,221.55,246.32,8.32;2,45.40,233.01,246.32,8.32;2,45.40,244.47,246.32,8.32;2,45.40,255.92,15.58,8.32;2,130.30,255.92,43.39,8.32;2,173.69,254.09,4.63,6.13;2,182.19,255.92,32.97,8.32;2,271.22,255.92,20.51,8.32;2,45.40,267.38,246.32,8.32;2,45.40,278.84,148.20,8.32;2,244.43,278.84,47.29,8.32;2,45.40,290.30,185.00,8.32;2,75.25,301.75,142.73,8.32;2,65.35,313.21,226.37,8.32;2,45.40,324.67,37.26,8.32;2,186.71,324.67,105.02,8.32;2,45.40,336.12,246.32,8.32;2,45.40,347.58,246.32,8.32;2,45.40,359.04,246.32,8.32;2,45.40,370.50,246.32,8.32;2,45.40,381.95,83.78,8.32;2,203.45,381.95,88.27,8.32;2,45.40,393.41,246.32,8.32;2,45.40,404.87,246.32,8.32;2,114.17,416.32,177.55,8.32;2,45.40,427.78,111.73,8.32;2,234.44,427.78,57.29,8.32;2,45.40,439.24,246.32,8.32;2,45.40,450.69,246.32,8.35;2,45.40,462.15,246.32,8.32;2,45.40,473.61,246.32,8.32;2,45.40,485.07,33.44,8.32;2,172.23,485.07,119.50,8.32;2,45.40,496.52,40.36,8.32;2,161.60,496.52,130.13,8.32;2,45.40,507.98,246.32,8.32;2,45.40,519.44,246.32,8.32;2,45.40,530.89,246.32,8.32;2,45.40,542.35,246.32,8.32;2,45.40,553.81,246.32,8.32;2,251.92,565.26,39.80,8.32;2,45.40,576.72,246.32,8.32;2,45.40,588.18,104.83,8.32;2,253.29,588.18,38.43,8.32;2,45.40,599.64,246.32,8.32;2,45.40,611.09,246.32,8.32;2,45.40,622.55,246.32,8.32;2,45.40,634.01,76.33,8.32">As a candidate mechanism supporting mnemonic processes, the strengths of synapses throughout the hippocampus are thought to be altered in an experience-dependent manner. The idea of neural plasticity dates back to Plato, who originally conjectured that memories leave a stamp or trace in the mind analogous to the impression on a wax tablet left by a signet ring <ref type="bibr" target="#b6">(Campbell, 1883)</ref>. In the 21 st Century, <ref type="bibr" target="#b35">Hebb (1949)</ref> put a modern spin on Plato's dialogue and hypothesized that neurons that "fire together" also "wire together" <ref type="bibr" target="#b35">(Hebb, 1949</ref>)-a conceptual antecedent of long-term potentiation (LTP). <ref type="bibr" target="#b4">Bliss and Lomo (1973)</ref> experimental demonstration of LTP <ref type="bibr" target="#b4">(Bliss and Lomo, 1973)</ref>, followed by the essential role of NMDA receptors in LTP induction <ref type="bibr" target="#b11">(Collingridge et al., 1983)</ref> opened a way to investigate LTP as synaptic mechanism underlying certain forms of learning and memory. The result of the initial pharmacological blockade experiments conducted with an NMDA receptor (NMDAR) antagonist, AP5, were consistent with the notion that LTP is essential for spatial learning <ref type="bibr" target="#b59">(Morris et al., 1986)</ref>, and the validity of this notion was demonstrated with the more definite targeted genetic ablation of the NMDAR in the CA1 region of the hippocampus <ref type="bibr" target="#b95">(Tsien et al., 1996)</ref>, although the cortical NMDAR may also have contributed to the phenotype <ref type="bibr" target="#b23">(Fukaya et al., 2003)</ref>. A subsequent report concluded that CA1 NMDAR were dispensable for spatial learning per se, but the same report showed an easily detectable level of NMDAR RNA in CA1 and hence the possibility that the remaining CA1 NMDAR supported spatial learning cannot be excluded <ref type="bibr" target="#b2">(Bannerman et al., 2012)</ref>. The authors reactivated an old hypothesis <ref type="bibr" target="#b98">(Vinogradova, 1975</ref>) that ascribes CA1/DG NMDAR a different role in learning and memory processes. However, this provocative and controversial hypothesis would require careful and critical examination and further investigation in the future. Mice with NMDAR ablation in DG and CA3 showed impairments of pattern separation and pattern completion, respectively <ref type="bibr" target="#b56">(McHugh et al., 1996</ref><ref type="bibr" target="#b57">(McHugh et al., , 2007;;</ref><ref type="bibr" target="#b65">Nakazawa et al., 2003)</ref>. Another study did not detect the effect of NMDAR deletion in the DG cells on pattern separation <ref type="bibr" target="#b66">(Niewoehner et al., 2007)</ref>, but this may be due to the fact that different behavioral paradigms were used. Overall, these observations supported the role of NMDARdependent synaptic plasticity, including LTP, in hippocampaldependent memory.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,45.40,652.85,168.77,12.14">MOLECULAR SIGNATURES OF MEMORIES</head><p coords="2,45.40,668.38,246.32,8.32;2,45.40,679.84,246.32,8.32;2,45.40,691.29,246.32,8.32;2,45.40,702.75,246.32,8.32;2,303.18,61.16,121.69,8.32;2,545.52,72.61,3.99,8.32;2,303.18,84.07,246.32,8.32;2,303.18,95.53,246.32,8.32;2,303.18,106.98,246.32,8.32;2,303.18,118.44,246.32,8.32;2,303.18,129.90,121.56,8.32">In more recent years, the role of the different circuits within the hippocampal-entorhinal cortex network, as well as young vs. old DG granule cells, in specific aspects of hippocampaldependent learning and memory has been identified by using targeted genetic manipulations <ref type="bibr" target="#b64">(Nakashiba et al., 2008</ref><ref type="bibr" target="#b63">(Nakashiba et al., , 2009</ref><ref type="bibr" target="#b62">(Nakashiba et al., , 2012;;</ref><ref type="bibr" target="#b10">Clelland et al., 2009;</ref><ref type="bibr" target="#b17">Drew et al., 2010;</ref><ref type="bibr" target="#b88">Suh et al., 2011)</ref>. While these past studies have been pivotal in our understanding of the role of the different subfields and circuits in learning and memory, they were conducted without distinguishing between cells that were activated by specific sensory or cognitive stimuli and cells that remained inactive.</p><p coords="2,315.14,141.35,234.37,8.32;2,303.18,152.81,246.32,8.32;2,303.18,164.27,246.32,8.32;2,303.18,175.73,246.32,8.32;2,303.18,187.18,246.32,8.32;2,303.18,198.64,246.32,8.32;2,374.53,210.10,174.98,8.32;2,303.18,221.55,246.32,8.32;2,303.18,233.01,246.32,8.32;2,303.18,244.47,246.32,8.32;2,303.18,255.92,43.72,8.32;2,414.04,255.92,3.99,8.32">To identify which cells are active during the formation of a memory, one can rely on the activity-dependent nature of immediate early genes (IEGs). It is believed that the formation of long-term memory (LTM) requires gene transcription and protein translation at the time of training to alter neural morphology, receptor densities, and overall excitability of the cells <ref type="bibr" target="#b41">(Jones et al., 2001)</ref>. Multiple rounds of transcription have been identified after learning and most studies focus on IEGs, which are transcribed within minutes in an experience-dependent manner by transcription factor proteins already present in the cytoplasm of a neuron <ref type="bibr" target="#b29">(Guzowski, 2002)</ref>.</p><p coords="2,315.14,267.38,234.37,8.35;2,303.18,278.84,246.32,8.35;2,303.18,290.30,246.32,8.35;2,303.18,301.75,246.32,8.32;2,303.18,313.21,173.49,8.32;2,545.52,313.21,3.99,8.32;2,303.18,324.67,246.33,8.35;2,303.18,336.12,99.96,8.32;2,501.15,336.12,48.36,8.32;2,303.18,347.58,246.33,8.35;2,303.18,359.04,246.32,8.32;2,303.18,370.50,246.32,8.32;2,303.18,381.95,246.32,8.35;2,303.18,393.41,246.32,8.32;2,303.18,404.87,246.32,8.32;2,348.92,427.78,200.59,8.32;2,303.18,439.24,246.33,8.35;2,303.18,450.69,246.33,8.35;2,303.18,462.15,246.32,8.32;2,303.18,473.61,246.32,8.32;2,303.18,485.07,132.26,8.32;2,345.47,496.52,3.99,8.32">The most well characterized IEGs are zif268, c-fos, and Arc/Arg3.1, and all of them have been implicated in supporting memory formation. Mice with a deletion of zif268 show deficits in contextual fear conditioning (CFC) and the hidden platform variant of the Morris Water Maze (MWM) test <ref type="bibr" target="#b41">(Jones et al., 2001)</ref>. A similar result was obtained in mice lacking the c-fos gene in the central nervous system <ref type="bibr" target="#b22">(Fleischmann et al., 2003)</ref>. These mice also had impaired LTP, but the developmental effects of c-fos gene deletion could not be excluded from contributing to the observed phenotypes. Post-developmental antisense oligodeoxynucleotide (As-ODN)-mediated blockade of c-fos translation in the hippocampus caused impaired consolidation of inhibitory avoidance, MWM, and socially transmitted food preference behaviors <ref type="bibr" target="#b31">(Guzowski and McGaugh, 1997;</ref><ref type="bibr" target="#b29">Guzowski, 2002;</ref><ref type="bibr" target="#b12">Countryman et al., 2005)</ref>, all of which are tasks thought to depend on the integrity of the hippocampus. Translational inhibition of Arc by As-ODN, and mice with global genetic deletion of Arc, have demonstrated an obligatory role for this IEG in memory consolidation for MWM, fear conditioning, conditioned taste aversion, and novel object recognition tasks <ref type="bibr" target="#b30">(Guzowski et al., 2000;</ref><ref type="bibr" target="#b69">Plath et al., 2006)</ref>.</p><p coords="2,315.14,507.98,234.38,8.35;2,303.18,519.44,246.32,8.32;2,303.18,530.89,246.32,8.32;2,303.18,542.35,246.32,8.32;2,303.18,553.81,246.32,8.32;2,303.18,565.26,246.32,8.32;2,303.18,576.72,96.40,8.32;2,545.52,576.72,3.99,8.32;2,303.18,588.18,246.33,8.35;2,303.18,599.64,246.32,8.32;2,303.18,611.09,246.32,8.32;2,303.18,622.55,246.32,8.32;2,303.18,634.01,180.19,8.32;2,440.68,645.46,108.83,8.32;2,303.18,656.92,246.32,8.32;2,303.18,668.38,246.32,8.35;2,303.18,679.84,246.32,8.32;2,303.18,691.29,246.32,8.32;2,303.18,702.75,65.83,8.32">In addition, studies of Arc and c-fos expression after behavioral training have shown that the proportion of cells expressing these IEGs in DG (2-6%), CA3 (20-40%), and CA1 (40-70%) after exposure to a novel environment resembles the proportion of hippocampal excitatory cells physiologically active in a given environment, which further validates the use of IEGs as an indicator of recent neural activity <ref type="bibr" target="#b96">(Vazdarjanova and Guzowski, 2004)</ref>. The cellular expression pattern of c-fos and Arc is different for different contexts, but remains stable upon re-exposure to the same context. These observations indicate that memory engram is highly conjunctive in nature but with remarkably labile synaptic properties that allow flexible memory updating <ref type="bibr" target="#b33">(Guzowski et al., 2006;</ref><ref type="bibr" target="#b74">Richards and Frankland, 2013)</ref>. It is in light of these studies that our first hypothesis for memory engrams emerges-namely, cells expressing c-fos after a training episode are participating in the encoding of the memory for that specific experience. Therefore, these cells may represent a component of the stored memory engram.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,45.40,57.77,212.36,12.14">EXPERIMENTAL EVIDENCE FOR MEMORY ENGRAMS</head><p coords="3,45.40,73.30,246.32,8.32;3,45.40,84.76,246.32,8.32;3,45.40,96.21,246.32,8.32;3,45.40,107.67,246.32,8.32;3,45.40,119.13,246.32,8.32;3,45.40,130.58,246.32,8.32;3,45.40,142.04,246.32,8.32;3,45.40,153.50,246.33,8.35;3,45.40,164.96,246.32,8.32;3,45.40,176.41,246.32,8.32;3,45.40,187.87,39.88,8.35">To pinpoint a biological process as the underlying mechanism for a specific phenomenon, three types of evidence are normally required. These are: correlation, blockade, and mimicry. Correlation is to record the parallel occurrence between the phenomenon and the process, which will show an indirect relationship between these two; blockade means interrupting the candidate process, and if this also interferes with the phenomenon, then this shows the necessity of the process for the expression of the phenomenon; mimicry is to artificially generate the process, and if by doing so one can recreate the phenomenon, then this demonstrates sufficiency.</p><p coords="3,57.36,199.33,234.37,8.32;3,45.40,210.78,246.32,8.32;3,45.40,222.24,246.32,8.32;3,45.40,233.70,246.32,8.32;3,45.40,245.16,246.33,8.35;3,45.40,256.61,246.32,8.32;3,45.40,268.07,246.32,8.32;3,45.40,279.53,121.56,8.32;3,65.35,290.98,226.37,8.32;3,45.40,302.44,246.32,8.32;3,128.01,313.90,163.71,8.32;3,45.40,325.35,246.32,8.32;3,45.40,336.81,202.09,8.32;3,184.43,348.27,107.30,8.32;3,45.40,359.73,246.32,8.32;3,45.40,371.18,184.59,8.32;3,165.19,382.64,126.54,8.32;3,45.40,394.10,246.32,8.32;3,45.40,405.55,208.91,8.32">These principles also apply if one wants to demonstrate that engram-bearing cells are the basis for memories. For correlation experiments, molecular and physiological changes were found in specific neuronal ensembles accompanying memory formation from insects to humans. In the Drosophila olfactory learning circuit, defined neuronal populations or even single neurons change their response properties selectively towards odors used in training after olfactory conditioning <ref type="bibr" target="#b99">(Yu et al., 2006;</ref><ref type="bibr" target="#b51">Liu and Davis, 2009)</ref>. In mice, overlapping populations of cells in the amygdala are activated during the acquisition and recall of a fear memory <ref type="bibr" target="#b72">(Reijmers et al., 2007)</ref>. IEGs are expressed in largely overlapping populations of neurons in the rat hippocampus and neocortex during repeated exposure to the same environment <ref type="bibr" target="#b32">(Guzowski et al., 1999;</ref><ref type="bibr" target="#b97">Vazdarjanova et al., 2002)</ref>. In addition, single neurons recorded from the human hippocampus and MTL are shown to respond reliably to the same images or episodes <ref type="bibr" target="#b70">(Quiroga et al., 2005;</ref><ref type="bibr" target="#b25">Gelbard-Sagiv et al., 2008)</ref>. These observations suggest that, if there is a cellular basis for memory across different species, then it is sparsely encoded in a stable population of neurons.</p><p coords="3,57.36,417.01,234.37,8.32;3,45.40,428.47,246.32,8.32;3,45.40,439.92,246.32,8.32;3,45.40,451.38,246.32,8.32;3,45.40,462.84,246.32,8.32;3,45.40,474.30,246.32,8.32;3,45.40,485.75,246.32,8.32;3,45.40,497.21,175.06,8.32;3,113.95,508.67,177.77,8.32;3,45.40,520.12,246.32,8.32;3,45.40,531.58,246.32,8.32;3,45.40,543.04,194.79,8.32;3,65.35,554.50,3.99,8.32">Researchers have also conducted blockade experiments on selected cells to show the necessity of engram-bearing cells for different types of memories. In two studies, researchers pioneered a novel loss-of-function approach to perturb a component of a memory engram. By selectively ablating or inhibiting sparse population of cells in the amygdala that are preferentially recruited into the representation of a fear memory, the researchers interfered with the recall of that memory in mice <ref type="bibr" target="#b34">(Han et al., 2009;</ref><ref type="bibr" target="#b100">Zhou et al., 2009)</ref>. Moreover, in rats, selective inactivation of a small population of neurons in the nucleus accumbens that were previously activated by cocaine has also been shown to attenuate the memory for the drug-associated environment <ref type="bibr" target="#b46">(Koya et al., 2009)</ref>.</p><p coords="3,57.36,565.95,234.37,8.32;3,45.40,577.41,246.32,8.32;3,45.40,588.87,246.32,8.32;3,45.40,600.32,246.32,8.32;3,45.40,611.78,40.36,8.32;3,257.28,611.78,34.44,8.32;3,45.40,623.24,246.32,8.32;3,45.40,634.69,246.32,8.32;3,45.40,646.15,246.32,8.32;3,45.40,657.61,246.32,8.32;3,45.40,669.07,246.32,8.32;3,45.40,680.52,246.32,8.32;3,45.40,691.98,33.58,8.32">Compared to the observation and blockade experiments, the mimicry experiments for memory engram studies remained a considerable challenge. Although it had been widely recognized and agreed that such experiments are essential to test the engram hypothesis <ref type="bibr" target="#b54">(Martin and Morris, 2002;</ref><ref type="bibr" target="#b26">Gerber et al., 2004)</ref>, the lack of tools that could precisely label and control selected neurons involved in a particular memory posed a formidable obstacle to carry out these experiments. Demonstrating the existence of memory engrams at the cellular level requires a system that can selectively label and activate the memory engram-bearing cells to induce the predicted behavioral changes caused by learning.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,303.18,57.77,139.89,12.14">IDENTIFYING MEMORY ENGRAMS</head><p coords="3,303.18,73.30,246.32,8.32;3,303.18,84.76,246.32,8.32;3,303.18,96.21,246.32,8.32;3,303.18,107.67,246.32,8.32;3,303.18,119.13,246.32,8.32;3,303.18,130.58,246.32,8.32;3,303.18,142.04,246.32,8.32;3,303.18,153.50,36.85,8.32;3,416.06,153.50,133.45,8.32;3,303.18,164.96,246.32,8.32;3,303.18,176.41,246.32,8.32;3,303.18,187.87,246.32,8.32;3,303.18,199.33,246.32,8.32;3,303.18,210.78,76.62,8.32">To selectively activate a cell population bearing an engram for a particular memory, one needs to be able to isolate and label these cells for future manipulation. Our first goal was to develop and characterize an activity-dependent and inducible system to label only the cells involved in the formation of a specific memory with channelrhodopsin-2 (ChR2). ChR2 is a light-sensitive channel that allows the influx of cations when illuminated by ∼470 nm blue light <ref type="bibr" target="#b61">(Nagel et al., 2003)</ref>, resulting in the activation of the neurons expressing this channel. We began by expressing ChR2-EYFP fusion protein in an activity dependent, doxycycline (Dox)regulated manner. This approach ensures that only neurons active during a defined episode become labeled for subsequent control by light stimulation.</p><p coords="3,315.14,222.24,109.73,8.32;3,517.95,222.24,31.56,8.32;3,303.18,233.70,246.33,8.35;3,303.18,245.16,246.33,8.35;3,303.18,256.61,246.32,8.32;3,303.18,268.07,246.32,8.35;3,303.18,279.53,246.32,8.32;3,303.18,290.98,246.32,8.32;3,303.18,302.44,246.32,8.32;3,303.18,313.90,246.32,8.32;3,303.18,325.35,246.32,8.32;3,303.18,336.81,246.32,8.32;3,303.18,348.27,246.32,8.32;3,303.18,359.73,92.90,8.32;3,406.28,359.61,8.30,8.43">We used the TetTag mouse <ref type="bibr" target="#b72">(Reijmers et al., 2007)</ref>, which harbors a pivotal transgene of interest, c-fos-tetracycline transactivator (tTA). This transgene contains the c-fos promoter, which drives the expression of the tTA. In this transgenic line, tTA can mimic the expression pattern of endogenous c-fos and only transiently appear in activated cells. The tTA protein will bind to the tetracycline-responsive element (TRE) to trigger the expression of a downstream target gene. The binding of tTA to TRE is blocked by Dox, which can be administered through an animal's diet. If Dox is removed from the food, a window for activity-dependent labeling is opened and tTA can bind to TRE to turn on the expression of a gene of interest-ChR2-EYFP in this case-only in activated cells (Figure <ref type="figure" target="#fig_0">1A</ref>).</p><p coords="3,315.14,371.18,234.37,8.32;3,303.18,382.64,246.32,8.32;3,303.18,394.10,246.32,8.32;3,303.18,405.55,55.78,8.32;3,461.16,405.55,88.34,8.32;3,336.78,639.83,183.06,6.28;3,309.41,649.30,225.30,6.28;3,309.41,658.76,234.00,6.28;3,309.41,668.23,231.04,6.28;3,309.41,677.69,227.92,6.28;3,309.41,687.16,95.74,6.28">Consistent with its role in processing various aspects of spatial and temporal information, the hippocampus is known to be critical for the formation of the contextual component of fear memories <ref type="bibr" target="#b43">(Kim and Fanselow, 1992</ref>; Phillips and Ledoux, The animals are kept on Dox (green background) before the training, so any irrelevant stimuli (represented by various symbols) during this period will not cause cells to express ChR2-EYFP. The animals are taken off Dox during training, so cells active during the memory formation will be labeled. Animals are put back on Dox diet post-training and during testing, so no further labeling happens.</p><p coords="4,45.40,61.16,246.32,8.32;4,45.40,72.61,246.32,8.32;4,45.40,84.07,214.61,8.32;4,106.89,95.53,184.83,8.32;4,45.40,106.98,154.13,8.32;4,287.73,106.98,3.99,8.32;4,45.40,118.44,246.32,8.35;4,45.40,129.90,246.32,8.32;4,45.40,141.35,76.37,8.32;4,210.71,141.35,81.01,8.32;4,45.40,152.81,246.32,8.32;4,45.40,164.27,159.35,8.32;4,126.26,175.73,165.46,8.32;4,45.40,187.18,246.32,8.32;4,45.40,198.64,246.32,8.32;4,45.40,210.10,216.63,8.32;4,162.07,221.55,129.65,8.32;4,45.40,233.01,246.32,8.32;4,45.40,244.47,246.32,8.32;4,45.40,255.92,206.69,8.32">1992). Of the various hippocampal subregions, computational models predict that DG in particular orthogonalizes inputs from entorhinal cortex into separate spatial representations <ref type="bibr" target="#b92">(Treves and Rolls, 1994)</ref>. Behavioral data support DG's essential role in discriminating between similar contexts <ref type="bibr" target="#b57">(McHugh et al., 2007)</ref>, and in vivo recordings in freely moving animals show that DG granule cells are exquisitely sensitive to subtle changes in contextual information <ref type="bibr" target="#b49">(Leutgeb et al., 2007)</ref>. Cellular studies of IEG expression show that sparse populations of DG granule cells (2-6%) are activated in a given context <ref type="bibr" target="#b8">(Chawla et al., 2005;</ref><ref type="bibr" target="#b81">Schmidt et al., 2012)</ref>. Moreover, whereas a largely overlapping population of DG granule cells is activated repeatedly in the same environment, different environments or even different tasks in the same environment activate different populations of DG <ref type="bibr" target="#b47">(Kubik et al., 2007;</ref><ref type="bibr" target="#b78">Satvat et al., 2011)</ref>. These lines of evidence point to the DG as an ideal target for the formation of contextual memory engrams that represent discrete environments, guiding us to select the DG as our target for potential engram cell labeling.</p><p coords="4,57.36,267.38,234.37,8.35;4,45.40,278.84,246.32,8.32;4,45.40,290.30,246.32,8.32;4,45.40,301.75,246.32,8.32;4,45.40,313.21,246.32,8.32;4,45.40,324.67,246.32,8.32;4,45.40,336.12,246.32,8.32;4,45.40,347.58,246.32,8.32;4,45.40,359.04,246.32,8.35;4,45.40,370.50,246.32,8.32;4,45.40,381.95,246.32,8.32;4,45.40,393.41,246.32,8.32;4,45.40,404.87,136.54,8.32;4,191.97,404.75,8.13,8.43">We targeted the DG of c-fos-tTA transgenic mice with an AAV virus vector carrying TRE-ChR2-EYFP and implanted an optical fiber directly above the site of injection for light delivery. The mice were raised on a Dox diet to prevent any tTA-dependent transcription. This ensures that tTA produced by unintended activity throughout development or other experiences prior to our behavioral training will not induce the expression of ChR2-EYFP. When the mice are fear conditioned while on a Dox-free diet, the tTA expresses in a similar pattern as c-fos and enables the transcription of ChR2-EYFP, thus tagging putative fear engrambearing cells. Then the mice are put back on diet containing Dox right after training to prevent the labeling of new cells in response to experiences after training (Figure <ref type="figure" target="#fig_0">1B</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,45.40,424.20,136.72,12.14">ACTIVATING MEMORY ENGRAMS</head><p coords="4,45.40,439.74,246.32,8.32;4,45.40,451.19,246.32,8.32;4,45.40,462.65,246.32,8.32;4,45.40,474.11,246.32,8.32;4,45.40,485.56,246.32,8.32;4,45.40,497.02,246.32,8.32;4,45.40,508.48,246.32,8.32;4,45.40,519.93,246.32,8.32;4,45.40,531.39,246.32,8.32;4,45.40,542.85,246.32,8.32;4,45.40,554.31,246.32,8.32;4,45.40,565.76,189.25,8.32">Prior to fear conditioning, we performed habituation sessions to measure the animals' basal freezing levels to a novel context (context A), during which they were on Dox diet and ChR2-EYFP was not expressed. As expected, the animals showed minimal amounts of freezing behavior during both light-on and lightoff epochs. They were then taken off Dox to open a window for activity-dependent labeling and fear conditioned in a different context (context B) to label fear memory engram-bearing cells, and placed back on Dox diet immediately after training. A day later, the animals were placed back into context A and stimulated with light to activate the neurons labeled during fear conditioning in context B and test the behavioral consequences.</p><p coords="4,57.36,577.22,234.37,8.35;4,45.40,588.68,246.32,8.32;4,45.40,600.13,246.32,8.32;4,45.40,611.59,246.32,8.32;4,45.40,623.05,20.24,8.32;4,127.97,623.05,163.75,8.32;4,45.40,634.51,218.42,8.32">This experiment directly tests the hypothesis that the c-fosexpressing cells in the hippocampus activated during training are sufficient for memory recall. Indeed, optogenetic reactivation of these cells resulted in freezing behavior indicative of fear memory recall <ref type="bibr" target="#b52">(Liu et al., 2012)</ref>, thus demonstrating their causal contributions to activating the behavioral expression of a memory.</p><p coords="4,57.36,645.96,234.37,8.32;4,45.40,657.42,246.32,8.32;4,45.40,668.88,246.32,8.32;4,45.40,680.33,246.32,8.32;4,45.40,691.79,246.32,8.32;4,45.40,703.25,246.33,8.35;4,303.18,61.16,246.32,8.32;4,303.18,72.61,246.32,8.32;4,303.18,84.07,246.32,8.32;4,303.18,95.53,246.32,8.32;4,303.18,106.98,246.32,8.32;4,303.18,118.44,246.32,8.32;4,303.18,129.90,246.32,8.32;4,303.18,141.35,246.32,8.32;4,303.18,152.81,138.30,8.32">Two control groups were also tested, and none of them showed any light induced freezing before or after training. The first control group did not receive foot shocks during the training. Histological data suggested that simply exposing mice to a novel context elicited as much DG activity as exposure to a novel context plus shock, as similar numbers (∼6%) of DG cells became c-fos positive after either condition. This group demonstrated that the freezing in the experimental groups was not due to the optical activation of a population of hippocampal neurons unrelated to a fear memory. The second control group underwent the exactly same training as the experimental group but expressed EYFP alone instead of ChR2-EYFP. This control demonstrated that the light-induced freezing in the experimental groups was not due to changes in the salience of light after fear conditioning or other non-specific effects induced by light.</p><p coords="4,315.14,164.27,234.37,8.32;4,303.18,175.73,246.32,8.32;4,303.18,187.18,246.32,8.32;4,303.18,198.64,246.32,8.32;4,303.18,210.10,246.32,8.32;4,303.18,221.55,246.32,8.32;4,303.18,233.01,246.32,8.32;4,303.18,244.47,246.32,8.32;4,303.18,255.92,246.32,8.32;4,303.18,267.38,246.32,8.32;4,303.18,278.84,246.32,8.32;4,303.18,290.30,246.32,8.32;4,303.18,301.75,246.32,8.32;4,303.18,313.21,246.32,8.32;4,303.18,324.67,246.32,8.32;4,303.18,336.12,75.32,8.32">We also tested whether the light-activated memory recall was context-specific. We began by exposing animals that were off Dox to context A and label DG cells with ChR2-EYFP, then the animals were placed back on Dox to prevent any further labeling. They were then fear conditioned the next day in context B. Thus, these animals have both a ChR2-labeled non-fear memory engram for neutral context A and an unlabeled fear memory engram for context B. Crucially, our neuronal data showed that two statistically independent populations of DG cells were recruited to encode two discrete environments. These observations argue that DG orthogonalizes input at the neuronal ensemble level and recruits distinct sets of cells for distinct experiences. As predicted, this group of animals did not show increased freezing upon light stimulation, despite the presence of a fear memory from context B. This result argues that DG memory engram cell populations are context-specific.</p><p coords="4,315.14,347.58,234.37,8.32;4,303.18,359.04,246.32,8.32;4,303.18,370.50,246.32,8.32;4,303.18,381.95,246.32,8.32;4,303.18,393.41,246.32,8.32;4,303.18,404.87,246.32,8.32;4,303.18,416.32,66.74,8.32">Together, these data suggest that re-activating DG cells that were active during fear conditioning training is sufficient to induce the recall and behavioral expression of that fear memory. Accordingly, we propose that these cells form a cellular basis of a memory engram, and that two different contexts are parsed out as independent experiences represented by independent neuronal ensembles in DG.</p><p coords="4,315.14,427.78,234.37,8.32;4,303.18,439.24,246.32,8.32;4,303.18,450.69,246.32,8.32;4,303.18,462.15,246.32,8.32;4,303.18,473.61,246.32,8.32;4,303.18,485.07,246.32,8.32;4,303.18,496.52,246.32,8.32;4,303.18,507.98,246.32,8.32;4,303.18,519.44,246.32,8.32;4,303.18,530.89,231.70,8.32">Our study provides a methodological framework to study how an animal's environment is represented in neuronal ensembles in the hippocampus. The strength of our system lies in its precision of tagging only relevant cells for future manipulation. This system can target specific brain regions, specific cell types, and also specific cell populations involved in a particular memory, which are otherwise indistinguishable from their neighboring cells. It focuses the tremendous power of optogenetics onto behaviorally relevant cell ensembles and enables the circuit and functional mapping of multiple memory engrams throughout the brain.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,303.18,550.23,133.21,12.14">FALSE MEMORIES IN THE BRAIN</head><p coords="4,303.18,565.76,246.32,8.32;4,303.18,577.22,246.32,8.32;4,303.18,588.68,246.33,8.35;4,303.18,600.13,81.49,8.32;4,445.13,600.13,104.37,8.32;4,303.18,611.59,246.32,8.32;4,303.18,623.05,246.32,8.32;4,303.18,634.51,82.94,8.32;4,453.21,634.51,96.29,8.32;4,303.18,645.96,246.32,8.32;4,303.18,657.42,246.32,8.32;4,303.18,668.88,175.77,8.32">In the early 1930s, the British psychologist Frederic Bartlett constructed and recited short but slightly inconsistent fables, most famously The War of the Ghosts, to test subjects from various cultural backgrounds <ref type="bibr" target="#b3">(Bartlett, 1932)</ref>. Strikingly, when asked to recall the fable, many subjects unknowingly modified the fable into a logical story that also contained new elements that fit within their cultural milieu. <ref type="bibr" target="#b3">Bartlett (1932)</ref> discovered that memory distortion can occur in such a way that contextual information currently in mind (i.e., information being recalled) can act as a backdrop for the addition of new information.</p><p coords="4,315.14,680.33,234.37,8.32;4,303.18,691.79,246.32,8.32;4,303.18,703.25,246.32,8.32;5,45.40,61.16,246.32,8.32;5,45.40,72.61,109.30,8.32;5,125.25,84.07,166.47,8.32;5,45.40,95.53,246.32,8.32;5,45.40,106.98,246.32,8.32;5,45.40,118.44,246.32,8.32;5,45.40,129.90,246.32,8.32;5,45.40,141.35,246.32,8.32;5,45.40,152.81,246.32,8.35;5,45.40,164.27,246.32,8.35;5,45.40,175.73,246.32,8.32;5,45.40,187.18,246.32,8.32;5,45.40,198.64,246.32,8.32;5,45.40,210.10,246.32,8.32;5,45.40,221.55,194.98,8.32;5,166.92,233.01,3.99,8.32">The integration of new information into an already constructed memory has been shown to occur in both humans and animals. Mnemonic processes are reconstructive in nature, as the act of recalling a memory renders it labile and highly susceptible to modifications <ref type="bibr" target="#b60">(Nader et al., 2000;</ref><ref type="bibr" target="#b14">Debiec et al., 2002;</ref><ref type="bibr" target="#b94">Tse et al., 2007</ref>). Memory's imperfections are not limited to pathological cases, as they are also present in healthy humans, in whom distortions and illusions of memories occur frequently. Such modifications can occur through the incorporation of misinformation into memory from external sources, such as leading questions, deception, and other causes-a phenomenon termed suggestibility. They can also occur through the phenomenon of misattribution, when retrieved information is assigned to the wrong source. Striking examples abound demonstrating the dramatic instances in which suggestibility and misattribution errors distort memories of crime scenes, childhood events, and traumatic experiences, which were often recalled under interrogation in the court of law or during psychotherapy sessions <ref type="bibr" target="#b53">(Loftus et al., 1978;</ref><ref type="bibr" target="#b79">Schacter and Loftus, 2013)</ref>.</p><p coords="5,57.36,244.47,234.37,8.32;5,45.40,255.92,246.32,8.32;5,45.40,267.38,246.32,8.32;5,126.62,278.84,165.11,8.32;5,45.40,290.30,246.32,8.32;5,45.40,301.75,246.32,8.32;5,45.40,313.21,246.32,8.32;5,45.40,324.67,98.79,8.32;5,227.22,324.67,64.51,8.32;5,45.40,336.12,246.32,8.32;5,45.40,347.58,246.32,8.32;5,45.40,359.04,196.55,8.32">Interestingly, the activity of the anterior MTL in general and the hippocampus in particular have been positively correlated with the strength of both veridical and false memory recall <ref type="bibr" target="#b5">(Cabeza et al., 2001)</ref>, thus making the hippocampus an ideal candidate region for interrogating the neuronal conditions that support false memory formation. Amnesic patients with MTL atrophy, likewise, are sometimes less susceptible to false recognition than normal controls <ref type="bibr" target="#b80">(Schacter et al., 1996)</ref>. Taken together, these results suggest that MTL networks participating in generating episodic imagery are also involved in misremembering imagined events as previously experienced episodes.</p><p coords="5,57.36,370.50,234.37,8.32;5,45.40,381.95,246.32,8.32;5,45.40,393.41,246.32,8.32;5,45.40,404.87,246.32,8.32;5,45.40,416.32,246.32,8.32;5,45.40,427.78,246.32,8.32;5,45.40,439.24,246.32,8.32;5,45.40,450.69,246.32,8.32;5,45.40,462.15,246.32,8.32;5,45.40,473.61,246.32,8.32;5,45.40,485.07,121.96,8.32;5,93.07,496.52,198.65,8.32;5,45.40,507.98,246.32,8.32;5,45.40,519.44,246.32,8.32;5,45.40,530.89,246.32,8.32;5,45.40,542.35,246.32,8.32;5,45.40,553.81,246.32,8.32;5,45.40,565.26,246.32,8.32;5,45.40,576.72,246.32,8.32;5,45.40,588.18,106.72,8.32">Human studies utilizing behavioral and fMRI techniques, however, have not been able to delineate which hippocampal subregions are sufficient for false memory formation, thus necessitating animal models for a more spatially and temporally precise analysis of these neural circuits. While cognitive psychology has greatly enhanced our understanding of false memories through functional neuroimaging and behavioral studies, the underlying neuronal and circuit level processes that enable these cognitive quirks remain vastly unexplored. Few studies to date have utilized rodent models specifically to study the neural substrates underlying false memories. Two studies <ref type="bibr" target="#b58">(McTighe et al., 2010;</ref><ref type="bibr" target="#b76">Romberg et al., 2012)</ref> investigated object recognition memory in rats with surgical or pathological perirhinal cortex lesions and found that experimental rats tended to treat novel experiences as familiar, thus leading to the false recognition of objects. Three caveats abound, however: such lesions are difficult to restrict spatially and to reproduce reliably across subjects in terms of volume of brain damaged; these lesions are temporally imprecise; and finally, they do not directly target the cells that participate in forming the engram under investigation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,45.40,620.97,196.16,12.14">OPTOGENETIC INCEPTION OF A FALSE MEMORY</head><p coords="5,45.40,636.50,246.32,8.32;5,45.40,647.95,246.32,8.32;5,45.40,659.41,227.02,8.32;5,89.30,670.87,202.42,8.32;5,45.40,682.33,246.32,8.32;5,45.40,693.78,246.32,8.32;5,45.40,705.24,169.54,8.32">Building on our previous finding that DG hippocampal cells recruited during learning define an active neural population that is sufficient for memory recall upon subsequent activation <ref type="bibr" target="#b52">(Liu et al., 2012)</ref>, we asked the following question: can an artificially activated contextual memory engram serve as a conditioned stimulus (CS) and become associated with an unconditioned stimulus (US) to form an artificial CS-US association?</p><p coords="5,315.14,61.16,234.37,8.32;5,303.18,72.61,246.32,8.32;5,303.18,84.07,246.32,8.32;5,303.18,95.53,246.32,8.32;5,303.18,106.98,246.32,8.32;5,303.18,118.44,246.32,8.32;5,303.18,129.90,246.32,8.32;5,303.18,141.35,246.32,8.32;5,303.18,152.81,246.32,8.32;5,303.18,164.27,246.32,8.32;5,303.18,175.73,246.32,8.32;5,303.18,187.18,23.82,8.32;5,412.65,187.18,136.85,8.32;5,303.18,198.64,246.32,8.32;5,303.18,210.10,246.32,8.32;5,303.18,221.55,246.32,8.32;5,303.18,233.01,221.18,8.32;5,529.73,232.90,6.94,8.43">To test this, we began by taking the animals off Dox and labeling cells active during the exploration of a neutral context (context A) with ChR2-mCherry. We then put the animals back on Dox and fear conditioned them in a different context (context B) while optically activating the labeled cells involved in encoding the context A. We hypothesized that light-activated context A cells could produce an artificial CS while the mice were simultaneously administered an US to form an artificial associative fear memory. Indeed, when placed back in context A, the experimental group of animals displayed increased freezing levels and hence were freezing to a context in which they were never actually shocked before <ref type="bibr" target="#b71">(Ramirez et al., 2013)</ref>-a result that perhaps parallels some types of false recognition memories in humans. Importantly, when placed in a novel context (context C), the animals showed low freezing levels, which indicated that the freezing is contextspecific and is not simply a result of generalization (Figure <ref type="figure" target="#fig_1">2</ref>).</p><p coords="5,315.14,244.47,234.37,8.32;5,303.18,255.92,246.32,8.32;5,303.18,267.38,246.32,8.32;5,303.18,278.84,246.32,8.32;5,303.18,290.30,246.32,8.32;5,303.18,301.75,246.32,8.32;5,303.18,313.21,246.32,8.32;5,303.18,324.67,246.32,8.32;5,303.18,336.12,246.32,8.32;5,303.18,347.58,246.32,8.32;5,303.18,359.04,246.32,8.32;5,303.18,370.50,246.32,8.32;5,303.18,381.95,246.32,8.32;5,303.18,393.41,246.32,8.32;5,303.18,404.87,246.32,8.32;5,303.18,416.32,246.32,8.32;5,303.18,427.78,246.32,8.32;5,303.18,439.24,246.32,8.32;5,303.18,450.69,235.68,8.32;5,309.41,643.82,226.94,6.28;5,309.41,653.28,217.80,6.28;5,309.41,662.75,211.45,6.28;5,309.41,672.21,219.38,6.28;5,309.41,681.68,229.01,6.28;5,309.41,691.14,216.96,6.28;5,309.41,700.61,219.97,6.28">It is possible that the light-induced activity from context A cells interfered with natural fear memory acquisition of context B. To test this possibility, we re-exposed the trained animals to context B and measured freezing levels across groups. Three findings emerged: (1) the experimental group of animals showed decreased freezing compared to control groups of animals trained in context B alone, suggesting that the activity of context A cells interfered with the animal's ability to form a representation of context B normally; (2) when given light-on epochs, the experimental group displayed an increase in freezing, which indicated that a natural fear memory (for context B) and an artificiallyinducted false fear memory (for context A) can have an additive effect; and (3) in a group of animals that had context A cells labeled with ChR2-mCherry but in which light was omitted during fear conditioning in context B (so that context A cells still represent a neutral context), light-on epochs decreased the freezing responses while re-exposed to context B, suggesting that the activity of cells representing a neutral context A may have a competitive effect on natural fear memory recall for context B. When they were put back to context A, they showed a false fear memory for A (freezing indicated by wavy lines) where they were never actually shocked. They showed no fear memory for a control context C and a genuine fear memory for context B where they were shocked. Bottom: Cellular activity. Red, gray, and white circles indicate neurons representing contexts A, B, and C respectively. Asterisks indicate neurons activated either naturally by contextual exposure or artificially by light stimulation.</p><p coords="6,57.36,61.16,234.37,8.32;6,45.40,72.61,246.32,8.32;6,45.40,84.07,246.32,8.32;6,45.40,95.53,246.32,8.32;6,45.40,106.98,246.32,8.32;6,45.40,118.44,246.32,8.32;6,45.40,129.90,246.32,8.32;6,45.40,141.35,246.32,8.32;6,45.40,152.81,246.32,8.32;6,45.40,164.27,246.32,8.32;6,45.40,175.73,34.05,8.32">We could now also probe the behavioral relevance of the DG cells that were artificially associated with an aversive event of high valence (e.g., US). If an artificial CS-US association was generated using our experimental parameters, then activation of these labeled cells should now be sufficient to elicit the associated behavioral output (i.e., freezing). Indeed, when placed in a novel context D and stimulated with light, the experimental group displayed light-induced freezing, suggesting that these activated DG cells have become part of a fear engram as a result of being associated with an US. In a sense, the false memory became a real memory.</p><p coords="6,57.36,187.18,234.37,8.32;6,45.40,198.64,246.33,8.35;6,45.40,210.10,246.32,8.32;6,45.40,221.55,246.32,8.32;6,45.40,233.01,246.33,8.35;6,45.40,244.47,246.32,8.32;6,45.40,255.92,37.84,8.32;6,158.46,255.92,133.27,8.32;6,45.40,267.38,246.32,8.32;6,45.40,278.84,204.96,8.32;6,222.56,290.30,69.16,8.32;6,45.40,301.75,246.32,8.32;6,45.40,313.21,246.33,8.35;6,45.40,324.67,246.32,8.32;6,45.40,336.12,246.32,8.32;6,45.40,347.58,246.32,8.35;6,45.40,359.04,246.32,8.32;6,45.40,370.50,33.59,8.32;6,164.09,370.50,127.64,8.32;6,45.40,381.95,246.32,8.32;6,45.40,393.41,246.32,8.32;6,45.40,404.87,200.28,8.32">To map the downstream brain areas involved in light-induced false memory formation, we measured c-fos expression after three different treatments: the false fear memory recall in context A, the natural fear memory recall in context B, and the neutral memory recall in context C. We measured the number of c-fos positive cells in the amygdala, which is an essential site for forming fear memories <ref type="bibr" target="#b75">(Rogan et al., 1997)</ref>. Previous electrophysiological and immunohistochemical studies have shown positive correlations between amygdala IEG activity and freezing levels <ref type="bibr" target="#b37">(Holahan and White, 2004;</ref><ref type="bibr" target="#b45">Knapska and Maren, 2009)</ref>. Accordingly, we observed that natural fear memory recall in context B and false memory recall in context A elicited similarly robust levels of c-fos expression in the basolateral amygdala (BLA) as well as in the central amygdala (CeA), whereas animals exploring context C showed low basal c-fos levels. Quantifications revealed that the recall of a natural and false memory both activated 25% of BLA and CeA <ref type="bibr" target="#b71">(Ramirez et al., 2013)</ref>. These results show that natural fear memory recall and false fear memory recall activate similar proportions of amygdala cells, arguing that both memories recruit similar circuits involved in producing fear memories.</p><p coords="6,57.36,416.32,234.37,8.32;6,45.40,427.78,246.32,8.32;6,45.40,439.24,246.32,8.32;6,45.40,450.69,246.32,8.32;6,45.40,462.15,246.32,8.32;6,45.40,473.61,246.32,8.32;6,45.40,485.07,246.32,8.32;6,45.40,496.52,75.29,8.32;6,195.63,496.52,96.09,8.32;6,45.40,507.98,246.32,8.32;6,45.40,519.44,246.33,8.35;6,45.40,530.89,246.32,8.32;6,45.40,542.35,246.32,8.32;6,45.40,553.81,246.32,8.32;6,45.40,565.26,246.32,8.32;6,45.40,576.72,246.32,8.32;6,45.40,588.18,246.32,8.32;6,45.40,599.64,246.33,8.35;6,45.40,611.09,246.32,8.32;6,45.40,622.55,246.32,8.32;6,45.40,634.01,246.32,8.32;6,45.40,645.46,246.32,8.32;6,45.40,656.92,246.32,8.32;6,45.40,668.38,246.32,8.32;6,45.40,679.84,246.32,8.32;6,45.40,691.29,246.32,8.32;6,45.40,702.75,246.32,8.32;6,303.18,61.16,246.32,8.32;6,303.18,72.61,246.32,8.32;6,303.18,84.07,13.64,8.32;6,398.53,84.07,3.99,8.32">Interestingly, a previous study attempted a similar experimental schedule to generate an artificial memory using pharmacosynthetic methods, and failed to see increased freezing upon re-exposure to either context A or context B alone. Instead, a synthetic memory was observed, which can be recalled only with the presence of both context A (artificially activated by a pharmacosynthetic ligand) and context B (naturally occurring during re-exposure; <ref type="bibr" target="#b24">Garner et al., 2012)</ref>. Compared to our viralbased optogenetic manipulations, a key difference in their system is that all c-fos-expressing cells in the forebrain and midbrain were labeled and activated over the span of minutes to hours with a synthetic ligand. The differences observed here have two implications: the region-specific optogenetic manipulations with millisecond precision, when compared to forebrain-wide pharmacogenetic perturbations that last several minutes, perhaps more reliably recapitulates the endogenous neural activity required for behavioral expression; and, perhaps not all c-fosexpressing brain regions are sufficient to elicit the recall of a CS. To further explore this conjecture, we performed the same experiments described above but targeted CA1 instead. We found that 40-70% of CA1 neurons are labeled with ChR2-mCherry in response to context exposure, and we hypothesized that optical activation of such a large population of CA1 neurons, which are also known to utilize highly precise temporal codes to encode information, may not activate a context-specific representation. Indeed, optical stimulation of CA1 engram-bearing cells failed to act as a discrete CS during the presentation of an US to construct an association between the two, as was observed in the DG <ref type="bibr" target="#b71">(Ramirez et al., 2013)</ref>.</p><p coords="6,315.14,95.53,234.37,8.32;6,303.18,106.98,246.32,8.32;6,303.18,118.44,246.32,8.32;6,303.18,129.90,246.32,8.32;6,303.18,141.35,246.32,8.32;6,303.18,152.81,246.32,8.32;6,303.18,164.27,246.32,8.32;6,303.18,175.73,246.32,8.32;6,303.18,187.18,246.32,8.32;6,303.18,198.64,20.52,8.32;6,409.52,198.64,139.99,8.32;6,303.18,210.10,246.32,8.32;6,303.18,221.55,246.32,8.32;6,303.18,233.01,246.32,8.32;6,303.18,244.47,30.94,8.32;6,410.09,244.47,139.42,8.32;6,303.18,255.92,246.32,8.32;6,303.18,267.38,246.32,8.32;6,303.18,278.84,246.32,8.32;6,303.18,290.30,64.49,8.32">Together, these experiments showed that optical activation of a hippocampal contextual memory engram could act as an artificial CS during fear conditioning to form an artificial CS-US association, or a putative false memory, because the artificial memory never had its contiguous experiences naturally linked. Along similar lines, a recent optogenetic study elegantly showed that pairing lateral amygdala (LA) stimulation-such that activated LA cells substituted as an US-with an auditory CS was sufficient to induce freezing responses later when the CS was presented alone <ref type="bibr" target="#b40">(Johansen et al., 2010)</ref>, while a second study demonstrated that activating a random population of piriform cortex neurons paired with rewards or shocks could elicit the associated appetitive or aversive behavioral output upon stimulation of the same neurons <ref type="bibr" target="#b9">(Choi et al., 2011)</ref>. These two studies provide strong evidence that CS and US information can be artificially driven in subpopulations of neurons, and our data expand these findings by providing activity-dependent and context-specific leverage over a defined memory.</p><p coords="6,315.14,301.75,234.37,8.32;6,303.18,313.21,246.32,8.32;6,303.18,324.67,246.32,8.32;6,303.18,336.12,246.32,8.32;6,303.18,347.58,246.32,8.32;6,303.18,359.04,246.32,8.32;6,303.18,370.50,246.32,8.32;6,303.18,381.95,246.33,8.35;6,303.18,393.41,246.32,8.32;6,303.18,404.87,53.58,8.32;6,450.69,404.87,98.82,8.32;6,303.18,416.32,246.33,8.35;6,303.18,427.78,246.32,8.32;6,303.18,439.24,246.32,8.32;6,303.18,450.69,246.32,8.32;6,303.18,462.15,133.65,8.32">While the relationship between our animal model and human false memories remains unclear presently, it does enable future study of memory-updating processes at the level of discrete engrams. Notably, the formation of false memories in humans often occurs as a result of recombining mnemonic elements of discrete experiences into a new, reconstructed memory that is not a veridical representation of the past. These memories are often not de novo and require pre-existing memories as a scaffold onto which distinct experiences can be incorporated to update the memory itself <ref type="bibr" target="#b27">(Gershman et al., 2013)</ref>. Similarly, in our mouse model, our artificial memory is not a de novo construction; rather, it is a result of artificially linking a pre-existing memory and an event of high valence. Whether or not the reactivated memory is purely Pavlovian in nature or contains episodic components is a topic currently under investigation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,303.18,480.99,60.90,12.14">CONCLUSIONS</head><p coords="6,303.18,496.52,246.32,8.32;6,303.18,507.98,246.32,8.32;6,303.18,519.44,246.32,8.32;6,303.18,530.89,246.32,8.32;6,303.18,542.35,246.32,8.32;6,303.18,553.81,246.32,8.32;6,303.18,565.26,246.32,8.32;6,303.18,576.72,246.32,8.32;6,303.18,588.18,246.32,8.32;6,303.18,599.64,246.32,8.32;6,303.18,611.09,246.32,8.32;6,303.18,622.55,123.73,8.32;6,442.58,634.01,3.99,8.32">In summary, we have shown that hippocampal engram-bearing cell populations underlying previously acquired memories can activate the recall of the associated memories upon subsequent stimulation, and that this activity can form a functional CS, which in turn can be integrated into the simultaneous formation of a discrete fear memory. Our work also suggests that IEGexpressing neurons can form a cellular basis for memory engrams and that these cells have direct, causal relevance in producing memory recall. Identifying the neural underpinnings behind engram formation may yield important clues into the treatment of patients with pathological MTL atrophy, in whom episodic memory is profoundly impaired <ref type="bibr" target="#b7">(Carlesimo and Oscar-Berman, 1992;</ref><ref type="bibr" target="#b21">Fleischman and Gabrieli, 1999)</ref>.</p><p coords="6,315.14,645.46,234.37,8.32;6,303.18,656.92,246.32,8.32;6,303.18,668.38,246.32,8.32;6,303.18,679.84,212.21,8.32;6,495.16,691.29,54.34,8.32;6,303.18,702.75,246.32,8.32;7,45.40,61.16,246.32,8.32;7,45.40,72.61,167.35,8.32">Since episodic memory is essential to a normal life, an understanding of the normal circuitry underlying hippocampal function is crucial if we are to understand the diseased state in disorders that give rise to episodic memory impairments <ref type="bibr" target="#b36">(Hodges et al., 1990;</ref><ref type="bibr" target="#b86">Storandt et al., 2002;</ref><ref type="bibr" target="#b90">Tamminga, 2013)</ref>. The findings presented here enable the cellular and functional mapping of memories in different brain regions and the causal dissection of their role in producing associated behaviors.</p><p coords="7,57.36,84.07,234.37,8.32;7,45.40,95.53,246.32,8.32;7,45.40,106.98,246.32,8.32;7,45.40,118.44,246.32,8.32;7,45.40,129.90,246.32,8.32;7,45.40,141.35,246.32,8.32;7,45.40,152.81,246.32,8.32;7,45.40,164.27,246.32,8.32;7,45.40,175.73,50.04,8.32;7,166.59,175.73,125.14,8.32;7,45.40,187.18,246.32,8.32;7,45.40,198.64,246.32,8.32;7,45.40,210.10,84.20,8.32;7,198.43,210.10,3.99,8.32">Indeed, the DG cells we activated to produce recall could also serve as both a technical and conceptual gateway to access memory engrams distributed throughout the brain to produce a variety of behaviors. Such activity-dependent neuronal ensembles are not limited to the DG of the hippocampus, and their roles are not limited to contextual memory either. For example, a recent study found that activating specific ensemble of neurons in the LA was sufficient to induce the recall of an established fear memory <ref type="bibr" target="#b44">(Kim et al., 2014)</ref>. Similar neuronal ensembles in areas like the prefrontal cortex (PFC), thalamus, BLA, and nucleus accumbens (NAc) have also been shown to play important roles in conditioned addiction <ref type="bibr" target="#b13">(Cruz et al., 2013)</ref>.</p><p coords="7,57.36,221.55,234.37,8.32;7,45.40,233.01,246.32,8.32;7,45.40,244.47,246.32,8.32;7,133.13,255.92,158.59,8.32;7,45.40,267.38,118.03,8.32;7,238.10,267.38,53.62,8.32;7,45.40,278.84,165.77,8.32;7,71.87,290.30,57.57,8.32;7,221.11,290.30,70.61,8.32;7,45.40,301.75,246.32,8.32;7,117.41,313.21,174.31,8.32;7,45.40,324.67,246.32,8.32;7,45.40,336.12,246.32,8.32;7,45.40,347.58,246.32,8.32;7,45.40,359.04,38.10,8.32;7,178.82,359.04,47.58,8.32;7,287.73,359.04,3.99,8.32;7,45.40,370.50,83.45,8.32;7,272.40,370.50,19.32,8.32;7,45.40,381.95,246.32,8.32;7,45.40,393.41,246.32,8.32;7,45.40,404.87,180.36,8.32;7,287.73,404.87,3.99,8.32;7,45.40,416.32,119.42,8.32;7,263.69,416.32,28.03,8.32;7,45.40,427.78,100.29,8.32;7,186.89,439.24,71.69,8.32;7,88.42,450.69,111.27,8.32;7,287.73,450.69,3.99,8.32;7,45.40,462.15,246.32,8.32;7,45.40,473.61,246.32,8.32;7,45.40,485.07,196.75,8.32">Looking into the future of memory engram research, many challenging questions still remain to be addressed. For example: what is happening at synapse level in these engram-bearing cells <ref type="bibr" target="#b89">(Takeuchi et al., 2013)</ref>; what is the minimum cell population required to activate a memory <ref type="bibr" target="#b15">(Deng et al., 2013)</ref>; what occurs to these cells during memory consolidation <ref type="bibr" target="#b91">(Tayler and Wiltgen, 2013)</ref> and extinction <ref type="bibr" target="#b93">(Trouche et al., 2013)</ref>; whether or not defined engram-bearing cells are necessary for memory recall <ref type="bibr" target="#b16">(Drew et al., 2013)</ref>; and, whether or not similar principles also apply to appetitive memories. From a broader point of view, it is foreseeable that similar engram technologies can be applied to other neuronal circuits to understand complex processes such as anxiety <ref type="bibr" target="#b20">(Felix-Ortiz et al., 2013)</ref>, depression <ref type="bibr" target="#b50">(Li et al., 2013)</ref>, and social interaction <ref type="bibr" target="#b0">(Adolphs, 2010;</ref><ref type="bibr" target="#b87">Stowers et al., 2013)</ref>. On the technology development front, new tools are concurrently being generated to meet these increasing demands. These tools include innovative molecular biology constructs <ref type="bibr" target="#b55">(Mayford, 2013)</ref>, engineered artificial promoters <ref type="bibr" target="#b42">(Kawashima et al., 2013)</ref>, novel transgenic animal models <ref type="bibr" target="#b28">(Guenthner et al., 2013;</ref><ref type="bibr" target="#b38">Huang and Zeng, 2013;</ref><ref type="bibr" target="#b77">Sando III et al., 2013)</ref>, advanced optics <ref type="bibr">(Packer et al., 2013)</ref>, and cutting-edge nanotools <ref type="bibr" target="#b1">(Alivisatos et al., 2013)</ref>. Equipped with these powerful tools, memory engram studies will continue to advance our understanding of the brain by causally probing the neuronal basis of learning and memory.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="3,309.41,601.98,231.59,6.40;3,309.41,611.44,211.81,6.28;3,309.41,620.91,232.12,6.28;3,309.41,630.37,227.62,6.28;3,309.41,639.83,210.43,6.40;3,309.41,649.30,225.30,6.28;3,309.41,658.76,234.00,6.28;3,309.41,668.23,231.04,6.28;3,309.41,677.69,227.92,6.28;3,309.41,687.16,95.74,6.28;3,310.73,432.60,231.36,156.24"><head>FIGURE 1 |</head><label>1</label><figDesc>FIGURE 1 | Activity-dependent labeling of neurons. (A)Training-induced neuronal activity drives the expression of tTA, which in turn activates downstream gene expression through TRE promoter and labels active cells with ChR2-EYFP (yellow). This process can be blocked by the presence of Dox. (B) The animals are kept on Dox (green background) before the training, so any irrelevant stimuli (represented by various symbols) during this period will not cause cells to express ChR2-EYFP. The animals are taken off Dox during training, so cells active during the memory formation will be labeled. Animals are put back on Dox diet post-training and during testing, so no further labeling happens.</figDesc><graphic coords="3,310.73,432.60,231.36,156.24" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="5,309.41,587.03,232.31,6.40;5,309.41,596.50,214.80,6.28;5,309.41,605.96,231.82,6.28;5,309.41,615.43,215.71,6.28;5,309.41,624.89,199.07,6.28;5,309.41,634.35,226.92,6.28;5,309.41,643.82,226.94,6.28;5,309.41,653.28,217.80,6.28;5,309.41,662.75,211.45,6.28;5,309.41,672.21,219.38,6.28;5,309.41,681.68,229.01,6.28;5,309.41,691.14,216.96,6.28;5,309.41,700.61,219.97,6.28;5,311.57,489.41,229.68,84.48"><head>FIGURE 2 |</head><label>2</label><figDesc>FIGURE 2 | Inception of a false fear memory. Top: The behavior paradigm for the experimental animals. Animals were kept on Dox post-surgery (green background), then taken off Dox and allowed to explore context A to label active cells with ChR2. Then they were put back on Dox and fear conditioned (lightening symbol) in context B while receiving light stimulation (blue shower symbol) to activate cells representing context A.When they were put back to context A, they showed a false fear memory for A (freezing indicated by wavy lines) where they were never actually shocked. They showed no fear memory for a control context C and a genuine fear memory for context B where they were shocked. Bottom: Cellular activity. Red, gray, and white circles indicate neurons representing contexts A, B, and C respectively. Asterisks indicate neurons activated either naturally by contextual exposure or artificially by light stimulation.</figDesc><graphic coords="5,311.57,489.41,229.68,84.48" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,45.40,746.18,129.98,6.80;2,262.25,746.18,72.10,6.80;2,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 2</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1" coords="3,45.40,746.18,129.98,6.80;3,262.25,746.18,72.10,6.80;3,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 3</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2" coords="4,45.40,746.18,129.98,6.80;4,262.25,746.18,72.10,6.80;4,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 4</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_3" coords="5,45.40,746.18,129.98,6.80;5,262.25,746.18,72.10,6.80;5,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 5</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_4" coords="6,45.40,746.18,129.98,6.80;6,262.25,746.18,72.10,6.80;6,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 6</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_5" coords="7,45.40,746.18,129.98,6.80;7,262.25,746.18,72.10,6.80;7,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 7</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_6" coords="8,45.40,746.18,129.98,6.80;8,262.25,746.18,72.10,6.80;8,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 8</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_7" coords="9,45.40,746.18,129.98,6.80;9,262.25,746.18,72.10,6.80;9,424.40,746.12,125.14,6.76"><p>Frontiers in Behavioral Neuroscience www.frontiersin.org January 2014 | Volume 7 | Article 226 | 9</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="7,45.40,551.89,90.78,12.14">ACKNOWLEDGMENTS</head><p coords="7,45.40,567.42,246.32,8.32;7,45.40,578.88,246.32,8.32;7,45.40,590.34,180.95,8.32">We thank <rs type="person">R. L. Redondo</rs> and <rs type="person">T. J. Ryan</rs> for their comments on the manuscript. This work was supported by <rs type="funder">RIKEN Brain Science Institute</rs> and <rs type="funder">Howard Hughes Medical Institute</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,302.87,478.78,96.12,6.66">Conflict of Interest Statement:</head><p coords="9,403.14,478.87,146.37,6.57;9,302.87,488.34,246.64,6.57;9,302.87,497.80,128.57,6.57">The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,45.40,510.71,106.84,12.14">AUTHOR CONTRIBUTIONS</head><p coords="7,45.40,526.24,235.92,8.32">Steve Ramirez, Susumu Tonegawa and Xu Liu wrote the paper.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Conceptual challenges and directions for social neuroscience</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Adolphs</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2010.03.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="752" to="767" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Nanotools for neuroscience and brain activity mapping</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Alivisatos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Andrews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Boyden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Chun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Church</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Deisseroth</surname></persName>
+		</author>
+		<idno type="DOI">10.1021/nn4012847</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ACS Nano</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="1850" to="1866" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Dissecting spatial knowledge from spatial choice by hippocampal NMDA receptor deletion</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Sanderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Schwarz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Jensen</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.3166</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="1153" to="1159" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title level="m" type="main">Remembering: A Study in Experimental and Social Psychology</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Bartlett</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1932">1932</date>
+			<publisher>The University Press</publisher>
+			<pubPlace>New York, Cambridge, England</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lomo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">232</biblScope>
+			<biblScope unit="page" from="331" to="356" />
+			<date type="published" when="1973">1973</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Can medial temporal lobe regions distinguish true from false? An event-related functional MRI study of veridical and illusory recognition memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Rao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Mayer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.081082698</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="4805" to="4810" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<monogr>
+		<title level="m" type="main">The Theaetetus of Plato</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Campbell</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1883">1883</date>
+			<publisher>The Clarendon Press</publisher>
+			<pubPlace>Oxford</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Memory deficits in Alzheimer&apos;s patients: a comprehensive review</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Carlesimo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Oscar-Berman</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/BF01108841</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="119" to="169" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Sparse, environmentally selective expression of Arc RNA in the upper blade of the rodent fascia dentata by brief spatial experience</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Chawla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Ramirez-Amaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lipa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Hoffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Marriott</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20091</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="579" to="586" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Driving opposing behaviors with ensembles of piriform neurons</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">B</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Stettler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Kallman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Bhaskar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fleischmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Axel</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cell.2011.07.041</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">146</biblScope>
+			<biblScope unit="page" from="1004" to="1015" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">A functional role for adult hippocampal neurogenesis in spatial pattern separation</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Clelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Romberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Clemenson</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fragniere</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Tyers</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1173215</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">325</biblScope>
+			<biblScope unit="page" from="210" to="213" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Excitatory amino acids in synaptic transmission in the Schaffer collateral-commisural pathway of the rat hippocampus</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Collingridge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Kehl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Mclennen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">334</biblScope>
+			<biblScope unit="page" from="33" to="46" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Hippocampal c-fos is necessary for long-term memory of a socially transmitted food preference</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Countryman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Kaban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Colombo</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nlm.2005.07.005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="175" to="183" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">New technologies for examining the role of neuronal ensembles in drug addiction and fear</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Cruz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Koya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Guez-Barber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Bossert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Lupica</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shaham</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn3597</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="743" to="754" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Cellular and systems reconsolidation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Debiec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Ledoux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nader</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0896-6273(02)01001-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="527" to="538" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Selection of distinct populations of dentate granule cells in response to inputs as a mechanism for pattern separation in mice</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Deng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mayford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">H</forename><surname>Gage</surname></persName>
+		</author>
+		<idno type="DOI">10.7554/elife.00312</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">312</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Adult neurogenesis in the mammalian hippocampus: why the dentate gyrus?</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hen</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.026542.112</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="710" to="729" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Arrest of adult hippocampal neurogenesis in mice impairs single-but not multiple-trial contextual fear conditioning</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Denny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hen</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0020081</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="446" to="454" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">How does the hippocampus contribute to memory?</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tics.2003.08.008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="427" to="429" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Hippocampus: cognitive processes and neural representations that underlie declarative memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2004.08.028</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="109" to="120" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">BLA to vHPC inputs modulate anxiety-related behaviors</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Felix-Ortiz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Beyeler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Seo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Leppla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">P</forename><surname>Wildes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Tye</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2013.06.016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="658" to="664" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Long-term memory in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Fleischman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gabrieli</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0959-4388(99)80034-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="240" to="244" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Impaired long-term memory and NR2A-type NMDA receptordependent synaptic plasticity in mice lacking c-Fos in the CNS</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fleischmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Hvalby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Strekalova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zacher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Layer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="9116" to="9122" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Retention of NMDA receptor NR2 subunits in the lumen of endoplasmic reticulum in targeted NR1 knockout mice</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fukaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lovett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Watanabe</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0830996100</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="4855" to="4860" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Generation of a synthetic memory trace</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Garner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Rowland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Hwang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Baumgaertel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Roth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kentros</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1214985</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">335</biblScope>
+			<biblScope unit="page" from="1513" to="1516" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Internally generated reactivation of single neurons in human hippocampus during free recall</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gelbard-Sagiv</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mukamel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Harel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Malach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fried</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1164685</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">322</biblScope>
+			<biblScope unit="page" from="96" to="101" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">An engram found? Evaluating the evidence from fruit flies</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gerber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Tanimoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Heisenberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.conb.2004.10.014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="737" to="744" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Neural context reinstatement predicts memory misattribution</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Gershman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Schapiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hupbach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Norman</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.0096-13.2013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="8590" to="8595" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Permanent genetic access to transiently active neurons via TRAP: targeted recombination in active populations</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Guenthner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Miyamichi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Heller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Luo</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2013.03.025</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="page" from="773" to="784" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Insights into immediate-early gene function in hippocampal memory consolidation using antisense oligonucleotide and fluorescent imaging approaches</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.10010</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="86" to="104" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Inhibition of activity-dependent arc protein expression in the rat hippocampus impairs the maintenance of long-term potentiation and the consolidation of long-term memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Lyford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Stevenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Houston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcgaugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Worley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="3993" to="4001" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Antisense oligodeoxynucleotidemediated disruption of hippocampal cAMP response element binding protein levels impairs consolidation of memory for water maze training</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcgaugh</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.94.6.2693</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">94</biblScope>
+			<biblScope unit="page" from="2693" to="2698" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Environment-specific expression of the immediate-early gene Arc in hippocampal neuronal ensembles</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Worley</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/16046</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="1120" to="1124" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Recent behavioral history modifies coupling between cell activity and Arc gene transcription in hippocampal CA1 neurons</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Miyashita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Chawla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Sanderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">I</forename><surname>Maes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">P</forename><surname>Houston</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0505519103</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="1077" to="1082" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Selective erasure of a fear memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Kushner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Yiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">L</forename><surname>Hsiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Buch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Waisman</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1164139</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">323</biblScope>
+			<biblScope unit="page" from="1492" to="1496" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<monogr>
+		<title level="m" type="main">The Organization of Behavior: A Neuropsychological Theory</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">O</forename><surname>Hebb</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1949">1949</date>
+			<publisher>Wiley</publisher>
+			<pubPlace>New York</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Differential impairment of semantic and episodic memory in Alzheimer&apos;s and Huntington&apos;s diseases: a controlled prospective study</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Hodges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Salmon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Butters</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.53.12.1089</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="1089" to="1095" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Intra-amygdala muscimol injections impair freezing and place avoidance in aversive contextual conditioning</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Holahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>White</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.64704</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="436" to="446" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Genetic approaches to neural circuits in the mouse</title>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">J</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zeng</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev-neuro-062012-170307</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="183" to="215" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">On the role of the hippocampus in learning and memory in the rat</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Jarrard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0163-1047(93)90664-4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neural Biol</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="page" from="9" to="26" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Optical activation of lateral amygdala pyramidal cells instructs associative fear learning</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Johansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hamanaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Monfils</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Behnia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Deisseroth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Blair</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1002418107</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="page" from="12692" to="12697" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">A requirement for the immediate early gene Zif268 in the expression of late LTP and long-term memories</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Errington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>French</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Garel</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/85138</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="289" to="296" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Functional labeling of neurons and their projections using the synthetic activity-dependent promoter E-SARE</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kawashima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kitamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Suzuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nonaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kamijo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Takemoto-Kimura</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nmeth.2559</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="889" to="895" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Modality-specific retrograde amnesia of fear</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Fanselow</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1585183</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">256</biblScope>
+			<biblScope unit="page" from="675" to="677" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Memory recall and modifications by activating neurons with elevated CREB</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Kwon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Josselyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Han</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.3592</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="65" to="72" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Reciprocal patterns of c-Fos expression in the medial prefrontal cortex and amygdala after extinction and renewal of conditioned fear</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Knapska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Maren</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.1463909</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="486" to="493" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Targeted disruption of cocaine-activated nucleus accumbens neurons prevents context-specific sensitization</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Koya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Golden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Harvey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Guez-Barber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Berkow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">E</forename><surname>Simmons</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.2364</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1069" to="1073" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Using immediate-early genes to map hippocampal subregional functions</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kubik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Miyashita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.698107</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="758" to="770" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<monogr>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Lashley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">P</forename><surname>Stone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Darrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Landis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Heath</surname></persName>
+		</author>
+		<title level="m">Studies in the Dynamics of Behavior</title>
+		<meeting><address><addrLine>Chicago, III</addrLine></address></meeting>
+		<imprint>
+			<publisher>The University of Chicago Press</publisher>
+			<date type="published" when="1932">1932</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Pattern separation in the dentate gyrus and CA3 of the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1135801</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">315</biblScope>
+			<biblScope unit="page" from="961" to="966" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">βCaMKII in lateral habenula mediates core symptoms of depression</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Henn</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1240729</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">341</biblScope>
+			<biblScope unit="page" from="1016" to="1020" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">The GABAergic anterior paired lateral neuron suppresses and is suppressed by olfactory learning</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Davis</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.2235</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="53" to="59" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of a hippocampal engram activates fear memory recall</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Puryear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Govindarajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Deisseroth</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature11028</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">484</biblScope>
+			<biblScope unit="page" from="381" to="385" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Semantic integration of verbal information into a visual memory</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Loftus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Burns</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0278-7393.4.1.19</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol. Hum. Learn</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="19" to="31" />
+			<date type="published" when="1978">1978</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">New life in an old idea: the synaptic plasticity and memory hypothesis revisited</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.10107</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="609" to="636" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">The search for a hippocampal engram</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mayford</surname></persName>
+		</author>
+		<idno type="DOI">10.1098/rstb.2013.0161</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Philos. Trans. R. Soc. Lond. B Biol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">369</biblScope>
+			<biblScope unit="page">20130161</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Impaired hippocampal representation of space in CA1-specific NMDAR1 knockout mice</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">I</forename><surname>Blum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Tsien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0092-8674(00)81828-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="1339" to="1349" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Dentate gyrus NMDA receptors mediate rapid pattern separation in the hippocampal network</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Quinn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Balthasar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Coppari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Elmquist</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1140263</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">317</biblScope>
+			<biblScope unit="page" from="94" to="99" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Paradoxical false memory for objects after brain damage</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Mctighe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Cowell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Bussey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Saksida</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1194780</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">330</biblScope>
+			<biblScope unit="page" from="1408" to="1410" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Selective impairment of learning and blockade of long-term potentiation by an N-methyl-D-aspartate receptor antagonist</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">S</forename><surname>Lynch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Baudry</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/319</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="774" to="776" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+	<note>AP</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nader</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Schafe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Le</forename><surname>Doux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename></persName>
+		</author>
+		<idno type="DOI">10.1038/35021052</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">406</biblScope>
+			<biblScope unit="page" from="722" to="726" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Channelrhodopsin-2, a directly light-gated cation-selective membrane channel</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Nagel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Szellas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kateriya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Adeishvili</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Berthold</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1936192100</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U S A</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="13940" to="13945" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Young dentate granule cells mediate pattern separation, whereas old granule cells facilitate pattern completion</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakashiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Cushman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Pelkey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Renaudineau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Buhl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cell.2012.01.046</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">149</biblScope>
+			<biblScope unit="page" from="188" to="201" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Hippocampal CA3 output is crucial for ripple-associated reactivation and consolidation of memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakashiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Buhl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2009.05.013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="781" to="787" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Transgenic inhibition of synaptic transmission reveals role of CA3 output in hippocampal learning</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakashiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Buhl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1151120</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">319</biblScope>
+			<biblScope unit="page" from="1260" to="1264" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Hippocampal CA3 NMDA receptors are crucial for memory acquisition of one-time experience</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nakazawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Quirk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Rondi-Reig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0896-6273(03)00165-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="305" to="315" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Impaired spatial working memory but spared spatial reference memory following functional loss of NMDA receptors in the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Niewoehner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">N</forename><surname>Single</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ø</forename><surname>Hvalby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Meyer Zum Alten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Borgloh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Seeburg</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1460-9568.2007.05312</idno>
+		<idno>doi: 10.1038/nn.3427</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<editor>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Packer</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">B</forename><surname>Roska</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">M</forename><surname>Häusser</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="805" to="815" />
+			<date type="published" when="2007">2007. 2013</date>
+		</imprint>
+	</monogr>
+	<note>Targeting neurons and photons for optogenetics Nat. Neurosci.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<monogr>
+		<title level="m" type="main">The Cerebral Cortex of Man: A Clinical Study of Localization of Function</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Penfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rasmussen</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1950">1950</date>
+			<publisher>Macmillan</publisher>
+			<pubPlace>New York</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Differential contribution of amygdala and hippocampus to cued and contextual fear conditioning</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Phillips</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Ledoux</surname></persName>
+		</author>
+		<idno type="DOI">10.1037//0735-7044.106.2.274</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">106</biblScope>
+			<biblScope unit="page" from="274" to="285" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Arc/Arg3.1 is essential for the consolidation of synaptic plasticity and memories</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Plath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Ohana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Dammermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Errington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Schmitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gross</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2006.08.024</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="437" to="444" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Invariant visual representation by single neurons in the human brain</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">Q</forename><surname>Quiroga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Reddy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kreiman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Koch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Fried</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature03687</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">435</biblScope>
+			<biblScope unit="page" from="1102" to="1107" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Creating a false memory in the hippocampus</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Suh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pignatelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Redondo</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1239073</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">341</biblScope>
+			<biblScope unit="page" from="387" to="391" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Localization of a stable neural correlate of associative memory</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Reijmers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Perkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Matsuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mayford</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1143839</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">317</biblScope>
+			<biblScope unit="page" from="1230" to="1233" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Three cases of enduring memory impairment after bilateral damage limited to the hippocampal formation</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Rempel-Clower</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Zola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="5233" to="5255" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">The conjunctive trace</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Richards</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.22089</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="207" to="212" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Fear conditioning induces associative long-term potentiation in the amygdala</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Rogan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">V</forename><surname>Staubli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Ledoux</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/37601</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">390</biblScope>
+			<biblScope unit="page" from="604" to="607" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">False recognition in a mouse model of Alzheimer&apos;s disease: rescue with sensory restriction and memantine</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Romberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Mctighe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Heath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Whitcomb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Bussey</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/aws074</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">135</biblScope>
+			<biblScope unit="page" from="2103" to="2114" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>Pt. 7</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Inducible control of gene expression with destabilized Cre</title>
+		<author>
+			<persName><forename type="first">Iii</forename><surname>Sando</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Baumgaertel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Pieraut</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Torabi-Rander</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Wandless</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mayford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1038/nmeth.2640</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="1085" to="1088" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Changes in task demands alter the pattern of zif268 expression in the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Satvat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Argraves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Marrone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Markus</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.0094-11.2011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="7163" to="7167" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Memory and law: what can cognitive neuroscience contribute?</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">F</forename><surname>Loftus</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.3294</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="119" to="123" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Neuropsychology of memory illusions: false recall and recognition in amnesic patients</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Verfaellie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Pradere</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/jmla.1996.0018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Mem. Lang</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="319" to="334" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b81">
+	<analytic>
+		<title level="a" type="main">Disambiguating the similar: the dentate gyrus and pattern separation</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Marrone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Markus</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2011.08.039</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">226</biblScope>
+			<biblScope unit="page" from="56" to="65" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b82">
+	<analytic>
+		<title level="a" type="main">Semantic knowledge in patient H.M. and other patients with bilateral medial and lateral temporal lobe lesions</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Schmolck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Kensinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Corkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.10039</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="520" to="533" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b83">
+	<analytic>
+		<title level="a" type="main">Loss of recent memory after bilateral hippocampal lesions</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Scoville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Milner</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.20.1.11</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="11" to="21" />
+			<date type="published" when="1957">1957</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b84">
+	<monogr>
+		<title level="m" type="main">The mneme</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Semon</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1921">1921</date>
+			<publisher>The Macmillan Company</publisher>
+			<pubPlace>London, New York</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b85">
+	<analytic>
+		<title level="a" type="main">Recognition memory and the medial temporal lobe: a new perspective</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Wixted</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Clark</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn2154</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="872" to="883" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b86">
+	<analytic>
+		<title level="a" type="main">Rates of progression in mild cognitive impairment and early Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Storandt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Grant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1212/wnl.59.7.1034</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="1034" to="1041" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b87">
+	<analytic>
+		<title level="a" type="main">Ominous odors: olfactory control of instinctive fear and aggression in mice</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Stowers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cameron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Keller</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.conb.2013.01.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="339" to="345" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b88">
+	<analytic>
+		<title level="a" type="main">Entorhinal cortex layer III input to the hippocampus is crucial for temporal association memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Suh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Rivest</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakashiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tominaga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1210125</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">334</biblScope>
+			<biblScope unit="page" from="1415" to="1420" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b89">
+	<analytic>
+		<title level="a" type="main">The synaptic plasticity and memory hypothesis: encoding, storage and persistence</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Takeuchi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Duszkiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1098/rstb.2013.0288</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Philos. Trans. R. Soc. Lond. B Biol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">369</biblScope>
+			<biblScope unit="page">20130288</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b90">
+	<analytic>
+		<title level="a" type="main">Psychosis is emerging as a learning and memory disorder</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Tamminga</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/npp.2012.187</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page">247</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b91">
+	<analytic>
+		<title level="a" type="main">New methods for understanding systems consolidation</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Tayler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Wiltgen</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.029454.112</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="553" to="557" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b92">
+	<analytic>
+		<title level="a" type="main">Computational analysis of the role of the hippocampus in memory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Treves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">T</forename><surname>Rolls</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.45004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="374" to="391" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b93">
+	<analytic>
+		<title level="a" type="main">Fear extinction causes target-specific remodeling of perisomatic inhibitory synapses</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Trouche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Sasaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Reijmers</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2013.07.047</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">80</biblScope>
+			<biblScope unit="page" from="1054" to="1065" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b94">
+	<analytic>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Langston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kakeyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Bethus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Spooner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Wood</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.1135935</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Schemas and memory consolidation</title>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="volume">316</biblScope>
+			<biblScope unit="page" from="76" to="82" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b95">
+	<analytic>
+		<title level="a" type="main">The essential role of hippocampal CA1 NMDA receptor-dependent synaptic plasticity in spatial memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Tsien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Huerta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0092-8674(00)81827-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="1327" to="1338" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b96">
+	<analytic>
+		<title level="a" type="main">Differences in hippocampal neuronal population responses to modifications of an environmental context: evidence for distinct, yet complementary, functions of CA3 and CA1 ensembles</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vazdarjanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/jneurosci.0350-04.2004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="6489" to="6496" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b97">
+	<analytic>
+		<title level="a" type="main">Experience-dependent coincident expression of the effector immediate-early genes arc and homer 1a in hippocampal and neocortical neuronal networks</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vazdarjanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Worley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="10067" to="10071" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b98">
+	<analytic>
+		<title level="a" type="main">Functional organization of the limbic system in the process of registration of information: facts and hypotheses</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">S</forename><surname>Vinogradova</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Hippocampus</title>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">I</forename><surname>Isaacson</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Pribram</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York</addrLine></address></meeting>
+		<imprint>
+			<publisher>Plenum Press</publisher>
+			<date type="published" when="1975">1975</date>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="3" to="69" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b99">
+	<analytic>
+		<title level="a" type="main">Drosophila alpha/beta mushroom body neurons form a branch-specific, long-term cellular memory trace after spaced olfactory conditioning</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Akalal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Davis</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2006.10.030</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="page" from="845" to="855" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b100">
+	<analytic>
+		<title level="a" type="main">CREB regulates excitability and the allocation of memory to subsets of neurons in the amygdala</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Won</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Karlsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rogerson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Balaji</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.2405</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1438" to="1443" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b101">
+	<analytic>
+		<title level="a" type="main">Relationship between magnitude of damage to the hippocampus and impaired recognition memory in monkeys</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Zola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.1027</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="92" to="98" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

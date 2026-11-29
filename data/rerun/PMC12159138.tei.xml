@@ -1,0 +1,1955 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Ventral hippocampus neurons encode mealrelated memory</title>
+				<funder ref="#_VX99Rxd">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">National Institute of Mental Health</orgName>
+				</funder>
+				<funder ref="#_tghjXHb #_kTws5dh">
+					<orgName type="full">National Institute of Diabetes and Digestive and Kidney Diseases</orgName>
+				</funder>
+				<funder ref="#_F3Qqppe">
+					<orgName type="full">National Science Foundation Graduate Research Fellowship</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Léa</forename><surname>Décarie-Spain</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cindy</forename><surname>Gu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Logan</forename><forename type="middle">Tierno</forename><surname>Lauer</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Keshav</forename><forename type="middle">S</forename><surname>Subramanian</surname></persName>
+							<idno type="ORCID">0000-0003-3816-7482</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Neuroscience Graduate Program</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Samar</forename><forename type="middle">N</forename><surname>Chehimi</surname></persName>
+							<idno type="ORCID">0000-0002-0701-9260</idno>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Psychiatry</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alicia</forename><forename type="middle">E</forename><surname>Kao</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Serena</forename><forename type="middle">X</forename><surname>Gao</surname></persName>
+							<idno type="ORCID">0009-0006-6438-9192</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Neuroscience Graduate Program</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Iris</forename><surname>Deng</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexander</forename><forename type="middle">G</forename><surname>Bashaw</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Neuroscience Graduate Program</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Molly</forename><forename type="middle">E</forename><surname>Klug</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jessica</forename><forename type="middle">J</forename><surname>Rea</surname></persName>
+							<idno type="ORCID">0000-0001-7671-936X</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Neuroscience Graduate Program</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alice</forename><forename type="middle">I</forename><surname>Waldow</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ashyah</forename><forename type="middle">Hewage</forename><surname>Galbokke</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Olivia</forename><surname>Moody</surname></persName>
+							<idno type="ORCID">0009-0008-7008-5616</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kristen</forename><forename type="middle">N</forename><surname>Donohue</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mingxin</forename><surname>Yang</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Monell Chemical Senses Center</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Guillaume</forename><surname>De Lartigue</surname></persName>
+							<idno type="ORCID">0000-0002-0032-8810</idno>
+							<affiliation key="aff3">
+								<orgName type="department">Monell Chemical Senses Center</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kevin</forename><forename type="middle">P</forename><surname>Myers</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">Bucknell University Lewisburg</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Richard</forename><forename type="middle">C</forename><surname>Crist</surname></persName>
+							<idno type="ORCID">0000-0001-9461-1256</idno>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Psychiatry</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Benjamin</forename><forename type="middle">C</forename><surname>Reiner</surname></persName>
+							<idno type="ORCID">0000-0001-7796-587X</idno>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Psychiatry</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Matthew</forename><forename type="middle">R</forename><surname>Hayes</surname></persName>
+							<idno type="ORCID">0000-0001-9782-6551</idno>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Psychiatry</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Scott</forename><forename type="middle">E</forename><surname>Kanoski</surname></persName>
+							<email>kanoski@usc.edu</email>
+							<idno type="ORCID">0000-0001-9526-206X</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Human &amp; Evolutionary Biology Section</orgName>
+								<orgName type="department" key="dep2">Department of Biological Sciences</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Neuroscience Graduate Program</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Ventral hippocampus neurons encode mealrelated memory</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">865138F80AD700DD69597F85703150DA</idno>
+					<idno type="DOI">10.1038/s41467-025-59687-1</idno>
+					<note type="submission">Received: 18 March 2025 Accepted: 28 April 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:27+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract/>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The ability to encode and retrieve meal-related information is critical to efficiently guide energy acquisition and consumption, yet the underlying neural processes remain elusive. Here we reveal that ventral hippocampus (HPCv) neuronal activity dynamically elevates between eating bouts during meal consumption and this response is predictive of performance in a foragingrelated memory test for the spatial location of a previously consumed meal. Targeted recombination-mediated ablation of HPCv meal-responsive neurons impairs meal location memory without influencing food motivation or spatial memory for escape location. These HPCv meal-responsive neurons project to the lateral hypothalamic area (LHA) and are enriched in serotonin 2a receptors (5HT2aR). Either chemogenetic silencing of HPCv-to-LHA projections or intra-HPCv 5HT2aR antagonist yielded meal location memory deficits, as well as increased caloric intake driven by shorter temporal intervals between meals. Collective results identify a population of HPCv neurons in male rats that dynamically respond during eating to encode meal-related memories.</p><p>Encoding and remembering critical information surrounding food consumption is advantageous to efficiently guide future eating behaviors. Foraging, for example, is facilitated by the retrieval of previously stored spatial information about the location of food sources. Even in the modern environment where food is easily accessible, meal-related memories play an important role in the regulation of eating behaviors. For instance, the ability to recall a recent meal robustly influences subsequent hunger and satiety ratings, as well as the amount of food consumed during the next meal <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref> .</p><p>The hippocampus is a key brain structure for the integration of learning and memory processes with food-seeking and consummatory behaviors <ref type="bibr" target="#b6">7</ref> . For example, a subnetwork within the human hippocampus implicated in obesity and associated eating disorders was recently identified <ref type="bibr" target="#b7">8</ref> . The ventral subregion of the rodent hippocampus (HPCv) is especially responsive to endocrine and neuropeptide signals that regulate metabolism and food intake control <ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref> , thus making this brain region a prime candidate target for storing meal-related memories. Consistent with this hypothesis, silencing HPCv neurons after food consumption accelerates the onset of a subsequent meal and increases its size <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16</ref> , indicating that HPCv neuronal activity in close temporal proximity to a meal influences future eating episodes.</p><p>Memory engrams are well characterized for fear-related aversive memories where a specific neuronal ensemble in the amygdala encodes fear memory and its reactivation promotes fear-appropriate behavioral responses <ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref> . While engrams encoding aversive events are also formed in the hippocampus <ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref> , engrams encoding positive reinforcing appetitive events such as cocaine administration <ref type="bibr" target="#b26">27</ref> , female exposure <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b28">29</ref> , and prosocial interactions <ref type="bibr" target="#b29">30</ref> are formed in this region as well. Despite these advances, the neural circuitry encoding memory engrams pertaining to meal consumption remains to be identified. Here we sought to identify a specific ensemble of meal-responsive HPCv neurons and the mechanisms through which they encode mealrelated memory engrams.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ventral hippocampus neural activity between eating bouts during meal consumption predicts foraging-related memory performance for the spatial location of a previously consumed meal</head><p>To determine whether HPCv neurons are dynamically engaged during meal consumption, we expressed the calcium indicator GCaMP7s in the HPCv (Fig. <ref type="figure" target="#fig_0">1a</ref>, <ref type="figure">b</ref>) and assessed bulk calcium-dependent activity time-stamped to behavioral events (active eating vs. inter-bout intervals) over the course of a 30 min meal following a 24 h fasting period. Results revealed that CA1v bulk calcium-dependent activity dynamically decreases during active eating bouts and increases during inter-bout intervals (Fig. <ref type="figure" target="#fig_0">1c</ref>, <ref type="figure">d</ref>). These results suggest that HPCv activity is engaged during a meal at times when the animals are rearing and observing their environment (periods between active eating bouts). These same rats were then trained in a foraging-related spatial memory test for the location of a previously consumed meal (Fig. <ref type="figure" target="#fig_0">1e</ref>) and performance index at the memory probe was positively correlated with the magnitude of calcium-dependent activity increases during the interbout intervals from the prior meal photometry test (Fig. <ref type="figure" target="#fig_0">1f</ref>). These findings indicate that HPCv activity dynamics during a meal are functionally connected to memory capacity for meal location.</p><p>To identify the subregional anatomical location of HPCv mealresponsive neurons, we employed a "targeted recombination in active population" (TRAP) viral approach to express, following intraperitoneal (ip) administration of 4-hydroxytamoxifen (4OHT; 15 mg/kg; H6278, Sigma-Aldrich, St. Louis, USA), green fluorescent protein (GFP) in HPCv field CA1 (CA1v) neurons expressing cFos following a 24 h fast ("Fasted GFP "), consumption of a 30 min meal ("Fed GFP "), or a 30 min exposure to predator (coyote) urine ("Coyote GFP ") (Fig. <ref type="figure" target="#fig_0">1g</ref>, <ref type="figure">h</ref>). Results revealed a significantly greater number of GFP + cells bodies in the Fed GFP versus the Fasted GFP group, no difference in the number of GFP+ cell bodies between Fed GFP versus Coyote GFP group, and a trend for a greater number of GFP + cell bodies in the Coyote GFP versus the Fasted GFP group (p = 0.0797). The GFP + cells in the Fed GFP state were predominantly located in the pyramidal layer of CA1v (Fig. <ref type="figure" target="#fig_0">1i</ref>, <ref type="figure">j</ref>). These results were further confirmed by cFos immunostaining showing significantly enhanced CA1v cFos expression when rats are perfused under a Fed relative to a Fasted state (Extended Data Fig. <ref type="figure" target="#fig_0">1a</ref>, <ref type="figure">b</ref>). In addition, the specificity of the TRAP approach to target CA1v meal-responsive neurons was confirmed by greater overlap of cFos and GFP when feeding conditions at the time of 4OHT administration and perfusion are matched versus mismatched in the Fed GFP group (Extended Data Fig. <ref type="figure" target="#fig_0">1c</ref>, <ref type="figure">d</ref>). Altogether, these findings indicate that a subset of HPCv neurons (pyramidal CA1v region) display heightened intracellular activity in response to a meal, and that the number of CA1v meal-responsive neurons is comparable to the number CA1v neurons engaged during predator urine exposure but greater than the number engaged during fasting. Further, the activity of these meal-responsive CA1v neurons occurs during the periods between eating bouts when animals have an opportunity to observe the meal environment, and this mealinduced neural response is correlated with foraging-related spatial memory performance for meal location.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ventral hippocampus meal-responsive neurons encode meal location spatial memory without affecting food motivation, escape location spatial memory, energy balance, or anxiety-like behavior</head><p>To investigate the function of CA1v meal-responsive neurons, we modified the previous TRAP viral approach to express diphtheria toxin (dTA) in CA1v neurons expressing cFos under a Fasted or Fed state (Fig. <ref type="figure" target="#fig_1">2a</ref>), leading to dTA-mediated chronic ablation of CA1v neurons active in response to fasting (Fasted dTA ) or meal consumption (Fed dTA ). These animals were compared to a group undergoing 4OHT-induced expression of GFP in CA1v neurons (Control GFP ). No differences in average daily chow intake nor body weight following 4OHT-induced recombination were observed across experimental groups (Extended Data Fig. <ref type="figure" target="#fig_1">2a</ref>, <ref type="figure">b</ref>), although chronic loss of CA1v meal-responsive neurons increased meal size relative to the Fasted dTA and Control GFP groups (Extended Data Fig. <ref type="figure" target="#fig_1">2c</ref>) and decreased meal frequency relative to the Control GFP group (Extended Data Fig. <ref type="figure" target="#fig_1">2d</ref>) without affecting inter-meal intervals (Extended Data Fig. <ref type="figure" target="#fig_1">2e</ref>). We used a foraging-related spatial memory procedure where animals learn to use visuospatial cues to navigate towards the location of a previously consumed meal (Fig. <ref type="figure" target="#fig_1">2b</ref>) or an escape-based spatial memory task (Fig. <ref type="figure" target="#fig_1">2c</ref>) that employs the same apparatus as the foraging version and is of similar difficulty but is based on memory for escape instead of meal location <ref type="bibr" target="#b30">31</ref> . In the foragingrelated spatial memory task, rats from the Fed dTA group showed significantly impaired memory performance during a memory probe test for the food location relative to both the Control GFP and Fasted dTA animals (Fig. <ref type="figure" target="#fig_1">2d-f</ref>). Animals from the Fed dTA group did perform a greater number of investigations relative to the Control GFP group, but no group differences in distance traveled were observed (Extended Data Fig. <ref type="figure" target="#fig_1">2f-h</ref>).</p><p>To determine whether the impairment in meal-related spatial memory is secondary to the loss of a larger number of neurons in the CA1v in Fed dTA vs. Fasted dTA animals, another cohort of animals underwent 4OHT-mediated expression of GFP (Coyote GFP ) or dTA (Coyote dTA ) of CA1v neurons active in response to 30 min exposure to predator (coyote) urine. As indicated above, Fed-TRAP and Coyote-TRAP approaches targeted a comparable number of CA1v neurons (Fig. <ref type="figure" target="#fig_0">1i</ref>, <ref type="figure">j</ref>). Results revealed that rats from the Coyote dTA group did not differ from Coyote GFP animals during either the acquisition phase (Fig. <ref type="figure" target="#fig_1">2h</ref>, <ref type="figure">i</ref>) or the memory probe test (Fig. <ref type="figure" target="#fig_1">2j</ref>). No group differences were observed in distance traveled nor the number of investigations (Extended Data Fig. <ref type="figure" target="#fig_1">2i-k</ref>). These findings indicate that loss of CA1v neurons responsive to a fear-associated non-appetitive event-and with a similar number of neurons ablated compared to Fed dTA animalsdoes not affect foraging-related spatial memory.</p><p>To assess the selectivity of CA1v ablated neurons in Fed dTA animals in mediating spatial memory for meal location (vs. spatial memory in general), another cohort of animals underwent the same meal-related ablation or control treatment as with the previous cohort, before training in the escape-based spatial memory task. In this case, Fed dTA rats did not differ from Control GFP animals during escape location training (Fig. <ref type="figure" target="#fig_1">2l</ref>, <ref type="figure">m</ref>) nor during the memory probe test (Fig. <ref type="figure" target="#fig_1">2n</ref>). The overall distance traveled, and number of investigations were similar across groups (Extended Data Fig. <ref type="figure" target="#fig_1">2l-n</ref>). Thus, meal-responsive CA1v neurons appear to selectively mediate memory associated with meal consumption.</p><p>It is possible that the memory impairment in the food-reinforced spatial task in rats with meal-responsive CA1v neurons ablated was secondary to elevated anxiety-like behavior and/or motivation for the sucrose reinforcer, as this brain region is associated with both anxiety <ref type="bibr" target="#b31">32,</ref><ref type="bibr" target="#b32">33</ref> and food motivation <ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b34">35</ref> . To test this, a similar cohort of animals was tested in an effort-based operant lever pressing for sucrose rewards (progressive ratio reinforcement schedule), as well as the zero maze test for anxiety-like behavior. Results reveal no group differences in either the progressive ratio test (Extended Data Fig. <ref type="figure" target="#fig_1">2o</ref>) or the time spent in the open areas of the zero maze (Extended Data Fig. <ref type="figure" target="#fig_1">2p</ref>). Collectively, CA1v meal-responsive neurons appear to selectively modulate spatial memory for meal location without altering spatial memory in general, sucrose motivation, energy balance, or anxiety-like behavior.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ventral hippocampus meal engram-encoding neurons project to the lateral hypothalamic area</head><p>To determine whether HPCv neurons engaged by meal consumption or fasting present distinct neural projection profiles, whole forebrain GFP + axonal density was assessed in the brains of rats following 4OHTinduced GFP expression in CA1v neurons engaged under a Fasted (Fasted GFP ) or Fed (Fed GFP ) state. While GFP + axonal projections were observed in the nucleus accumbens (ACB) and lateral septum (LS) of rats from both the Fasted GFP and Fed GFP groups (Fig. <ref type="figure" target="#fig_2">3a</ref>, <ref type="figure">b</ref>), the presence of dense GFP + axonal projections in the lateral hypothalamic area (LHA) was exclusive to Fed GFP animals (Fig. <ref type="figure" target="#fig_2">3c</ref>). In contrast, minimal GFP + axonal density was observed in other known projection targets of CA1v neurons, including the prefrontal cortex (PFC), bed of the stria terminalis (BST), and amygdala (AMY) in either the Fasted GFP or Fed GFP groups (Extended Data Fig. <ref type="figure" target="#fig_2">3a-c</ref>).</p><p>CA1v projections to the LS have also been linked with appetitive spatial memory <ref type="bibr" target="#b30">31</ref> . To further validate that the CA1v-to-LHA pathway is preferentially recruited following meal consumption relative LS projections, AAV-retrograde tracers were injected into the LS (GFP) and LHA (mCherry) of rats (Fig. <ref type="figure" target="#fig_2">3d</ref>) and brains were perfused following meal consumption for cFos immunostaining of CA1v meal-responsive neurons. Although a similar number of LS (GFP) and LHA-projecting (mCherry) CA1v neurons were labeled (Fig. <ref type="figure" target="#fig_2">3e</ref>), only a limited amount of CA1v neurons expressed both GFP and mCherry (Fig. <ref type="figure" target="#fig_2">3e</ref>), indicating that CA1v-to-LHA-projecting neurons have minimal collateral projections to LS. Further, while only a small proportion of LS-projecting CA1v neurons expressed cFos following meal consumption, the majority (~65%) LHA-projecting CA1v neurons were meal-responsive (Fig. <ref type="figure" target="#fig_2">3g</ref>, <ref type="figure">h</ref>).</p><p>To determine whether LHA-projecting CA1v neurons are active during meal interbout intervals when animals are likely to encode meal engrams, we employed a dual-virus approach to express the calcium indicator GCaMP7s in HPCv neurons projecting to the LHA (Fig. <ref type="figure" target="#fig_3">4a</ref>, <ref type="figure">b</ref>) and assessed bulk calcium-dependent activity time-stamped to behavioral events (active eating vs. inter-bout intervals) over the course of a 30 min meal following a 24 h fasting period. Results revealed that bulk calcium-dependent activity in CA1v neurons projecting to the LHA dynamically decreases during active eating bouts and increases during inter-bout intervals (Fig. <ref type="figure" target="#fig_3">4c</ref>, <ref type="figure">d</ref>). To verify if these increases in calcium activity serve to encode foraging-related spatial information, we next employed a similar dual-virus approach to chemogenetically inhibit CA1v neurons sending projections to the LHA following lateral ventricle (LV) infusion of the chemogenetic ligand clozapine-N-oxide (CNO; 18 mmol) (Fig. <ref type="figure" target="#fig_3">4e</ref>, <ref type="figure">f</ref>). In the absence of LV infusion, rats assigned to the vehicle (VEH) and CNO treatments presented similar number of errors and latencies to reach the food source throughout training (Fig. <ref type="figure" target="#fig_3">4g</ref>, <ref type="figure">h</ref>). During the memory probe, rats receiving LV infusion of CNO failed to demonstrate a preference for the hole with the tunnel previously containing food and performed significantly worse than those receiving VEH (Fig. <ref type="figure" target="#fig_3">4i</ref> and Extended Data Fig. <ref type="figure" target="#fig_3">4a</ref>). LV infusion of CNO did not affect the total number of investigations performed nor the total distance traveled (Extended Data Fig. <ref type="figure" target="#fig_3">4b</ref>, <ref type="figure">c</ref>). We have previously shown that LV infusion of CNO in the absence of hM4Di receptors does not impact performance in this task <ref type="bibr" target="#b30">31</ref> . Thus, CA1v meal-responsive neurons promote foraging-related spatial memory through a CA1v-to-LHA signaling pathway.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ventral hippocampus serotonin type 2a receptor (5HT2aR) signaling is required for meal location memory</head><p>To identify a molecular signature that distinguishes HPCv mealresponsive neurons from fast-responsive neurons, we performed single nucleus RNA sequencing (snRNAseq) on HPCv microdissections obtained from rats under a Fasted or Fed state. After quality controls, the transcriptome profile of 38,138 nuclei were used to identify 17 cellular subtypes, identified by the expression of prototypical marker genes (Fig. <ref type="figure" target="#fig_4">5a</ref>, <ref type="figure">b</ref>). We identified 1,615 cell type-specific differentially expressed genes (Fig. <ref type="figure" target="#fig_4">5c</ref>, Supplemental Table <ref type="table">1</ref> and <ref type="table">2</ref>), with neuronal transcriptome alterations overrepresented in a small number of cellular subtypes, with endothelial cells (cluster 15; 44 genes downregulated, 301 upregulated) and a population of CA1v excitatory neurons (cluster 5; 224 downregulated, 161 upregulated) undergoing the greatest changes upon meal consumption (Fig. <ref type="figure" target="#fig_4">5d</ref>, Supplemental Table <ref type="table">1</ref> and <ref type="table">2</ref>). Examining marker genes for cFos positive cells in the Fed and Fasted state (Supplemental Table <ref type="table">3</ref>), we identified an enrichment of Htr2a expression amongst the cFos positive cells in the Fed relative to Fasted state (Fig. <ref type="figure" target="#fig_4">5e</ref>). This enrichment in Htr2a was confirmed via fluorescent in situ hybridization, with greater colocalization of cFos with Htr2a mRNA observed in the CA1v of rats perfused under a Fed state relative to those perfused under a Fasted state (Fig. <ref type="figure" target="#fig_5">6a</ref>, <ref type="figure">b</ref>).</p><p>To assess the functional relevance of HPCv 5HT2aR signaling in meal-related memory, rats were bilaterally implanted with cannulae targeting the CA1v for infusion of the selective 5HT2aR antagonist M100907 (1μg/hemisphere; M3324, Sigma-Aldrich) or its vehicle (VEH) (Fig. <ref type="figure" target="#fig_5">6c</ref>). Rats were trained in the foraging-related spatial memory task and, in the absence of infusions, both groups presented similar number of errors and latencies to reach the food source throughout training (Fig. <ref type="figure" target="#fig_5">6d</ref>, <ref type="figure">e</ref>). At the memory probe, rats receiving M100907 failed to demonstrate a preference for the hole previously associated with meal consumption and performed significantly worse than animals receiving VEH (Fig. <ref type="figure" target="#fig_5">6f</ref> and Extended Data Fig. <ref type="figure" target="#fig_4">5a</ref>), an observation analogous to the effect of chemogenetically silencing CA1v to LHA projections. This impairment was not associated with differences in the total number of investigations or distance traveled at the time of the probe (Extended Data Fig. <ref type="figure" target="#fig_4">5b</ref>, <ref type="figure">c</ref>). These data suggest that HPCv meal-responsive neurons mediate their effects on foraging-related spatial memory via 5HT2aR signaling.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ventral hippocampus meal-responsive neurons dictate the temporal interval between meals</head><p>Episodic memory for meal consumption not only includes information about spatial and contextual cues that inform about the location of the meal, but also temporal information regarding when the meal was f Performance index during the probe for the foraging-related spatial memory task for the Control GFP (n = 8) vs Fasted dTA (n = 9) vs Fed dTA (n = 10) groups (p value for Group = 0.0009; p value for Control GFP vs. Fed dTA = 0.0239; p value for Fasted dTA vs. Fed dTA = 0.0011; p value for 1-sample t-test for Control GFP = 0.0023; p value for 1-sample t-test for Fasted dTA &lt; 0.0001; p value for 1-sample t-test for Fed dTA = 0.0009). g Average number of errors and h latency to find the food during training for the foragingrelated spatial memory task for the Coyote GFP (n = 7) vs Coyote dTA (n = 7) groups. i Performance index during the probe for the foraging-related spatial memory task for the Coyote GFP (n = 7) vs Coyote dTA (n = 7) groups (p value for 1-sample t-test for Coyote GFP = 0.0225; p value for 1-sample t-test for Coyote dTA = 0.0183). j Average number of errors and k latency to find the escape box during training for the escape-based spatial memory task for the Control GFP (n = 7) vs Fed dTA (n = 6) groups. l Performance index during the probe for the escape-based spatial memory task for the Fed GFP (n = 7) vs Fed dTA (n = 6) groups (p value for 1-sample t-test for Control GFP &lt; 0.0001; p value for 1-sample t-test for Fed dTA = 0.0020). Data are presented as mean ± SEM. For d, e, g, h and j, k, two-way ANOVA. For f, Kruskal-Wallis, multiple comparisons. For i and l, two-tailed unpaired t-test; *p &lt; 0.05, **p &lt; 0.01. For f, i and l, one-sample t-test, different from chance set at 0.1667; # p &lt; 0.05, ## p &lt; 0.01, ### p &lt; 0.005, #### p &lt; 0.001. No symbol indicates lack of significance.</p><p>consumed. The latter powerfully influences meal timing and amount consumed in both humans and rodent models in a manner indicating that enhanced memory for when a recent meal was consumed extends the timing to begin the next spontaneous/voluntary meal (i.e., longer inter-meal interval), whereas impaired memory for a recent meal shortens the timing until the next meal (i.e., shorter inter-meal interval) <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6,</ref><ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b35">36</ref> . To determine whether acute manipulation of signaling pathways from CA1v meal-responsive neurons influences food intake and meal timing, meal pattern analyses were conducted following either CA1v 5HT2aR antagonism or CA1v-to-LHA chemogenetic silencing prior to dark onset in free-feeding animals. CA1v infusion of the 5HT2aR antagonist M100907 increased food intake relative to VEH at the 2 h timepoint (Fig. <ref type="figure" target="#fig_6">7a</ref>), and while no statistically significant differences were detected in either meal size (Fig. <ref type="figure" target="#fig_6">7b</ref>) or meal frequency (Fig. <ref type="figure" target="#fig_6">7c</ref>), inter-meal intervals were decreased/shorter by CA1v 5HT2aR antagonism (Fig. <ref type="figure" target="#fig_6">7d</ref>), an outcome consistent with impaired memory for the timing of recently consumed meals. Similarly, LV infusion of CNO to disconnect CA1v-to-LHA signaling increased food intake relative to VEH treatment over a period of 6 h (Fig. <ref type="figure" target="#fig_6">7e</ref>) and, while no changes were observed in meal size (Fig. <ref type="figure" target="#fig_6">7f</ref>), this effect was driven by an increase in meal frequency (Fig. <ref type="figure" target="#fig_6">7g</ref>) and a decrease in inter-meal intervals (Fig. <ref type="figure" target="#fig_6">7h</ref>). The timing of these effects was specific to each separate drug treatment as CA1v 5HT2aR antagonism did not significantly impact food intake and meal patterns over a period of 6 h (Extended Data Fig. <ref type="figure" target="#fig_6">7a-d</ref>) and LV infusion of CNO failed to alter food intake and meal patterns over a period of 2 h (Extended Data Fig. <ref type="figure" target="#fig_6">7e-h</ref>). Together, these results highlight a role for HPCv meal-responsive neurons to encode both spatial and temporal aspects of meal-related memories, and that these processes influence spontaneous eating patterns.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Memory function strongly contributes to the control of eating behavior, yet the neural substrates governing this phenomenon have been minimally investigated. Here, we show that activation of a population of hippocampal neurons (CA1v pyramidal) during meal consumption serves to encode meal-related spatial and temporal mnemonic information. We functionally, molecularly, and anatomically characterize these meal-responsive neurons and demonstrate that they project to the lateral hypothalamic area (LHA) and express the 5HT2a receptor. This neuronal ensemble selectively mediates meal-related memory encoding without influencing food motivation or other analogous memory processes not related to meal consumption, and further, dictates the temporal sequence of spontaneous meal initiation. Together, these findings provide evidence for the formation of meal engrams in the CA1v that serve to facilitate foraging behavior, and when food is readily available, the temporal parameters of meal consumption.</p><p>That HPCv neurons are engaged upon food consumption is consistent with previous studies revealing that optogenetic inhibition of HPCv neurons influences food intake <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b33">34</ref> . Further, fiber photometry recordings of HPCv calcium-dependent activity reveal dynamic changes during foraging and food-seeking behaviors <ref type="bibr" target="#b30">31,</ref><ref type="bibr" target="#b32">33</ref> . Our present results advance these findings by establishing a role for HPCv neuronal activity during eating behaviors in encoding meal-related memory, thus providing a mechanistic framework for this previous literature. Further, HPCv calcium activity dynamics during meal consumption reveal elevations selectively during the intervals between active eating bouts. This suggests that HPCv neurons more effectively encode mealassociated memories during periods of a meal when animals are rearing or exploring and thus can more easily observe exteroceptive features of the eating environment. Future work is needed to determine whether these neurons respond selectively to nutritive signals, visuospatial cues during meal consumption, or a combination of the two.</p><p>The CA1v regulates eating behaviors through diverse neuronal pathways, including axonal projections targeting the LS <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b33">34</ref> , ACB <ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b36">37</ref> , and PFC <ref type="bibr" target="#b37">38</ref> . Our findings reveal that CA1v meal-responsive neurons predominantly send axonal projections to the LHA, which is in line with the well-known contribution of the LHA in regulating eating behaviors <ref type="bibr" target="#b38">39</ref> . We have previously shown that CA1v neurons also communicate via a multi-synaptic pathway to the LHA via the LS, and that this pathway influences appetitive spatial memory without influencing food intake or the temporal intervals between meals <ref type="bibr" target="#b30">31</ref> . That direct and second-order projections from the CA1v to the LHA promote appetitive mnemonic processes, yet only a direct LHA connection influences food intake and meal patterns, suggests that hippocampalhypothalamic direct and indirect pathways function on both convergent and different processes governing energy balance. Consistent with this framework, previous work identified a role for direct CA1v-to-LHA neuronal projections in modulating appetite and meal parameters through ghrelin signaling <ref type="bibr" target="#b10">11,</ref><ref type="bibr" target="#b13">14</ref> . Therefore, it may be the case that periprandial concentrations of ghrelin recruit CA1v meal-responsive neurons to encode mnemonic information, which is consistent with findings that hippocampus ghrelin signaling promotes hippocampal neuronal plasticity and conditioned cue-potentiated overeating <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b39">40</ref> . Another relevant recent study reported that neurons of the ventral subiculum, a region adjacent to the hippocampus proper, that project to the nucleus accumbens (ACB) are recruited during food anticipatory behavior in a ghrelin-sensitive manner, whereas ventral subiculum neurons projecting to the LHA respond to the presentation of salient stimuli <ref type="bibr" target="#b40">41</ref> . Whether these ventral subiculum projections work in concert with CA1v meal-responsive neurons to encode meal-related memories represents an intriguing follow-up direction.</p><p>Presents results identify the HPCv as a site of action for serotonin's influence on food intake-related processes. The predominance of the literature on serotonin signaling and food intake control focuses on the anorexigenic effects of the serotonin type 2c receptor (5HT2cR), notably in the hindbrain <ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref><ref type="bibr" target="#b43">[44]</ref> . Here, we show a role for HPCv 5HT2aR in modulating food intake, which is consistent with reports of Htr2a variants influencing food intake and preferences in humans <ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b45">46</ref> . In rodents, 5HT2aR-expressing neurons in the central amygdala are responsive to fasting and modulate food consumption <ref type="bibr" target="#b46">47,</ref><ref type="bibr" target="#b47">48</ref> . That HPCv 5HT2aR signaling influences food intake through memory function is in line with reports in humans with Htr2a allele variants influencing hippocampal function <ref type="bibr" target="#b48">[49]</ref><ref type="bibr" target="#b49">[50]</ref><ref type="bibr" target="#b50">[51]</ref> and work in rodents illustrating a role for 5HT2aR signaling in learning in memory processes <ref type="bibr" target="#b51">[52]</ref><ref type="bibr" target="#b52">[53]</ref><ref type="bibr" target="#b53">[54]</ref><ref type="bibr" target="#b54">[55]</ref><ref type="bibr" target="#b55">[56]</ref><ref type="bibr" target="#b56">[57]</ref> , and specifically in the HPCv <ref type="bibr" target="#b57">58</ref> . In rats, the caudal region of the dorsal raphe nucleus (DRN) serves as the source of serotonin to the HPCv <ref type="bibr" target="#b58">59,</ref><ref type="bibr" target="#b59">60</ref> . Given that food consumption increases the activity of DRN serotonin neurons <ref type="bibr" target="#b60">61,</ref><ref type="bibr" target="#b61">62</ref> and that 5HT2aR agonism triggers neural excitation in hippocampal neurons <ref type="bibr" target="#b54">55</ref> , one possibility is that mealinduced serotonin release by DRN neurons acts within the CA1v to recruit meal-responsive neurons and facilitate meal engram formation. Our work identifies a mechanism through which 5HT2aR signaling in HPCv meal-responsive neurons influences eating behaviors by encoding meal-related memory.</p><p>In addition to 5HT2aR, dopamine receptors are also expressed in the hippocampus, and hippocampal dopamine receptor binding is elevated following nutrient consumption in humans <ref type="bibr" target="#b62">63</ref> . In mice, activation of dopamine receptor type 2-expressing neurons of the dorsal subregion of the hippocampus both reduces food intake and disrupts the encoding of contextual food-related memory <ref type="bibr" target="#b63">64</ref> . Whether dopamine receptor signaling in the HPCv subregion is also relevant to food intake and meal-related memory, and whether dopamine receptor and 5HT2aR systems functionally interact in the hippocampus, requires further evaluation.</p><p>Memories relating to the timing of a meal and the amount of food consumed potently influence subsequent hunger, satiety, and caloric consumption <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref> . These phenomena are strikingly illustrated in patients suffering from medial temporal lobe damage who are unable to form new episodic memories and will thus, if permitted, consume multiple consecutive meals in a short temporal window, resulting in greater overall intake <ref type="bibr" target="#b64">65</ref> . Additionally, human obesity and disordered eating behaviors are associated with alterations within an orexigenic hippocampal subnetwork <ref type="bibr" target="#b7">8</ref> . Our present findings illuminate the neural circuitry mediating these effects as both chemogenetic inhibition of a CA1v-to-LHA signaling pathway and HPCv 5HT2aR antagonism disrupted meal-related memory, increased caloric intake, and shortened the inter-meal temporal window, an effect also consistent with rodent studies demonstrating effects of HPCv neuronal inhibition on subsequent meal patterns <ref type="bibr" target="#b14">15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b35">36</ref> . These effects were evaluated under conditions of standard chow consumption, whereas memory evaluation procedures for meal location utilized sucrose consumption. Given that dietary fat and sugar can be sensed by the brain via divergent pathways <ref type="bibr" target="#b65">66,</ref><ref type="bibr" target="#b66">67</ref> , further research could explore whether CA1v neurons encode meal-related memories in a macronutrient-dependent manner.</p><p>Based on evidence from both humans and rodent models, degraded memories for a recent meal can yield two outcomes: (1) A reduced latency to initiate the next voluntary meal (i.e., increased meal frequency), and (2) Increased size of a subsequent meal <ref type="bibr" target="#b4">5</ref> . Our present  <ref type="bibr" target="#b75">76</ref> . f Representative photomicrograph of mCherry expression for placement validation of viral injections, relative to the alveus (alv); scale bar 100 μm (representative pattern was observed in all animals used in the analyses, n = 10). g Average number of errors and h latency to find the food during training for the foraging-related spatial memory task in animals assigned to VEH (n = 6) or CNO (n = 4) groups. i Performance index during the probe for the foraging-related spatial memory task, 1 h following LV administration of VEH (n = 6) or CNO (n = 4)(Group comparison p value = 0.0024; p value for 1-sample t-test = 0.0014 for VEH group). Data are presented as mean ± SEM. For d, two-tailed paired t-test. For g-h, two-way ANOVA. For i, two-tailed unpaired t-test (n = 4-6/group); *p &lt; 0.05, **p &lt; 0.01. For i, one-sample t-test, different from chance set at 0.1667; ## p &lt; 0.01. No symbol indicates lack of significance. results expand these findings by revealing that acute vs. chronic disruption of meal memory circuitry may differentially impact these outcomes. For example, acute disruption of this circuitry, via either silencing of CA1v-LHA communication or CA1v 5HT2aR blockade, reduced the latency between meals without significantly impacting meal size. On the other hand, chronic disruption of this circuitry, via diphtheria toxin TRAP-mediated ablation of meal-responsive CA1v neurons, yielded an increase in average meal size, along with a compensatory reduction in meal frequency. It is unknown how acute or chronic disruption of meal memory circuitry would influence eating patterns under conditions where food is not freely available, and thus, where effort-based foraging is required for survival. We hypothesize that under such conditions, chronic disruption of this circuit would lead to overall hyperphagia, as was observed with our two models of acute circuit disruption.</p><p>Present results should be interpreted in the context of a few limitations. For example, the TRAP-mediated ablation experiment employs a chronic loss of function approach that may lead to compensatory neural adaptations secondary to the loss of CA1v responsive neurons. Therefore, different outcomes might be observed with an activity-based acute and reversible inhibitory approach, a notion consistent with data from our meal patterns analysis in which chronic loss of CA1v meal-responsive neurons fails to affect caloric intake whereas either reversible chemogenetic inhibition of CA1v-to-LHA projections or CA1v 5HT2aR blockade increased food intake. Additionally, despite being driven by activity-based neuroanatomical tracing and snRNAseq experiments, our CA1v-to-LHA chemogenetic and 5HT2aR pharmacology approaches are not restricted to HPCv meal-responsive neurons and their impact on other forms of spatial memory has not been assessed. Nonetheless, these findings provide a neural systems mechanism through which learning and memory processes synergize with eating behaviors.</p><p>Results from our snRNAseq of meal-responsive CA1v neurons open the door to promising new research avenues. For example, future work should explore the function of differentially expressed genes in discrete neural populations of the HPCv in response to meal consumption. Results (sequencing dataset publicly available) reveal that the largest number of differentially expressed genes are present in a cell cluster delineated by the presence of endothelial cells, which comprise the blood-brain barrier. Whether the blood-brain-barrier undergoes permeability changes to facilitate HPCv function upon meal consumption is an exciting area to investigate. Given that the majority of differentially expressed genes in this cluster were upregulated in the Fed vs. Fasted state, it may be that blood-brain barrier permeability is increased during and immediately after a meal to preclude blood-to-brain entry of potential toxins introduced from the food consumed. Another question arises with regards to the status of these HPCv meal-responsive neurons in the context of obesity and whether they can be targeted to reduce food intake in a diet-induced obese model. Answering these questions would significantly advance our understanding of the neurobiology underlying the higher-order control of eating behavior. Overall, this work identifies a population of HPCv neurons that is enriched in 5HT2aR and projects to the LHA to encode the engram for meals. Importantly, these findings have direct translational relevance, as human obesity and disordered eating behaviors are associated with alterations within a hippocampal subnetwork with functional connectivity to the LHA <ref type="bibr" target="#b7">8</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Animals</head><p>Adult male Sprague-Dawley rats (Envigo; 250-275 g on arrival) were individually housed with ad libitum access to water and chow (LabDiet 5001, LabDiet, St. Louis, MO) on a 12 h:12 h reverse light/dark cycle. All procedures were approved by the University of Southern California Institute of Animal Care and Use Committee.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Intracranial injections</head><p>Rats were anesthetized via an intramuscular injection of an anesthesia cocktail (ketamine 90 mg/kg body weight [BW], xylazine, 2.8 mg/kg BW and acepromazine and 0.72 mg/kg BW) followed by a pre-operative, subcutaneous injection of analgesic (buprenorphine SR, 0.65 mg/ kg BW). Following shaving and preparation of the incision site with iodine and ethanol swabs, rats were placed in a stereotaxic apparatus for viral infusions using a microinfusion pump (Harvard Apparatus, Cambridge, USA) connected to a 33-gauge microsyringe injector attached to a PE20 catheter and Hamilton syringe at a flow rate of 83.3 nL/s. Injectors were left in place for 2 min post-injection, prior to placement of an indwelling cannula or closing of the incision site using skin adhesive.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Fiber photometry</head><p>To record bulk calcium-dependent activity in the ventral CA1 (CA1v), rats received bilateral infusion (300 nL/side) of a synapsin-driven GCaMP7s-expressing virus (AAV9-hSyn-GCaMP7s-WPRE; Addgene, Watertown, USA) at the following coordinates: -4.9 mm AP (defined at bregma), ±4.8 mm ML (defined at bregma), and -7.8 mm (defined at skull surface at site). To record bulk calcium-dependent activity from CA1v neurons projecting to the LHA, rats received bilateral infusion (300 nL/side) of a Cre-dependent synapsin-driven GCaMP7sexpressing virus (AAV9-hSyn-GCaMP7s-WPRE; Addgene, Watertown, USA) at the same coordinates as above, in addition to a bilateral LHA injection (200nL/side) of a retrograde AAV expressing Cre recombinase (AAV2[retro]-hSYN1-EGFP-2A-iCre-WPRE; Vector BioLabs) at the following stereotaxic coordinates: -2.9 mm AP, ±1.1 mm ML, and -8.6 mm DV (all defined at bregma). A fiber-optic cannula (Doric Lenses Inc, Quebec, Canada) was implanted at the injection site and affixed to the skull with jeweler's screws, instant adhesive glue, and dental cement.</p><p>Photometry recording sessions were conducted as described previously <ref type="bibr" target="#b30">31,</ref><ref type="bibr" target="#b67">68</ref> . Briefly, 24 h-fasted animals were placed in a familiar arena and were given access to chow pellets for 30 min, following a 15 min recording of baseline calcium-dependent activity. Photometry signal was acquired using the fiber photometry system (Neurophotometrics, San Diego, USA) at a sampling frequency of 40 Hz and administering alternating wavelengths of 470 nm (calcium-dependent) or 415 nm (calcium-independent). Active eating bouts were timed-stamped in real-time by experimenters observing the animals using the data acquisition software Bonsai.</p><p>Photometry signal was corrected by subtracting the calciumindependent from the calcium-dependent signal fitting the result to a biexponential curve. This corrected fluorescence signal was normalized by calculating, for each rat, the ΔF/F using the average fluorescence signal for the entire recording and further converting it to z-scores.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Targeted recombination in active population (TRAP)</head><p>Rats received bilateral CA1v injection of a 1:1 cocktail of viruses (400 nL/side): [1] a tamoxifen-inducible virus expressing Cre recombinase under the control of a cFos promoter (AAV8-cFos-ERT2-Cre- ERT2-PEST; Stanford Vector Core, Stanford, USA) and [2] a Credependent virus expressing green fluorescent protein (AAV1-pCAG-Flex-eGFP-WPRE; Addgene viral prep #51502-AAV1 gifted by Hongkui Zeng <ref type="bibr" target="#b68">69</ref> ) or diphteria toxin (AAV2/9-EF1a-mCherry-Flex-dTA; Neurophotonics, Quebec, Canada). Three weeks following surgery, 24 h fasted rats are offered 30 min access to chow pellets (Fed) or not (Fasted), 2 h prior to receiving an intraperitoneal (ip) injection of 4-hydroxytamoxifen (4OHT; 15 mg/kg; H6278, Sigma-Aldrich, St. Louis, USA) dissolved in saline with 2% Tween-80 and 5% DMSO, similarly to <ref type="bibr" target="#b69">70</ref> . Behavioral measures and histological analyses commenced at least 1 week following 4OHT-induced recombination.</p><p>For the histological analyses of GFP+ cell bodies and axonal projections, coronal sections were compared between rats undergoing 4OHT-driven expression of GFP (AAV8-cFos-ERT2-Cre-ERT2-PEST mixed with AAV-Flex-GFP) in the Fed (Fed GFP ) versus Fasted (Fasted GFP ) state. For the chronic ablation experiment, rats undergoing dTAmediated ablation (AAV-8-cFos-ERT2-Cre-ERT2-PEST mixed with AAV2/9-EF1a-mCherry-Flex-dTA) induced by 4OHT administration following meal consumption (Fed dTA ) or not (Fasted dTA ) were compared to animals with CA1v GFP expression (AAV-8-cFos-ERT2-Cre-ERT2-PEST mixed with AAV-Flex-GFP) induced by 4OHT administration (Control GFP ).</p><p>For the exposure to coyote urine, rats received bilateral CA1v injections of a 1:1 cocktail of viruses (400 nL/side): [1] AAV8-cFos-ERT2-Cre-ERT2-PEST (Stanford Vector Core) and [2] AAV1-pCAG-Flex-GFP (Addgene viral prep #51502-AAV1) for the Coyote GFP group or AAV2/9-EF1a-mCherry-Flex-dTA (Neurophotonics) for the Coyote dTA group. Three weeks following surgery, all rats were fasted for 24 h and exposed to cups filled with coyote urine (Maine Outdoor Solutions LLC, Hermon, Maine, USA) placed 1 ft. away from the homecage for 30 min and received an ip injection of 4OHT (15 mg/kg; H6278, Sigma-Aldrich) 2 h later. Behavioral measures and histological analyses commenced at least 2 week following 4OHT-induced administration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Foraging-related spatial memory task</head><p>The foraging-related spatial memory task was conducted as described previously <ref type="bibr" target="#b30">31</ref> . Briefly, using an elevated circular platform with 18 equally distanced holes surrounding by visuospatial cues on the walls, rats were trained, over the course of 4 days (3 min/trial, 2 trial/day), to navigate towards the escape hole containing 5 sucrose pellets (F0023, Bio-Serv Flemington, USA). Distinct spatial cues are present on the walls surrounding the table and low-level ambient lighting is provided by floor lamps. Memory probe occurred 72 h after the last training session and consisted of a 2-min trial during which preference of the rat for the previously reinforced hole was assessed in the absence of sucrose pellets. A performance index was calculated by dividing the number of investigations for the previously reinforced hole and its adjacent holes by the total number of investigations. Investigations were quantified by tracking animal's head using the AnyMaze Behavior Tracking Software (Stoelting, Wood Dale, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Escape-based spatial memory task</head><p>The escape-based spatial memory task was conducted as described previously <ref type="bibr" target="#b30">31</ref> , using a protocol that is identical to the foraging-related spatial memory task, with the exception that sucrose pellets were absent, and a mildly aversive overhead bright light (120 W) and white noise (75 dB) were presented until the rat found the escape box.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Retrograde tracing</head><p>Rats received a unilateral injection (200 nL) of a retrograde AAV expressing GFP (AAVrg-CAG-GFP; Addgene viral prep # 37825-AAVrg gifted by Edward Boyden) into the LS at the following coordinates: +0.84 mm AP, + or -0.5 mm ML, and -4.8 mm DV (all defined at bregma). The same rats also received a unilateral injection (200nL) of a retrograde AAV expressing mCherry (AAVrg-hSyn-mCherry; Addgene viral prep # 11472-AAVrg gifted by Karl Deisseroth) into the LHA at the following coordinates: -2.9 mm AP, + or -1.1 mm ML, and -8.6 mm DV (all defined at bregma). Following a 2-week recovery period, rats were fasted for 24 h, offered a 30 min meal and perfused 90 min later for cFos immunostaining.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Chemogenetic silencing of the HPCv-lateral hypothalamic area (LHA) pathway</head><p>Chemogenetic silencing of CA1v projections to the LHA was performed using a previously published dual-viral approach <ref type="bibr" target="#b30">31</ref> . Rats received bilateral HPCv injection (300 nL/side) of a Cre-dependent hM4Diexpressing virus (AAV2-Flex-hM4Di-mCherry; Addgene) using the same stereotaxic coordinates as the TRAP approach, as well as bilateral LHA injection (200 nL/side) of a retrograde AAV expressing Cre recombinase (AAV2[retro]-hSYN1-EGFP-2A-iCre-WPRE; Vector Bio-Labs) at the following stereotaxic coordinates: -2.9 mm AP, ±1.1 mm ML, and -8.6 mm DV (all defined at bregma). Animals were also implanted with a unilateral indwelling cannula (26-gauge, Plastics One, Roanoke, USA), affixed to the skull with jeweler's screws, instant adhesive glue and dental cement, targeting the lateral ventricle (LV) at the following stereotaxic coordinates: -0.9 mm AP (defined at bregma), +1.8 mm ML (defined at bregma), and -2.6 mm DV (defined at skull surface at site).</p><p>Placement of the LV cannula was confirmed by elevation of at least 100% of baseline glycemia following infusion of 210 μg (2 uL) of 5-thio-D-glucose (5TG) through the cannula using an injector extending 2 mm beyond the end of the cannula guide <ref type="bibr" target="#b70">71</ref> . In animals that failed to present the glycemic response, the test was repeated with a 2.5 mm injector, and upon passing the 5TG test, 2.5 mm injectors were used for the remainder of the study.</p><p>For assessment in the foraging-related spatial memory task and meal pattern analysis, measures were performed 1 h following LV infusion (2 μL) of artificial cerebrospinal fluid (Veh) or clozapine-Noxide (CNO; 18 mmol).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Single nucleus RNA sequencing</head><p>Following a 24 h fast, rats were offered a 30 min access to chow pellets (Fed) or not (Fast), 90 min prior to sacrifice. Under anesthesia via an intramuscular injection of an anesthesia cocktail (ketamine 90 mg/kg body weight [BW], xylazine, 2.8 mg/kg BW and acepromazine and 0.72 mg/kg BW), fresh brains were harvested, and flash frozen in isopentane surrounded by dry ice. Coronal sections (250 μm) were made on a cryostat and bilateral microdissections of the HPCv were obtained using a tissue puncher (2 mm diameter). Nuclei suspensions were generated from the frozen samples and data, similar to our prior descriptions <ref type="bibr" target="#b71">[72]</ref><ref type="bibr" target="#b72">[73]</ref><ref type="bibr" target="#b73">[74]</ref> . Nuclei were processed for the 10x Genomics 3' gene expression assay (v3.1) per manufacturer protocols, and 10x Genomics Cell Ranger was used to align sequencing reads. Filtered read count matrixes were merged via Seurat, and nuclei with high UMI, low gene count and &gt;5% mitochondrial reads were removed as doublets or low quality as we previously described <ref type="bibr" target="#b73">74</ref> . Counts were normalized to 10,000 reads per nucleus and scaled, and variable genes were identified mean.var.plot method in the FindVariableFeatures function in Seurat. The first 50 principal components were used to create a nearest neighbors graph and the data was then clustered at a resolution of 0.8. Subsequent quality control steps removed a cluster with abnormally low UMI, a cluster with mixed cell type markers, and three clusters with most nuclei contributed by only 1-2 samples. The remaining data was normalized and scaled again, clustered at a resolution of 0.15, resulting in identification of 17 clusters across 38,138 nuclei. Clusters were identified by expression of major cell type markers: microglia-Cx3cr1; macrophages-Mrc1; endothelial cells-Cldn5; astrocytes-Gja1; oligodendrocyte precursor cells-Pdgfra; oligodendrocytes-Mag; neurons -Snap25; excitatory neurons-Slc17a6, Slc17a7; granule cells-Prox1; inhibitory neurons-Gad1. Differential gene expression analysis between the two experimental groups was performed within each cluster using a Wilcoxon rank sum test and p-values were adjusted for multiple testing using a Bonferroni correction for the total number of genes in the data set.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Pharmacological manipulations of ventral hippocampus serotonin receptor type 2a</head><p>Rats were anesthetized via an intramuscular injection of an anesthesia cocktail (ketamine 90 mg/kg body weight [BW], xylazine, 2.8 mg/kg BW and acepromazine and 0.72 mg/kg BW). Indwelling cannulae were bilaterally implanted in the CA1v, at the following stereotaxic coordinates: -4.9 mm AP (defined at bregma), ±4.8 mm ML (defined at bregma), and -5.8 mm (defined at skull surface at site). Cannulae were fixed to the skull using jeweler's screws, instant adhesive glue and dental cement.</p><p>For assessment in the foraging-related spatial memory task and meal pattern analysis, measures were performed 5 min following CA1v infusion (200 nL/side) of 33% DMSO in artificial cerebrospinal fluid (Veh) or the serotonin type 2a receptor antagonist M100907 (1 μg/ side; M3324, Sigma-Aldrich).</p><p>Cannula placement was confirmed post-mortem via a 200 nL infusion of 2% Chicago sky blue ink through the guide cannula. Data from animals with dye confined to the CA1v were included in the analyses.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Meal pattern analysis</head><p>The Biodaq automated food intake monitoring cage system (Research Diets, New Brunswick, USA) was used to assess 24 h food intake, meal size, meal frequency and post-meal intervals. Daily average measures for the dTA-induced ablation cohort were taken over 5 consecutive days. Two 24 h measures spaced a week apart were conducted for meal pattern analysis in the CA1v-to-LHA chemogenetic silencing (VEH vs CNO) and CA1v 5HT2aR antagonism (VEH vs M100907) experiments. Meal parameters were set at a minimum meal size of 0.2 g and intermeal interval of 900 s <ref type="bibr" target="#b74">75</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunohistochemistry</head><p>Rats received an intramuscular injection of an anesthesia cocktail (ketamine 90 mg/kg BW xylazine, 2.8 mg/kg BW and acepromazine and 0.72 mg/kg BW) prior to transcardiac perfusion with 0.9% sterile saline (pH 7.4) followed by 4% paraformaldehyde (PFA) in 0.1 M borate buffer (pH 9.5; PFA). Harvested brains were post-fixed in PFA with 12% sucrose for 24 h, then flash frozen in isopentane cooled in dry ice. Coronal sections (30 μm) were obtained using a microtome, collected in 5-series and stored in antifreeze solution at -20 °C until further processing.</p><p>To amplify the native GFP signal in axonal projections from animals undergoing 4-OHT-induced expression of GFP under the Fed or Fasted state, the chicken anti-GFP primary antibody (1:500; Ab13970, Abcam, Boston USA) was used followed by a donkey anti-chicken secondary antibody conjugated to AF488 (1:500; AB_2340375, Jackson Immunoresearch, West Grove, USA).</p><p>To amplify the native mCherry signal from animals undergoing CA1v-to-LHA chemogenetic silencing, the rabbit anti-RFP primary antibody (1:2000; AB_2209751, Rockland, Limerick, USA) was used followed by a donkey anti-rabbit secondary antibody conjugated to Cy3 (1:500; AB_2307443, Jackson Immunoresearch).</p><p>To measure cFos protein expression in the CA1v under the Fed and Fasted state, the mouse anti-c-Fos primary antibody (1:1000; Ab208942, Abcam) was used followed by a donkey anti-mouse secondary antibody conjugated to AF647 (1:500; Jackson Immunoresearch).</p><p>Antibodies were prepared in 0.02 M potassium phosphate buffered saline (KPBS) solution containing 0.2% bovine serum albumin and 0.3% Triton X-100 at 4 °C overnight. After thorough washing with 0.02 M KPBS, sections were incubated at 4 °C overnight in secondary antibody solution. Sections were mounted and coverslipped using 50% glycerol in 0.02 M KPBS and the edges were sealed with clear nail polish. Photomicrographs were acquired using a Nikon 80i (Nikon DSQI1,1280 × 1024 resolution, 1.45 megapixel) under epifluorescence or darkfield illumination, as described previously <ref type="bibr" target="#b30">31</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Fluorescent in situ hybridization</head><p>Rats received an intramuscular injection of an anesthesia cocktail (ketamine 90 mg/kg BW xylazine, 2.8 mg/kg BW and acepromazine and 0.72 mg/kg BW) prior to transcardiac perfusion with 0.9% sterile saline (pH 7.4) followed by 4% paraformaldehyde (PFA) in 0.1 M borate buffer (pH 9.5; PFA). Fluorescent in situ hybridization analyses for cFos (ACD, 403591, Newark, USA) and Htr2a (ACD, 424551) were performed in HPCv coronal sections from rats perfused under a Fed or Fasted state. Co-localization of cFos positive cells with Htr2a in the CA1v was quantitively analyzed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effort-based lever pressing</head><p>Using operant conditioning boxes (Med Associates Inc, St Albans, USA), rats were trained to lever press for 45 mg sucrose pellets (Bio-Serv, F0023) over the course of 6 days with 1 session each day (2 days of fixed ratio 1 with autoshaping procedure, 2 days of fixed ratio 1 and 2 days of fixed ratio 3 reinforcement schedule). For the test session, rats were placed in the chambers to lever press for sucrose under a progressive ratio reinforcement schedule. The response requirement increased progressively using the following formula: F(i) = 5eˆ0.2i-5, where F(i) is the number of lever presses required for the next pellet at i = pellet number and the breakpoint was defined as the final completed lever press requirement that preceded a 20-min period without earning a reinforcer, as described previously <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b30">31</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Zero-maze</head><p>Rats were placed on an elevated circular track consisting of 2 open zones (3 cm high curbs) and 2 closed zones (17.5 cm high walls) and left to explore for 5 min during the dark cycle. The total time spent in open zones (defined as body center in open sections) was measured using the AnyMaze Behavior Tracking Software (Stoelting).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics and reproducibility</head><p>Data are expressed as mean ± SEM. Differences were considered statistically significant at p &lt; 0.05. All variables were analyzed, and all graphs were created using the GraphPad Prism 9 software. Two-tailed paired t-test as used to compare changes in CA1v calcium activity dynamics during eating bouts versus interbout intervals, while two-tailed unpaired t-tests were used to compare the number of cFos+ cells, as well as number of Htr2a+ and cFos+ cells, under the Fed and Fasted states. A simple linear regression analysis was conducted to investigate the relationship between CA1v increases in calciumdependent activity during interbout intervals and performance in the foraging-related spatial memory task. A two-way ANOVA (group × condition) was used to analyze overlap of GFP with cFos in animals injected with 4OHT under a Fed (Fed GFP ) or Fasted (Fasted GFP ) state and perfused under a matched or mismatched condition. Repeated measures two-way ANOVAs (group × time) were employed to assess body weight and acquisition in both the foraging-related and escape-based spatial memory tasks (errors and latencies) in the TRAP ablation (4OHT-induced dTA expression) experiments. A repeated measure two-way ANOVA (group × time) was also used to assess acquisition in the foraging-related memory task in the chemogenetic silencing of the CA1v-to-LHA pathway and CA1v 5HT2aR antagonism experiments. A Kruskal-Wallis test with Dunn's posthoc comparison was employed to assess performance in the foraging-related spatial memory task in the TRAP ablation experiment. One-way ANOVAs were used to compare the number of GFP + cell bodies tagged under the Fasted, Fed or Coyote state, as well as meal pattern analysis, performance in the effort-based lever pressing task and zero-maze in the TRAP ablation cohort. Two-tailed unpaired t-test were employed to assess the number of tagged cell bodies, percentage of projection overlap and cFos overlap in the retrograde tracing experiment. Twotailed unpaired t-test were also employed to assess performance in the escape-based spatial memory task for the TRAP ablation cohort and foraging-related spatial memory task in the TRAP Coyote, CA1v-to-LHA chemogenetic and CA1v 5HT2aR antagonism experiments. Two-tailed paired t-tests were employed to evaluate meal patterns in the CA1v-to-LHA chemogenetic and the CA1v 5HT2aR antagonism experiments.</p><p>Significant ANOVAs were analyzed with a Tukey posthoc test, where appropriate. Outliers were identified as being more extreme than the median ±1.5 * interquartile range. For all experiments, assumptions of normality, homogeneity of variance (HOV), and independence were met where required. Behavioral and anatomical experiments were not replicated.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | Dynamic elevations in ventral hippocampus calcium-dependent activity between eating bouts during meal consumption are predictive of performance during a foraging-related spatial memory task. a Diagram of viral approach for fiber photometry, adapted from the Brain Maps 4.0 structure of the rat brain 76 . b Representative photomicrograph of viral expression and optic fiber placement in the ventral CA1 relative to the alveus (alv); scale bar 100 μm (representative pattern was observed in all animals used in the analyses, n = 5). c Representative trace of a single animal of the increase in ventral CA1 calcium-dependent activity during the interbout intervals (purple). d Average change in z-score for fluorescence over the course of an eating bout versus an interval (n = 5 animals)(p = 0.0341). e Foragingrelated spatial memory task apparatus (created in BioRender. Kanoski, S. (2025) https://BioRender.com/5vog18n). f Simple linear regression of the increase during interbout intervals predictive of subsequent performance in a separate foraging-related spatial memory task. g Diagram of the viral approach for 4OHT-inducible expression of green fluorescent protein (GFP) in ventral CA1 neurons active in a Fasted or Fed state, adapted from the Brain Maps 4.0 structure of the rat brain 76 . h Timeline for intraperitoneal (ip) injection of 4-hydroxitamoxifen (4OHT) under the Fasted, Fed or Coyote state. i Representative photomicrographs of the pyramidal layer of the ventral CA1 (CA1v(sp)) with GFP + cell bodies from neurons that were active in the Fasted, Fed or Coyote state, relative to the alveus (alv); scare bar 100 μm. j Quantification of ventral CA1 cell bodies labeled with GFP using the TRAP method under the Fasted (n = 5), Fed (n = 4) or Coyote (n = 5) state (p value for Group = 0.0130; p value for Fasted GFP vs. Fed GFP = 0.0120). Data are presented as mean ± SEM. For Fig. 1d, two-tailed paired t-test (n = 5). For Fig. 1j, one-way ANOVA, Tukey post hoc *p &lt; 0.05. No symbol indicates lack of significance.</figDesc><graphic coords="3,67.39,65.36,465.88,507.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | Ablation of ventral hippocampus meal-responsive neurons selectively impairs foraging-related spatial memory. a Diagram of viral approach for 4-hydroxytamoxifen (4OHT)-inducible Cre-dependent expression of diphteria toxin (dTA) (Fasted dTA and Fed dTA ) or green fluorescent protein (Control GFP ) in ventral CA1 neurons active in the Fasted or Fed state, adapted from the Brain Maps 4.0 structure of the rat brain 76 . b Diagram of Barnes maze apparatus for the foraging-related spatial memory task for the Control GFP vs Fasted dTA vs Fed dTA groups (created in BioRender. Kanoski, S. (2025) https://BioRender.com/5vog18n). c Diagram of Barnes maze apparatus for the escape-based spatial memory task for the Control GFP vs Fed dTA groups (created in BioRender. Kanoski, S. (2025) https:// BioRender.com/ani3u4u). d Average number of errors and e latency to find the food during training for the foraging-related spatial memory task for the Control GFP (n = 8) vs Fasted dTA (n = 9) vs Fed dTA (n = 10) groups. f Performance index during the probe for the foraging-related spatial memory task for the Control GFP (n = 8) vs Fasted dTA (n = 9) vs Fed dTA (n = 10) groups (p value for Group = 0.0009; p value for Control GFP vs. Fed dTA = 0.0239; p value for Fasted dTA vs. Fed dTA = 0.0011; p value for</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | Ventral hippocampus meal-responsive neurons project to the lateral hypothalamic area. a Left: Diagram of a coronal section of the nucleus accumbens (ACB), adapted from the Brain Maps 4.0 structure of the rat brain 76 . Middle: Representative photomicrographs of axonal green fluorescent protein (GFP) + expression in the ACB from ventral CA1 neurons active in the Fasted (Fasted GFP ) (n = 5) or Fed (Fed GFP )(n = 4) state, relative to the anterior commissure (ac); scale bar 100 μm. Right: Average number of GFP + pixels in the ACB. b Left: Diagram of a coronal section of the lateral septum (LS), adapted from the Brain Maps 4.0 structure of the rat brain 76 . Middle: Representative photomicrographs of axonal GFP + expression in the LS from ventral CA1 neurons active in the Fasted (Fasted GFP )(n = 5) or Fed (Fed GFP )(n = 4) state, relative to the lateral ventricle (lv); scale bar 100 μm. Right: Average number of GFP + pixels in the LS. c Left: Diagram of a coronal section of the lateral hypothalamic area (LHA), adapted from the Brain Maps 4.0 structure of the rat brain 76 . Middle: Representative photomicrographs of axonal GFP + expression in the LHA from ventral CA1 neurons active in the Fasted (Fasted GFP ) (n = 5) or Fed (Fed GFP )(n = 4) state, relative to the fornix (fx) and 3rd ventricle (3 v); scale bar 100 μm. Right: Average number of GFP + pixels in the LHA (p value = 0.0159). d Left: Representative photomicrograph of retrograde GFP viral expression in the LS, relative to the lv; scale bar 200 μm. Right: Representative photomicrograph of retrograde mCherry viral expression in the LHA, relative to the fx; scale bar 200 μm. e Average number of LS (GFP)(n = 4) and LHA (mCherry)(n = 4)projecting neurons labeled in the CA1v. f Average percentage of CA1v neurons sending axonal projections to both the LS (GFP)(n = 4) and LHA (mCherry)(n = 4). g Average percentage of LS (GFP)(n = 4) and LHA (mCherry)(n = 4)-projecting CA1v neurons expressing cFos in the Fed state (p value &lt; 0.0001). h Representative photomicrograph of fluorescent in situ hybridization for Fos (cyan) in LS (GFP) and LHA (mCherry)-projecting neurons of the CA1v, relative to the alveus (alv); scale bar 100 μm. Data are presented as mean ± SEM. For a-c and d-g, two-tailed unpaired ttest; *p &lt; 0.05, ****p &lt; 0.0001. No symbol indicates lack of significance.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 |</head><label>4</label><figDesc>Fig.4| Ventral hippocampus neurons projecting to the lateral hypothalamic area increase activity between eating bouts and promote foraging-related spatial memory. a Diagram of viral approach for expression of GCaMP7s in ventral CA1 neurons projecting to the lateral hypothalamic area and implantation of the optic fiber, adapted from the Brain Maps 4.0 structure of the rat brain<ref type="bibr" target="#b75">76</ref> . b Representative photomicrograph of GCaMP7s expression for placement validation of viral injections, relative to the alveus (alv); scale bar 100 μm (representative pattern was observed in all animals used in the analyses, n = 3). c Representative trace of a single animal of the increase in calcium-dependent activity during the interbout intervals (purple) in ventral hippocampus neurons projecting to the lateral hypothalamic area. d Average change in z-score for fluorescence over the course of an eating bout versus during an interbout interval (n = 3 animals)(p value = 0.0165). e Diagram of viral approach for expression of hM4Di receptors in ventral CA1 neurons projecting to the lateral hypothalamic area and administration of vehicle (VEH) or clozapine-N-oxyde (CNO) through a lateral ventricle (LV) cannula, adapted from the Brain Maps 4.0 structure of the rat brain<ref type="bibr" target="#b75">76</ref> . f Representative photomicrograph of mCherry expression for placement validation of viral injections, relative to the alveus (alv); scale bar 100 μm (representative pattern was observed in all animals used in the analyses, n = 10). g Average number of errors and h latency to find the food during training for the foraging-related spatial memory task in animals assigned to VEH (n = 6) or CNO (n = 4) groups. i Performance index during the probe for the foraging-related spatial memory task, 1 h following LV administration of VEH (n = 6) or CNO (n = 4)(Group comparison p value = 0.0024; p value for 1-sample t-test = 0.0014 for VEH group). Data are presented as mean ± SEM. For d, two-tailed paired t-test. For g-h, two-way ANOVA. For i, two-tailed unpaired t-test (n = 4-6/group); *p &lt; 0.05, **p &lt; 0.01. For i, one-sample t-test, different from chance set at 0.1667; ## p &lt; 0.01. No symbol indicates lack of significance.</figDesc><graphic coords="9,54.48,208.18,491.98,322.81" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 |</head><label>5</label><figDesc>Fig. 5 | Meal consumption alters the transcriptional profile of ventral hippocampus endothelial cells and CA1v excitatory neurons and engages 5HT2aR expressing cells. a Uniform manifold approximation and projection (UMAP) of the ventral hippocampus (HPCv) samples identifying 17 clusters. b Annotation of cellular subtypes with known makers of HPCv cellular subtypes. The size and color of dots are proportional to the percentage of cells expressing the gene (Pct. Exp) and the average expression levels of the gene (Avg. Exp.), respectively. The cluster numbers and colors are matched to that of the UMAP. c Volcano plot depicting the number of significant differential expression events induced by meal consumption (Wilcoxon rank sum test, bonferroni correction; p values adjusted for multiple testing). d Number of genes with meal consumption-altered increased (right) or decreased (left) expression per cluster. e Heatmaps of select genes enriched in Fos+ cells under a Fasted or Fed state.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 6 |</head><label>6</label><figDesc>Fig. 6 | Ventral hippocampus 5HT2aR expressing neurons are engaged by a meal, project to the lateral hypothalamic rea, and are functionally required for foraging-related spatial memory. a Representative photomicrograph of fluorescent in situ hybridization for Fos (red) and Htr2a (green) in the ventral CA1, relative to the alveus (alv); scale bar 100 μm. b Percentage of ventral CA1 Fos+ cells that co-express Htr2a in rats perfused under a Fasted (n = 3) or Fed state (n = 4)(p value = 0.0463). c Diagram of approach for ventral CA1 administration of vehicle (VEH) or the 5HT2aR antagonist M100907 (1 g/hemisphere), adapted from the Brain Maps 4.0 structure of the rat brain 76 . d Average number of errors and e latency to find food during the training for the foraging-related spatial memory task for animals assigned to group VEH (n = 9) or M100907 (n = 7). f Performance during the probe for the foraging-related spatial memory task, 5 min following ventral CA1 infusion of VEH (n = 9) or M100907 (n = 7)(Group comparison p value = 0.0453; p value for 1-sample t-test = 0.0064 for Group VEH). Data are presented as mean ± SEM. For b, f, two-tailed unpaired t-test. For d, e, two-way ANOVA; *p &lt; 0.05. For f, one-sample t-test, different from chance set at 0.1667; ## p &lt; 0.01. No symbol indicates lack of significance.</figDesc><graphic coords="10,62.14,62.99,353.56,245.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 7 |</head><label>7</label><figDesc>Fig. 7 | Blockade of ventral hippocampus to lateral hypothalamic area signaling or 5HT2aR signaling increases food intake by reducing temporal intervals between meals during spontaneous feeding. a Average 2 h chow intake (p = 0.0290), b meal size, c meal frequency and d inter-meal intervals following ventral CA1 administration of vehicle (VEH)(n = 6) or M100907 (n = 6)(p = 0.0171). e Average 6 h chow intake (p = 0.0052), f meal size, g meal frequency (p = 0.0010), and h inter-meal intervals following lateral ventricle administration of vehicle (VEH) (n = 7) or clozapine-N-oxide (CNO)(n = 7) (p = 0.0081) in rats expressing hM4Di receptors in ventral CA1 neurons projecting to the lateral hypothalamic area. Data are presented as mean ± SEM. Two-tailed paired t-test; *p &lt; 0.05, **p &lt; 0.01, ***p &lt; 0.001. No symbol indicates lack of significance.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><graphic coords="4,89.59,50.87,397.72,130.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><graphic coords="8,108.64,54.35,379.72,401.32" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature Communications | (2025) 16:4898</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>This work was supported by a <rs type="grantName">Quebec Research Funds Postdoctoral Fellowship</rs> (<rs type="grantNumber">315201</rs>) and an <rs type="grantName">Alzheimer's Association Research Fellowship</rs> to promote diversity (<rs type="grantNumber">AARFD-22-972811</rs>) to L.D.S., a <rs type="funder">National Science Foundation Graduate Research Fellowship</rs> to K.S.S. and <rs type="funder">National Institute of Diabetes and Digestive and Kidney Diseases</rs> grants: <rs type="grantNumber">DK105155</rs> to M.R.H. and <rs type="grantNumber">DK104897</rs> to <rs type="person">S.E.K. Clozapine-N-Oxide</rs> was kindly provided by the <rs type="funder">National Institute of Mental Health</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_VX99Rxd">
+					<idno type="grant-number">315201</idno>
+					<orgName type="grant-name">Quebec Research Funds Postdoctoral Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_F3Qqppe">
+					<idno type="grant-number">AARFD-22-972811</idno>
+					<orgName type="grant-name">Alzheimer&apos;s Association Research Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_tghjXHb">
+					<idno type="grant-number">DK105155</idno>
+				</org>
+				<org type="funding" xml:id="_kTws5dh">
+					<idno type="grant-number">DK104897</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>All data generated and analyzed for this manuscript are available from the corresponding author (SEK) upon request. The data are also available in the Open Science Framework Repository (DOI 10.17605/OSF.IO/ GX3NU) and the Gene Expression Omnibus (GSE295314). Source data are provided with this paper.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>B.C.R. and M.R.H. both receive research funding from Novo Nordisk and Boehringer Ingelheim that was not used in support of these studies. M.R.H. receives research funding from Eli Lilly &amp; Co., Gila Therapeutics, and Pfizer that was not used in support of these studies. All other authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>L.D.S. and S.E.K. conceived and performed the experiments and wrote the manuscript. C.G., L.T.L., K.S.S., A.E.K., S.X.G., I.D., A.G.B., M.E.K., J.J.R., A.I.W., A.H.G., O.M., and K.N.D. performed experiments. S.N.C., R.C.C., B.C.R., and M.R.H. performed experiments and provided expertise on experimental design. M.Y., G.d.L. and K.P.M. provided expertise on experimental design.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting summary</head><p>Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41467-025-59687-1">https://doi.org/10.1038/s41467-025-59687-1</ref>.</p><p>Correspondence and requests for materials should be addressed to Scott E. Kanoski.</p><p>Peer review information Nature Communications thanks the anonymous reviewer(s) for their contribution to the peer review of this work. A peer review file is available.</p><p>Reprints and permissions information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p><p>Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit <ref type="url" target="http://creativecommons.org/licenses/by-nc-nd/4.0/">http://  creativecommons.org/licenses/by-nc-nd/4.0/</ref>.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Memory and its role in appetite regulation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Higgs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Behav</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="67" to="72" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Episodic memory and appetite regulation in humans</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Brunstrom</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">50707</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Focusing on food during lunch enhances lunch memory and decreases later snack intake</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Higgs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Donohoe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appetite</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page" from="202" to="206" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Feeling happy and thinking about food. Counteractive effects of mood and memory on food consumption</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Collins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Stafford</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appetite</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="107" to="112" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Memory and eating: a bidirectional relationship implicated in obesity</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Parent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Higgs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Cheke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Kanoski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci. Biobehav Rev</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page" from="110" to="129" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Memory for recent eating and its influence on subsequent food intake</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Higgs</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Appetite</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="159" to="166" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Hippocampus contributions to food intake control: mnemonic, neuroanatomical, and endocrine mechanisms</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Kanoski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Grill</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="page" from="748" to="756" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">An orexigenic subnetwork within the human hippocampus</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A N</forename><surname>Barbosa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">621</biblScope>
+			<biblScope unit="page" from="381" to="388" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Hippocampal leptin signaling reduces food intake and modulates food-related memory processing</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Kanoski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="1859" to="1870" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Ghrelin signaling in the ventral hippocampus stimulates learned and motivational aspects of feeding via PI3K-Akt signaling</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Kanoski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Fortin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Ricks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Grill</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">73</biblScope>
+			<biblScope unit="page" from="915" to="923" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Hippocampus ghrelin signaling mediates appetite through lateral hypothalamic orexin pathways</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hsu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">11190</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Hippocampal GLP-1 receptors influence food intake, meal size, and effort-based responding for food through volume transmission</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hsu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Hahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">R</forename><surname>Konanur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Kanoski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="327" to="337" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Hypothalamus-hippocampus circuitry regulates impulsivity via melanin-concentrating hormone</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Noble</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">4923</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Ghrelin and orexin interact to increase meal size through a descending hippocampus to hindbrain signaling pathway</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Suarez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Cortella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Noble</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Kanoski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="1001" to="1011" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Hannapel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Henderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Nalloor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vazdarjanova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Parent</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Ventral hippocampal neurons inhibit postprandial energy intake</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="274" to="284" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<monogr>
+		<title level="m" type="main">Postmeal optogenetic inhibition of dorsal or ventral hippocampal pyramidal neurons increases future intake</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hannapel</surname></persName>
+		</author>
+		<idno>ENEURO.0457-18.2018</idno>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">6</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Memory engram storage and retrieval</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pignatelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Ryan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="101" to="109" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Memory engrams: recalling the past and imagining the future</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Josselyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">367</biblScope>
+			<biblScope unit="page">4325</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Synaptic plasticity associated with a memory engram in the basolateral amygdala</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nonaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="9305" to="9309" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Competition between engrams influences fear memory formation and recall</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Rashid</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">353</biblScope>
+			<biblScope unit="page" from="3" to="387" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Amygdala reward neurons form and store fear extinction memory</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="1077" to="1093" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of a hippocampal engram activates fear memory recall</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">484</biblScope>
+			<biblScope unit="page" from="381" to="385" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Creating a false memory in the hippocampus</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">341</biblScope>
+			<biblScope unit="page" from="387" to="391" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Artificially enhancing and suppressing hippocampus-mediated memories</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page">4</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Negative memory engrams in the hippocampus enhance the susceptibility to chronic social defeat stress</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="7576" to="7590" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Hippocampal-amygdala memory circuits govern experience-dependent observational fear</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Terranova</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page">13</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">A ventral CA1 to nucleus accumbens core engram circuit mediates conditioned place preference for cocaine</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<date type="published" when="1986">1986-1999 (2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Bidirectional switch of the valence associated with a hippocampal contextual memory engram</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Redondo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">513</biblScope>
+			<biblScope unit="page" from="426" to="430" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Hippocampal cells segregate positive and negative engrams</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shpokayte</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Commun. Biol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="1" to="15" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Ventral CA1 neurons store social memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Okuyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kitamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Itohara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">353</biblScope>
+			<biblScope unit="page" from="1536" to="1541" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Ventral hippocampus-lateral septum circuitry promotes foraging-related memory</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Décarie-Spain</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page">111402</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Anxiety cells in a hippocampal-hypothalamic circuit</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Jimenez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="670" to="683" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Activation of ventral CA1 hippocampal neurons projecting to the lateral septum during feeding</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kosugi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="294" to="304" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">An excitatory ventral hippocampus to lateral septum circuit that suppresses feeding</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sweeney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Serotoninmediated inhibition of ventral hippocampus is required for sustained goal-directed behavior</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Yoshida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">F</forename><surname>Tanaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="770" to="777" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Hippocampal neurons inhibit meal onset</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">O</forename><surname>Henderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">P</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Parent</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="100" to="107" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Hippocampal input to the nucleus accumbens shell enhances food palatability</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Mendoza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Lafferty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lacroix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Britt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="597" to="608" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">A hippocampus to prefrontal cortex neural pathway inhibits food motivation through glucagon-like peptide-1 signaling</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Hsu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="1555" to="1565" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Overlapping brain circuits for homeostatic and hedonic feeding</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Rossi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Stuber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Metab</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="42" to="56" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Ghrelin controls hippocampal spine synapse density and memory performance</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Diano</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="381" to="388" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Internal-state-dependent control of feeding behavior via hippocampal ghrelin signaling</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W S</forename><surname>Wee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="288" to="305" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Serotonergic modulation of the activity of GLP-1 producing neurons in the nucleus of the solitary tract in mouse</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Holt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">J</forename><surname>Llewellyn-Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Reimann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Gribble</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Trapp</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Metab</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="909" to="921" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Nucleus of the solitary tract serotonin 5-HT2C receptors modulate food intake</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>D'agostino</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Metab</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="619" to="630" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Hypophagia induced by hindbrain serotonin is mediated through central GLP-1 signaling and involves 5-HT2C and 5-HT3 receptor activation</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Leon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="1742" to="1751" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Polymorphism of the 5-HT2A receptor gene and food intakes in children and adolescents: the Stanislas Family Study</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Herbeth</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Clin. Nutr</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="467" to="470" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Human food preferences are associated with a 5-HT2A serotonergic receptor polymorphism [2]</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Prado-Lima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">B M</forename><surname>Cruz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H A</forename><surname>Schwanke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Netto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Licinio</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="889" to="891" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Central amygdala circuits modulate food consumption through a positive-valence mechanism</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Douglass</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="1384" to="1394" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Transcriptomics reveals amygdala neuron regulation by fasting and ghrelin thereby promoting feeding</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Peters</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Adv</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">6521</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Genetic variation of the serotonin 2a receptor affects hippocampal novelty processing in humans</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">H</forename><surname>Schott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS One</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="1" to="6" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Fine-mapping at the HTR2A locus reveals multiple episodic memory-related variants</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Sigmund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Vogler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Huynh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J F</forename><surname>De Quervain</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Papassotiropoulos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="239" to="242" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Variations in 5-HT2A influence spatial cognitive abilities and working memory</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Gong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Can. J. Neurol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="303" to="308" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Role of medial prefrontal cortex serotonin 2A receptors in the control of retrieval of recognition memory in rats</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bekinschtein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Renner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Gonzalez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Weisstaub</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="15716" to="15725" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Stimulation of serotonin 2A receptors facilitates consolidation and extinction of fear memory in C57BL/6J mice</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Stackman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropharmacology</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="page" from="403" to="413" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Activation of serotonin2A receptors in the medial septum-diagonal band of Broca complex enhanced working memory in the hemiparkinsonian rats</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">B</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropharmacology</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="23" to="33" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Examination of the hippocampal contribution to serotonin 5-HT2A receptor-mediated facilitation of object memory in C57BL/6J mice</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropharmacology</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="332" to="340" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">5-HT2a receptor in mPFC influences contextguided reconsolidation of object memory in perirhinal cortex</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Morici</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="1" to="23" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Serotonin type 2a receptor in the prefrontal cortex controls perirhinal cortex excitability during object recognition memory recall</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Morici</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">497</biblScope>
+			<biblScope unit="page" from="196" to="205" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Trait sensitivity to negative feedback in rats is associated with increased expression of serotonin 5-HT2A receptors in the ventral hippocampus</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Surowka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Noworyta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Smaga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Filip</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rygula</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Mol. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">1092864</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Serotonin receptors in hippocampus</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Berumen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rodríguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Miledi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>García-Alcocer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. World J</title>
+		<imprint>
+			<biblScope unit="page">823493</biblScope>
+			<date type="published" when="2012">2012. 2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">A PHA-L analysis of ascending projections of the dorsal raphe nucleus in the rat</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Vertes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">313</biblScope>
+			<biblScope unit="page" from="643" to="668" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Evaluation of food intake and Fos expression in serotonergic neurons of raphe nuclei after intracerebroventricular injection of adrenaline in free-feeding rats</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Flores</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">1678</biblScope>
+			<biblScope unit="page" from="153" to="163" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Serotonin neurons in the dorsal raphe nucleus encode reward signals</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="1" to="15" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Food intake recruits orosensory and postingestive dopaminergic circuits to affect eating desire in humans</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Thanarajah</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Metab</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page">4</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">A role of Drd2 hippocampal neurons in contextdependent food intake</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Azevedo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page" from="873" to="886" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">What causes humans to begin and end a meal? A role for memory for what has been eaten, as evidenced by a study of multiple meal eating in amnesic patients</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rozin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moscovitch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Rajaram</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="392" to="396" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Separate gut-brain circuits for fat and sugar reinforcement combine to promote overeating</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mcdougle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Metab</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="393" to="407" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Hypothalamic detection of macronutrients via multiple gut-brain pathways</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Goldstein</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Metab</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="676" to="687" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Hypothalamic melanin-concentrating hormone neurons integrate food-motivated appetitive and consummatory processes in rats</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Subramanian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="1" to="14" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">A mesoscale connectome of the mouse brain</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Oh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">508</biblScope>
+			<biblScope unit="page">207</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Prefrontal cortex neuronal ensembles encoding fear drive fear expression during long-term memory retrieval</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Giannotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Heinsbroek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Yue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Deisseroth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Peters</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">10709</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Glucoreceptors controlling feeding and blood glucose: location in the hindbrain</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Ritter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Slusser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Stone</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">213</biblScope>
+			<biblScope unit="page" from="451" to="452" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Single nuclei RNA sequencing of the rat AP and NTS following GDF15 treatment</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Reiner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Metab</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page">101422</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Single nucleus transcriptomic analysis of rat nucleus accumbens reveals cell type-specific patterns of gene expression associated with volitional morphine intake</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Reiner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Transl. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">GIP receptor agonism blocks chemotherapyinduced nausea and vomiting</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Borner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Metab</title>
+		<imprint>
+			<biblScope unit="volume">73</biblScope>
+			<biblScope unit="page">101743</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Meal pattern analysis of diet-induced obesity in susceptible and resistant rats</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Farley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Cook</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Spar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Austin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Kowalski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Obes. Res</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="845" to="851" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Brain maps 4.0-structure of the rat brain: an open access atlas with global nervous system nomenclature ontology and flatmaps</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Swanson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">526</biblScope>
+			<biblScope unit="page" from="935" to="943" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,357 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="brb371570" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Brain Behav</journal-id><journal-id journal-id-type="iso-abbrev">Brain Behav</journal-id><journal-id journal-id-type="pmc-domain-id">1650</journal-id><journal-id journal-id-type="pmc-domain">brb</journal-id><journal-id journal-id-type="nlm-id">101570837</journal-id><journal-id journal-id-type="publisher-id">BRB3</journal-id><journal-title-group><journal-title>Brain and Behavior</journal-title></journal-title-group><issn pub-type="epub">2162-3279</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13344893</article-id><article-id pub-id-type="pmcid-ver">PMC13344893.1</article-id><article-id pub-id-type="pmcaid">13344893</article-id><article-id pub-id-type="pmcaiid">13344893</article-id><article-id pub-id-type="pmid">42418454</article-id><article-id pub-id-type="doi">10.1002/brb3.71570</article-id><article-id pub-id-type="publisher-id">BRB371570</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>The Hippocampus Links Episodic Memory and Bodily Awareness</article-title></title-group><contrib-group><contrib id="brb371570-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Bréchet</surname><given-names initials="L">Lucie</given-names></name><xref rid="brb371570-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>lucie.brechet@unige.ch</email></address></contrib><contrib id="brb371570-cr-0002" contrib-type="author"><name name-style="western"><surname>Toussas</surname><given-names initials="K">Konstantin</given-names></name><xref rid="brb371570-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="brb371570-cr-0003" contrib-type="author"><name name-style="western"><surname>Marie</surname><given-names initials="D">Damien</given-names></name><xref rid="brb371570-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="brb371570-cr-0004" contrib-type="author"><name name-style="western"><surname>Unschuld</surname><given-names initials="PG">Paul G.</given-names></name><xref rid="brb371570-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="brb371570-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="brb371570-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Clinical Neurosciences</named-content>
+<institution>University of Geneva</institution>
+<city>Geneva</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="brb371570-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Center For Biomedical Imaging, Cognitive and Affective Neuroimaging Section</named-content>
+<institution>University of Geneva</institution>
+<city>Geneva</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="brb371570-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Geriatric Psychiatry Service</named-content>
+<institution>University Hospitals of Geneva (HUG)</institution>
+<city>Thônex</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="brb371570-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychiatry</named-content>
+<institution>University of Geneva</institution>
+<city>Geneva</city>
+<country country="CH">Switzerland</country>
+</aff><pub-date pub-type="epub"><day>08</day><month>7</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>7</month><year>2026</year></pub-date><volume>16</volume><issue seq="90">7</issue><issue-id pub-id-type="pmc-issue-id">516980</issue-id><issue-id pub-id-type="doi">10.1002/brb3.v16.7</issue-id><elocation-id>e71570</elocation-id><history><date date-type="rev-recd"><day>15</day><month>5</month><year>2026</year></date><date date-type="received"><day>15</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>13</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>08</day><month>07</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>09</day><month>07</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-07-09 13:25:17.930"><day>09</day><month>07</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Brain and Behavior</italic> published by Wiley Periodicals LLC.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="BRB3-16-e71570.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:BRB3-16-e71570.pdf"/><abstract><title>ABSTRACT</title><sec id="brb371570-sec-0010"><title>Purpose</title><p>Episodic autobiographical memory does not occur in isolation from the body: every remembered event was once encoded from a first‐person perspective. Yet whether the hippocampus, long recognized as the canonical substrate of memory, also underpins the embodied self has remained unknown.</p></sec><sec id="brb371570-sec-0020"><title>Method</title><p>We combined structural T1‐weighted MRI with behavioral assessments of episodic memory (Logical Memory delayed recall) and bodily awareness (ARSQ 2.0 Somatic Awareness subscale) in patients with mild cognitive impairment (MCI) and healthy comparison groups to test whether hippocampal volume predicts both outcomes.</p></sec><sec id="brb371570-sec-0030"><title>Finding</title><p>We show that hippocampal volume predicts not only episodic memory performance but also bodily awareness in patients with MCI. Hippocampal volume explained substantial variance in both domains, whereas a control region did not, underscoring regional specificity. This effect was paralleled by a reduction of hippocampal volume in MCI patients compared to older and younger adults. Notably, both high‐ and low‐cognition older adults showed larger volumes than in MCI.</p></sec><sec id="brb371570-sec-0040"><title>Conclusion</title><p>These findings provide the first structural evidence that hippocampal atrophy is associated with reductions in both remembering and embodiment, positioning the hippocampus as a key node linking memory and bodily selfhood. Beyond revealing a novel dimension of hippocampal vulnerability, this work suggests translational opportunities. These findings open the possibility that bodily awareness may prove useful as an early marker in future longitudinal studies of Alzheimer's disease.</p></sec></abstract><abstract id="brb371570-abs-0001" abstract-type="graphical"><p>Hippocampal volume predicts both memory and bodily awareness in patients with mild cognitive impairment. This structural link positions the hippocampus as a key node connecting memory and the embodied self, with implications for early detection of Alzheimer's disease.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="BRB3-16-e71570-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="brb371570-kwd-0001">autonoetic consciousness</kwd><kwd id="brb371570-kwd-0002">bodily self‐consciousness</kwd><kwd id="brb371570-kwd-0003">episodic memory</kwd><kwd id="brb371570-kwd-0004">hippocampus</kwd><kwd id="brb371570-kwd-0005">mild cognitive impairment</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Dementia Research Switzerland– Synapsis Foundation</institution></institution-wrap>
+</funding-source><award-id>2024‐CAD03</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Swiss National Science Foundation</institution><institution-id institution-id-type="doi">10.13039/501100001711</institution-id></institution-wrap>
+</funding-source><award-id>PZ00P1_208686</award-id></award-group></funding-group><counts><fig-count count="4"/><table-count count="1"/><page-count count="7"/><word-count count="4898"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.3 mode:remove_FC converted:08.07.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="brb371570-sec-0050"><label>1</label><title>Introduction</title><p>Episodic memory is inherently embodied: every remembered event was once encoded from within one's own body. Bodily self‐consciousness (BSC), the multisensory integration of signals that grounds the sense of being a self in a body (Blanke <xref rid="brb371570-bib-0004" ref-type="bibr">2012</xref>), critically shapes how memories are formed and recalled. Experimental manipulations show that encoding events from a first‐person bodily perspective enhances later recall compared to disembodied or third‐person perspectives (Bréchet et al. <xref rid="brb371570-bib-0007" ref-type="bibr">2020</xref>; Iriye and Ehrsson <xref rid="brb371570-bib-0014" ref-type="bibr">2022</xref>; Bréchet et al. <xref rid="brb371570-bib-0008" ref-type="bibr">2019</xref>; Bergouignan et al. <xref rid="brb371570-bib-0003" ref-type="bibr">2014</xref>). These findings suggest that the bodily self constitutes a core dimension of episodic remembering rather than merely providing contextual cues. Beyond multisensory exteroceptive cues, ongoing cardiac and respiratory interoceptive rhythms shape early awareness‐related brain activity, indicating that bodily signals can gate access to conscious perception (Leupin and Britz <xref rid="brb371570-bib-0018" ref-type="bibr">2024</xref>).</p><p>Converging evidence suggests that the hippocampus serves as a hub for this body‐memory interaction. Hippocampal activity and connectivity track the degree of embodiment (used here broadly to denote the role of the body in shaping memory and self‐experience; see also Bréchet <xref rid="brb371570-bib-0005" ref-type="bibr">2022</xref>) during encoding and retrieval (Iriye et al. <xref rid="brb371570-bib-0013" ref-type="bibr">2024</xref>; Gauthier et al. <xref rid="brb371570-bib-0012" ref-type="bibr">2020</xref>; Meyer et al. <xref rid="brb371570-bib-0021" ref-type="bibr">2024</xref>). The hippocampal‐parietal network has been implicated in both BSC and episodic autobiographical memory (Bréchet et al. <xref rid="brb371570-bib-0006" ref-type="bibr">2018</xref>; Iriye and St Jacques <xref rid="brb371570-bib-0016" ref-type="bibr">2025</xref>).</p><p>Crucially, recent clinical evidence provides causal support for this finding. A single‐case study (Meyer et al. <xref rid="brb371570-bib-0020" ref-type="bibr">2025</xref>) described an amnesic patient with bilateral hippocampal atrophy who exhibited profound deficits in episodic autobiographical memory specifically tied to impaired embodiment at encoding. Strikingly, the usual memory benefit of first‐person embodiment was reversed: the patient recalled more vividly under disembodied conditions. Connectivity analyses revealed disrupted hippocampal‐parietal interactions, underscoring the necessity of hippocampal integrity for enhancing memory and the bodily self.</p><p>Together, these findings highlight the hippocampus as a hub linking BSC with episodic memory, enabling the autonoetic re‐experiencing of past events as one's own. Yet despite converging behavioral and neuroimaging evidence, the structural basis of this link remains unknown. Mild cognitive impairment (MCI) offers a unique model: while hippocampal atrophy and memory decline are well‐documented, potential disruptions in bodily awareness (operationalized as self‐reported awareness of interoceptive bodily signals) have not been tested. Here, we combined behavioral testing with structural neuroimaging in MCI and healthy comparison groups. We hypothesized that hippocampal volume would predict both episodic memory and bodily awareness, reflecting a shared structural substrate. By extending prior experimental findings to the prodromal stage of Alzheimer's disease, our study probes whether hippocampal atrophy is associated with alterations not only in memory but also in the embodied self—the experience of the self as grounded in and shaped by the body.</p></sec><sec id="brb371570-sec-0060"><label>2</label><title>Methods</title><p>We combined behavioral testing with structural neuroimaging to investigate whether hippocampal volume is linked to episodic memory and bodily awareness in MCI. Participants underwent high‐resolution T1‐weighted MRI and behavioral assessments. Structural analyses included hippocampal volume regressions with behavioral measures, group‐level comparisons across age and cognitive status, and whole‐brain voxel‐based morphometry (VBM) analysis.</p><sec id="brb371570-sec-0070"><label>2.1</label><title>Participants</title><p>A total of 148 individuals were enrolled in this study: 58 healthy young adults (HY) (32 female, mean age = 25.79 ± 4.17 years), 58 healthy older adults (HO) (33 female, mean age = 71.31 ± 8.04 years), and 32 MCI patients (13 females, mean age = 71.53 ± 6.17 years). Of these, 25 had complete behavioral data for both measures and were included in the regression analyses; the remaining seven were excluded because they had missing scores on at least one measure. All participants reported no history of psychiatric or neurological illness other than MCI. Patients were recruited at the Memory Clinic of Geneva University Hospitals and diagnosed by qualified neurologists. Inclusion and exclusion criteria were based on established clinical standards and are described in detail elsewhere (Tarailis et al. <xref rid="brb371570-bib-0025" ref-type="bibr">2025</xref>). All participants provided written informed consent in accordance with the Declaration of Helsinki, and the study protocol was approved by the Cantonal Ethical Committee of Geneva (CCER; approval number: 2021‐01388).</p></sec><sec id="brb371570-sec-0080"><label>2.2</label><title>Behavioral Measures</title><p>A comprehensive neuropsychological battery was administered to all MCI patients, as detailed elsewhere (Tarailis et al. <xref rid="brb371570-bib-0025" ref-type="bibr">2025</xref>). For the present study, two measures were selected from this battery. Episodic memory was assessed by the delayed recall score from the Logical Memory Story B test, which was chosen as a sensitive marker of hippocampal‐dependent long‐term memory. Bodily awareness was assessed with the Amsterdam Resting‐State Questionnaire (ARSQ, version 2.0) (Diaz et al. <xref rid="brb371570-bib-0011" ref-type="bibr">2014</xref>). The ARSQ 2.0 encompasses 10 dimensions of resting‐state experience—somatic awareness, self, sleepiness, comfort, health concern, discontinuity of mind, theory of mind, planning, visual thought, and verbal thought (see Table <xref rid="brb371570-supinfo-0001" ref-type="">S1</xref>). In line with our a priori hypothesis focusing on BSC, analyses were limited to the Somatic Awareness subscale, as it is the only dimension directly capturing interoceptive and bodily self‐referential experience. The three items of this subscale are “I was conscious of my body,” “I thought about my heartbeat,” and “I thought about my breathing.” Internal consistency of the three somatic awareness items was <italic toggle="yes">α</italic> = 0.53 (<italic toggle="yes">N</italic> = 31; inter‐item <italic toggle="yes">r</italic> = 0.21–0.40), consistent with a multidimensional instrument sampling distinct facets of interoceptive experience. We note that this level of internal consistency reflects the heterogeneity of the somatic‐awareness construct and may limit direct comparability with more homogeneous psychometric scales. The specificity of this subscale's association with hippocampal volume, which was confirmed against all other ARSQ 2.0 dimensions, nonetheless provides empirical support for its construct validity in the present sample. These measures were then entered into regression analyses with hippocampal volume as the predictor. Global cognitive status was assessed in all participants using the Montreal Cognitive Assessment (MoCA) (Nasreddine et al. <xref rid="brb371570-bib-0023" ref-type="bibr">2005</xref>). MoCA scores were used to stratify the HO group into high‐ and low‐performing subgroups (cutoff = 26).</p></sec><sec id="brb371570-sec-0090"><label>2.3</label><title>MRI Data Acquisition</title><p>Structural MRI data were acquired at Campus Biotech (Geneva) using a 3T Siemens Magnetom PRISMA scanner (Siemens Healthineers, Erlangen, Germany). High‐resolution T1‐weighted images were obtained with a 3D magnetization‐prepared rapid gradient‐echo (MPRAGE) sequence using the following parameters: TR = 2300 ms, TE = 2.25 ms, TI = 900 ms, voxel size = 1 × 1 × 1 mm<sup>3</sup>, field of view = 256 mm, slice thickness = 1 mm, 208 slices, and flip angle = 8°.</p></sec><sec id="brb371570-sec-0100"><label>2.4</label><title>Associations Between Hippocampal Volume and Behavior</title><p>We used multivariate linear regression to test whether hippocampal volume predicted episodic memory and bodily awareness. Hippocampal volume values (derived from the neuromorphometrics atlas [Mangesius et al. <xref rid="brb371570-bib-0019" ref-type="bibr">2022</xref>]) were first residualized for age and total intracranial volume (TIV) using linear regression. The resulting residuals were used as predictor variables in subsequent analyses. Analyses were conducted in SPSS (Version 29, IBM Corp.) using the general linear model (GLM) procedure, with hippocampal residuals entered as the predictor and the two behavioral measures entered simultaneously as dependent variables. The overall model fit was evaluated using Wilks’ lambda, which provides a multivariate test of whether hippocampal volume significantly predicts the combined outcomes. When the multivariate effect was significant, we conducted follow‐up univariate regressions to examine the contribution of hippocampal volume to each outcome separately. For each test, we report the F statistic, degrees of freedom, and <italic toggle="yes">p</italic>‐value. To estimate the magnitude of the effects, we calculated partial <italic toggle="yes">η</italic>
+<sup>2</sup>, which represents the proportion of variance in the dependent variable uniquely explained by hippocampal volume after accounting for error variance. Following conventional benchmarks (Cohen <xref rid="brb371570-bib-0010" ref-type="bibr">1988</xref>), partial <italic toggle="yes">η</italic>
+<sup>2</sup> values of 0.01, 0.06, and 0.14 are considered small, medium, and large, respectively.</p></sec><sec id="brb371570-sec-0110"><label>2.5</label><title>Group Comparisons of Hippocampal Volume</title><p>To assess structural differences across groups, we extracted bilateral hippocampal volumes (left + right) and conducted one‐way ANOVAs. For the comparison among HY, HO, and patients with MCI, hippocampal volumes were residualized for TIV before analysis. To examine heterogeneity within the HO group, participants were additionally stratified by MoCA scores (high vs. low); in this comparison (HO‐high, HO‐low, and MCI), hippocampal volumes were residualized for both age and TIV. Significant main effects were followed by Bonferroni‐corrected post hoc tests. All tests were two‐tailed with <italic toggle="yes">α</italic> = 0.05, effect sizes are reported as <italic toggle="yes">η</italic>
+<sup>2</sup>, and results are visualized as bar plots with individual data points.</p></sec><sec id="brb371570-sec-0120"><label>2.6</label><title>Whole‐Brain Gray Matter (GM) Analyses</title><p>To complement the region‐of‐interest analyses of hippocampal volume, we performed whole‐brain voxel‐wise comparisons of GM volume. Structural MRI data were preprocessed in MATLAB (MathWorks, Natick, MA; version 2023a) using SPM12 (Wellcome Centre for Human Neuroimaging, London, UK) in combination with the CAT12 toolbox (version 12.8.2), following the VBM protocol described in (Ashburner and Friston <xref rid="brb371570-bib-0001" ref-type="bibr">2000</xref>). Preprocessing included denoising with a spatially adaptive non‐local means filter, segmentation into GM, white matter (WM), and cerebrospinal fluid (CSF), and estimation of TIV (TIV = GM + WM + CSF). Segmented images were normalized to Montreal Neurological Institute (MNI) space using DARTEL at 1 mm isotropic resolution, modulated to preserve volumetric information, and smoothed with an 8 mm full‐width at half maximum (FWHM) Gaussian kernel.</p><p>Voxel‐wise analyses were conducted using SPM12 GLMs to compare patients with MCI and HO. Two‐sample, two‐tailed <italic toggle="yes">t</italic>‐tests were used, with age and TIV included as covariates. Statistical maps were thresholded at <italic toggle="yes">p</italic> &lt; 0.05, family‐wise error (FWE) corrected, with a cluster extent of <italic toggle="yes">k</italic> = 80 voxels. Significant clusters were localized with the Automated Anatomical Labeling Atlas 3 (AAL3) (Rolls et al. <xref rid="brb371570-bib-0024" ref-type="bibr">2020</xref>).</p></sec></sec><sec id="brb371570-sec-0130"><label>3</label><title>Results</title><sec id="brb371570-sec-0140"><label>3.1</label><title>Hippocampal Volume Predicts Memory and Bodily Awareness</title><p>A multivariate regression analysis revealed that age‐ and TIV‐residualized hippocampal volume significantly predicted the combined outcomes of memory and bodily awareness in MCI patients, with Wilks’ <italic toggle="yes">Λ</italic> = 0.61, <italic toggle="yes">F</italic>(2, 22) = 7.00, <italic toggle="yes">p</italic> = 0.004, and partial <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.389. Follow‐up univariate tests revealed that hippocampal volume was a significant predictor of memory performance, <italic toggle="yes">F</italic>(1, 23) = 12.56, <italic toggle="yes">p</italic> = 0.002, partial <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.353 (Figure <xref rid="brb371570-fig-0001" ref-type="fig">1A</xref>), as well as bodily awareness, <italic toggle="yes">F</italic>(1, 23) = 4.60, <italic toggle="yes">p</italic> = 0.043, partial <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.167 (Figure <xref rid="brb371570-fig-0001" ref-type="fig">1B</xref>). To further test the specificity of these associations, we ran an exploratory multivariate regression including hippocampal volume as the predictor and all 10 ARSQ 2.0 subscales simultaneously as dependent variables. The overall multivariate effect was significant (Wilks’ <italic toggle="yes">Λ</italic> = 0.235, <italic toggle="yes">F</italic>(11, 13) = 3.25, <italic toggle="yes">p</italic> = 0.012); however, univariate follow‐up tests confirmed that significant associations were confined to episodic memory and somatic awareness, with no other ARSQ 2.0 subscale reaching significance (all <italic toggle="yes">F</italic>(1, 23) &lt; 3.43, all <italic toggle="yes">p</italic> &gt; 0.07; see Table <xref rid="brb371570-supinfo-0001" ref-type="">S2</xref>). These results confirm that the hippocampal association is specific to interoceptive bodily awareness and does not extend to other dimensions of resting‐state experience. A smaller hippocampal volume was associated with reduced memory performance and diminished bodily awareness. To test the specificity of this effect, we repeated the analysis using occipital cortex volume as the predictor. These results were not significant, Wilks’ <italic toggle="yes">Λ</italic> = 0.87, <italic toggle="yes">F</italic>(2, 22) = 1.52, <italic toggle="yes">p</italic> = 0.24, confirming the regional specificity of the hippocampal effect. All reported effects were large by these benchmarks, indicating that hippocampal volume accounts for a substantial proportion of variance in both behavioral outcomes and group differences in brain structure.</p><fig position="float" fig-type="FIGURE" id="brb371570-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Associations between hippocampal volume and behavioral outcomes in MCI patients (<italic toggle="yes">N</italic> = 25). Scatterplots showing significant positive relationships between age‐ and TIV‐residualized hippocampal volume (<italic toggle="yes">x</italic>‐axis) and (A) episodic memory scores (delayed recall, Logical Memory Story B) and (B) bodily awareness scores (ARSQ 2.0 Somatic awareness subscale). Each point represents one MCI participant, with regression lines and 95% confidence intervals shown. Univariate follow‐up tests revealed significant associations for both memory (<italic toggle="yes">F</italic>(1, 23) = 12.56, <italic toggle="yes">p</italic> = 0.002, partial <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.353) and bodily awareness (<italic toggle="yes">F</italic>(1, 23) = 4.60, <italic toggle="yes">p</italic> = 0.043, partial <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.167), derived from a multivariate regression (Wilks' <italic toggle="yes">Λ</italic> = 0.61, <italic toggle="yes">F</italic>(2, 22) = 7.00, <italic toggle="yes">p</italic> = 0.004, partial <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.389).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="BRB3-16-e71570-g001.jpg"/></fig></sec><sec id="brb371570-sec-0150"><label>3.2</label><title>Hippocampal Volume Declines With Age and Cognitive Status</title><p>We examined group differences in hippocampal volume to investigate whether the relationship between hippocampal structure, memory, and bodily awareness is mediated by underlying structural integrity. Hippocampal atrophy was evaluated with a region‐of‐interest analysis comparing HY, HO, and patients with MCI. A one‐way ANOVA on TIV‐residualized hippocampal volume revealed a significant group effect, <italic toggle="yes">F</italic>(2, 145) = 53.01, <italic toggle="yes">p</italic> &lt; 0.001, <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.422. Post hoc comparisons showed that HY exhibited significantly larger hippocampal volumes than both HO (<italic toggle="yes">p</italic> &lt; 0.001) and MCI patients (<italic toggle="yes">p</italic> &lt; 0.001), and HO volumes were significantly greater than those of MCI (<italic toggle="yes">p </italic>&lt; 0.001) (Figure <xref rid="brb371570-fig-0002" ref-type="fig">2A</xref>). This finding indicates that healthy older individuals already show diminished hippocampal volume compared to HY. To further examine the heterogeneity within the HO group, participants were stratified into high and low cognitive performers based on MoCA scores. A one‐way ANOVA on age‐ and TIV‐residualized hippocampal volume indicated significant group differences, F(2, 87) = 13.95, p &lt; 0.001, <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.243. Post hoc tests showed that MCI patients had significantly lower hippocampal volumes than both high‐performing HO (p &lt; 0.001) and low‐performing HO (p = 0.002). Although the difference between high‐ and low‐performing HO participants was not significant, the low‐performing subgroup showed a tendency toward reduced hippocampal volume (Figure <xref rid="brb371570-fig-0002" ref-type="fig">2B</xref>). This exploratory pattern should be interpreted with caution; longitudinal studies with larger samples will be needed to determine whether it reflects subtle atrophy accompanying early cognitive variability within the normal range. Together, these findings demonstrate that hippocampal volume tracks age‐related decline and may also reflect cognitive variability within the healthy older population.</p><fig position="float" fig-type="FIGURE" id="brb371570-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Hippocampal volume differences across groups. Violin plots with individual data points showing group differences in hippocampal volume. Within each violin, the dashed line indicates the median and the dotted lines the interquartile range (25th and 75th percentiles). (A) Hippocampal volume declined significantly across healthy young adults (HY, <italic toggle="yes">N</italic> = 58), healthy older adults (HO, <italic toggle="yes">N</italic> = 58), and patients with mild cognitive impairment (MCI, <italic toggle="yes">N</italic> = 32), with the lowest volumes observed in the MCI group. One‐way ANOVA: <italic toggle="yes">F</italic> (2, 145) =  53.01, <italic toggle="yes">p</italic> &lt; 0.001, <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.422. Bonferroni‐corrected post hoc tests showed that HY had significantly larger volumes than both HO (<italic toggle="yes">p</italic> &lt; .001) and MCI (<italic toggle="yes">p</italic> &lt; .001), and HO volumes were significantly greater than MCI (<italic toggle="yes">p</italic> &lt; .001). (B) Stratification of HO participants by MoCA scores into high‐ and low‐performing subgroups. One‐way ANOVA: <italic toggle="yes">F</italic> (2, 87) = 13.95, <italic toggle="yes">p</italic> &lt; 0.001, <italic toggle="yes">η</italic>
+<sup>2</sup> = 0.243. Bonferroni‐corrected post hoc tests showed that MCI patients had significantly lower hippocampal volumes than those in both HO‐high (<italic toggle="yes">p</italic> &lt; 0.001) and HO‐low (<italic toggle="yes">p</italic> = 0.002) groups. The difference between HO‐high and HO‐low was not significant (exploratory). Asterisks indicate Bonferroni‐corrected post hoc significance: * *<italic toggle="yes">p</italic> &lt;.01, * * *<italic toggle="yes">p</italic> &lt;.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="BRB3-16-e71570-g003.jpg"/></fig></sec><sec id="brb371570-sec-0160"><label>3.3</label><title>Gray Matter Loss in Hippocampal and Limbic Regions</title><p>We next examined group differences in GM volume across the whole brain (cluster‐level p &lt; 0.05, FWE‐corrected). In comparison to HO, patients with MCI exhibited pronounced reductions in medial temporal and limbic regions. Significant clusters of atrophy were detected in the bilateral amygdala (left: t = 6.39, p(FWE) &lt; 0.001 and right: t = 5.80, p(FWE) &lt; 0.001), the left hippocampus (t = 5.59, p(FWE) = 0.002), and the subgenual part of the anterior cingulate cortex (t = 6.11, p(FWE) &lt; 0.001). Additional reductions were observed in the left orbitofrontal gyrus (t = 5.19, p(FWE) = 0.002) (Figure <xref rid="brb371570-fig-0003" ref-type="fig">3</xref>). These findings indicate that MCI is characterized by GM loss in a distributed network encompassing medial temporal, limbic, and prefrontal regions.</p><fig position="float" fig-type="FIGURE" id="brb371570-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Gray matter reductions in MCI compared with healthy older adults. Axial slices showing significant clusters of reduced gray matter volume in MCI patients (<italic toggle="yes">N</italic> = 32) relative to healthy older adults (<italic toggle="yes">N</italic> = 58), based on whole‐brain voxel‐based morphometry (VBM). Two‐sample <italic toggle="yes">t</italic>‐tests with age and TIV as covariates. Statistical maps are thresholded at cluster‐level <italic toggle="yes">p</italic> &lt; 0.05 (FWE‐corrected) with a minimum cluster size of 80 voxels. Significant reductions were observed in the left hippocampus (L_HPC**; <italic toggle="yes">t</italic> = 5.59, <italic toggle="yes">p</italic>(FWE) = 0.002**), bilateral amygdala (L_AMY**, <italic toggle="yes">t</italic> = 6.39, <italic toggle="yes">p</italic>(FWE) &lt; 0.001**; R_AMY**, <italic toggle="yes">t</italic> = 5.80, <italic toggle="yes">p</italic>(FWE) &lt; 0.001**), subgenual anterior cingulate cortex (L_ACC**; <italic toggle="yes">t</italic> = 6.11, <italic toggle="yes">p</italic>(FWE) &lt; 0.001**), and left orbitofrontal gyrus (L_OFG**; <italic toggle="yes">t</italic> = 5.19, <italic toggle="yes">p</italic>(FWE) = 0.002**). The color bar indicates <italic toggle="yes">t</italic>‐values. Clusters are localized using the Automated Anatomical Labeling Atlas 3 (AAL3).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="BRB3-16-e71570-g004.jpg"/></fig></sec></sec><sec id="brb371570-sec-0170"><label>4</label><title>Discussion</title><p>We show that hippocampal volume predicts both episodic memory performance and bodily awareness in patients with MCI. This finding provides the first structural evidence linking the hippocampus not only to memory but also to the broader construct of BSC. By demonstrating that hippocampal atrophy is jointly associated with reduced remembering and bodily awareness, our results extend experimental and neuroimaging evidence into a clinical population with early neurodegeneration.</p><p>These results align with prior work, which shows that BSC has a critical influence on episodic encoding and retrieval (Bréchet <xref rid="brb371570-bib-0005" ref-type="bibr">2022</xref>). Behavioral and neuroimaging studies have demonstrated that first‐person bodily perspectives enhance memory and that hippocampal–parietal interactions track embodiment during recollection (Bergouignan et al. <xref rid="brb371570-bib-0003" ref-type="bibr">2014</xref>; Gauthier et al. <xref rid="brb371570-bib-0012" ref-type="bibr">2020</xref>; Iriye and St Jacques <xref rid="brb371570-bib-0015" ref-type="bibr">2021</xref>). More recently, single‐case clinical evidence revealed that hippocampal damage abolishes the mnemonic benefit of embodiment (Meyer et al. <xref rid="brb371570-bib-0020" ref-type="bibr">2025</xref>). Our findings complement this by showing, at the group level, that hippocampal structural integrity predicts the degree to which memory and bodily awareness are preserved in prodromal Alzheimer's disease.</p><p>Notably, hippocampal volume accounted for substantial variance in both memory and bodily awareness, whereas occipital volume did not. This regional specificity reinforces the hippocampus as a critical locus for linking body and memory, rather than reflecting general brain atrophy. Importantly, hippocampal volume declined from that of HY to older adults and to patients with MCI. Although high‐ and low‐performing older adults did not differ significantly, the low‐performing subgroup showed a tendency toward lower volume, while both older‐adult subgroups exceeded the MCI group. This pattern is exploratory and should be interpreted cautiously; it may suggest that subtle hippocampal differences accompany cognitive variability within the healthy range but cannot be taken as evidence of preclinical decline without further longitudinal investigation.</p><p>It is worth noting that the whole‐brain VBM analysis revealed a broader pattern of GM reduction in MCI, encompassing not only the hippocampus but also the bilateral amygdala, subgenual anterior cingulate cortex, and left orbitofrontal gyrus. These regions are anatomically and functionally interconnected with the hippocampus as part of the medial temporal and limbic network, and their co‐atrophy likely reflects the distributed nature of neurodegeneration in prodromal Alzheimer's disease. The present findings should therefore be interpreted with this broader structural context in mind: while hippocampal volume emerged as a significant predictor of both memory and bodily awareness—and the occipital control analysis confirmed that this association is not simply a reflection of general brain atrophy—we cannot exclude that atrophy in connected limbic and prefrontal regions contributes to the observed behavioral deficits. Moreover, while the hippocampus emerges as a structurally significant correlate, these experiential dimensions likely arise from dynamic interactions among distributed networks that integrate mnemonic, interoceptive, and self‐related signals. The hippocampus is therefore best understood as a key node within this broader system, rather than as a structure operating in isolation (Candia‐Rivera et al. <xref rid="brb371570-bib-0009" ref-type="bibr">2024</xref>). Future work may also consider the role of extra‐hippocampal regions, including the insula as a primary cortical hub for interoceptive processing, in moderating the associations reported here.</p><p>The joint association of hippocampal volume with episodic memory and bodily awareness underscores the hippocampus as a key node within the distributed network supporting autonoetic consciousness, the capacity to re‐experience past events as one's own. While hippocampal atrophy has long been recognized as a biomarker of memory decline (Mueller et al. <xref rid="brb371570-bib-0022" ref-type="bibr">2010</xref>), our results suggest that its association extends to BSC. Such co‐occurring changes may contribute to the altered self‐experience and reduced interoceptive awareness reported in dementia, pointing toward novel experiential markers of early neurodegeneration.</p><p>These findings also raise translational opportunities. If replicated in longitudinal studies, systematic assessment of bodily awareness could potentially complement memory tests as a sensitive behavioral marker in aging and dementia cohorts. Moreover, interventions targeting BSC, such as virtual reality manipulations of perspective or interoceptive training (e.g., focusing on breath or heartbeat) (Ziegler et al. <xref rid="brb371570-bib-0026" ref-type="bibr">2019</xref>), may mitigate memory decline by engaging hippocampal networks. Our finding that hippocampal structure relates to bodily awareness dovetails with work showing that interoceptive rhythms influence awareness‐related processing (Leupin and Britz <xref rid="brb371570-bib-0018" ref-type="bibr">2024</xref>), suggesting that training aimed at interoception and embodiment could leverage both perceptual and mnemonic pathways. In particular, meditation‐based practices designed to cultivate interoceptive awareness represent a promising avenue, as they directly target bodily self‐experience, have been established as feasible in older adults, and could be leveraged to slow or buffer hippocampal‐related decline in at‐risk populations. Likewise, non‐invasive brain stimulation techniques, including transcranial alternating current stimulation (Koch et al. <xref rid="brb371570-bib-0017" ref-type="bibr">2024</xref>; Benussi et al. <xref rid="brb371570-bib-0002" ref-type="bibr">2022</xref>), show potential to improve hippocampal network function and memory, and could be extended to embodied self‐processes. Together, these approaches highlight that targeting the embodied self may provide novel routes to maintain memory and selfhood in aging and disease.</p><sec id="brb371570-sec-0180"><label>4.1</label><title>Limitations and Future Directions</title><p>Bodily awareness in this study was operationalized as interoceptive bodily awareness, the dimension of resting‐state experience most directly relevant to BSC and the only one in the ARSQ 2.0 explicitly capturing somatic self‐reference. While this choice is hypothesis‐driven and empirically supported by the specificity analysis, interoceptive awareness represents one facet of a broader construct that also encompasses proprioception, vestibular signals, body ownership, and first‐person perspective‐taking. Future work should employ more comprehensive measures, including experimental manipulations of embodiment, to determine whether hippocampal associations with BSC extend beyond the interoceptive domain.</p><p>Furthermore, the regression analyses were conducted in a relatively small sample of MCI patients (<italic toggle="yes">n</italic> = 25), and effect size estimates derived from small samples are known to be inflated; the large partial <italic toggle="yes">η</italic>
+<sup>2</sup> values reported here should therefore be interpreted with caution and await replication in larger samples.</p><p>It should be noted that the sex distribution differed across groups, with fewer female participants in the MCI group (41%) relative to healthy young (55%) and older adults (57%), and sex was not included as a covariate. Future studies should examine whether sex moderates the reported associations.</p><p>A further concern is that the ARSQ relies on retrospective self‐report, which may itself be compromised in individuals with hippocampal atrophy, potentially introducing a circularity in the interpretation of our findings. Future studies should consider online or experience‐sampling measures of bodily awareness.</p><p>Finally, longitudinal studies are needed to determine whether reduced bodily awareness predicts conversion from MCI to Alzheimer's disease, thereby potentially serving as an early clinical marker of progression—a question that remains to be tested.</p></sec></sec><sec id="brb371570-sec-0190"><label>5</label><title>Conclusion</title><p>In sum, our study identifies hippocampal atrophy as a structural correlate of both reduced memory performance and diminished bodily awareness in MCI. While the hippocampus emerges as a significant node in this association, our findings are best understood within the broader distributed network—encompassing medial temporal, limbic, and prefrontal regions—that integrates mnemonic, interoceptive, and self‐related processes. Together, these results provide a promising foundation for future research aimed at early detection and intervention in neurodegeneration.</p></sec><sec id="brb371570-sec-0200"><title>Author Contributions</title><p>
+<bold>Paul G. Unschuld</bold>: writing – review and editing. <bold>Lucie Bréchet</bold>: writing – original draft, funding acquisition, methodology, supervision, conceptualization, investigation, resources, formal analysis. <bold>Damien Marie</bold>: writing – review and editing, validation, methodology, formal analysis, supervision. <bold>Konstantin Toussas</bold>: investigation, writing – review and editing, methodology, formal analysis.</p></sec><sec id="brb371570-sec-0220"><title>Funding</title><p>The Dementia Research Switzerland– Synapsis Foundation (Grant No. 2024‐CAD03) and Swiss National Science Foundation (Grant No. PZ00P1_208686) supported this work.</p></sec><sec sec-type="COI-statement" id="brb371570-sec-0230"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="brb371570-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="brb371570-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supplementary Materials</bold>: brb371570‐sup‐0001‐Tables.docx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="BRB3-16-e71570-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="brb371570-sec-0210"><title>Acknowledgments</title><p>We acknowledge the Memory Center in Geneva for their assistance with patient recruitment. The Foundation Campus Biotech Geneva provided additional support‐ a foundation of the University of Geneva (UNIGE), the Swiss Federal Institute of Technology Lausanne (EPFL), and the Geneva University Hospitals (HUG).</p><p>Open access publishing facilitated by Universite de Geneve, as part of the Wiley ‐ Universite de Geneve agreement via the Consortium Of Swiss Academic Libraries.</p></ack><sec sec-type="data-availability" id="brb371570-sec-0250"><title>Data Availability Statement</title><p>The datasets analyzed during the current study are available from the corresponding author upon reasonable request. The included demographic, neuropsychological, and neuroimaging data are fully anonymized, and no patient or subject's personal and sensitive information is at risk.</p></sec><ref-list id="brb371570-bibl-0001"><title>References</title><ref id="brb371570-bib-0001"><mixed-citation publication-type="journal" id="brb371570-cite-0001">
+<string-name name-style="western">
+<surname>Ashburner</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Friston</surname>
+</string-name>. <year>2000</year>. “<article-title>Voxel‐Based Morphometry—The Methods</article-title>.” <source>Neuroimage</source>
+<volume>11</volume>: <fpage>805</fpage>–<lpage>821</lpage>. <pub-id pub-id-type="doi">10.1006/nimg.2000.0582</pub-id>.<pub-id pub-id-type="pmid">10860804</pub-id>
+</mixed-citation></ref><ref id="brb371570-bib-0002"><mixed-citation publication-type="journal" id="brb371570-cite-0002">
+<string-name name-style="western">
+<surname>Benussi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Cantoni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Grassi</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Increasing Brain Gamma Activity Improves Episodic Memory and Restores Cholinergic Dysfunction in Alzheimer's Disease</article-title>.” <source>Annals of Neurology</source>
+<volume>92</volume>: <fpage>322</fpage>–<lpage>334</lpage>. <pub-id pub-id-type="doi">10.1002/ana.26411</pub-id>.<pub-id pub-id-type="pmid">35607946</pub-id>
+<pub-id pub-id-type="pmcid">PMC9546168</pub-id></mixed-citation></ref><ref id="brb371570-bib-0003"><mixed-citation publication-type="journal" id="brb371570-cite-0003">
+<string-name name-style="western">
+<surname>Bergouignan</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Nyberg</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Ehrsson</surname>
+</string-name>. <year>2014</year>. “<article-title>Out‐of‐Body‐Induced Hippocampal Amnesia</article-title>.” <source>Proceedings of the National Academy of Sciences of the USA</source>
+<volume>111</volume>: <fpage>4421</fpage>–<lpage>4426</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1318801111</pub-id>.<pub-id pub-id-type="pmid">24616529</pub-id>
+<pub-id pub-id-type="pmcid">PMC3970513</pub-id></mixed-citation></ref><ref id="brb371570-bib-0004"><mixed-citation publication-type="journal" id="brb371570-cite-0004">
+<string-name name-style="western">
+<surname>Blanke</surname>, <given-names>O.</given-names>
+</string-name>
+<year>2012</year>. “<article-title>Multisensory Brain Mechanisms of Bodily Self‐Consciousness</article-title>.” <source>Nature Reviews Neuroscience</source>
+<volume>13</volume>: <fpage>556</fpage>–<lpage>571</lpage>. <pub-id pub-id-type="doi">10.1038/nrn3292</pub-id>.<pub-id pub-id-type="pmid">22805909</pub-id>
+</mixed-citation></ref><ref id="brb371570-bib-0005"><mixed-citation publication-type="journal" id="brb371570-cite-0005">
+<string-name name-style="western">
+<surname>Bréchet</surname>, <given-names>L.</given-names>
+</string-name>
+<year>2022</year>. “<article-title>Personal Memories and Bodily‐Cues Influence Our Sense of Self</article-title>.” <source>Frontiers in Psychology</source>
+<volume>13</volume>: <elocation-id>855450</elocation-id>.<pub-id pub-id-type="pmid">35814046</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fpsyg.2022.855450</pub-id><pub-id pub-id-type="pmcid">PMC9257125</pub-id></mixed-citation></ref><ref id="brb371570-bib-0006"><mixed-citation publication-type="journal" id="brb371570-cite-0006">
+<string-name name-style="western">
+<surname>Bréchet</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Grivaz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gauthier</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Blanke</surname>
+</string-name>. <year>2018</year>. “<article-title>Common Recruitment of Angular Gyrus in Episodic Autobiographical Memory and Bodily Self‐Consciousness</article-title>.” <source>Frontiers in Behavioral Neuroscience</source>
+<volume>12</volume>: <fpage>270</fpage>.<pub-id pub-id-type="pmid">30487740</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnbeh.2018.00270</pub-id><pub-id pub-id-type="pmcid">PMC6246737</pub-id></mixed-citation></ref><ref id="brb371570-bib-0007"><mixed-citation publication-type="journal" id="brb371570-cite-0007">
+<string-name name-style="western">
+<surname>Bréchet</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>Hausmann</surname>
+</string-name>
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mange</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Herbelin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Blanke</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Serino</surname>
+</string-name>. <year>2020</year>. “<article-title>Subjective Feeling of Re‐Experiencing Past Events Using Immersive Virtual Reality Prevents a Loss of Episodic Memory</article-title>.” <source>Brain and Behavior</source>
+<volume>10</volume>: <elocation-id>e01571</elocation-id>.<pub-id pub-id-type="pmid">32342631</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/brb3.1571</pub-id><pub-id pub-id-type="pmcid">PMC7303386</pub-id></mixed-citation></ref><ref id="brb371570-bib-0008"><mixed-citation publication-type="journal" id="brb371570-cite-0008">
+<string-name name-style="western">
+<surname>Bréchet</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mange</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Herbelin</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>First‐Person View of One's Body in Immersive Virtual Reality: Influence on Episodic Memory</article-title>.” <source>PLoS ONE</source>
+<volume>14</volume>: <elocation-id>e0197763</elocation-id>.<pub-id pub-id-type="pmid">30845269</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0197763</pub-id><pub-id pub-id-type="pmcid">PMC6405051</pub-id></mixed-citation></ref><ref id="brb371570-bib-0009"><mixed-citation publication-type="journal" id="brb371570-cite-0009">
+<string-name name-style="western">
+<surname>Candia‐Rivera</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Engelen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Babo‐Rebelo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. C.</given-names>
+<surname>Salamone</surname>
+</string-name>. <year>2024</year>. “<article-title>Interoception, Network Physiology and the Emergence of Bodily Self‐Awareness</article-title>.” <source>Neuroscience &amp; Biobehavioral Reviews</source>
+<volume>165</volume>: <elocation-id>105864</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.neubiorev.2024.105864</pub-id>.<pub-id pub-id-type="pmid">39208877</pub-id>
+</mixed-citation></ref><ref id="brb371570-bib-0010"><mixed-citation publication-type="book" id="brb371570-cite-0010">
+<string-name name-style="western">
+<surname>Cohen</surname>, <given-names>J.</given-names>
+</string-name>
+<year>1988</year>. <source>Statistical Power Analysis for the Behavioral Sciences</source>. <publisher-name>Lawrence Erlbaum Associates</publisher-name>.</mixed-citation></ref><ref id="brb371570-bib-0011"><mixed-citation publication-type="journal" id="brb371570-cite-0011">
+<string-name name-style="western">
+<surname>Diaz</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Van Der Sluis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Benjamins</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>The ARSQ 2.0 Reveals Age and Personality Effects on Mind‐Wandering Experiences</article-title>.” <source>Frontiers in Psychology</source>
+<volume>5</volume>: <elocation-id>271</elocation-id>. <pub-id pub-id-type="doi">10.3389/fpsyg.2014.00271</pub-id>.<pub-id pub-id-type="pmid">24772097</pub-id>
+<pub-id pub-id-type="pmcid">PMC3982068</pub-id></mixed-citation></ref><ref id="brb371570-bib-0012"><mixed-citation publication-type="journal" id="brb371570-cite-0012">
+<string-name name-style="western">
+<surname>Gauthier</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bréchet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Lance</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>First‐Person Body View Modulates the Neural Substrates of Episodic Memory and Autonoetic Consciousness: A Functional Connectivity Study</article-title>.” <source>Neuroimage</source>
+<volume>223</volume>: <elocation-id>117370</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.neuroimage.2020.117370</pub-id>.<pub-id pub-id-type="pmid">32931940</pub-id>
+</mixed-citation></ref><ref id="brb371570-bib-0013"><mixed-citation publication-type="journal" id="brb371570-cite-0013">
+<string-name name-style="western">
+<surname>Iriye</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Chancel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Ehrsson</surname>
+</string-name>. <year>2024</year>. “<article-title>Sense of Own Body Shapes Neural Processes of Memory Encoding and Reinstatement</article-title>.” <source>Cerebral Cortex</source>
+<volume>34</volume>: <elocation-id>bhad443</elocation-id>. <pub-id pub-id-type="doi">10.1093/cercor/bhad443</pub-id>.<pub-id pub-id-type="pmid">38012107</pub-id>
+<pub-id pub-id-type="pmcid">PMC10793569</pub-id></mixed-citation></ref><ref id="brb371570-bib-0014"><mixed-citation publication-type="journal" id="brb371570-cite-0014">
+<string-name name-style="western">
+<surname>Iriye</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>H. H.</given-names>
+<surname>Ehrsson</surname>
+</string-name>. <year>2022</year>. “<article-title>Perceptual Illusion of Body‐Ownership Within an Immersive Realistic Environment Enhances Memory Accuracy and Re‐experiencing</article-title>.” <source>iScience</source>
+<volume>25</volume>: <elocation-id>103584</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.isci.2021.103584</pub-id>.<pub-id pub-id-type="pmid">35005534</pub-id>
+<pub-id pub-id-type="pmcid">PMC8717413</pub-id></mixed-citation></ref><ref id="brb371570-bib-0015"><mixed-citation publication-type="journal" id="brb371570-cite-0015">
+<string-name name-style="western">
+<surname>Iriye</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>St Jacques</surname>
+</string-name>. <year>2021</year>. “<article-title>Memories for Third‐Person Experiences in Immersive Virtual Reality</article-title>.” <source>Scientific Reports</source>
+<volume>11</volume>: <fpage>4667</fpage>. <pub-id pub-id-type="doi">10.1038/s41598-021-84047-6</pub-id>.<pub-id pub-id-type="pmid">33633163</pub-id>
+<pub-id pub-id-type="pmcid">PMC7907329</pub-id></mixed-citation></ref><ref id="brb371570-bib-0016"><mixed-citation publication-type="journal" id="brb371570-cite-0016">
+<string-name name-style="western">
+<surname>Iriye</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>St Jacques</surname>
+</string-name>. <year>2025</year>. “<article-title>An Embodied Perspective: Angular Gyrus and Precuneus Decode Selfhood in Memories of Naturalistic Events</article-title>.” <source>Imaging Neuroscience</source>
+<volume>3</volume>: <elocation-id>IMAG</elocation-id>.a.93.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1162/IMAG.a.93</pub-id><pub-id pub-id-type="pmcid">PMC12330842</pub-id><pub-id pub-id-type="pmid">40800785</pub-id></mixed-citation></ref><ref id="brb371570-bib-0017"><mixed-citation publication-type="journal" id="brb371570-cite-0017">
+<string-name name-style="western">
+<surname>Koch</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Altomare</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Benussi</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>The Emerging Field of Non‐Invasive Brain Stimulation in Alzheimer's Disease</article-title>.” <source>Brain</source>
+<volume>147</volume>: <fpage>4003</fpage>–<lpage>4016</lpage>. <pub-id pub-id-type="doi">10.1093/brain/awae292</pub-id>.<pub-id pub-id-type="pmid">39562009</pub-id>
+<pub-id pub-id-type="pmcid">PMC11734340</pub-id></mixed-citation></ref><ref id="brb371570-bib-0018"><mixed-citation publication-type="journal" id="brb371570-cite-0018">
+<string-name name-style="western">
+<surname>Leupin</surname>, <given-names>V.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Britz</surname>
+</string-name>. <year>2024</year>. “<article-title>Interoceptive Signals Shape the Earliest Markers and Neural Pathway to Awareness at the Visual Threshold</article-title>.” <source>Proceedings of the National Academy of Sciences of the USA</source>
+<volume>121</volume>: <elocation-id>e2311953121</elocation-id>. <pub-id pub-id-type="doi">10.1073/pnas.2311953121</pub-id>.<pub-id pub-id-type="pmid">39226342</pub-id>
+<pub-id pub-id-type="pmcid">PMC11406234</pub-id></mixed-citation></ref><ref id="brb371570-bib-0019"><mixed-citation publication-type="journal" id="brb371570-cite-0019">
+<string-name name-style="western">
+<surname>Mangesius</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Haider</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Lenhart</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Qualitative and Quantitative Comparison of Hippocampal Volumetric Software Applications: Do all Roads Lead to Rome?</article-title>” <source>Biomedicines</source>
+<volume>10</volume>: <elocation-id>432</elocation-id>. <pub-id pub-id-type="doi">10.3390/biomedicines10020432</pub-id>.<pub-id pub-id-type="pmid">35203641</pub-id>
+<pub-id pub-id-type="pmcid">PMC8962257</pub-id></mixed-citation></ref><ref id="brb371570-bib-0020"><mixed-citation publication-type="journal" id="brb371570-cite-0020">
+<string-name name-style="western">
+<surname>Meyer</surname>, <given-names>N. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Babo‐Rebelo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Potheegadoo</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Bodily Perception Links Memory and Self: A Case Study of an Amnesic Patient</article-title>.” <source>Cortex; A Journal Devoted to the Study of the Nervous System and Behavior</source>
+<volume>191</volume>: <fpage>245</fpage>–<lpage>265</lpage>. <pub-id pub-id-type="doi">10.1016/j.cortex.2025.07.015</pub-id>.<pub-id pub-id-type="pmid">40907237</pub-id>
+</mixed-citation></ref><ref id="brb371570-bib-0021"><mixed-citation publication-type="journal" id="brb371570-cite-0021">
+<string-name name-style="western">
+<surname>Meyer</surname>, <given-names>N. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gauthier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stampacchia</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Embodiment in Episodic Memory Through Premotor‐Hippocampal Coupling</article-title>.” <source>Communications Biology</source>
+<volume>7</volume>: <fpage>1111</fpage>. <pub-id pub-id-type="doi">10.1038/s42003-024-06757-7</pub-id>.<pub-id pub-id-type="pmid">39256570</pub-id>
+<pub-id pub-id-type="pmcid">PMC11387647</pub-id></mixed-citation></ref><ref id="brb371570-bib-0022"><mixed-citation publication-type="journal" id="brb371570-cite-0022">
+<string-name name-style="western">
+<surname>Mueller</surname>, <given-names>S. G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Schuff</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yaffe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Madison</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Miller</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. W.</given-names>
+<surname>Weiner</surname>
+</string-name>. <year>2010</year>. “<article-title>Hippocampal Atrophy Patterns in Mild Cognitive Impairment and Alzheimer's Disease</article-title>.” <source>Human Brain Mapping</source>
+<volume>31</volume>: <fpage>1339</fpage>–<lpage>1347</lpage>. <pub-id pub-id-type="doi">10.1002/hbm.20934</pub-id>.<pub-id pub-id-type="pmid">20839293</pub-id>
+<pub-id pub-id-type="pmcid">PMC2943433</pub-id></mixed-citation></ref><ref id="brb371570-bib-0023"><mixed-citation publication-type="journal" id="brb371570-cite-0023">
+<string-name name-style="western">
+<surname>Nasreddine</surname>, <given-names>Z. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Phillips</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Bédirian</surname>
+</string-name>, et al. <year>2005</year>. “<article-title>The Montreal Cognitive Assessment, MoCA: A Brief Screening Tool for Mild Cognitive Impairment</article-title>.” <source>Journal of the American Geriatrics Society</source>
+<volume>53</volume>: <fpage>695</fpage>–<lpage>699</lpage>. <pub-id pub-id-type="doi">10.1111/j.1532-5415.2005.53221.x</pub-id>.<pub-id pub-id-type="pmid">15817019</pub-id>
+</mixed-citation></ref><ref id="brb371570-bib-0024"><mixed-citation publication-type="journal" id="brb371570-cite-0024">
+<string-name name-style="western">
+<surname>Rolls</surname>, <given-names>E. T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. C.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. P.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Feng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Joliot</surname>
+</string-name>. <year>2020</year>. “<article-title>Automated Anatomical Labelling Atlas 3</article-title>.” <source>Neuroimage</source>
+<volume>206</volume>: <elocation-id>116189</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.neuroimage.2019.116189</pub-id>.<pub-id pub-id-type="pmid">31521825</pub-id>
+</mixed-citation></ref><ref id="brb371570-bib-0025"><mixed-citation publication-type="journal" id="brb371570-cite-0025">
+<string-name name-style="western">
+<surname>Tarailis</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Lory</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Unschuld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Michel</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bréchet</surname>
+</string-name>. <year>2025</year>. “<article-title>Self‐Related Thought Alterations Associated With Intrinsic Brain Dysfunction in Mild Cognitive Impairment</article-title>.” <source>Scientific Reports</source>
+<volume>15</volume>: <elocation-id>12279</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-025-97240-8</pub-id>.<pub-id pub-id-type="pmid">40210901</pub-id>
+<pub-id pub-id-type="pmcid">PMC11986127</pub-id></mixed-citation></ref><ref id="brb371570-bib-0026"><mixed-citation publication-type="journal" id="brb371570-cite-0026">
+<string-name name-style="western">
+<surname>Ziegler</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Simon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Gallen</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Closed‐Loop Digital Meditation Improves Sustained Attention in Young Adults</article-title>.” <source>Nature Human Behaviour</source>
+<volume>3</volume>: <fpage>746</fpage>–<lpage>757</lpage>. <pub-id pub-id-type="doi">10.1038/s41562-019-0611-9</pub-id>.<pub-id pub-id-type="pmcid">PMC7534732</pub-id><pub-id pub-id-type="pmid">31160812</pub-id></mixed-citation></ref></ref-list></back></article>

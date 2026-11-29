@@ -1,0 +1,1170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Donor/recipient enhancement of memory in rat hippocampus</title>
+				<funder ref="#_RXKS6mS">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_6hYv6fX">
+					<orgName type="full">National Science Foundation</orgName>
+					<orgName type="abbreviated">NSF</orgName>
+				</funder>
+				<funder ref="#_3YdT3FF">
+					<orgName type="full">COL</orgName>
+				</funder>
+				<funder ref="#_ab8GEeX">
+					<orgName type="full">NIDA</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2013-12-26">26 December 2013</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Sam</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+							<email>sdeadwyl@wakehealth.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Wake Forest School of Medicine</orgName>
+								<address>
+									<addrLine>Winston-Salem</addrLine>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Theodore</forename><forename type="middle">W</forename><surname>Berger</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Andrew</forename><forename type="middle">J</forename><surname>Sweatt</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Wake Forest School of Medicine</orgName>
+								<address>
+									<addrLine>Winston-Salem</addrLine>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Dong</forename><surname>Song</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rosa</forename><forename type="middle">H M</forename><surname>Chan</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ioan</forename><surname>Opris</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Wake Forest School of Medicine</orgName>
+								<address>
+									<addrLine>Winston-Salem</addrLine>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">Federal University of Rio Grande do Norte</orgName>
+								<address>
+									<country key="BR">Brazil</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="institution">Nelson A. M. Lemos, Edmond and Lily Safra International Institute of Neuroscience of Natal</orgName>
+								<address>
+									<addrLine>Brazil Mark O. West</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Greg</forename><forename type="middle">A</forename><surname>Gerhardt</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Neurobiology</orgName>
+								<orgName type="department" key="dep2">Chandler Medical School</orgName>
+								<orgName type="institution">University of Kentucky</orgName>
+								<address>
+									<settlement>Lexington</settlement>
+									<region>KY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution">Duke University</orgName>
+								<address>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="institution">Rutgers University</orgName>
+								<address>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff7">
+								<orgName type="department">Department of Physiology and Pharmacology</orgName>
+								<orgName type="institution">Wake Forest University Health Sciences</orgName>
+								<address>
+									<addrLine>Medical Center Blvd. Winston-Salem</addrLine>
+									<postCode>27157</postCode>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Vasilis</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">University of Southern California</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Robert</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Physiology and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Wake Forest School of Medicine</orgName>
+								<address>
+									<addrLine>Winston-Salem</addrLine>
+									<region>NC</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Donor/recipient enhancement of memory in rat hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2013-12-26">26 December 2013</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">B85DE4ADDA3B326F29B9DFDCE050B790</idno>
+					<idno type="DOI">10.3389/fnsys.2013.00120</idno>
+					<note type="submission">Received: 11 October 2013; accepted: 06 December 2013; published online: 26 December 2013.</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:27+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>memory-transfer</term>
+					<term>rodent</term>
+					<term>ensemble</term>
+					<term>non-linear model</term>
+					<term>electrical stimulation</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The critical role of the mammalian hippocampus in the formation, translation and retrieval of memory has been documented over many decades. There are many theories of how the hippocampus operates to encode events and a precise mechanism was recently identified in rats performing a short-term memory task which demonstrated that successful information encoding was promoted via specific patterns of activity generated within ensembles of hippocampal neurons. In the study presented here, these "representations" were extracted via a customized non-linear multi-input multi-output (MIMO) mathematical model which allowed prediction of successful performance on specific trials within the testing session. A unique feature of this characterization was demonstrated when successful information encoding patterns were derived online from well-trained "donor" animals during difficult long-delay trials and delivered via online electrical stimulation to synchronously tested naïve "recipient" animals never before exposed to the delay feature of the task. By transferring such model-derived trained (donor) animal hippocampal firing patterns via stimulation to coupled naïve recipient animals, their task performance was facilitated in a direct "donor-recipient" manner. This provides the basis for utilizing extracted appropriate neural information from one brain to induce, recover, or enhance memory related processing in the brain of another subject.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>To understand the neural basis of memory, several features of the context in which the memories occur and are utilized, and the functional aspects of the brain areas involved, need to be identified and controlled <ref type="bibr" target="#b10">(Hampson et al., 2008;</ref><ref type="bibr" target="#b6">Eichenbaum and Fortin, 2009)</ref>. In prior studies we achieved both of these important contingencies as well as (1) overcoming possible alternative interpretations of the relationship between recorded hippocampal ensemble activity and the behavioral task in which short-term memory formation is necessary <ref type="bibr" target="#b4">(Deadwyler and Hampson, 2006;</ref><ref type="bibr" target="#b5">Deadwyler et al., 2007)</ref>, and (2) developing an effective mathematical/operational model for online prediction of CA1 hippocampal cell activity from simultaneously recorded input firing patterns from synaptically connected CA3 neurons <ref type="bibr" target="#b25">(Song et al., 2009;</ref><ref type="bibr" target="#b0">Berger et al., 2011;</ref><ref type="bibr" target="#b11">Hampson et al., 2011)</ref>. The combination of these approaches was made possible by the chronic recording of neural firing patterns in the above two major hippocampal subfields via specially designed mutineuron recording arrays that allowed simultaneous detection and analysis of behaviorally critical ensemble discharge patterns <ref type="bibr" target="#b3">(Deadwyler and Hampson, 1997;</ref><ref type="bibr" target="#b9">Hampson et al., 1999</ref><ref type="bibr" target="#b10">Hampson et al., , 2008))</ref>. It has been shown that a nonlinear multi-input/multi-output (MIMO) mathematical model provides the mean to translate the above ensemble activity into a format that allows predictions of CA1 firing patterns from CA3 activity required for successful task performance <ref type="bibr">(Marmarelis, 2004;</ref><ref type="bibr" target="#b30">Zanos et al., 2008;</ref><ref type="bibr" target="#b25">Song et al., 2009)</ref>.</p><p>In the following paper we demonstrate a critically important feature of the online extracted firing patterns of hippocampal ensembles by showing how alteration and facilitation of hippocampal function can be employed via direct connection with the same structure in a different "donor" animal performing the same task at the same time. A recent study <ref type="bibr" target="#b21">(Pais-Viera et al., 2013)</ref> reported similar brain-to-brain transfer by directly stimulating motor cortex in the brain of a recipient rodent from a different animal. However, we report here the discovery that appropriate neural firing patterns which encode useable memory can be derived online from trained animals, and inserted via electrical stimulation of those same hippocampal regions to animals untrained to perform the memory extended requirement of the delayed-non-match-to-sample (DNMS) task. These findings confirm the functional significance of a previously identified "hippocampal prosthesis" <ref type="bibr" target="#b0">(Berger et al., 2011)</ref> shown to repair and/or enhance damaged or disrupted memory processes in the same animal. However, the outcomes of the study described here also indicate ways of using brain systems from non-impaired subjects to impart functional information when and where it did not get formulated in affected subjects, via a donor-recipient paradigm.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INFORMATION ENCODING BY HIPPOCAMPAL NEURAL ENSEMBLES DURING PERFORMANCE OF A DELAYED-NON-MATCH-TO-SAMPLE (DNMS) MEMORY TASK</head><p>Recording and analysis of hippocampal mutineuron activity over a number of years in rodents performing a DNMS memory task (cf. <ref type="bibr" target="#b10">Hampson et al., 2008</ref><ref type="bibr" target="#b11">Hampson et al., , 2011) )</ref> provided the basis for application of a non-linear MIMO model to hippocampal neural ensemble firing patterns in the first demonstration of a memory prostheses in rodent brain <ref type="bibr" target="#b0">(Berger et al., 2011;</ref><ref type="bibr">Hampson et al., 2012a,b)</ref>. This extensively studied DNMS task requires rats to retain the position of a "Sample" lever that is presented and responded to (i.e., sample response: SR) at the start of the trial, over a temporal delay interval of variable duration (1-30 s) in order to make a "Nonmatch" response (NR) on the lever in the opposite position when both levers are presented simultaneously at the end of the delay (Figure <ref type="figure" target="#fig_0">1A</ref>). During the delay period a nosepoke into a photocell on the wall opposite the levers is required to proceed to the Nonmatch phase. If there is no delay a single nosepoke produces both levers, for delays of increased duration a single nose poke is still the only requirement but animals make multiple nosepokes until the light terminates above the photocell as an indicator of delay termination and both levers are presented on the opposite wall (Figure <ref type="figure" target="#fig_0">1A</ref>). Figure <ref type="figure" target="#fig_0">1D</ref> (control) shows that DNMS performance accuracy decreases linearly as a direct function of the duration of the interposed delay interval.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>NON-LINEAR MULTI-INPUT MULTI-OUTPUT (MIMO) MODEL DETECTION AND PREDICTION OF HIPPOCAMPAL ENSEMBLE MEMORY CODES</head><p>Electrophysiological recording during the DNMS task employs custom designed arrays of microwire (20 µm) electrodes implanted bilaterally in the hippocampus in each hemisphere to provide single neuron firing data from 8 pairs of aligned CA3-CA1 probes arranged at 200 µm intervals along the longitudinal axis in the dorsal hippocampus in rodent brain (Figure <ref type="figure" target="#fig_0">1B</ref>). The neural correlates obtained from studies with these techniques in the DNMS task have been utilized in more than 2000 animals with respect to type and amount of behavioral training required for maximal performance in conjunction with extraction of distinct patterns of neural ensemble activity correlated with successful performance <ref type="bibr" target="#b4">(Deadwyler and Hampson, 2006;</ref><ref type="bibr" target="#b10">Hampson et al., 2008</ref><ref type="bibr" target="#b11">Hampson et al., , 2011))</ref>. In recent studies the trial-by-trial nature of changes in ensemble firing patterns has been described in relation to nonlinear fluctuations associated with successful task performance (Figure <ref type="figure" target="#fig_0">1C</ref>), as well as applying the same non-linear model for reversing detrimental actions of drugs on performance <ref type="bibr" target="#b25">(Song et al., 2009;</ref><ref type="bibr" target="#b0">Berger et al., 2011;</ref><ref type="bibr" target="#b19">Marmarelis et al., 2013)</ref>.</p><p>This very precise MIMO non-linear mathematical model (Figure <ref type="figure" target="#fig_0">1C</ref>) was employed to determine the "strength" of ensemble SR firing patterns or "codes" formulated specifically on successful (strong code) or error (weak code) DNMS trials (Figures <ref type="figure" target="#fig_0">1C</ref>,<ref type="figure">D</ref>) across all delay durations. The application of this model (see Supporting Material) allowed prediction of CA1 neuron firing "output" patterns based on the "input" to the model (CA3 neuron firing) using Laguerre expansions of Volterra Kernels to determine the temporal relationships between spike occurrences recorded in these two areas during the task <ref type="bibr" target="#b25">(Song et al., 2009</ref><ref type="bibr" target="#b26">(Song et al., , 2013;;</ref><ref type="bibr" target="#b1">Berger et al., 2012)</ref>. As shown previously the inputs to the MIMO model were CA3 cell discharges associated exclusively with outputs from simultaneously recorded postsynaptic CA1 cells connected via Schaeffer collateral monosynaptic connections <ref type="bibr" target="#b29">(Witter and Amaral, 2004)</ref>. Hence, as shown at the lower right in Figure <ref type="figure" target="#fig_0">1C</ref>, the MIMO model analysis of CA3 and CA1 spike occurrences associated with critical DNMS task events provided the basis for online "detection" (CA3) and "prediction" of CA1 firing patterns associated with successful (strong code) vs. error (weak code) trials <ref type="bibr" target="#b0">(Berger et al., 2011;</ref><ref type="bibr" target="#b11">Hampson et al., 2011)</ref>. As a final verification that the MIMO model output could predict behaviorally relevant hippocampal encoded information, online calculations were utilized in a closed loop paradigm in which the detection of strong SR codes (Figure <ref type="figure" target="#fig_0">1C</ref>) was used to adjust the difficulty of the same trial via increased or decreased delay duration. In accordance with the strength of SR codes (Figure <ref type="figure" target="#fig_0">1D</ref>) performance was either above or below that on trials in which such SR codes were not present <ref type="bibr">(Hampson et al., 2012a,b)</ref>. This closed loop procedure served as the basis for the next phase in which strong SR code patterns were detected, mimicked and then administered as electrical stimulation, which is described next.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>EXTERNAL INSERTION OF MIMO DERIVED FIRING PATTERNS VIA ELECTRICAL STIMULATION OF HIPPOCAMPAL CA1 NEURONS</head><p>The above successful application of the MIMO model provided the unique basis for activating CA1 cells if model derived inputs from CA3 neurons were no longer operative <ref type="bibr" target="#b0">(Berger et al., 2011)</ref>. This was accomplished by transforming the CA1 cell output pattern of the MIMO model into trains of electrical stimulation pulses (1.0 ms biphasic 20-100 µA) and delivering them in real time to the same CA1 electrode locations in the recording arrays via a multichannel stimulator (Figure <ref type="figure">2A</ref>). CA1 stimulation patterns were therefore similar to the strong code SR firing patterns derived from each animal by the MIMO model from the same CA1 electrodes. Stimulation was delivered online via the inputs detected from CA3 electrodes on the same hippocampal array as shown in Figure <ref type="figure">2A</ref> for hippocampal implants in both hemispheres. Intensities of stimulus pulses (20-100 µA) delivered to CA1 were adjusted to provide indications of extracellular current flow (i.e., local field potentials) at adjacent CA1 electrode locations on the same array (see below). MIMO generated strong code CA1 SR stimulation pulse trains were of 3.0 s duration and delivered within 50 ms of the detection of corresponding input patterns recorded in CA3 (see Supporting Material). Since both the pattern and time of application of the strong code CA1 SR stimulation were related directly to the MIMO model detection of corresponding CA3 input firing, it was also possible to deliver CA1 SR stimulation on trials in which "strong code" input patterns were not detected in CA3 recordings. This provided the means to facilitate performance above control levels by delivering strong code CA1 SR stimulation on trials that normally did not generate strong codes in CA3 or CA1 naturally <ref type="bibr" target="#b0">(Berger et al., 2011;</ref><ref type="bibr">Hampson et al., 2012a,b)</ref>.</p><p>The effectiveness of SR CA1 stimulation patterns is shown in Figures <ref type="figure">2B</ref>,<ref type="figure">C</ref> as marked increases in DNMS task performance FIGURE 1 | Continued MIMO Closed Loop regulation [F (1, 401) = 18.39, p &lt; 0.001, * p &lt; 0.01, * * p &lt; 0.001, Closed Loop vs. Control trials]. DNMS (performance) for trials of 1-30 s delay (Control) is also shown compared to performance on trials in which only weak SR codes (Weak Codes) occurred [F (1, 401) = 11.81, p &lt; 0.001]. Performance on trials in which the MIMO model coefficients were randomly assigned (i.e., scrambled) to CA1 firing are also shown in the curve for scrambled coefficients (squares) as having no difference from Control performance. FIGURE 2 | Electrical stimulation utilizing MIMO predicted CA1 output patterns, facilitates DNMS performance. (A) Patterns of recorded CA3 cell firing in hippocampal array, shown as a heatmap (left), constitutes the input for online implementation of the MIMO model (center) to predict CA1 firing pattern (Figure 1C) indicated by red "tick" marks in hippocampal (CA1) layout (at right). This MIMO output pattern is fed to a programmable 8 channel stimulator (Supplemental Material) which delivers up to 3.0 s trains of bipolar electrical stimulation pulses (middle right) to the CA1 electrode locations showing the same firing pattern in each hemisphere. Stimulator output (photo display) is shown for 4 of the 8 channels to indicate different frequencies and intensities of stimulus trains delivered to separate CA1 locations (Supplemental Material). The time lag between CA3 recording, MIMO calculation and output of CA1 stimulation was approximately 50 ms. (B) DNMS performance graph of trained animals (n = 9) for delays of 1-60 s compares effects of 3.0 s stimulation delivered either: (1) at the time the SR occurred (Stim at SR) vs. No Stim [F (1, 731) = 11.50, p &lt; 0.001], or (2) delayed for 3.0 s after the SR was made (Stim after SR) vs. No Stim [F (1, 731) = 3.17, n.s.] (see inset lower right). Asterisks ( * p &lt; 0.01, * * p &lt; 0.001) indicate significant difference in DNMS performance compared to control (No Stim.) trials (Berger et al., 2011). (C) Cumulative effects of MIMO generated SR stimulation over successive trials (Hampson et al., 2012a) shows progressive increase in overall mean (± s.e.m.) % correct performance in 30 trial blocks for animals (n = 5) receiving 25-30 SR stimulation trials (Stim Trials) per session for 15 sessions. Red curve (squares) shows overall performance on remaining trials within the same behavioral sessions in which no stimulation was delivered (No Stim). Inverted triangles (dotted line) shows performance over the same number of successive trials of equivalently trained animals (n = 20) that never received SR stimulation (Never Stim). Stim vs. Non-stim trials: F (1, 145) = 9.42, * p &lt; 0.01, * * p &lt; 0.001, Stim. vs. Never Stim: F (1, 1349) = 15.72, p &lt; 0.001, Non-stim vs. Never Stim. F (1, 1349) = 11.29, † p &lt; 0.01, ‡ p &lt; 0.001.</p><p>on stimulation trials in comparison to trials in which no stimulation was delivered (No Stim). To control for other possible actions, the specificity of the CA1 stimulation pattern with respect to encoding of the SR was tested directly by delaying delivery of the same stimulation pattern to CA1 until 3.0 s after the SR which as shown in Figure <ref type="figure">2B</ref> (Stim after SR) produced no changes in performance from control (No Stim) levels. Further verification was revealed by comparing trials in which SR CA1 stimulation was generated from different MIMO firing patterns with "scrambled" coefficients between neurons (Figure <ref type="figure" target="#fig_0">1D</ref>) which actually impaired performance in some cases as shown in other studies <ref type="bibr">(Hampson et al., 2012a)</ref>. A final test of the similarity of the stimulation patterns to actual CA1 output firing patterns was assessed by repeating the procedure over several sessions and examining the trial-by-trial cumulative effects of continued exposure to MIMO predicted SR CA1 stimulation as shown in Figure 2C <ref type="bibr" target="#b0">(Berger et al., 2011;</ref><ref type="bibr">Hampson et al., 2012b)</ref>. These procedures verify that functional encoding of the SR could be imposed in subjects performing the DNMS task by matching the MIMO predicted CA1 firing pattern with stimulation pulses delivered within 50 ms to the same CA1 loci (Figure <ref type="figure">2A</ref>), which provided encoding of lever position necessary to perform the task successfully across all interposed delay intervals.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>A METHOD FOR TRANSFER OF MIMO SR STIMULATION FROM DONOR TO DELAY-NAïVE RECIPIENT ANIMALS</head><p>The above MIMO model SR CA1 stimulation method served as the basis for testing a unique dual animal "donor/recipient" paradigm in which (1) a well-trained "donor rat" performed the DNMS task in one chamber at the same time as (2) a delay-naïve "recipient rat" was tested at the same time in a different chamber in a trial synchronized manner (Figure <ref type="figure" target="#fig_1">3A</ref>). The "recipient rat" was not trained to perform the DNMS task over intervening delay intervals &gt;1.0-3.0 s (red dotted delay phase in Figure <ref type="figure" target="#fig_1">3B</ref>) which was the time it took to make the required nosepoke response on the opposite wall of the chamber to present the Non-match phase (Figure <ref type="figure" target="#fig_0">1A</ref>). The imposition of trials with extended delay intervals during the session constituted the first exposure of recipient rats to the task requirement for retention of SR information across increased time intervals (8-16 s) in order to correctly select the opposite lever in the Non-match phase <ref type="bibr" target="#b10">(Hampson et al., 2008)</ref>. Performance in the Sample phase of the task was synchronized between animals by presentation of the Sample lever in the same position at the same time in both chambers to initiate the same trial simultaneously for both animals (Figure <ref type="figure" target="#fig_1">3B</ref>). On synchronous trials in which the MIMO model applied to the donor rat CA3 firing patterns, generated a successful strong code SR CA1 pattern (Figure <ref type="figure">2A</ref>), the stimulus pulses representing that MIMO strong SR code were routed instead to the corresponding CA1 electrodes in the recipient rat (Figure <ref type="figure" target="#fig_1">3A</ref>) performing the SR at approximately the same time. For the naïve recipient rat following the delivery of the donor rat strong code SR CA1 stimulation pattern after the SR, an unfamiliar delay interval of 8, 12, or 16 s was introduced into the trial prior to onset of the Non-match phase. Since routing of SR CA1 stimulation to the recipient rat was determined by concurrent CA3 encoding strength in the hippocampus of the simultaneously performing donor rat, extended delay trials for the recipient rat occurred randomly within the paired sessions. As a control procedure, performance was compared on trials with the same delays administered to recipient rats by donor rat CA3 encoding strength on the same trial but without delivery of SR CA1 stimulation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>TRANSFER OF MEMORY TO DELAY-NAïVE RECIPIENT ANIMALS BY DELIVERY OF MIMO STIMULATION FROM TRAINED DONOR ANIMALS</head><p>The employment of donor rat MIMO model generated SR CA1 stimulation was applied to test whether it was possible to facilitate performance in delay-naïve recipient rats untrained in the delay version of the DNMS task. Results in Figure <ref type="figure" target="#fig_2">4A</ref> show the mean % correct performance of 5 different recipient rats subjected for the first time to 8, 12, and 16 s interpolated delays with MIMO derived SR CA1 stimulation patterns (Stim) delivered on half the trials from synchronously performing donor rats. Donor rat SR CA1 stimulation allowed recipient rats to perform significantly better than if they did not receive stimulation (No stim) and these levels are compared with their higher performance on trials in which no delay was interspersed (0.0 s). The overall performance of all recipient is shown in Figure <ref type="figure" target="#fig_2">4B</ref> for recipient-stim and recipient-no stim trials in which highly significant improved performance is apparent across all delays. Figure <ref type="figure" target="#fig_2">4B</ref> also shows that recipient-stim average performance was significantly below that of fully trained animals that did not receive SR stimulation at those same delays (trained subjects, n = 23). The physiologically specific nature of the donor rat stimulation was further verified by the fact that performance was facilitated in a delay dependent manner (Figures <ref type="figure" target="#fig_2">4A</ref>,<ref type="figure">B</ref>) in the same way that natural performance was affected by the duration of interposed delays during the trial. This was further verified by comparing the effects of MIMO stimulation patterns delivered by different donor rats to the same recipient rat within, as well as, across different behavioral sessions. Figure <ref type="figure" target="#fig_4">5A</ref> shows the comparison of performance of the same recipient rat receiving SR stimulation from two different donor rats over similar interposed delay trials. Figure <ref type="figure" target="#fig_4">5A</ref> shows the patterns of SR CA1 stimulation delivered by each donor rat (donor rats 1 and 2) on both left and right SR lever trials. Although there were slight differences with respect to the spatiotemporal delivery of CA1 stimulation pulses, the overall patterns related to the time of execution of the SR were highly similar. The graphs to the right in Figure <ref type="figure" target="#fig_4">5A</ref> show the average performance of the same recipient rat on similar types of trials with stimulation and non-stimulated extended delays from the same two donor rats. It is clear that stimulation generated by both donor rats on different trials in the same session facilitated performance of the recipient rat in nearly identical fashion. Figure <ref type="figure" target="#fig_4">5B</ref> summarizes the performance of all recipient rats (n = 5) over the 3 delay intervals for all donor rat (n = 6) stimulation (Stim) vs. non-stimulated (Non-Stim) trials compared to trials in which no delay was imposed (0 s).</p><p>Control manipulations performed to insure that donor rat SR stimulation was the basis for the improved performance of recipient rats included: (1) changing the donor rat stimulation patterns in different ways such as scrambling coefficients (Figure <ref type="figure" target="#fig_0">1A</ref>), (2) delivering donor rat stimulation patterns at different times (i.e., 3.0 s) after the SR (Figure <ref type="figure">2B</ref>), and (3) delivery of stimulation based on recipient rat MIMO-extracted SR CA1 patterns on the trials with interpolated delays determined by donor rat encoding patterns (not shown). None of the latter control procedures produced significant increases in recipient rat performance above that exhibited on trials with the same delays and no donor rat stimulation (Figure <ref type="figure" target="#fig_2">4</ref> No Stim, Figure <ref type="figure" target="#fig_4">5B</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>NEURAL BASIS FOR MIMO STIMULATION ENHANCED MEMORY</head><p>A major factor that relates to the above demonstration of enhanced memory in the donor as well as delay-naïve recipient rats, is the actual neural basis for the enhancement invoked  <ref type="figure">2</ref>). When such donor rat strong code patterns occurred, the associated MIMO-predicted SR CA1 stimulation pattern was routed instead to the CA1 electrodes in the recipient rat hippocampus while performing the SR within 1-3 s after detection of donor rat strong SR code. Delay intervals of 8, 12, or 16s were then introduced on the same trial for the recipient rat which required the previously learned selection of the opposite lever in the Non-match phase of the task after timeout of the unfamiliar delay periods. All trials on which delays were imposed to recipient rats were determined when strong SR codes were generated by donor rats; hence occurrence of all delay trials during recipient rat sessions was essentially random and unpredictable.</p><p>by delivery of MIMO SR CA1 stimulation and also the type of changes that occur under normal conditions related to improved vs. impaired performance in the same subjects. The influence of administered MIMO CA1 stimulation on synaptic connectivity during the session was assessed using local field potentials (LFPs) recorded from each of the 8 CA1 locations generated by stimulating a single electrode location in CA3 on the same array (Figure <ref type="figure" target="#fig_5">6A</ref>) with min-to-max voltage ranges. For these LFPs, it was possible to assess changes in identified voltage LFP components related to excitatory and inhibitory synaptic inputs <ref type="bibr" target="#b8">(Hampson et al., 1989;</ref><ref type="bibr" target="#b27">Truccolo et al., 2002;</ref><ref type="bibr" target="#b18">Leung, 2011)</ref>. CA1 LFPs were assessed before and after sessions in which MIMO stimulation was delivered and facilitated performance vs. sessions in which no stimulation was delivered. The most effective method of assessing such changes was to characterize differences in LFP waveforms by subtracting pre-session LFPs from post-session LFPs and comparing voltages (Post-Pre diff ) in 10 ms segments as shown in Figure <ref type="figure" target="#fig_5">6B</ref>. The resulting Post-Pre diff waveforms reflect changes in particular components of the LFP generated from the same CA3 stimulation location related to both excitatory and inhibitory input over the same range of voltages, before and after behavioral sessions in which SR stimulation was, or was not, delivered.</p><p>Figure <ref type="figure" target="#fig_5">6B</ref> shows the average of Post-Pre diff LFP waveforms for a single trained animal following SR stimulation (blue) vs. nonstimulation (red) sessions. It is clear that the LFP changes were related directly to both excitatory (40-80 ms) and inhibitory (90-175 ms) components of well-characterized LFPs recorded from the cell layer at each of the eight CA1 locations <ref type="bibr" target="#b18">(Leung, 2011)</ref>. The lack of as much change in Post-Pre diff LFP measures for nonstimulation (red curve) vs. SR stimulation (blue curve) sessions in Figure <ref type="figure" target="#fig_5">6B</ref> reflects the increase in excitatory synaptic input to the same CA1 locations that received strong code SR CA1 stimulation patterns and facilitated performance during the behavioral sessions in the same animal. To demonstrate a more general feature of this effect, the dotted curve in Figure <ref type="figure" target="#fig_5">6B</ref>   </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DONOR/RECIPIENT RECOVERY OF HIPPOCAMPAL MEMORY: A MODEL FOR APPLICATION TO MEMORY DEFICITS</head><p>The above findings provide highly significant evidence that functional working memory can be enhanced by delivery of donor rat MIMO CA1 patterned electrical stimulation to the CA1 field in the hippocampus of recipient rats. This shows that information encoded by individual neural events in naïve recipient rats can be effectively altered by substitution of donor rat MIMO derived electrical stimulus patterns in the same manner as demonstrated in prior studies in which effective stimulus trains were generated by, and delivered to, the same animal <ref type="bibr" target="#b0">(Berger et al., 2011;</ref><ref type="bibr">Hampson et al., 2012a)</ref>. The demonstration of improved task performance in naïve recipient rats (Figures <ref type="figure" target="#fig_2">4</ref>, <ref type="figure" target="#fig_4">5</ref>), verifies that donor rat SR CA1 stimulation was capable of inducing the type of encoding process necessary when facilitated retention of information was required because of interposed unfamiliar delays of variable duration (Figure <ref type="figure" target="#fig_5">6</ref>). The fact that MIMO stimulation can approximate normal ensemble firing involved in the encoding and retrieval of task-relevant information is consistent with other recent findings investigating relationships between multineuron firing in cortical ensembles and behavioral task requirements <ref type="bibr" target="#b22">(Ross and Eichenbaum, 2006;</ref><ref type="bibr" target="#b17">Komorowski et al., 2009;</ref><ref type="bibr" target="#b24">Smith et al., 2009;</ref><ref type="bibr" target="#b23">Rouse et al., 2011)</ref>. However, the demonstration that the patterns marked as effective and generated online in one animal, could be transferred via temporally matched electrical stimulation of similar CA1 regions in naïve recipient animals exposed to the same task contingencies, has not been shown previously. Although consistent in some ways with a recent "brainto-brain transfer" experiment <ref type="bibr" target="#b21">(Pais-Viera et al., 2013)</ref> in which sensorimotor cortical signals were used to influence behavioral choice in the recipient rodent, the results presented here differ significantly because in that experiment, stimulation was delivered at the time of the behavioral response, whereas in our study, the stimulation corresponded to the encoding phase of the task (SR) and was delivered up to 16 s prior to the behavioral response, confirming transfer of a memory code, and not simply induction of a motor response. In addition, the lack of enhancement or transfer when several control procedures were employed in the above memory transfer paradigm; i.e., temporal relation to SR, reduced stimulation intensity, closed-loop dependence, etc. (Figures <ref type="figure" target="#fig_0">1</ref><ref type="figure">2</ref><ref type="figure" target="#fig_1">3</ref><ref type="figure" target="#fig_2">4</ref><ref type="figure" target="#fig_4">5</ref>), strongly supports the specificity of the transference of donor rat MIMO model derived SR information for hippocampal function to naïve recipient rats for task-relevant performance.</p><p>These results provide important insight for extending donor/recipient procedures to functions performed by other brain regions and other behavioral endpoints as shown recently <ref type="bibr" target="#b21">(Pais-Viera et al., 2013)</ref>, and eventually to similar circumstances involving humans <ref type="bibr" target="#b2">(Boettiger and D'Esposito, 2005;</ref><ref type="bibr" target="#b24">Smith et al., 2009;</ref><ref type="bibr" target="#b7">Hasson et al., 2012)</ref>. Once fabricated into a neural prosthesis for recipients this unique technology could (1) immediately enhance task-specific performance, (2) repair damaged or impaired task-dependent brain circuitry, and possibly even, (3) provide neural encoding of task-relevant information without prior training. The long history of investigation with hippocampal recording in the behavioral context employed, and prior collaboration perfecting application of the MIMO model to these recordings <ref type="bibr" target="#b10">(Hampson et al., 2008</ref><ref type="bibr">(Hampson et al., , 2012a;;</ref><ref type="bibr" target="#b1">Berger et al., 2012;</ref><ref type="bibr" target="#b19">Marmarelis et al., 2013;</ref><ref type="bibr" target="#b26">Song et al., 2013)</ref>, as well as recent applications to the non-human primate hippocampus <ref type="bibr" target="#b15">(Hampson et al., 2013)</ref> and prefrontal cortex <ref type="bibr">(Hampson et al., 2012c;</ref><ref type="bibr" target="#b20">Opris et al., 2012)</ref>, provided the insight necessary to extrapolate how donor/recipient memory transference could occur as demonstrated here. However, the fact that transferred patterns of electrical brain stimulation have significant functional impact and are capable of modifying performance via strategic online delivery provides another demonstration of donor-recipient brain compatibility <ref type="bibr" target="#b21">(Pais-Viera et al., 2013)</ref>, but this application to hippocampus for improving memory is the first demonstration specific to brain cognitive function. Such results not only provide important new insight into how hippocampal circuits can be operated to process memory-dependent information via external control, but also provide a basis for extending and/or perfecting similar donor/recipient type devices <ref type="bibr" target="#b16">(Jarosiewicz et al., 2008;</ref><ref type="bibr"></ref> </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1 |</head><label>1</label><figDesc>FIGURE 1 | Delayed non-match to sample (DNMS) task, MIMO model and associated hippocampal ensemble activity. (A) DNMS Trial Diagram. Sample lever presentation (SP) and Sample response (SR) are followed by a variable delay interval which required a nosepoke (NP) in a photocell on opposite wall. The Non-match phase began after delay timeout, with both levers presented simultaneously for reward contingent Non-match Response (NR) on the lever opposite the SR position. Correct non-match responses produced 0.2 ml of water delivered to the trough between the levers. Timeline below shows sequence of task phases: ITI-intertrial interval; SP-Sample Lever presentation; SR-Sample response; Delay-Delay interval; LNP-last required nosepoke during Delay; NR-Non-match (decision) response; Reinf.-Delivery of water reward. (B) Hippocampal recording array: two rows of 8 stainless steel 20 µm wires positioned longitudinally within hippocampus at 200 µm intervals for each electrode pair in CA3 and CA1 cell layers. Arrays were implanted bilaterally in both hippocampi providing a total of 32 indwelling chronic electrodes per animal. (C) Heatmap display (left) showing online array monitored hippocampal ensemble single neuron (actual firing) activity. Low-to-high (blue-to-red) firing rates are indicated at the separate CA3/CA1 locations on the array (B) during the occurrence of the SR (time 0.0 s). Schematic of non-linear MIMO model: Spike trains X 1 -X 8 recorded from CA3 electrodes (CA3 input) on the hippocampal array (left) are input to the model and used to predict CA1 firing across the other 8 recording locations shown in the diagram on the right (1-8, predicted CA1) at the time of the SR. The schematic of the non-linear analysis used to construct the CA1 predicted outputs which illustrates estimation of the spatiotemporal relationship between each CA1 output (Y) and multiple CA3 inputs (X) modeled via Volterra kernels which are then combined to form the MIMO model for all CA1 locations (see Supplemental Material). The output of the model (right) is then employed to vary the delay interval of the DNMS task on the same trial in a closed loop manner as shown by the diagram below. Lower Right: MIMO Codes: Heatmap displays of MIMO model predicted CA1 firing in both hemispheres during the response on the Sample lever on individual trials during sample presentation (SP and response (SR) for trials both Left and Right sample lever presentation. Strong Codes: MIMO predicted CA1 sample lever firing on successful trials. Weak Codes: MIMO prediction of the same CA1 cell firing on error trials. Firing rates indicated by the scale bar at right. (D) MIMO mediated closed loop control of DNMS performance (mean ± s.e.m. % correct) summed over all animals, n = 15). Trials in which strong (diamonds) and weak (triangles) SR codes occurred are plotted as a function of length of delay, shown compared to Control performance on trials not sorted by code strength. Performance on trials with extended delays (40, 50, or 60 s, vertical dashed line) was significantly higher than on trials with the same delays (Control, 40-60 s) presented without (Continued)</figDesc><graphic coords="3,55.42,67.66,482.04,422.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>FIGURE 3 |</head><label>3</label><figDesc>FIGURE 3 | Transference of successful MIMO coded ensemble firing patterns from trained "donor" rats to task-naïve "recipient" rats. (A) Recordings were obtained online from well-trained animals (i.e., donor rats) with validated effective MIMO SR CA1 stimulation patterns as shown in Figure 2. A second group of delay-naïve animals (recipient rats) were only trained to perform the operant responses in the DNMS task in sequence without exposure to variable and extended delay intervals interposed between the SR and NR task phases requiring completion of the nosepoke response on the opposite wall (red middle diagram). (B) Donor-Recipient rat "pairs" were recorded from and tested simultaneously in different chambers with DNMS trial execution synchronized by presentation of the sample lever in the same position at the same time. During performance of trials within the simultaneous sessions, donor rat hippocampal ensemble activity was monitored for presence of CA3 firing predictions of effective strong SR code CA1 stimulation patterns (Figure2). When such donor rat strong code patterns occurred, the associated MIMO-predicted SR CA1 stimulation pattern was routed instead to the CA1 electrodes in the recipient rat hippocampus while performing the SR within 1-3 s after detection of donor rat strong SR code. Delay intervals of 8, 12, or 16s were then introduced on the same trial for the recipient rat which required the previously learned selection of the opposite lever in the Non-match phase of the task after timeout of the unfamiliar delay periods. All trials on which delays were imposed to recipient rats were determined when strong SR codes were generated by donor rats; hence occurrence of all delay trials during recipient rat sessions was essentially random and unpredictable.</figDesc><graphic coords="6,83.85,68.31,425.16,383.64" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIGURE 4 |</head><label>4</label><figDesc>FIGURE 4 | Recipient rat performance on DNMS trials with unfamiliar superimposed delays facilitated by donor rat mediated SR stimulation. (A) Individual DNMS performance of five different recipient rats subjected to trials with 8, 12, and 16 s delays shown for trials in which no stimulation was delivered (No Stim) or on trials on which a simultaneously paired donor rat delivery of MIMO SR CA1 stimulation pattern was delivered (Stim). The similarity across each graph indicates generality of facilitated performance on imposed delay trials with delivery of donor rat MIMO generated CA1 SR stimulation. Asterisks * p &lt; 0.01, * * p &lt; 0.001, Stim donor rat vs. No Stim. (B) Overall performance of recipient rats (n = 5) is shown as mean (±s.e.m.) % correct trials with no delays (green dot-0.0 s values) in comparison to trials with variable delays (8, 12, 16 s) without donor rat stimulation (green triangles-No Stim) delivered during the trial [F (3, 279) = 3.61, p &lt; 0.001]; and performance on trials with the same delays but including donor rat MIMO strong SR code stimulation (Recipient Stim, red squares) which significantly improved performance compared to No Stim trials [F (1, 279) = 9.82, p &lt; 0.001]. For comparison a plot of the average performance level of rats fully trained (n = 20) on the task at the same delays (Trained subjects) is shown (black squares) for comparison to recipient rat performance on stimulated trials [F (1, 1349) = 13.48, p = 0.001, Trained subjects &gt; recipient rats]. Symbols: * p &lt; 0.01, * * p &lt; 0.001, † p &lt; 0.01, ‡ p = 0.001.</figDesc><graphic coords="7,126.41,68.35,340.20,327.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc>reflects a further difference of the LFP Post-Pre diff values in terms of subtracted Stim session Post-Pre diff LFP waveforms from similar Non-stim session waveforms, i.e., Diff stim -Diff non-stim LFP values. Thus, the dotted curve in Figure 6B reflects the average differences in LFPs across 5 individual animals calculated in the same manner as the two Post-Pre diff LFP difference curves (red and blue) but using Post-Pre diff LFPs instead to provide the resulting dotted curve average difference of LFP waveform for SR stim vs. non-stim sessions (i.e., Diff stim -Diff non-stim ). Since this average difference (Diff stim -Diff non-stim ) across all animals (n = 5) reflects alteration in the same LFP components as shown for individual waveforms in a single animal (red and blue Post-Pre diffLFPs), it is clear that synaptic processes mediating CA3-to-CA1 transmission were increased by MIMO stimulation delivery during the DNMS sessions in which performance within and between animals was facilitated (Figures4, 5).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>FIGURE 5 |</head><label>5</label><figDesc>FIGURE 5 | Enhancement of performance of the same recipient rat by different donor rats. (A) Left: Delivered MIMO SR CA1 stimulation patterns showed for left and right lever trials from Donor rat 1 (upper) and Donor rat 2 (lower). Red marks in Donor rat 2 patterns reflect occurrences of identical pulses delivered in Donor rat 1 pattern (above) for direct comparison of the two SR Stimulation patterns delivered to the same Recipient rat on different trials. Right: Overall performance of the same Recipient rat for sessions in which SR Stimulation (Stim) on delay trials was contributed by Donor rat 1 (upper) and Donor rat 2 (lower) for left and right Sample lever trials summed over all delays (red) compared with delay trials in which SR stimulation was not delivered (blue). Green bars represent performance by the same Recipient rat on trials with no delay (0 Dly) presented in the same sessions as described above. (B) Lower plot shows overall average performance for all Donor/Recipient sessions (n = 23) for trials with Left and Right SR position and those which received donor rat SR stimulation (red) vs. no stimulation trials (blue) as a function of delay (0, 8, 12, 16 s). Plots include all Donor/Recipient pairs, 5 different recipient rats paired with one or more donor rats (n = 6). Asterisks ( * * p &lt; 0.001) indicate significant difference compared to trials with no donor rat stimulation (No Stim).</figDesc><graphic coords="8,110.85,67.59,370.80,411.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>FIGURE 6 |</head><label>6</label><figDesc>FIGURE 6 | Possible synaptic basis for facilitative Donor/Recipient MIMO SR stimulation. (A) Illustration of hippocampal synaptic connections between CA3 and CA1 cells in the same hippocampal region occupied by the same electrode array used to deliver SR Stimulation (Figures 1-3). Arrows show divergent projections from a single CA3 cell to multiple CA1 cells via Shaffer collateral connections used to determine changes in CA1 (small red arrows) local field potentials (LFPs) elicited by stimulation delivered to a single CA3 locus (large red arrow) before (Pre) and after (Post) behavioral sessions with MIMO SR Stimulation vs. non-stimulated sessions. (B) Average CA1 LFPs elicited by CA3 stimulation are plotted as differences (Post-Pre diff ) in voltage amplitude measured at the indicated time points (10 ms) of the LFP after stimulus pulse delivery (vertical black line). Red: Mean Post-Pre diffs in LFP amplitudes recorded prior to and following non-stimulation sessions for trained animals. Blue: Average Post-Pre diffs in LFP amplitude following sessions in which SR stimulation was delivered to facilitate performance. Positive Post-Pre diffs reflect average voltage changes related to increased CA1 LFP components after the behavioral session relative to voltages elicited by the same CA3 current intensities prior to the session. These Post-Pre diffs for sessions in which SR stimulation facilitated task performance (blue curve) are shown compared to Post-Pre diffs for those sessions in which stimulation was not delivered (red curve). Dotted: Diff-Diff shows average difference between CA1 LFP Post-Pre diffs for SR stim vs. non-stim sessions (Stim-Non-stim) measured in 6 of the Donor rats (all animals A1-non-stim).</figDesc><graphic coords="9,140.42,67.87,311.76,184.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><graphic coords="4,65.36,138.56,462.42,334.44" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 2</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 3</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 4</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_3"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 5</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_4"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 6</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_5"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 7</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_6"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 8</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_7"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 9</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_8"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 10</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_9"><p>Frontiers in Systems Neuroscience www.frontiersin.org December 2013 | Volume 7 | Article 120 | 11</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>ACKNOWLEDGMENTS</head><p>The authors appreciate the efforts of <rs type="person">Vernell Collins</rs>, <rs type="person">Rodrigo Espana</rs>, <rs type="person">Lihong Shi</rs>, <rs type="person">Chad Collins</rs>, <rs type="person">George McLeod</rs>, <rs type="person">Anushka Goonawardena</rs>. This work was supported by contracts to <rs type="person">Sam A. Deadwyler</rs> and <rs type="person">Theodore W. Berger</rs> from the <rs type="programName">DARPA REMIND Program</rs> (<rs type="grantNumber">N66001-C-09-2080</rs> and <rs type="grantNumber">N66001-C-09-2081</rs>, <rs type="funder">COL</rs>. <rs type="person">Geoff Ling</rs>, <rs type="person">Program Manager</rs>), <rs type="funder">NSF</rs> <rs type="grantNumber">EEC-0310723</rs> (to Theodore W. Berger), <rs type="funder">NIDA</rs> <rs type="grantNumber">DA07625</rs> (to <rs type="person">Sam A. Deadwyler</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_RXKS6mS">
+					<idno type="grant-number">N66001-C-09-2080</idno>
+					<orgName type="program" subtype="full">DARPA REMIND Program</orgName>
+				</org>
+				<org type="funding" xml:id="_3YdT3FF">
+					<idno type="grant-number">N66001-C-09-2081</idno>
+				</org>
+				<org type="funding" xml:id="_6hYv6fX">
+					<idno type="grant-number">EEC-0310723</idno>
+				</org>
+				<org type="funding" xml:id="_ab8GEeX">
+					<idno type="grant-number">DA07625</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of Interest Statement:</head><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"> <ref type="bibr" target="#b28">Venkatraman and Carmena, 2011;</ref><ref type="bibr" target="#b7">Hasson et al., 2012)</ref> <p>to enhance and/or replace memory deficiencies in humans.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SUPPLEMENTARY MATERIAL</head><p>The Supplementary Material for this article can be found online at: <ref type="url" target="http://www.frontiersin.org/journal/10.3389/fnsys.2013.00120/abstract">http://www.frontiersin.org/journal/10.3389/fnsys.2013.  00120/abstract</ref> </p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">A cortical neural prosthesis for restoring and enhancing memory</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Goonawardena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2560/8/4/046017</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural Eng</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">46017</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">A hippocampal cognitive prosthesis: multi-input, multi-output nonlinear modeling and VLSI implementation</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H M</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lacoss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wills</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TNSRE.2012.2189133</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trans. Neural. Syst. Rehabil. Eng</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="198" to="211" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Frontal networks for learning and executing arbitrary stimulus-response associations</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Boettiger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Esposito</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.3697-04.2005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page">2723</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The significance of neural ensemble codes during behavior and cognition</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev.neuro.20.1.217</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annual Review of Neuroscience</title>
+		<editor>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Cowan</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Shooter</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Stevens</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Thompson</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="217" to="244" />
+			<date type="published" when="1997">1997</date>
+			<publisher>Annual Reviews, Inc</publisher>
+			<pubPlace>Palo Alto, CA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Temporal coupling between subicular and hippocampal neurons underlies retention of trial-specific events</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2006.05.038</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">174</biblScope>
+			<biblScope unit="page" from="272" to="280" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Short-term memory is modulated by the spontaneous release of endocannabinoids: evidence from hippocampal population codes</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Goonawardena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/FBP.0b013e3282ee2adb</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="571" to="580" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The neurobiology of memory based predictions</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Fortin</surname></persName>
+		</author>
+		<idno type="DOI">10.1098/rstb.2008.0306</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Philos. Trans. R. Soc. Lond. B Biol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">364</biblScope>
+			<biblScope unit="page">1183</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Brain-to-brain coupling: a mechanism for creating and sharing a social world</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Hasson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Ghazanfar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Galantucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Garrod</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Keysers</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tics.2011.12.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="114" to="121" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Effects of delta-9-tetrahydrocannabinol on sensory evoked hippocampal activity in the rat: principal components analysis and sequential dependency</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Foster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Pharmacol. Exp. Ther</title>
+		<imprint>
+			<biblScope unit="volume">251</biblScope>
+			<biblScope unit="page" from="870" to="877" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Effects of ibotenate hippocampal and extrahippocampal destruction on delayedmatch and -nonmatch-to-sample behavior in rats</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Jarrard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1492" to="1507" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Neural population recording in behaving animals: constituents of the neural code for behavior</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Simeral</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Neural Population Encoding</title>
+		<editor>
+			<persName><forename type="first">C</forename><surname>Holscher</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Munk</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Cambridge</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cambridge University Press</publisher>
+			<date type="published" when="2008">2008</date>
+			<biblScope unit="page" from="111" to="128" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Memory encoding in hippocampal ensembles is negatively influenced by cannabinoid CB1 receptors</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sweatt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Goonawardena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<idno type="DOI">10.1097/FBP.0b013e3283473bfd</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="335" to="346" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">A nonlinear model for hippocampal cognitive prostheses: memory facilitation by hippocampal ensemble stimulation</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H M</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sweatt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fuqua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Gerhardt</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TNSRE.2012.2189163</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trans. Neural Syst. Rehabil. Eng</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="184" to="197" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Closing the loop for memory prostheses: detecting the role of hippocampal neural ensembles using nonlinear models</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H M</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sweatt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Riley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Goonawardena</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TNSRE.2012.2190942</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trans. Neural Syst. Rehabil. Eng</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="510" to="525" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Facilitation and restoration of cognitive function in primate prefrontal cortex by a neuroprosthesis that utilizes minicolumnspecific neural firing</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Gerhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Opris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Santos</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2560/9/5/056012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural Eng</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">56012</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Facilitation of memory encoding in primate hippocampus by a neuroprosthesis that promotes task specific neural firing</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Opris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Santos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Gerhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2560/10/6/066013</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural Eng</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">66013</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Functional network reorganization during learning in a braincomputer interface paradigm</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Jarosiewicz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Chase</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Fraser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Velliste</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Kass</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Schwartz</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0808113105</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<date type="published" when="2008">2008. 19486</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Robust conjunctive item-place coding by hippocampal neurons parallels learning what happens where</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Komorowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Manns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1378-09.2009</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page">9918</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Field potential generation and current source density analysis</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Leung</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-1-60327-202-5_1Marmarelis</idno>
+		<idno>10.1002/9780471679370</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Nonlinear Dynamic Modeling of Physiological Systems</title>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Vertes</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Stackman</surname></persName>
+		</editor>
+		<meeting><address><addrLine>New York, NY; Hoboken, NJ</addrLine></address></meeting>
+		<imprint>
+			<publisher>Wiley-IEEE Press</publisher>
+			<date type="published" when="2004">2011. 2004</date>
+			<biblScope unit="page" from="1" to="25" />
+		</imprint>
+	</monogr>
+	<note>Electrophysiological Recording Techniques</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Nonlinear modeling of dynamic interactions within neuronal ensembles using principal dynamic modes</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Shin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Berger</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10827-012-0407-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="73" to="87" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Columnar processing in primate prefrontal cortex: evidence for executive control microcircuits</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Opris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Gerhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn_a_00307</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="2334" to="2347" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">A brain-to-brain interface for real-time sensorimotor information</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pais-Viera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lebedev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kunicki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A L</forename><surname>Nicolelis</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep01319</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">1319</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Dynamics of hippocampal and cortical activation during consolidation of a nonspatial memory</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Ross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.0659-06.2006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page">4852</biblScope>
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">A chronic generalized bi-directional brain-machine interface</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Rouse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Stanslaski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Jensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Afshar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ullestad</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2560/8/3/036018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural Eng</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">36018</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Past performance is indicative of future returns</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Narayanan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Laubach</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2009.07.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page">146</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Nonlinear modeling of neural population dynamics for hippocampal prostheses</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Berger</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neunet.2009.05.004</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1340" to="1351" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Identification of sparse neural functional connectivity using penalized likelihood estimation and basis functions</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Y</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10827-013-0455-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="335" to="357" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Trial-totrial variability of cortical evoked responses: implications for the analysis of functional connectivity</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Truccolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Knuth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Nakamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Bressler</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S1388-2457(01)00739-8</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="206" to="226" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Active sensing of target location encoded by cortical microstimulation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Venkatraman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Carmena</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TNSRE.2011.2117441</idno>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Neural Syst. Rehabil. Eng</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="317" to="324" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Hippocampal formation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Rat Nervous System, ed G. Paxinos</title>
+		<meeting><address><addrLine>San Diego, CA</addrLine></address></meeting>
+		<imprint>
+			<publisher>Academic Press</publisher>
+			<date type="published" when="2004">2004</date>
+			<biblScope unit="page" from="635" to="704" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Nonlinear modeling of causal interrelationships in neuronal ensembles</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Zanos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Courellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">W</forename><surname>Berger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Z</forename><surname>Marmarelis</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TNSRE.2008.926716</idno>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Neural Syst. Rehabil. Eng</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="336" to="352" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,1405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The Hippocampus Is Coupled with the Default Network during Memory Retrieval but Not during Memory Encoding</title>
+				<funder ref="#_tGbpGbS #_5cn7G2W">
+					<orgName type="full">National Institutes of Health</orgName>
+				</funder>
+				<funder ref="#_UsQUMUb">
+					<orgName type="full">Netherlands Organisation for Scientific Research (NWO)</orgName>
+				</funder>
+				<funder ref="#_ZDrKNpJ">
+					<orgName type="full">NWO</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2011-04-11">April 11, 2011</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Willem</forename><surname>Huijbers</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Science</orgName>
+								<orgName type="institution" key="instit1">Swammerdam Institute for Life Sciences</orgName>
+								<orgName type="institution" key="instit2">University of Amsterdam</orgName>
+								<address>
+									<settlement>Amsterdam</settlement>
+									<country key="NL">The Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cyriel</forename><forename type="middle">M A</forename><surname>Pennartz</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Science</orgName>
+								<orgName type="institution" key="instit1">Swammerdam Institute for Life Sciences</orgName>
+								<orgName type="institution" key="instit2">University of Amsterdam</orgName>
+								<address>
+									<settlement>Amsterdam</settlement>
+									<country key="NL">The Netherlands</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution">Universite ´Pierre et Marie Curie</orgName>
+								<address>
+									<country key="FR">France</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Roberto</forename><surname>Cabeza</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Center for Cognitive Neuroscience</orgName>
+								<orgName type="institution">Duke University</orgName>
+								<address>
+									<settlement>Durham</settlement>
+									<region>North Carolina</region>
+									<country key="US">United States of America</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department for Psychology and Neuroscience</orgName>
+								<orgName type="institution">Duke University</orgName>
+								<address>
+									<settlement>Durham</settlement>
+									<region>North Carolina</region>
+									<country key="US">United States of America</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Sander</forename><forename type="middle">M</forename><surname>Daselaar</surname></persName>
+							<email>s.m.daselaar@uva.nl</email>
+							<affiliation key="aff0">
+								<orgName type="department">Faculty of Science</orgName>
+								<orgName type="institution" key="instit1">Swammerdam Institute for Life Sciences</orgName>
+								<orgName type="institution" key="instit2">University of Amsterdam</orgName>
+								<address>
+									<settlement>Amsterdam</settlement>
+									<country key="NL">The Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The Hippocampus Is Coupled with the Default Network during Memory Retrieval but Not during Memory Encoding</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2011-04-11">April 11, 2011</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">F3EBCF921256E71AD4E2C85A5E94B62E</idno>
+					<idno type="DOI">10.1371/journal.pone.0017463</idno>
+					<note type="submission">Received December 10, 2010; Accepted January 21, 2011;</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:27+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The brain's default mode network (DMN) is activated during internally-oriented tasks and shows strong coherence in spontaneous rest activity. Despite a surge of recent interest, the functional role of the DMN remains poorly understood. Interestingly, the DMN activates during retrieval of past events but deactivates during encoding of novel events into memory. One hypothesis is that these opposing effects reflect a difference between attentional orienting towards internal events, such as retrieved memories, vs. external events, such as to-be-encoded stimuli. Another hypothesis is that hippocampal regions are coupled with the DMN during retrieval but decoupled from the DMN during encoding. The present fMRI study investigated these two hypotheses by combining a resting-state coherence analysis with a task that measured the encoding and retrieval of both internally-generated and externally-presented events. Results revealed that the main DMN regions were activated during retrieval but deactivated during encoding. Counter to the internal orienting hypothesis, this pattern was not modulated by whether memory events were internal or external. Consistent with the hippocampal coupling hypothesis, the hippocampus behaved like other DMN regions during retrieval but not during encoding. Taken together, our findings clarify the relationship between the DMN and the neural correlates of memory retrieval and encoding.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Neuroimaging studies have identified a network of brain regions, including ventral parietal, posterior cingulate, medial frontal, and hippocampal regions, which have been consistently linked to conscious rest. These regions show more activity during passive baseline than active task conditions <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b2">3]</ref> and also show strong coherence during rest <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6]</ref>. According to an influential theory, the default mode hypothesis, these regions form a default mode network (DMN) engaged in specific processes that normally occur during the conscious resting state <ref type="bibr" target="#b6">[7]</ref>. This hypothesis further holds that DMN regions are continuously active, but momentarily shut down when available resources are needed for efficient cognitive performance, giving rise to deactivation in these areas. The interest in the functional significance of the DMN has increased by indications of deviations from normal DMN activity in various clinical populations, including patients with Alzheimer's dementia <ref type="bibr" target="#b7">[8,</ref><ref type="bibr" target="#b8">9,</ref><ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11]</ref>, schizophrenia <ref type="bibr" target="#b11">[12,</ref><ref type="bibr" target="#b12">13]</ref>, and autism <ref type="bibr" target="#b13">[14]</ref>. Yet, despite all this interest, there is still considerable debate about the specific cognitive processes that are mediated by the DMN.</p><p>Interestingly, regions seemingly overlapping with the DMN have also been associated with retrieval of past events -or episodic memory retrieval. Event-related fMRI studies of episodic retrieval found that these regions show greater activity when previously studied items are correctly retrieved than when they are forgotten <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b17">18,</ref><ref type="bibr" target="#b18">19]</ref>. It has been suggested that these regions are involved in processes supporting successful retrieval <ref type="bibr" target="#b17">[18]</ref>. In sharp contrast, fMRI studies focusing on the study phase of episodic memory -also referred to as memory encoding -suggest that the same regions are associated with unsuccessful encoding <ref type="bibr" target="#b19">[20]</ref>. These studies found that these regions show less activity during encoding for items that are later remembered than for those that are forgotten <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b20">21,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24]</ref>. We recently confirmed that these opposing patterns, of encoding decreases and retrieval increases, actually occur in overlapping brain regions <ref type="bibr" target="#b24">[25]</ref>. Yet, the functional significance of this encoding/retrieval flip pattern, in relation to the DMN remains unclear.</p><p>According to one account -the internal orienting hypothesis -the DMN is activated during a variety of conditions involving internally-oriented attention <ref type="bibr" target="#b17">[18,</ref><ref type="bibr" target="#b25">26]</ref>. The DMN is not only active during rest and retrieval, but also during other internally-oriented task conditions, including thinking about the past and the future <ref type="bibr" target="#b26">[27,</ref><ref type="bibr" target="#b27">28]</ref>, self-referential processing <ref type="bibr" target="#b28">[29]</ref>, and visual imagery <ref type="bibr" target="#b29">[30]</ref>. At the same time, the DMN shows deactivation during demanding tasks requiring externally-oriented, rather than internal, attention <ref type="bibr" target="#b2">[3]</ref>. Extrapolating these findings to memory, the internal orienting account holds that during successful retrieval, the DMN shows enhanced activity due to the orienting of attention to internalized mnemonic representations. In contrast, during successful encoding of study items, which is strongly dependent on externally-oriented attention <ref type="bibr" target="#b30">[31]</ref>, the DMN should show deactivation due to the efficient suppression of internally-oriented thoughts <ref type="bibr" target="#b2">[3]</ref>. Despite the plausibility of this account in relation to memory, the role of internal attention in memory-related DMN activations has never been tested.</p><p>Another possibility is that the involvement of the DMN in encoding and retrieval is not related to whether attention is oriented to internal or external events but to whether the HF is coupled or uncoupled with other components of the DMN. Although resting state coherence studies have associated the HF with DMN <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b5">6,</ref><ref type="bibr" target="#b7">8]</ref>, in memory studies HF and DMN may show similar or different activation patterns depending on the memory phase, encoding or retrieval. During successful retrieval, HF activity tends to increase just like other components of the DMN <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b31">32]</ref>. During successful encoding, however, HF activity tends to increase <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b32">33]</ref> whereas DMN activity tends to decrease <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b20">21,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24]</ref>. Thus, one possible explanation of the memory functions of the DMN is that the DMN is beneficial to memory when it is coupled with the HF, as in the case of retrieval, but it is not beneficial to memory when it is uncoupled with the HF, as in the case of encoding. Although this hippocampal coupling hypothesis is consistent with available evidence, it has never been directly tested within the same participants and the same experiment.</p><p>In the present study, we combined resting-state and task-based fMRI to assess the internal orienting and hippocampal coupling hypotheses regarding DMN involvement in episodic encoding and retrieval. To ensure regional overlap between the DMN and episodic memory activations, we first identified the DMN based on a resting-state coherence analysis in one group of participants. Next, we probed the identified DMN regions for their involvement in episodic encoding and retrieval in a different group of participants. To test the internal orienting and hippocampal coupling hypotheses, we used a memory task including encoding and retrieval of both internally-generated (internal condition-Int) and externally-presented (external condition-Ext) events (Figure <ref type="figure" target="#fig_0">1</ref>). During Int-Enc, subjects imagined sounds or pictures associated with a cue word (e.g., ''duck''). During Ext-Enc, they listened to sounds (e.g., the ''quack'' sound of a duck) or observed pictures (e.g., picture of a duck) associated with the cue word. The next day, participants' retrieval of the events was tested unexpectedly with a source memory task. This paradigm allows the comparison of successful memory activations for internal and external events during both encoding and retrieval phases, and thereby, for a direct test of the internal orienting and hippocampal coupling accounts.</p><p>We tested three straightforward predictions based on previous fMRI studies of resting state coherence, encoding, and retrieval. First, on the basis of evidence from separate studies of encoding <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b17">18]</ref> and retrieval <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b21">22,</ref><ref type="bibr" target="#b22">23]</ref> as well as our previous findings <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b24">25]</ref>, we predicted that DMN activity will be decreased during external encoding (Ext-Enc) but increased during external retrieval (Ext-Ret), that is the encoding/retrieval flip pattern. Second, as shown in Table <ref type="table" target="#tab_0">1</ref>, we tested the prediction of the internal orienting hypothesis that successful encoding should be associated with reduced DMN activity only when the information to be encoded is external, and hence disrupted by an internal orientation, but not when this information is internally-generated. The internalexternal manipulation should not affect DMN involvement during retrieval because retrieval is always internally-oriented. Finally, we tested the prediction of the hippocampal coupling account that DMN activity should be associated with successful memory operations when it is coupled with the HF, which should occur during Int-Ret and Ext-Ret, but not when it is uncoupled with the HF, which should occur during both Int-Enc and Ext-Enc (Table <ref type="table" target="#tab_0">1</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral results</head><p>During encoding, response times for the ratings following the encoding period for Ext-Ret were 545+/219 msec for hits and 554+/216 msec for misses. Response times for Int-Ret were 595+/230 msec for hits and 594+/226 msec for misses. Response times were significantly faster for Ext-Ret than Int-Ret for both hits and misses (hits, p = 0.020; misses, p = 0.044).</p><p>During retrieval, response times for the source retrieval judgments for Ext-Ret were 1978+/255 msec for hits and 2349+/271 msec for misses. Response times for Int-Ret were 2142+/265 msec for hits and 2352+/273 msec for misses. Response times were significantly faster for Ext-Ret than Int-Ret hits but not misses (hits, p,0.0001; misses p = 0.91). Response times for the confidence ratings for Ext-Ret were 704+/250 msec for hits and 818+/244 msec for misses. Encoding trials consisted of three periods: a 1-second cue period, a 3-second encoding period, and a 1.5-second rating period. During the cue period, participants were introduced with a cue word together with an icon that indicated the trial condition. During the encoding phase, dependent on the icon, they either imagined an image or sound associated with the word (internally oriented conditions: Int-Enc) or they either perceived a sound or image associated with the word (externally oriented conditions: Ext-Enc). During the rating period, participants rated the imagery quality or perceptual richness of their experience. Retrieval trials, presented on the subsequent day, consisted of two periods, a 4-sec retrieval period, and a 1.5-sec confidence rating period. During the retrieval period, participants viewed the cue words from the previous day and retrieved the correct encoding source (1 = imagined sound, 2 = heard sound, 3 = imagined image, 4 = observed image). During the confidence rating period, they rated their confidence about their retrieval decision (''unsure''/''sure''). doi:10.1371/journal.pone.0017463.g001</p><p>Response times for Int-Ret were 791+/248 msec for hits and 821+/245 msec for misses. Once more, response times were significantly faster for Ext-Ret than Int-Ret hits but not misses (hits, p,0.0001; misses p = 0.68).</p><p>Trial percentages for Ext-Ret were 46.9%+/22.7 hits, and 41.5%+/22.3 misses. Trial percentages for Int-Ret were 33.8%+/22.5 hits, and 45.6%+/22.2 misses. In general, memory performance was better for Ext-Ret than for Int-Ret (hits, p = 0.0002; misses p = 0.10). Thus, both RT and accuracy analyses indicate that encoding and retrieval conditions were more difficult for internal than external conditions.</p><p>As behavioral evaluation of the paradigm, we expected that better imagery during encoding (Int-Enc) would result in better subsequent memory for internal events during Int-Ret. To test this prediction, we correlated the 4-point imagery quality rating with the percentage of hits during Int-Ret for each individual subject (average percentages: rating ''1'' = 21.2363; ''2'' = 29.8663; ''3'' = 44.8163; ''4'' = 55.2463). Confirming the validity of our paradigm, the average correlation was very high (R = 0.8560.06), and very significant (p%.0001). Thus, these results clearly indicate that high-quality imagery during Int-Enc leads to stronger memories during Int-Ret.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>fMRI results</head><p>Resting state coherence map. The ICA analysis yielded only one component that showed strong regional similarities with previously reported DMN maps <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6]</ref>. As shown in Figure <ref type="figure" target="#fig_1">2</ref> and Table <ref type="table" target="#tab_2">2</ref>, these regions included posterior cingulate cortex (23/31), ventral parietal cortex (BA 39/40), medial prefrontal cortex (BA 9/10), and left superior prefrontal cortex (sPFC). Results are reported using Montreal Neurological Institute (MNI) coordinates. Importantly, similar to previous coherence studies <ref type="bibr" target="#b3">[4,</ref><ref type="bibr" target="#b5">6]</ref>, HF was also included in this component.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>fMRI evaluation of the internal/external encoding paradigm.</head><p>To evaluate the fMRI paradigm, we assessed whether, similar to a recent study of mental imagery by Maguire and colleagues <ref type="bibr" target="#b29">[30]</ref>, the DMN regions would show more activity during the imagined events (Int-Enc) than during the externallypresented events (Ext-Enc). As shown in Figure <ref type="figure" target="#fig_1">2</ref> and Table <ref type="table" target="#tab_1">3</ref>, a memory (successful/unsuccessful)6orientation (internal/external) repeated measures ANOVA indicated that the DMN regions, except for HF and mPFC, all showed a significant main effect of orientation, reflecting higher overall activity for Int-Enc than Ext-Enc. Together with the previous findings by Maguire and colleagues, these results clearly indicate that participants were performing the Int-Enc/Ext-Enc task as instructed.</p><p>The encoding/retrieval flip pattern. Following our previous findings <ref type="bibr" target="#b18">[19,</ref><ref type="bibr" target="#b24">25]</ref>, we predicted that the DMN would show the encoding/retrieval flip pattern for externally presented stimuli (Ext-Enc/Ext-Ret). Confirming this pattern, we found that the main DMN regions <ref type="bibr" target="#b25">[26]</ref> -PCC, VPC, and mPFC -all showed greater activity during successful Ext-Ret, but less activity during successful Ext-Enc (Figure <ref type="figure" target="#fig_1">2A</ref>-C, Tables <ref type="table" target="#tab_1">3</ref> and <ref type="table" target="#tab_3">4</ref>). Given that our previous findings focused on PCC and VPC, the current findings not only confirm the encoding/retrieval flip pattern in these regions, but also extend it to mPFC.</p><p>Evidence against the internal orienting account. The internal orienting hypothesis predicts that the internal/external manipulation should not affect DMN involvement during retrieval because retrieval is always internally-oriented. In other words, we expected increased DMN activity to be associated with successful retrieval regardless of internal or external memory orientation. As shown in Table <ref type="table" target="#tab_3">4</ref> and Figure <ref type="figure" target="#fig_1">2</ref>, results generally confirmed this prediction. Except for superior PFC, all DMN regions including HF showed a significant main effect of memory, and no memory6orientation interaction. The internal orienting hypothesis also predicts that successful encoding should be associated with reduced DMN activity only when the information to be encoded is external (Ext-Enc), and hence disrupted by an internal orientation, but not when this information is internal. In other words, this account predicted a memory (successful, unsuccessful)6orientation (internal, external) interaction during encoding. As shown in Figure <ref type="figure" target="#fig_1">2</ref> and Tables <ref type="table" target="#tab_1">3</ref> and <ref type="table" target="#tab_3">4</ref>, none of the DMN regions showed a significant interaction. Thus, overall, our findings do not support the internal orienting hypothesis. As illustrated in Tables <ref type="table" target="#tab_1">3</ref> and <ref type="table" target="#tab_3">4</ref>, whereas our retrieval findings are in agreement with the internal orienting hypothesis, our encoding findings clearly are not.</p><p>Evidence for the hippocampal coupling account. The hippocampal coupling account predicts that HF regions will show increased activity, together with the DMN regions during successful retrieval regardless of internal/external orientation. As noted, in line with this prediction (see Table <ref type="table" target="#tab_0">1</ref>), all DMN regions including HF showed a significant main effect of memory, and no memory6orientation interaction (Table <ref type="table" target="#tab_3">4</ref>, Figure <ref type="figure" target="#fig_1">2</ref>). The hippocampal coupling account also predicts that HF regions will show increased activity during successful encoding, but the DMN regions decreased activity, regardless of internal/external orientation. In line with this prediction, as illustrated in Table <ref type="table" target="#tab_1">3</ref> and Figure <ref type="figure" target="#fig_1">2</ref>, we found that the DMN regions, except for superior PFC, showed a negative main effect of memory, whereas HF showed a positive main effect of memory. None of these regions showed a significant interaction effect between memory and orientation during encoding. Overall, these findings provide clear support for the hippocampal coupling, but not for the internal orienting, hypothesis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Follow-up analyses</head><p>Angular gyrus vs. Supramarginal gyrus/TPJ. The ventral parietal cortex includes two subregions: angular gyrus (ANG) and supramarginal gyrus/temporoparietal junction (TPJ). It has recently been proposed that the ventral parietal region showing a negative encoding success involves the TPJ rather than ANG <ref type="bibr" target="#b19">[20]</ref>. At the same time, it has been proposed that ANG but not TPJ is associated with the DMN and the retrieval success network <ref type="bibr" target="#b25">[26,</ref><ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b34">35]</ref>. Although we clearly found evidence for an encoding/ retrieval flip in overall VPC activity, it is possible that any functional differences between ANG and TPJ were obscured, since we used mean VPC cluster activity. To explore this issue further, we split the VPC region identified by the resting state scans into its two subregions by using the Wake Forest PickAtlas toolbox (<ref type="url" target="http://fmri.wfubmc.edu/downloads/WFU_PickAtlas_User_Manual.pdf">http://  fmri.wfubmc.edu/downloads/WFU_PickAtlas_User_Manual.pdf</ref>) and selecting ''supramarginal gyrus'' and ''angular gyrus'' (Figure <ref type="figure" target="#fig_2">3</ref>). Next, we conducted a Region (ANG, TPJ)6Memory (Successful, Unsuccessful)6Orientation (Int/Ext) repeated measures ANOVAs for encoding and retrieval separately. As shown in Figure <ref type="figure" target="#fig_2">3</ref> and Table <ref type="table" target="#tab_4">5</ref>, besides a main effect of Region, we did not find significant interaction effects with Region during encoding. During retrieval, there was only a trending Region6Memory6Orientation interaction. In general, these results do not support a functional dissociation within VPC regarding the encoding/retrieval flip pattern.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The study yielded three main findings. First, in line with our predictions, the main DMN regions, posterior cingulate cortex (PCC), ventral parietal cortex (VPC), and medial prefrontal cortex mPFC all showed an encoding/retrieval flip for externallypresented events. Decreased activity in these regions was associated with successful Ext-Enc, but increased activity with successful Ext-Ret. Second, in disagreement with the internal orienting account, the encoding decrease occurred regardless of whether events were internally-generated (Int-Enc) or externallypresented (Ext-Enc). Finally, in line with the hippocampal coupling hypothesis, the hippocampal formation (HF) showed an exception to this pattern. Increased activity was associated with successful Int-Enc and Ext-Enc as well as Int-Ret and Ext-Ret. Below, we discuss these findings in relation to the encoding/retrieval flip within the DMN, as well as the internal orienting and hippocampal coupling accounts of the flip pattern. The encoding/retrieval flip pattern</p><p>The main DMN regions, posterior cingulate, ventral parietal cortex, and mPFC, showed opposite levels of activity for successful Ext-Enc and successful Ext-Ret, i.e. the encoding/retrieval flip pattern. The finding that these regions show less activity during successful encoding, but increased activity during successful retrieval, confirms our previous findings <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b24">25]</ref>. Based on the finding that the DMN regions tend to show deactivation during efficient cognitive performance <ref type="bibr" target="#b2">[3]</ref>, we have proposed that this pattern represents an efficient memory mechanism by which normal default mode processes, such as spontaneous thought <ref type="bibr" target="#b35">[36]</ref>, are suppressed to allow successful encoding <ref type="bibr" target="#b20">[21,</ref><ref type="bibr" target="#b24">25]</ref>. At the same time, the finding that these regions show more activity during successful retrieval is in line with the view that episodic retrieval constitutes a prominent part of the default mode <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b25">26]</ref>. The present study provides strong support for this view by showing functional overlap between task-based retrieval success regions and the DMN as defined by a resting-state coherence analysis. Together with the encoding results, our findings support the idea that episodic retrieval is part of the default mode of the brain, whereas episodic encoding is not, and actually benefits from suppression of DMN activity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Evidence against the internal orienting account</head><p>The internal orienting hypothesis states that focusing attention internally would be detrimental to encoding when study items are externally-presented (Ext-Enc), but it would be beneficial when these events are internally-generated (Inc-Enc). In other words, this account predicts that decreased activity in the DMN regions should be associated with successful Ext-Enc, but increased activity with successful Int-Enc. As evaluation of our internal/external manipulation, we compared activity in the DMN regions regardless of memory. In line with previous results <ref type="bibr" target="#b29">[30]</ref>, we found that the DMN regions generally showed more activity during Int-Enc than Ext-Enc conditions. Yet, counter to the internal orienting account, we found that, except for HF, the DMN regions generally showed decreased activity during successful encoding regardless of internal/external orientation. This finding argues against the idea that the DMN regions underlie an internal attention system.</p><p>We should stress that our findings do not automatically discount the internal orienting hypothesis. As noted, the DMN is not only active during mental imagery, but during various other internallyoriented tasks, including self-referential processing <ref type="bibr" target="#b28">[29]</ref>, envisioning the future <ref type="bibr" target="#b26">[27]</ref>, and thinking about another person's perspective <ref type="bibr" target="#b36">[37]</ref>. In this respect, it is conceivable that, in the current study, the DMN was not only active during goal-directed internal operations that are relevant for mental imagery and the encoding of internal events, but also during spontaneous internal processes that are intrusive and not relevant to the task at hand. In other words, the fact that more DMN activity is also detrimental to encoding of internal events might be because, activity for taskirrelevant internal processes outweighs the activity for taskrelevant internal processes, leading to less rather than more overall activity during successful Int-Enc. Yet, as discussed below, there is an alternative attentional account that can provide a better description of our results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Evidence for the hippocampal coupling account</head><p>In line with the hippocampal coupling hypothesis, HF showed an exception to the DMN encoding/retrieval flip pattern. Although large portions of both left and right HF were identified by as part of the   DMN by the resting state analysis, this region showed a different activation pattern. Rather than an encoding/retrieval flip and regardless of encoding orientation (Int-Enc/Ext-Enc), increased activity in HF was not only associated with successful retrieval, but also with successful encoding. This finding further substantiates overwhelming evidence indicating a critical role of HF in both encoding and retrieval <ref type="bibr" target="#b37">[38,</ref><ref type="bibr" target="#b38">39,</ref><ref type="bibr" target="#b39">40]</ref>. This is the first study to clearly show that HF was activated together with the other DMN regions -as indentified independently on the basis of resting-state dataduring retrieval, but not during encoding. These findings raise some important questions regarding the precise link between HF and the DMN.</p><p>Based on the fact that fMRI coherence studies <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b7">8]</ref> have strongly linked HF to the DMN, it has been proposed that the DMN is actually a hippocampal memory network mediating episodic memory and other internally-oriented operations <ref type="bibr" target="#b5">[6,</ref><ref type="bibr" target="#b17">18,</ref><ref type="bibr" target="#b25">26]</ref> including thinking about the future <ref type="bibr" target="#b26">[27]</ref>, self-referential processing <ref type="bibr" target="#b28">[29]</ref>, and mental imagery <ref type="bibr" target="#b29">[30]</ref>. Recently, Hassabis and Maguire proposed that these operations all involve the common process of ''scene construction'', defined as the process of mentally generating and maintaining a complex and coherent scene or event <ref type="bibr" target="#b40">[41]</ref>. They further showed that conditions requiring scene construction without episodic memory content, such as mental imagery of fictitious events, also activate HF <ref type="bibr" target="#b29">[30]</ref>. Moreover, patients with HF damage show pronounced deficits in mental imagery of complex fictitious scenes <ref type="bibr" target="#b41">[42]</ref>. Animal studies also link HF to the DMN. These studies have not only shown strong connections between HF and components of the DMN at the neuroanatomical level <ref type="bibr" target="#b42">[43,</ref><ref type="bibr" target="#b43">44]</ref>, but also at the neurofunctional level <ref type="bibr" target="#b44">[45,</ref><ref type="bibr" target="#b45">46]</ref>. Yet, despite these findings linking HF to the DMN, the current results clearly show that, at least during memory performance, the coherence between DMN and HF is not universal, but dependent on the type of memory operation, either encoding or retrieval. More generally, the current findings are in favor of the hippocampal coupling hypothesis and indicate that HF is not among the core DMN regions. Further research is necessary to characterize the precise conditions under which HF is coupled to the DMN and when it is not.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Integrating attention and memory</head><p>Although the present results are more consistent with the hippocampal coupling hypothesis than with the internal orienting account, our data is not necessarily inconsistent with an attention account that does not emphasize the internal/external distinction. For example, according to the attention to memory (AtoM) model the role of parietal regions in episodic retrieval reflect the same attentional operations that these regions contribute to perceptual processing. In particular, this model proposes that activity in the ventral parietal cortex (VPC), which includes the temporo-parietal junction (TPJ), reflects the capture of bottom-up attention by incoming information, either from the senses (perception) or from long-term memory (retrieval). In other words, VPC mediates bottom-up attentional processes regardless of whether they information capturing processed is internal or external. This model could account for the current finding that VPC activity was not affected by the internal/external manipulation, either during encoding or during retrieval.</p><p>However, the AtoM model cannot account for the encodingretrieval flip without additional assumptions. One of these additional assumptions was proposed by <ref type="bibr" target="#b27">Cabeza (2008)</ref> who proposed that bottom-up capture during retrieval typically reflect incoming memories and it is therefore associated with retrieval  success, whereas bottom-up capture during encoding-when the information to be encoded is constant-may reflect distractions and it is therefore associated with encoding failure. It has been argued that the VPC regions associated with retrieval success <ref type="bibr" target="#b46">[47]</ref> and with encoding failure <ref type="bibr" target="#b19">[20]</ref> are more posterior than the TPJ region associated with bottom-up attention to perceptual stimuli <ref type="bibr" target="#b47">[48]</ref>. However in the present study both TPJ and VPC regions showed exactly the same pattern (Figure <ref type="figure" target="#fig_2">3</ref>). The bottom-up attention account of VPC activity can be integrated with the hippocampal coupling account of the encoding-retrieval flip: when the capture of bottom-up attention reflect the successful memory recovery VPC and hippocampal regions are coupled, but when the capture of bottom-up attention reflect distraction and encoding failure, VPC and hippocampal regions become uncoupled.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>The study yielded three main findings. First, in line with our predictions, the main DMN regions, posterior cingulate, ventral parietal cortex, and mPFC all showed an encoding/retrieval flip for externally presented events. Decreased activity in these regions was associated with successful Ext-Enc, but increased activity with successful Ext-Ret. This is the first study, to link the encoding/ retrieval flip pattern directly to the brain's resting state network. Second, the encoding/retrieval flip in the DMN occurred regardless of whether events were internally-generated (Int-Enc+Int-Ret) or externally-presented (Ext-Enc+Ext-Ret). This finding argues against the idea that the DMN regions underlies and internal attention system. Third, HF showed an exception to the encoding/retrieval flip pattern. Hippocampal activity increased during both successful Int-Enc and Ext-Enc as well as Int-Ret and Int-Ret. This finding indicates that HF is not one of the core DMN regions, and is dissociated from the DMN when new memories are formed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Resting state scans</head><p>Participants. Resting state scans were acquired from twentytwo participants (14 female, mean age 23) recruited from the University of Amsterdam community. All participants were in good health and right-handed. Their native language was Dutch and they were paid 25 euro for participation. Participants gave their written informed consent and the study met all criteria for approval of the ethical board of the Amsterdam Medical Center.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data acquisition.</head><p>Functional MRI images were collected on a Phillips Intera 3.0T using a 6-channel standard SENSE head coil and a T2* sensitive gradient echo sequence (96696 matrix, TR 2000 ms, TE 30 ms, FA 80u, 34 slices, 2.3 mm62.3 mm voxel size, 3-mm thick transverse slices). Additionally, a high-resolution T1-weighted structural scan (2566256 matrix, TR 12 ms, TE 5 ms, FOV 24 cm, 68 slices, 1 mm slice thickness) was collected.</p><p>For the resting state scans, two 8-minute rest blocks were collected from each participant. Each block consisted of a black screen with a white fixation cross-hair in the center. Although not reported here, during the resting state scans, heart rate and respiration were recorded using four electrocardiogram electrodes fixed to the subjects' chest and a respiration band placed at the level of the abdomen. Participants were instructed to keep focused on the cross-hair during scanning.</p><p>Analysis. Statistical Parametric Mapping (SPM5; (<ref type="url" target="http://www">http://www</ref>. fil.ion.ucl.ac.uk/spm) software was used to preprocess and analyze the MR data. The images were slice-time and motion-corrected, and then normalized. First, individual normalization parameters were obtained by normalizing the segmented structural scan of each subject using the Montreal Neurological Institute (MNI) T1 template image. These normalization parameters were then applied to the functional images. Next, the normalized functional images were resliced to a resolution of 36363 mm and spatially smoothed using an 8-mm isotropic Gaussian kernel.</p><p>For the resting state coherence analysis, we used the Group ICA fMRI toolbox (GIFT v2.1, <ref type="url" target="http://software.incf.org/software/">http://software.incf.org/software/</ref> group-ica-toolbox-gift-and-eegift/home) developed by Calhoun and colleagues <ref type="bibr" target="#b48">[49]</ref>. We entered subjects and the two rest runs as experimental factors and used all the default settings of the GIFT software (20 components, Infomax algorithm). Next, we averaged the two runs for each subject, and subsequently used SPM5 to conduct a random effects analysis on the resulting coherence maps. Regions were classified as significant when they exceeded an FDR-corrected threshold of p,0.005, and a cluster extent threshold of 25 voxels.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Task-based experiment</head><p>Participants. Twenty-one additional participants (16 female, mean age 22) from the University of Amsterdam took part in the task-based experiment, and were paid 65 euro for participation.</p><p>Stimuli. The stimuli consisted of 468 Dutch cue-words (nouns) matched with 468 corresponding images and 468 corresponding sounds. The matched sounds were 2-channel stereo with a sample rate of 22 kHz, 16 bit sample size, WAVformat, with a duration of 3 seconds. The matched images consisted of 6406480 pixels, 16-bit color, BMP-format and were also presented for a duration of 3 seconds. To mimic the dynamical characteristic of sounds the images faded-in (1 sec), stayed on the screen (1 sec) and then faded-out (1 sec). The cuewords were selected so that they could call to mind both an image and a sound. For example, the word ''airplane'' can evoke both a visual image of a plane or the sound of its engines.</p><p>Procedure. The fMRI experiment consisted of an encoding phase, and a retrieval phase the next day. The encoding task consisted of six experimental runs, each containing 76 trials, yielding a total of 456 trials. Each trial consisted of three parts, a 1second cue phase, a 3-second encoding period, and a 1.5-sec rating period (Figure <ref type="figure" target="#fig_0">1</ref>). During the cue phase, a word was shown in the middle of the screen together with one of four icons, which indicated the specific trial condition. During the 3-second encoding period, subjects either imagined an image or sound (Internal encoding orientation -Int-Enc) associated with the cue word, or perceived an image or sound (Internal encoding orientation -Ext-Enc) associated with the cue word. During the rating period, participants rated on a 4-point scale (1 = low, 4 = high) either the subjective quality of the imagery experience during Int-Enc trials or the perceptual richness of the stimulus during Ext-Enc trials. For the purpose of the present study, these ratings were not used in the fMRI analyses. Individual encoding trials were jittered between 100 and 2100 msecs.</p><p>Before starting the actual experiment, subjects were given a brief 20-trial practice session to test the volume of the headphones and to habituate to the scanner noise. To ensure a balanced design, the cue words were randomly assigned to the conditions for each individual subject. Moreover, to ensure a sufficient number of trials in each of the four conditions, we used 132 trials for the auditory imagery trials because of expected difficulty, and 108 trials for the other conditions. The order of presentation of the stimuli was pseudorandomized in such a way that no two consecutive trials were of the same condition. Participants were instructed to keep their eyes open during imagery trials to match Ext-Enc and were not told about the memory retrieval task the next day.</p><p>The next day, participant received a surprise source retrieval task. This retrieval task also consisted of six experimental runs and included the same number of trials as the encoding task. Trial duration and jittering of the trials was also identical to the encoding task. Retrieval trials consisted of two phases. During the first phase (3000 msec), one of the cue-words from the encoding task was presented again, and participant's indicated the correct encoding source (1 = imagined sound, 2 = heard sound, 3 = imagined image, 4 = observed image). During the second phase (1500 ms), the participants rated the confidence of their judgment (''unsure''/''sure'').</p><p>Data acquisition. The scanner and scan parameters were the same as for the resting state scans. Auditory stimuli were presented via a MR-compatible headphone with passive noise dampening (MR Confon). Behavioral responses were collected by an MR-compatible four-button box (Lumitouch).</p><p>Analysis. Preprocessing of the imaging data was done in the same way as for the resting state scans. For the analysis we used SPM5 (<ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm/software/spm5/">http://www.fil.ion.ucl.ac.uk/spm/software/spm5/</ref>). Trialrelated activity was assessed by convolving a vector of the onset times of the stimuli with a synthetic hemodynamic response function (HRF). The general linear model (GLM), as implemented in SPM5, was used to model the effects of interest as well as other confounding effects (scanner drift and motion). Statistical Parametrical Maps were identified for each participant by applying linear contrasts to the parameter estimates (beta weight) applying to the events of interest, resulting in a t-statistic for every voxel. Random effects analyses were employed to calculate group effects.</p><p>Separate GLMs were set up for encoding and retrieval. For each GLM, we coded four relevant trial types based on the outcome at retrieval. For encoding, these included Ext-Enc hits (later remembered) and misses (later forgotten), and Int-Enc hits and misses. Similarly for retrieval, these included Ext-Ret hits and misses, and Int-Ret hits and misses. Hits only included trials that were coupled with high confidence (''SURE''), whereas misses were collapsed across high and low confidence ratings. Low confidence hits and time outs were also included in the models, but not further analyzed.</p><p>To investigate the role of the DMN regions in encoding and retrieval we used a region-of-interest (ROI) approach using the clusters identified by the resting state analysis. Next, we conducted a performance (successful vs. unsuccessful) by orientation (internal vs. external) repeated measures ANOVAs for encoding and retrieval separately.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure1. Experimental Task. Encoding trials consisted of three periods: a 1-second cue period, a 3-second encoding period, and a 1.5-second rating period. During the cue period, participants were introduced with a cue word together with an icon that indicated the trial condition. During the encoding phase, dependent on the icon, they either imagined an image or sound associated with the word (internally oriented conditions: Int-Enc) or they either perceived a sound or image associated with the word (externally oriented conditions: Ext-Enc). During the rating period, participants rated the imagery quality or perceptual richness of their experience. Retrieval trials, presented on the subsequent day, consisted of two periods, a 4-sec retrieval period, and a 1.5-sec confidence rating period. During the retrieval period, participants viewed the cue words from the previous day and retrieved the correct encoding source (1 = imagined sound, 2 = heard sound, 3 = imagined image, 4 = observed image). During the confidence rating period, they rated their confidence about their retrieval decision (''unsure''/''sure''). doi:10.1371/journal.pone.0017463.g001</figDesc><graphic coords="2,58.05,516.08,323.04,125.29" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. fMRI Results. Brain regions identified by the resting state analysis are depicted in blue (p,0.005, FDR corrected, cluster size .25 voxels): (A) posterior cingulate cortex, (B) ventral parietal cortex, (C) medial and (D) superior prefrontal cortex and (E) hippocampal formation. Bar graphs indicate mean cluster activity based on the memory-task (averaged over left and right sides in the case of bilateral activations). Left bar graphs show activity during encoding for internal (Int) and external (Ext) orienting conditions combined over hits and misses. Right bar graphs reflect the difference in activity between hits and misses for encoding (Int-Enc / Ext-Enc) and retrieval (Int-Ret / Ext-Ret). Vertical lines indicate SEMs. doi:10.1371/journal.pone.0017463.g002</figDesc><graphic coords="4,58.05,60.77,323.04,446.29" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. fMRI Results. Direct comparison of two ventral parietal regions: the angular gyrus (ANG -blue) and supramarginal gyrus/temporoparietal junction (TPJ -yellow). Bar graphs indicate mean cluster activity based on the memory-task (averaged over left and right sides. Left bar graphs show activity during encoding for internal (Int) and external (Ext) orienting conditions combined over hits and misses. Right bar graphs reflect the difference in activity between hits and misses for encoding (Int-Enc / Ext-Enc) and retrieval (Int-Ret / Ext-Ret). Vertical lines indicate SEMs. doi:10.1371/journal.pone.0017463.g003</figDesc><graphic coords="6,58.05,60.77,402.63,150.29" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Predictions of the two accounts regarding DMN activity during successful encoding and retrieval.</figDesc><table><row><cell></cell><cell cols="2">Internal orienting Hippocampal coupling</cell></row><row><cell>Successful Encoding</cell><cell></cell><cell></cell></row><row><cell>Internal</cell><cell>+</cell><cell>2</cell></row><row><cell>External</cell><cell>2</cell><cell>2</cell></row><row><cell>Successful Retrieval</cell><cell></cell><cell></cell></row><row><cell>Internal</cell><cell>+</cell><cell>+</cell></row><row><cell>External</cell><cell>+</cell><cell>+</cell></row><row><cell cols="2">doi:10.1371/journal.pone.0017463.t001</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 3 .</head><label>3</label><figDesc>Main effects and interactions during episodic encoding.</figDesc><table><row><cell>Region</cell><cell>Effect</cell><cell>P value</cell></row><row><cell>Posterior Cingulate</cell><cell>Orientation</cell><cell>0.0004</cell></row><row><cell></cell><cell>Memory</cell><cell>,0.0001</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.30</cell></row><row><cell>Ventral Parietal Ctx.</cell><cell>Orientation</cell><cell>0.0006</cell></row><row><cell></cell><cell>Memory</cell><cell>0.010</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.30</cell></row><row><cell>medial PFC</cell><cell>Orientation</cell><cell>0.17</cell></row><row><cell></cell><cell>Memory</cell><cell>0.0024</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.62</cell></row><row><cell>Superior PFC</cell><cell>Orientation</cell><cell>,0.0001</cell></row><row><cell></cell><cell>Memory</cell><cell>0.78</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.20</cell></row><row><cell>Hippocampal formation</cell><cell>Orientation</cell><cell>0.19</cell></row><row><cell></cell><cell>Memory</cell><cell>0.024</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.72</cell></row></table><note><p>doi:10.1371/journal.pone.0017463.t003</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 2 .</head><label>2</label><figDesc>Regions identified in resting-state analysis.</figDesc><table><row><cell>Region</cell><cell cols="2">Hemisphere BA</cell><cell>X</cell><cell>Y</cell><cell>Z</cell></row><row><cell>Posterior Cingulate Ctx.</cell><cell>Right</cell><cell>7/23/31</cell><cell>6</cell><cell cols="2">254 24</cell></row><row><cell>Ventral Parietal Ctx.</cell><cell>Left</cell><cell>19/39/40</cell><cell cols="3">245 275 30</cell></row><row><cell></cell><cell>Right</cell><cell>19/39/40</cell><cell>51</cell><cell cols="2">266 30</cell></row><row><cell>Hippocampal Formation</cell><cell>Left</cell><cell>-</cell><cell cols="3">221 239 215</cell></row><row><cell></cell><cell>Right</cell><cell>-</cell><cell>27</cell><cell cols="2">221 215</cell></row><row><cell>Medial Prefrontal Ctx.</cell><cell>Right</cell><cell>9/10</cell><cell>3</cell><cell>51</cell><cell>24</cell></row><row><cell>Superior Prefontal Ctx.</cell><cell>Left</cell><cell>8</cell><cell cols="2">230 21</cell><cell>51</cell></row><row><cell cols="2">doi:10.1371/journal.pone.0017463.t002</cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4 .</head><label>4</label><figDesc>Main effects and interactions during episodic retrieval.</figDesc><table><row><cell>Region</cell><cell>Effect</cell><cell>P value</cell></row><row><cell>Posterior Cingulate</cell><cell>Orientation</cell><cell>0.55</cell></row><row><cell></cell><cell>Memory</cell><cell>,0.0001</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.41</cell></row><row><cell>Ventral Parietal Ctx.</cell><cell>Orientation</cell><cell>0.48</cell></row><row><cell></cell><cell>Memory</cell><cell>0.020</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.65</cell></row><row><cell>medial PFC</cell><cell>Orientation</cell><cell>0.95</cell></row><row><cell></cell><cell>Memory</cell><cell>0.002</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.82</cell></row><row><cell>Superior PFC</cell><cell>Orientation</cell><cell>0.97</cell></row><row><cell></cell><cell>Memory</cell><cell>0.66</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.53</cell></row><row><cell>Hippocampal formation</cell><cell>Orientation</cell><cell>0.94</cell></row><row><cell></cell><cell>Memory</cell><cell>,0.0001</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.082</cell></row><row><cell cols="2">doi:10.1371/journal.pone.0017463.t004</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 5 .</head><label>5</label><figDesc>Angular gyrus vs. Supramarginal gyrus/TPJ.</figDesc><table><row><cell>Phase</cell><cell>Effect</cell><cell>P value</cell></row><row><cell>Encoding</cell><cell>Region</cell><cell>0.029</cell></row><row><cell></cell><cell>Memory</cell><cell>0.0002</cell></row><row><cell></cell><cell>Orientation</cell><cell>,0.0001</cell></row><row><cell></cell><cell>Region6Orientation</cell><cell>0.87</cell></row><row><cell></cell><cell>Region6Memory</cell><cell>0.10</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.25</cell></row><row><cell></cell><cell>Region6Memory6Orientation</cell><cell>0.18</cell></row><row><cell>Retrieval</cell><cell>Region</cell><cell></cell></row><row><cell></cell><cell>Memory</cell><cell>0.0084</cell></row><row><cell></cell><cell>Orientation</cell><cell>0.30</cell></row><row><cell></cell><cell>Region6Orientation</cell><cell>0.89</cell></row><row><cell></cell><cell>Region6Memory</cell><cell>0.23</cell></row><row><cell></cell><cell>Memory6Orientation</cell><cell>0.76</cell></row><row><cell></cell><cell>Region6Memory6Orientation</cell><cell>0.082</cell></row></table><note><p>doi:10.1371/journal.pone.0017463.t005</p></note></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>April 2011 | Volume 6 | Issue 4 | e17463</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>PLoS ONE | www.plosone.org</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p>CP was supported by The <rs type="funder">Netherlands Organisation for Scientific Research (NWO)</rs> grant <rs type="grantNumber">918.46.609</rs> (VICI); RC was supported by the <rs type="funder">National Institutes of Health</rs> grants <rs type="grantNumber">AG19731</rs> and <rs type="grantNumber">AG23770</rs>; SD was supported by <rs type="funder">NWO</rs> grant <rs type="grantNumber">916.66.022</rs> (VENI). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_UsQUMUb">
+					<idno type="grant-number">918.46.609</idno>
+				</org>
+				<org type="funding" xml:id="_tGbpGbS">
+					<idno type="grant-number">AG19731</idno>
+				</org>
+				<org type="funding" xml:id="_5cn7G2W">
+					<idno type="grant-number">AG23770</idno>
+				</org>
+				<org type="funding" xml:id="_ZDrKNpJ">
+					<idno type="grant-number">916.66.022</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The authors have declared that no competing interests exist.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author Contributions</head><p>Conceived and designed the experiments: WH SD. Performed the experiments: WH SD. Analyzed the data: WH SD. Contributed reagents/materials/analysis tools: WH SD. Wrote the paper: WH CP RC SD.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Cortical networks for working memory and executive functions sustain the conscious resting state in man</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mazoyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zago</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mellet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bricogne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Etard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res Bull</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="page" from="287" to="298" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">COMMON BLOOD FLOW CHANGES ACROSS VISUAL TASKS .2. DECREASES IN CEREBRAL CORTEX</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Shulman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Fiez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Corbetta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">M</forename><surname>Miezin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Cognitive Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="648" to="663" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A parametric manipulation of factors affecting task-induced deactivation in functional neuroimaging</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Mckiernan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Kaufman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kucera-Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Binder</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Cogn Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="394" to="408" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Functional connectivity in the resting brain: a network analysis of the default mode hypothesis</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Greicius</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Krasnow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Reiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Menon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="253" to="258" />
+			<date type="published" when="2003">2003</date>
+			<pubPlace>U S A</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Consistent resting-state networks across healthy subjects</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Damoiseaux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Rombouts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Barkhof</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Scheltens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Stam</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="13848" to="13853" />
+			<date type="published" when="2006">2006</date>
+			<pubPlace>U S A</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Coherent spontaneous activity identifies a hippocampal-parietal memory network</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Vincent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Shannon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Andrews</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="3517" to="3531" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">A default mode of brain function</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Raichle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Macleod</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Powers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Gusnard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="676" to="682" />
+			<date type="published" when="2001">2001</date>
+			<pubPlace>U S A</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Default-mode network activity distinguishes Alzheimer&apos;s disease from healthy aging: evidence from functional MRI</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Greicius</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Srivastava</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Reiss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Menon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="4637" to="4642" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Functional deactivations: change with age and dementia of the Alzheimer type</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lustig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bhakta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Brien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Mcavoy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="14504" to="14509" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Altered resting state networks in mild cognitive impairment and mild Alzheimer&apos;s disease: An fMRI study</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Rombouts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Barkhof</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Goekoop</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Stam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Scheltens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum Brain Mapp</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="231" to="239" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Cortical deactivation in mild cognitive impairment: high-field-strength functional MR imaging</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Petrella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Krishnan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Slavin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Prince</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Radiology</title>
+		<imprint>
+			<biblScope unit="volume">245</biblScope>
+			<biblScope unit="page" from="224" to="235" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Decreased regional homogeneity in schizophrenia: a resting state functional magnetic resonance imaging study</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Tan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroreport</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="19" to="22" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Widespread functional disconnectivity in schizophrenia with resting-state functional magnetic resonance imaging</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Jiang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Tian</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroreport</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="209" to="213" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Failing to deactivate: resting functional abnormalities in autism</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">P</forename><surname>Kennedy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Redcay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Courchesne</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">103</biblScope>
+			<biblScope unit="page" from="8275" to="8280" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Neural correlates of relational memory: successful encoding and retrieval of semantic and perceptual associations</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Prince</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Daselaar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1203" to="1210" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Temporal and cerebellar brain regions that support both declarative memory formation and retrieval</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Weis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Klaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Reul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Elger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fernandez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="256" to="267" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Further dissociating the processes involved in recognition memory: an FMRI study</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Henson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hornberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Rugg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Cogn Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1058" to="1073" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Parietal lobe contributions to episodic memory retrieval</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Shannon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Kahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn Sci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="445" to="453" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">When Learning and Remembering Compete: A Functional MRI Study</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huijbers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Pennartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Daselaar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Biol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">11</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Posterior parietal cortex and episodic encoding: insights from fMRI subsequent memory effects and dual-attention theory</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Uncapher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="page" from="139" to="154" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">When less means more: deactivations during encoding that predict subsequent memory</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Daselaar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Prince</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="921" to="927" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">When more means less: neural activity related to unsuccessful memory encoding</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Otten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Rugg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Biol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="1528" to="1530" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Cognitive neuroscience: forgetting of things past</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Davachi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Biol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="964" to="967" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Activity in both hippocampus and perirhinal cortex predicts the memory strength of subsequently remembered information</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shrager</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Kirwan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="547" to="553" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Posterior midline and ventral parietal activity is associated with retrieval success and encoding failure</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Daselaar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Prince</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Dennis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Hayes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Human Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">The brain&apos;s default network: anatomy, function, and relevance to disease</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Andrews-Hanna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann N Y Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">1124</biblScope>
+			<biblScope unit="page" from="1" to="38" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Neural substrates of envisioning the future</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Szpunar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Watson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">B</forename><surname>Mcdermott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page" from="642" to="647" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The spatiotemporal dynamics of autobiographical memory: neural correlates of recall, emotional intensity, and reliving</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Daselaar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Rice</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Greenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Labar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="217" to="229" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Finding the self? An event-related fMRI study</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Kelley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Macrae</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Wyland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Caglar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Inati</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Cogn Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="785" to="794" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Using imagination to understand the neural basis of episodic memory</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hassabis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kumaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Maguire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="14365" to="14374" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Interactions between attention and memory</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Chun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">B</forename><surname>Turk-Browne</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Opin Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="177" to="184" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Remembering episodes: a selective role for the hippocampus during retrieval</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Eldridge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Knowlton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Furmanski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Bookheimer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Engel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="1149" to="1152" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Multiple routes to memory: Distinct medial temporal lobe processes build item and source memories</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Davachi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Mitchell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+			<pubPlace>U S A</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<author>
+			<persName><forename type="first">M</forename><surname>Corbetta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Patel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Shulman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The reorienting system of the human brain: from environment to theory of mind</title>
+		<imprint>
+			<date type="published" when="2008">2008</date>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="306" to="324" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Evidence for a frontoparietal control system revealed by intrinsic functional connectivity</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Vincent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Kahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Raichle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurophysiol</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="3328" to="3342" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Wandering minds: the default network and stimulus-independent thought</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Norton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Van Horn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Wegner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Grafton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">315</biblScope>
+			<biblScope unit="page" from="393" to="395" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">People thinking about thinking people. The role of the temporo-parietal junction in &apos;&apos;theory of mind</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Saxe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kanwisher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1835" to="1842" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Remembering: functional organization of the declarative memory system</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr Biol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="643" to="645" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">The medial temporal lobe</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Stark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Clark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="279" to="306" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Two-stage model of memory trace formation: a role for &apos;&apos;noisy&apos;&apos; brain states</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Buzsaki</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="551" to="570" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Deconstructing episodic memory with construction</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hassabis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Maguire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn Sci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="299" to="306" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Patients with hippocampal amnesia cannot imagine new experiences</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hassabis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kumaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Vann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Maguire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="page" from="1726" to="1731" />
+			<date type="published" when="2007">2007</date>
+			<pubPlace>U S A</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">The inferior parietal lobule is the target of output from the superior colliculus, hippocampus, and cerebellum</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Clower</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>West</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Lynch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Strick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="6283" to="6291" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Perirhinal and parahippocampal cortices of the macaque monkey: projections to the neocortex</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lavenex</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Suzuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Comp Neurol</title>
+		<imprint>
+			<biblScope unit="volume">447</biblScope>
+			<biblScope unit="page" from="394" to="420" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Prefrontal phase locking to hippocampal theta oscillations</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Siapas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">V</forename><surname>Lubenov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="141" to="151" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Coupling of theta oscillations between anterior and posterior midline cortex and with the hippocampus in freely behaving rats</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mcnaughton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="24" to="40" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Posterior parietal cortex and episodic retrieval: convergent and divergent effects of attention and memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Hutchinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Uncapher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Wagner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="343" to="356" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Control of goal-directed and stimulus-driven attention in the brain</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Corbetta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Shulman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Rev Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="201" to="215" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">A method for comparing group fMRI data using independent component analysis: application to visual, motor and visuomotor tasks</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">D</forename><surname>Calhoun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Adali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Pekar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn Reson Imaging</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1181" to="1191" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

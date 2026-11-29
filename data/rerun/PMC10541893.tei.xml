@@ -1,0 +1,2393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Mapping the spatial transcriptomic signature of the hippocampus during memory consolidation</title>
+				<funder>
+					<orgName type="full">Roy J. Carver Charitable Trust</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">University of Iowa Carver College of Medicine</orgName>
+				</funder>
+				<funder ref="#_pKXTDFa #_NS5Bw2d">
+					<orgName type="full">National Institute of Health</orgName>
+				</funder>
+				<funder ref="#_CMVkmvJ">
+					<orgName type="full">The University of Iowa Hawkeye Intellectual and Developmental Disabilities Research Center (HAWK-IDDRC</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Yann</forename><surname>Vanrobaeys</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neuroscience and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Carver College of Medicine</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution" key="instit1">Interdisciplinary Graduate Program in Genetics</orgName>
+								<orgName type="institution" key="instit2">University of Iowa</orgName>
+								<address>
+									<postCode>52242</postCode>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Utsav</forename><surname>Mukherjee</surname></persName>
+							<idno type="ORCID">0000-0002-4849-9475</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neuroscience and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Carver College of Medicine</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution" key="instit1">Interdisciplinary Graduate Program in Neuroscience</orgName>
+								<orgName type="institution" key="instit2">University of Iowa</orgName>
+								<address>
+									<postCode>52242</postCode>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Lucy</forename><surname>Langmack</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neuroscience and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Carver College of Medicine</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Biochemistry and Molecular Biology Graduate Program</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stacy</forename><forename type="middle">E</forename><surname>Beyer</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neuroscience and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Carver College of Medicine</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ethan</forename><surname>Bahl</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="institution" key="instit1">Interdisciplinary Graduate Program in Genetics</orgName>
+								<orgName type="institution" key="instit2">University of Iowa</orgName>
+								<address>
+									<postCode>52242</postCode>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Psychiatry</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Li-Chun</forename><surname>Lin</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neuroscience and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Carver College of Medicine</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jacob</forename><forename type="middle">J</forename><surname>Michaelson</surname></persName>
+							<idno type="ORCID">0000-0001-9713-0992</idno>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Department of Psychiatry</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ted</forename><surname>Abel</surname></persName>
+							<email>ted-abel@uiowa.edu</email>
+							<idno type="ORCID">0000-0003-2423-4592</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neuroscience and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Carver College of Medicine</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Snehajyoti</forename><surname>Chatterjee</surname></persName>
+							<email>snehajyoti-chatterjee@uiowa.edu</email>
+							<idno type="ORCID">0000-0002-4873-9416</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Neuroscience and Pharmacology</orgName>
+								<orgName type="department" key="dep2">Carver College of Medicine</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Iowa Neuroscience Institute</orgName>
+								<orgName type="institution">University of Iowa</orgName>
+								<address>
+									<settlement>Iowa City</settlement>
+									<region>IA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Mapping the spatial transcriptomic signature of the hippocampus during memory consolidation</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">2CC9363586421C0B31B3F321F7C6C287</idno>
+					<idno type="DOI">10.1038/s41467-023-41715-7</idno>
+					<note type="submission">Received: 17 January 2023 Accepted: 15 September 2023</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:30+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract/>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Memory consolidation involves discrete patterns of transcriptional events in the hippocampus. Despite the emergence of single-cell transcriptomic profiling techniques, mapping the transcriptomic signature across subregions of the hippocampus has remained challenging. Here, we utilized unbiased spatial sequencing to delineate transcriptome-wide gene expression changes across subregions of the dorsal hippocampus of male mice following learning. We find that each subregion of the hippocampus exhibits distinct yet overlapping transcriptomic signatures. The CA1 region exhibited increased expression of genes related to transcriptional regulation, while the DG showed upregulation of genes associated with protein folding. Importantly, our approach enabled us to define the transcriptomic signature of learning within two less-defined hippocampal subregions, CA1 stratum radiatum, and oriens. We demonstrated that CA1 subregion-specific expression of a transcription factor subfamily has a critical functional role in the consolidation of long-term memory. This work demonstrates the power of spatial molecular approaches to reveal simultaneous transcriptional events across the hippocampus during memory consolidation.</p><p>Activity-dependent gene expression occurs in wave-like patterns following experience. The early wave of transcriptional events involves increased expression of immediate early genes (IEGs) and newly synthesized proteins to regulate downstream gene expression <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref> . IEGs encoding transcription factors, such as Fos, Egr1, and the Nr4a subfamily, regulate a larger, more diverse set of effector genes that mediate the structural and functional changes underlying synaptic plasticity. Gene expression at these critical time points is essential to drive responses to experience, including memory consolidation. Newly formed memory is thought to be stored within functionally connected neuronal populations in the hippocampus through dynamic gene expression patterns, known as engram ensembles <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> .</p><p>Dynamic transcriptional patterns within the circuitry supporting engram ensembles enable the consolidation of memory from the hippocampus to multiple brain regions <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref> . Neuronal populations contributing to engram ensembles are activated by learning and endure cellular changes <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b11">12</ref> , which can later be reactivated for memory retrieval <ref type="bibr" target="#b12">13</ref> or inhibited inducing memory impairments <ref type="bibr" target="#b13">14</ref> . Therefore, understanding the transcriptional dynamics throughout the hippocampus following an experience would provide important insights into the molecular mechanisms underlying memory consolidation.</p><p>The circuitry encompassing different subregions of the dorsal hippocampus has distinct roles in memory consolidation <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> . Layer II of the entorhinal cortex (EC) projects to granule cells of the dentate gyrus (DG) and pyramidal neurons of the CA3 region through the perforant pathway (PP), and layer III of EC projects to the pyramidal neurons of CA1 through the temporoammonic and alvear pathways <ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref> . The direct EC input to CA1 is essential for spatial memory consolidation and novelty detection <ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref> . DG granule cells project onto CA3 pyramidal neurons through mossy fibers, and CA3 pyramidal neurons send projections to CA2 and CA1 pyramidal neurons through the Schaffer collateral (SC) pathway <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref> . The axons from CA1 pyramidal neurons project onto subiculum and EC neurons, forming the major output pathway of hippocampal circuits <ref type="bibr" target="#b27">28</ref> . The DG is the site of adult neurogenesis in the hippocampus <ref type="bibr" target="#b28">29</ref> . Adult newborn granule cells mediate pattern separation in the DG <ref type="bibr" target="#b29">30</ref> , while mature granule cells in DG and CA3 pyramidal neurons are essential for pattern completion, involving associative memory recall from a partial cue <ref type="bibr" target="#b30">31,</ref><ref type="bibr" target="#b31">32</ref> . Thus, hippocampal memory relies on the association between items and contexts <ref type="bibr" target="#b32">33</ref> , with neurons in the CA1 processing information about objects and locations <ref type="bibr" target="#b33">34</ref> and DG neurons driving pattern separation to reduce overlap between neural representations of similar learning experiences <ref type="bibr" target="#b34">[35]</ref><ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref> . Nevertheless, the spatial transcriptomic changes in response to learning underlying the circuitry across subregions of the dorsal hippocampus remain largely unknown.</p><p>Hippocampal engram ensembles have been studied using the expression of individual IEGs <ref type="bibr" target="#b10">11</ref> within the whole hippocampus <ref type="bibr" target="#b37">38,</ref><ref type="bibr" target="#b38">39</ref> , CA1 <ref type="bibr" target="#b39">40,</ref><ref type="bibr" target="#b40">41</ref> , DG <ref type="bibr" target="#b41">42,</ref><ref type="bibr" target="#b42">43</ref> , and hippocampal neuronal nuclei <ref type="bibr" target="#b40">41,</ref><ref type="bibr" target="#b43">44,</ref><ref type="bibr" target="#b44">45</ref> , but not across all subregions simultaneously. A relatively new approach is targeted recombination of active neuronal populations (TRAP) to study unbiased cell-type specific gene expression in the hippocampus following a learning experience <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b44">45</ref> . Fos is one IEG that is thought to link hippocampal engrams and place codes underlying spatial maps <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b45">46</ref> . Single-nuclei RNA sequencing identified downstream targets of Fos in CA1 pyramidal cells following neuronal stimulation <ref type="bibr" target="#b46">47</ref> and defined the role of cell type-specific expression of Fos in CA1 for spatial memory <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b45">46,</ref><ref type="bibr" target="#b46">47</ref> . Single-nuclei transcriptomic studies from Fos+ (activated) and Fos-(non-activated) hippocampal neurons following exposure to a novel environment revealed transcriptomic differences between DG and CA1 neurons <ref type="bibr" target="#b47">48</ref> . Other studies have applied a similar approach in the hippocampus to capture engram cells following learning <ref type="bibr" target="#b44">45</ref> or activated neurons following neuronal stimulation <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b42">43</ref> . These advancements allow transcriptional profiles to be sorted into cell types based on canonical marker genes <ref type="bibr" target="#b48">49,</ref><ref type="bibr" target="#b49">50</ref> . However, it is still unclear how gene expression differs after learning across each subregion without using engram-specific or IEG markers. Understanding unbiased expression will help define engram ensembles and identify unique roles for each of these subregions in memory consolidation.</p><p>Utilizing the spatial coordinates within intact brain tissue enables unbiased yet precise identification of transcriptomic changes at high spatial resolution <ref type="bibr" target="#b50">51,</ref><ref type="bibr" target="#b51">52</ref> . Spatial transcriptomics combines both histology and spatial profiling of RNA expression to provide high-resolution transcriptomic characterization of distinct transcriptional profiles within individual brain subregions <ref type="bibr" target="#b52">53</ref> . We have recently used the spatial transcriptomic approach to demonstrate neuronal activation patterns within brain regions using a deeplearning computational tool <ref type="bibr" target="#b53">54</ref> . In this work, we have applied this state-of-the-art approach to examine activity-driven spatial transcriptomic diversity within the hippocampal network. We define genome-wide transcriptomic changes in the CA1 pyramidal layer, CA1 stratum radiatum, CA1 stratum oriens, CA2 + 3 pyramidal layer, and dentate gyrus (DG) granular and molecular layers of the dorsal hippocampus within the first hour following spatial exploration. Moreover, we demonstrated the functional relevance of our findings by selectively manipulating the function of the Nr4a subfamily of transcription factors within CA1 pyramidal neurons. Mapping the precise learning-induced expression pattern of genes across the hippocampus enhances our understanding of their subregionspecific role in memory consolidation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Pseudobulk analysis of hippocampal spatial transcriptomics following learning correlates with bulk RNA sequencing</head><p>The growing knowledge of transcriptomic heterogeneity in the hippocampus raises the critical question of which genes are selectively regulated within each subregion during a critical early time point of memory consolidation. We performed spatial transcriptomic analyses using the 10x Genomics Visium platform in coronal brain slices obtained from adult C57BL/6 J male mice 1 hr after training in a hippocampus-dependent learning task compared to homecage controls (Spatial object recognition task, SOR, n = 4/group, Fig. <ref type="figure" target="#fig_0">1a</ref>). We and others have previously demonstrated that the learning-induced early wave of gene expression peaks at this timepoint after learning <ref type="bibr" target="#b38">39,</ref><ref type="bibr" target="#b54">55,</ref><ref type="bibr" target="#b55">56</ref> . We analyzed additional transcriptomic profiles by integrating our previous spatial transcriptomics dataset following SOR training <ref type="bibr" target="#b53">54</ref> (GEO GSE201610, n = 3/group). Increasing the number of biological replicates can improve statistical power and improve the robustness of the results as shown previously <ref type="bibr" target="#b56">57,</ref><ref type="bibr" target="#b57">58</ref> . The profiles used for all spatial transcriptomics data analyses (pseudobulk analysis, total n = 7/group, Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>) include the hippocampal subregions CA1 pyramidal layer, CA1 stratum radiatum, CA1 stratum oriens, CA2 and CA3 pyramidal layers and DG granular layers (Fig. <ref type="figure" target="#fig_0">1b</ref>). Here, pseudobulk analysis refers to grouping of each dot from a given brain slice to form a single pseudo-sample. Differential gene expression analysis of this pseudobulk data revealed 119 differentially expressed genes (DEGs), with 101 upregulated and 18 downregulated genes following learning (Fig. <ref type="figure" target="#fig_0">1c</ref>, <ref type="figure">d</ref>, Supplementary Data 1). The gene expression changes across the two datasets correlated significantly (Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>). Enrichment network analysis was used to identify the pathways most represented among the DEGs. The upregulated pathways include nuclear receptor activity, nucleotide transmembrane transporter activity, protein kinase inhibitor activity, dioxygenase activity and histone demethylase activity (Fig. <ref type="figure" target="#fig_0">1e</ref>). The nuclear receptor activity includes the genes Nr4a1, Nr4a2 and Nr4a3, that comprise a subfamily of transcription factors known to be involved in learning and memory <ref type="bibr" target="#b58">59,</ref><ref type="bibr" target="#b59">60</ref> . Histone demethylation activity has been linked to memory consolidation <ref type="bibr" target="#b60">61</ref> , while mutations in JMJD1C are associated with intellectual disability <ref type="bibr" target="#b61">62</ref> . Protein kinase inhibitors are often found to be upregulated following learning, acting as a negative regulators of transcription activation pathways, such as MAPK pathway <ref type="bibr" target="#b62">63</ref> , and memory suppressor genes <ref type="bibr" target="#b63">64</ref> . Other IEGs upregulated following learning include Egr1, Arc, Homer1, Per1, Dusp5, and Junb and are all associated with learning and memory <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b37">38,</ref><ref type="bibr" target="#b64">65</ref> .</p><p>Over the past decade, bulk RNA sequencing (RNA-seq) has been extensively used to study transcriptional profiles from brain tissue <ref type="bibr" target="#b39">40,</ref><ref type="bibr" target="#b40">41,</ref><ref type="bibr" target="#b58">59</ref> . Therefore, to complement our spatial transcriptomic approach with conventional transcriptomic tools, we performed RNAseq using whole dorsal hippocampus tissue (bulk RNA-seq) from mice trained in SOR (1 h) or homecage. Bulk RNA-seq analysis revealed 224 DEGs (Fold change: 1.4, FDR &lt; 0.05) following SOR training compared to control mice, with 147 upregulated and 77 downregulated genes after learning (Fig. <ref type="figure" target="#fig_1">2a</ref>, Supplementary Data 2). We next asked whether our pseudobulk spatial transcriptomics data overlapped with learninginduced gene expression changes of bulk RNA-seq. Among the 101 upregulated genes from pseudobulk spatial transcriptomics, 29 genes were identified with bulk RNA-seq. Only one gene among 18 downregulated genes appeared in bulk RNA-seq. Genes differentially expressed in pseudobulk RNA-seq significantly correlate with bulk RNA-seq, and the directionality of the change in expression was maintained (Fig. <ref type="figure" target="#fig_1">2b</ref>). Nr4a1, Dusp5, Arc, Sgk1 appeared among the top genes both in the pseudobulk and the bulk RNA-seq (Fig. <ref type="figure" target="#fig_1">2b</ref>, <ref type="figure">c</ref>). Among these genes, Nr4a1 and Sgk1 are upregulated within the 30 min-1 h temporal window and their expression is comparable to homecage post 1 h timepoints (Fig. <ref type="figure" target="#fig_1">2d</ref>). Oligodendrocyte differentiation-related gene Opalin was the only common downregulated gene (Fig. <ref type="figure" target="#fig_1">2b</ref>).</p><p>Pseudobulk analysis also revealed differentially expressed genes that were not identified by bulk RNA-seq approach. Some of these upregulated transcripts identified using pseudobulk spatial transcriptomics include genes related to chromatin binding (Ncoa2, Polg, Smc3, Bcl6, Jdp2, Sp3), protein kinase inhibitors activity (Spred1, Trib2) and chaperone binding (Dnajc3, Sacs, Grpel2). Some of the downregulated genes included myelin oligodendrocyte glycoprotein (Mog), myelin-associated glycoprotein (Mag) and long noncoding RNA, Mir9-3hg. These results demonstrate that spatial transcriptomics using the Visium platform detects DEGs that overlap with other transcriptomic approaches yet reveals genes that may be undetectable in other techniques. On the contrary, bulk RNA-seq identified genes that were not identified in the pseudobulk analysis. Some of these include genes related to transcription regulation (Fos, Egr2, Hif3a, Fosl2, Nfkbia), protein processing in the Endoplasmic Reticulum (Hspa1b, Hspa1a, Herpud1, Pdia6, Pdia4, Hsph1) and protein kinase regulator activity (Hspb1, Cdkn1a, Trib1, Cables1) (Supplementary Data 1 and 2). Thus, both the techniques can be applied to understand transcriptomic changes across hippocampal subregions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hippocampal subregions exhibit distinct transcriptomic signatures following learning</head><p>The dorsal hippocampus is composed of multiple anatomically and functionally distinct subregions. Here we distinguished the major principal neuronal layers and memory-relevant hippocampal regions: CA1 pyramidal layer, CA1 stratum radiatum, CA1 stratum oriens, CA2 and CA3 pyramidal layers combined, and DG granular layer based on spatial topography by H&amp;E staining (Fig. <ref type="figure" target="#fig_2">3a</ref>). Computational analysis of the transcriptomic profiles from these hippocampal subregions reveals distinct clusters in a UMAP plot (Fig. <ref type="figure" target="#fig_2">3b</ref>). Analyzing the hippocampal subregion-specific transcriptomic signature after learning revealed 58 differentially expressed genes in the CA1 pyramidal layer, 16 genes in the CA2 and CA3 pyramidal layers, and 104 genes in the DG molecular and granular layer (Supplementary Fig. <ref type="figure" target="#fig_2">3</ref>, Supplementary Data 3). Within each subregion, spatial learning resulted in 46 upregulated and 12 downregulated genes in the CA1 pyramidal layer, 13 upregulated and 3 downregulated genes in CA2 and CA3 pyramidal layers, and 68 upregulated and 36 downregulated genes in DG (Fig. <ref type="figure" target="#fig_2">3c</ref>). In addition to the CA1 pyramidal layer, we also investigated the transcriptomic signature exhibited by the less-defined subregions CA1 stratum radiatum and stratum oriens that lack subregion-specific marker genes. CA1 stratum radiatum is the suprapyramidal region containing apical dendrites of pyramidal cells where CA3 to CA1 SC connections are located. CA1 stratum oriens is the infrapyramidal region containing basal dendrites of pyramidal cells where some CA3 to CA1 SC connections are located. However, heterogenous population of interneurons and other non-neuronal cells, such as oligodendrocytes <ref type="bibr" target="#b65">66</ref> , are also scattered through these layers. Differential gene expression analysis from these CA1 regions identified 10 upregulated and 1 downregulated gene in stratum radiatum and 9 upregulated and 9 downregulated genes in stratum oriens (Fig. <ref type="figure" target="#fig_2">3c</ref>).</p><p>Enrichment network analysis was used to identify the pathways most represented among the DEGs in each hippocampal subregion. The pathways enriched in the CA1 pyramidal layer include nuclear receptor activity and MAP kinase tyrosine/serine/threonine phosphatase activity (Fig. <ref type="figure" target="#fig_2">3d</ref>). In contrast, the pathways in DG include protein kinase inhibitor activity and protein disulfide isomerase activity (Fig. <ref type="figure" target="#fig_2">3e</ref>). We utilized an upset plot and a heatmap to compare the differentially expressed genes from each hippocampal subregion (Fig. <ref type="figure" target="#fig_2">3f</ref>, <ref type="figure">g</ref>). This analysis identified 51 genes that were exclusively upregulated in DG, 22 genes exclusively upregulated in the CA1 pyramidal layer, and 11 genes upregulated in both CA1 and DG, but not in other hippocampal subregions (Fig. <ref type="figure" target="#fig_2">3f</ref>). Some of these 11 common genes are involved in protein folding (Xbp1, Sdf2l1, Dnajb1) and the MAPK pathway (Spred1). Genes related to activity-driven transcription regulation and MAPK pathway regulation (Arc, Nr4a2, Per1, and Dusp5) were upregulated both in CA1 and CA2 + CA3 pyramidal layers, while Nr4a1 and Egr3 were upregulated in the CA1 pyramidal layer, stratum radiatum and stratum oriens. These findings suggest large-scale transcriptional changes in DG, while CA1 and CA2 + CA3 pyramidal regions showed increased activation state of IEGs linked to engram ensembles following spatial learning. Although fewer genes were downregulated following learning compared to upregulated genes, Kcna4, Usp2, and Shisa4 were downregulated in both CA1 and DG subregions (Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>). Kcna4 (Potassium Voltage-Gated Channel Subfamily A Member 4) expression was found to be increased in amyloid beta-induced cognitive impairment <ref type="bibr" target="#b66">67</ref> , suggesting its downregulation could have a role in learning and memory. Similarly, genes encoding two evolutionarily conserved RNA-binding proteins, Rbm3 and Cirbp, were exclusively downregulated in DG (Supplementary Fig. <ref type="figure" target="#fig_3">4</ref>) and shown to be differentially expressed in the hippocampus when memory is impaired <ref type="bibr" target="#b67">68,</ref><ref type="bibr" target="#b68">69</ref> . Among the genes downregulated exclusively in CA1 stratum oriens, Mbp, Mobp and Plp1 are associated with structural constituents of the myelin sheath, and Opalin is involved in oligodendrocyte differentiation. While adult oligodendrogenesis and myelination in the cortex are required for memory consolidation <ref type="bibr" target="#b69">70</ref> , the underlying relevance of the downregulation of these genes in hippocampal subregion CA1 stratum oriens is not clear.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Functional relevance of subregion-specific expression of genes encoding the Nr4a family members</head><p>The nuclear receptor 4a (Nr4a) subfamily of transcription factors are critical mediators of memory consolidation. They are robustly upregulated in the hippocampus within minutes after learning to regulate downstream gene expression <ref type="bibr" target="#b55">56,</ref><ref type="bibr" target="#b70">71,</ref><ref type="bibr" target="#b71">72</ref> . We have previously generated a dominant negative mouse model of Nr4a transcription factors, which expresses a mutant form of Nr4a1 (Nr4ADN) lacking a key transcriptional activation domain <ref type="bibr" target="#b58">59</ref> and blocking downstream gene expression of all the Nr4a subfamily members through dimerization <ref type="bibr" target="#b72">73</ref> . Our spatial transcriptomics data revealed upregulation of all the three members of the Nr4a subfamily (Nr4a1, Nr4a2 and Nr4a3) in the CA1 pyramidal layer following learning (Fig. <ref type="figure" target="#fig_2">3</ref>). This signature was absent in the dentate gyrus. We validated Nr4a1 and Nr4a2 gene expression following SOR training using an in situ-based approach. We found that both Nr4a1 was upregulated at both 30 min and 1 hr, and Nr4a2 was upregulated at 1 hr in CA1 but not in DG after learning (Supplementary Fig. <ref type="figure" target="#fig_4">5a-f</ref>, and Supplementary Fig. <ref type="figure">6</ref>). Importantly Nr4a1 and Nr4a2 upregulation was found in Arc-positive cells in CA1 (Supplementary Fig. <ref type="figure" target="#fig_4">5g-j</ref>).</p><p>Previous reports suggest that selectively knocking down the expression of either Nr4a1 or Nr4a2 in CA1 impairs spatial memory <ref type="bibr" target="#b71">72</ref> . Therefore, we sought to understand whether blocking the transcriptional activation function of all the three Nr4a family members exclusively in CA1 excitatory neurons would impair long-term memory consolidation. We used an adeno-associated viral construct of Nr4ADN (AAV-Nr4ADN; 2/2 stereotype to enable minimum diffusion across different subregions) under a CaMKIIα promoter to restrict expression to only CA1 excitatory neurons (Fig. <ref type="figure" target="#fig_3">4a</ref>, <ref type="figure">b</ref> and <ref type="figure">c</ref>). AAV-Nr4ADN or control (AAV-eGFP) was infused into the dorsal CA1 of wild-type mice 4 weeks before SOR training (Fig. <ref type="figure" target="#fig_3">4d</ref>). Both AAV-Nr4ADN and control AAV-eGFP mice showed similar performances in open field during habituation (Supplementary Fig. <ref type="figure">7a</ref>, <ref type="figure">b</ref>). During training, they showed a progressive decrease in exploration towards objects across training sessions, indicating that learning had occurred (Supplementary Fig. <ref type="figure">7c</ref>). During the 24 h test session, control mice showed a significant increase in preference for the displaced object during the 24 h SOR test session relative to training, while AAV-Nr4ADN mice failed to show a preference for the displaced object (Fig. <ref type="figure" target="#fig_3">4e</ref>). This demonstrates the CA1-specific Nr4ADN mice had impairments in long-term memory. Total exploration of the objects during the test session was unchanged and did not affect preference for the displaced object (Fig. <ref type="figure" target="#fig_3">4f</ref>).</p><p>Next, we performed a similar approach to block the transcriptional activation function of Nr4a family members in DG, a hippocampal region where the Nr4a genes were not induced following learning. We infused AAV-Nr4ADN or control AAV-eGFP in the DG of wild-type mice (Supplementary Fig. <ref type="figure">8a</ref>) 4 weeks before SOR training (Supplementary Fig. <ref type="figure">8b</ref>). Due to low diffusion of AAV2/2, the expression of Nr4ADN was mostly restricted within the upper blade of DG. DG upper blade has been previously shown to exhibit behaviorally induced IEG expression <ref type="bibr" target="#b73">74,</ref><ref type="bibr" target="#b74">75</ref> . Both AAV-Nr4ADN and AAV-eGFP infused mice showed similar performances during habituation (Supplementary Fig. <ref type="figure">8c</ref>, <ref type="figure">d</ref>) and during the training sessions (Supplementary Fig. <ref type="figure">8e</ref>). During the 24 h test session, both the groups of mice exhibited intact long-term memory (Supplementary Fig. <ref type="figure">8f</ref>). Total exploration of the objects during the test session was unchanged and did not affect preference for the displaced object (Supplementary Fig. <ref type="figure">8g</ref>). Thus, blocking the Nr4a transcription function exclusively in DG does not impair memory. This finding indicates that CA1 subregion-specific expression of Nr4a members is essential for long-term memory, providing functional relevance for our spatial transcriptomics finding of CA1 expression of the Nr4a subfamily.</p><p>Sgk1 is induced in oligodendrocytes of CA1 stratum radiatum and oriens following learning Among the genes induced in stratum radiatum and oriens, protein kinase Sgk1 was the only upregulated gene appearing in both the stratum radiatum and oriens but not in the CA1 pyramidal layer (Fig. <ref type="figure" target="#fig_4">5a</ref>, <ref type="figure">b</ref>). Tsc22d3 was found to be specifically induced in stratum radiatum, while Rasgrp1 was exclusively induced in stratum oriens. This precise signature of Sgk1 induction following learning was further validated using an in situ-based RNAscope approach (Fig. <ref type="figure" target="#fig_4">5c-f</ref>). To understand the distinct cell types responsible for upregulation of Sgk1 following learning, we performed a singlenuclei RNA seq using a droplet capture independent split-pool barcoding approach (Fig. <ref type="figure" target="#fig_4">5g</ref>). We identified 15 clusters of cells from the dorsal hippocampus of mice (Fig. <ref type="figure" target="#fig_4">5h</ref>). Interestingly, we found that Sgk1 expression was significantly induced within the oligodendrocyte populations after learning (Fig. <ref type="figure" target="#fig_4">5i</ref>). To further confirm this oligodendrocyte-specific induction of Sgk1 expression, we performed a single nucleus sequencing assay for transposaseaccessible chromatin followed by sequencing (snATAC-seq, Fig. <ref type="figure" target="#fig_4">5j</ref>). Based on the accessibility of the promoters of marker genes within each cluster, we were able to identify 11 distinct cell types from dorsal hippocampus of mice (Fig. <ref type="figure" target="#fig_4">5k</ref>). Similar to the findings from the snRNA-seq, we found a significant increase in the accessibility of the Sgk1 promoter in oligodendrocytes following learning compared to homecage controls (Fig. <ref type="figure" target="#fig_4">5l</ref>). The findings from snRNA-and snATAC-seq suggests that the induction of Sgk1 seen in the CA1 stratum radiatum and oriens is restricted to oligodendrocyte population within these regions. Thus, using spatial transcriptomics combined with single-nuclei multiomics approaches, we can begin to demonstrate the precise signature of genes within less defined  brain regions that are unable to be distinguished from bulk or single-nuclei transcriptomic datasets alone.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>In this study, we uncover a precise transcriptomic signature exhibited by different hippocampal subregions at a critical early timepoint during memory consolidation. While previous work has focused on gene expression changes in the whole hippocampus <ref type="bibr" target="#b37">38,</ref><ref type="bibr" target="#b38">39,</ref><ref type="bibr" target="#b54">55,</ref><ref type="bibr" target="#b75">76</ref> and individual subregions <ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b43">44</ref> , our study provides a comprehensive analysis of simultaneous transcriptomic changes spatially distributed across the hippocampal subregions in response to learning. Moreover, we demonstrated that blocking the activity of the Nr4a subfamily of transcription factors selectively within CA1 leads to long-term memory deficits.</p><p>The CA1 pyramidal layer, stratum radiatum, and oriens of the dorsal hippocampus are critical regions for encoding spatial memory <ref type="bibr" target="#b76">77</ref> . While these principal layers play a role in generating spatial maps of the environment <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b45">46</ref> , the granule cells within the DG are thought to provide stable representations of a specific environment <ref type="bibr" target="#b77">[78]</ref><ref type="bibr" target="#b78">[79]</ref><ref type="bibr" target="#b79">[80]</ref> . In this study, we identified differential expression patterns for important IEGs related to transcriptional regulation in the CA principal layers (CA1 and CA2 + 3) after spatial exploration. Nr4a1 and Egr3 were predominantly induced in CA1 subregions, whereas Arc, Nr4a2, Per1, and Dusp5 were upregulated in CA1 and CA2 + 3 regions. IEGs Egr1 and Homer1 were found to be upregulated in all subregions studied, while Gadd45b and Per2 were induced exclusively in DG. This subregion-specific expression could contribute to the afferent and efferent connections within the hippocampus, observed within our specific time point at 1 h. Differential gene induction within a timeframe has been correlated with the activation of engram ensembles <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> and place codes underlying spatial maps <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b45">46</ref> . Although we found that the CA1 subregion exhibited a greater number of IEGs associated with engram ensembles <ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> , we observe a greater number of DEGs in DG compared to CA1 following spatial exploration. This is consistent with single nuclei data from activated and non-activated neurons from DG and CA1 <ref type="bibr" target="#b47">48</ref> . Our study identified transcriptomic signatures within the two understudied hippocampal subregions, CA1 stratum radiatum and oriens, which have been challenging to delineate using conventional single-cell sequencing strategies due to a lack of specific marker genes. Overall, our study elucidates the transcriptomic diversity that exists among hippocampal subregions and helped define a spatial map during an early window of memory consolidation.</p><p>The Nr4a subfamily, Nr4a1, Nr4a2, and Nr4a3, serve as major regulators of gene expression in the hippocampus during memory consolidation <ref type="bibr" target="#b58">59,</ref><ref type="bibr" target="#b59">60,</ref><ref type="bibr" target="#b71">72,</ref><ref type="bibr" target="#b72">73,</ref><ref type="bibr" target="#b80">81,</ref><ref type="bibr" target="#b81">82</ref> . Nr4a1 and Nr4a2 are necessary for object location memory in the dorsal hippocampus, while only Nr4a2 is necessary for object recognition memory <ref type="bibr" target="#b71">72</ref> . Impairments in Nr4a function <ref type="bibr" target="#b58">59,</ref><ref type="bibr" target="#b82">83</ref> lead to long-term memory deficits <ref type="bibr" target="#b55">56,</ref><ref type="bibr" target="#b58">59</ref> and reduced transcription-dependent long-term potentiation (LTP) in CA1 <ref type="bibr" target="#b83">84</ref> . On the contrary, overexpression or pharmacological activation of Nr4a family members ameliorates memory deficits in mouse models of Alzheimer's disease and related dementias (ADRD) and age-associated memory decline <ref type="bibr" target="#b58">59,</ref><ref type="bibr" target="#b59">60,</ref><ref type="bibr" target="#b70">71,</ref><ref type="bibr" target="#b84">85</ref> . Our identification of upregulation of all Nr4a subfamily members after learning in CA1 confirms findings from previous studies using hippocampus-dependent learning tasks <ref type="bibr" target="#b70">71,</ref><ref type="bibr" target="#b71">72,</ref><ref type="bibr" target="#b85">86,</ref><ref type="bibr" target="#b86">87</ref> . We further demonstrate that the CA1-specific expression of the Nr4a subfamily is functionally relevant to long-term spatial memory within the hippocampus. Thus, understanding the spatial component of learninginduced transcriptomic heterogeneity in the hippocampal cell layers strongly supports the concept of subregion-specific dissociation as a molecular mechanism underlying memory consolidation.</p><p>The basal dendrites of CA1 pyramidal neurons make up stratum oriens, while stratum radiatum consists of apical dendrites. Both stratum radiatum and oriens receive inputs from CA3 Schaffer collaterals <ref type="bibr" target="#b87">88</ref> . We found upregulation in Nr4a1, Homer1, Egr1, Egr3, Egr4, Dnajb5, and Hspa5 in the CA1 pyramidal layer, CA1 stratum radiatum and oriens. Interestingly, Sgk1 was restricted only to the stratum oriens and stratum radiatum and is known to have a functional role in memory consolidation. Expression of a dominant negative Sgk1 within CA1 impaired spatial memory <ref type="bibr" target="#b31">32</ref> , whereas constitutively active Sgk1 enhanced spatial memory <ref type="bibr" target="#b30">31</ref> . Furthermore, in an APP/PS1-based ADRD model, Sgk1 was downregulated in the hippocampus, whereas overexpression of Sgk1 could ameliorate spatial memory deficits <ref type="bibr" target="#b33">34</ref> . Sgk1 regulates the Egr1 expression <ref type="bibr" target="#b88">89</ref> , an IEG that we found upregulated in all subregions of the hippocampus following learning. Our single-nuclei transcriptomic and epigenomic studies revealed that Sgk1 is induced within oligodendrocytes of stratum radiatum and oriens. Oligodendrocytes form myelin sheath for the axons of CA1 pyramidal cells <ref type="bibr" target="#b65">66</ref> , suggesting that the role of Sgk1 in the dorsal hippocampus lies within these supporting subregions of CA1. Studying the spatial patterns of learning-responsive genes like Sgk1 further defines the role of each hippocampal subregion in memory consolidation.</p><p>We identified two upregulated pathways in DG that are involved in protein kinase inhibitor activity and protein processing in the endoplasmic reticulum (ER). We have recently shown that learning induces the expression of molecular chaperones localized in the ER, and this protein folding machinery is critical in synaptic plasticity and longterm memory consolidation <ref type="bibr" target="#b58">59</ref> . Here, our spatial transcriptomics data shows upregulation of genes encoding chaperones in distinct subregions; Hspa5 and Dnajb5 across all the hippocampal subregions, Xbp1, Sdf2l1 and Dnajb1 in areas CA1 and DG, and Pdia6 and Creld2 exclusively in DG. This suggests that DG could have a prominent role in ER protein processing during an early time point after spatial learning, as ER chaperones are indeed critical mediators of long-term memory storage <ref type="bibr" target="#b58">59</ref> . This work also suggests that there may be distinct protein processing complexes in different hippocampal subregions to facilitate the folding and trafficking of distinct proteins during memory consolidation.</p><p>We compared our DEGs detected from pseudobulk spatial transcriptomics with bulk RNA-seq and found a significant correlation between the profiles. Although we observed an overlap in DEGs, how the libraries were prepared, the amount of tissue and subregions sequenced, and statistical approach for each technique explains why we observe differences in gene expression from these two techniques. We identified 105 more DEGs by bulk RNA-seq, possibly because this approach included all RNA, except ribosomal RNA, within all cell types and subregions of the entire dorsal hippocampus. Pseudobulk spatial transcriptomics included the poly-A mRNAs in barcoded dots selected within principal cell layers, stratum radiatum and oriens on a 10 µm brain slice. Any additional differences in overlap can be attributed to the type of statistical test used to compute significant changes in gene expression. Pseudobulk was analyzed by the rank-sum Kruskal-Wallis test, while bulk RNA-seq was analyzed by the conventional EdgeR statistical test. We could not use the same statistical test because EdgeR utilizes the mean instead of the median to compute fold-change and may increase the number of outliers or false positives for pseudobulk analysis. Therefore, some DEGs in bulk RNA-seq appeared as a lower fold-change in pseudobulk because they did not surpass the 1.4 threshold for the Kruskal-Wallis test, yet they still displayed differential expression following learning.</p><p>Our work demonstrates that the subregions of the dorsal hippocampus uniquely respond to learning by exhibiting distinct transcriptomic signatures. These subregions differ by their circuitry, cell types, and electrophysiological features. A criticism of the spatial transcriptomic approach is that it lacks cell-type specific information, yet we see changes in some non-neuronal genes after learning, such as Sgk1. Therefore, future studies will need to address heterogeneity between cell types of subregions and how they respond to neuronal activation after learning. Thus, combining spatial transcriptomics with single-cell transcriptomics and high throughput in situ approaches <ref type="bibr" target="#b89">90</ref> provides further insights into cell-type specific changes in gene expression across different hippocampal subregions, as well as subregions that are challenging to study due to a lack of marker genes or a small density of cells. This approach could be important for understanding differential gene expression patterns across the ventral hippocampus and other brain regions <ref type="bibr" target="#b90">[91]</ref><ref type="bibr" target="#b91">[92]</ref><ref type="bibr" target="#b92">[93]</ref> at various timepoints during memory consolidation. Our attempt to elucidate the spatial transcriptomic signature of memory provides the groundwork for future studies to understand the precise gene expression patterns underlying memory consolidation, and whether these signatures are affected in neurological disorders associated with memory impairments.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data reporting</head><p>No statistical methods were used to predetermine the sample size.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Mouse lines</head><p>Adult male C57BL/6 J mice were purchased from Jackson Laboratories were 2-3 months age during behavioral or biochemical experiments. All mice had free access to food and water and were maintained under pathogen-free conditions with a 12 h light/dark cycle, at a temperature of 21-22 °C and a relative humidity of 60-70% in the Animal care facility of the University of Iowa. All experiments were conducted according to US National Institutes of Health guidelines for animal care and use and were approved by the Institutional Animal Care and Use Committee of the University of Iowa, Iowa.</p><p>Adeno-associated virus (AAV) constructs and stereotactic surgeries AAV 2.2 -CaMKIIα-Nr4ADN and AAV 2.2 -CaMKIIα-EGFP were purchased from VectorBuilder (VectorBuilder Inc). Mice were anesthetized using 5% isoflurane, following which a steady flow of 2.5% isoflurane was maintained throughout the duration of the stereotactic surgery <ref type="bibr" target="#b58">59</ref> . 1 µl of respective AAVs were injected into the dorsal hippocampal subregion CA1 (coordinates: anteroposterior, -1.9 mm, mediolateral, ±1.5 mm, and 1.5 mm below bregma) or DG (coordinates: anteroposterior, -1.9 mm, mediolateral, ±1.3 mm, and 2 mm below bregma). Following viral infusion, drill holes were closed with bone wax (Lukens) and the incisions were sutured.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spatial object recognition (SOR) task</head><p>All the behavioral tasks were performed during the light cycle between Zeitgeber time (ZT) 0 to 2. Animals were individually housed for 7 days before training. Animals were handled for 2 mins each day for 5 successive days before training. On the day of training, animals were habituated in an open field for 6 min, followed by three 6-min sessions inside the same open field containing three different glass objects placed in specific spatial locations with respective to a spatial cue inside the arena. An intertrial interval of 5 min was set in-between the three training sessions. 24 h later, the animals were returned to the arena with one of the objects displaced to a novel spatial coordinate. Exploration time around all the objects were then manually scored <ref type="bibr" target="#b58">59</ref> . Percent preference towards the displaced object was calculated using the following equation:</p><p>Percent pref erence f or displaced object = ðexploration towards the displaced objectÞ ðtotal exploration towards all objectsÞ x 100</p><p>For spatial gene expression, single nuclei experiments, and in situ experiments, animals were euthanized by cervical dislocation 1 h after the last training trial in the SOR task. Whole brains or hippocampal tissue were flash frozen and stored at -80 °C. Homecage animals were also euthanized at the same time to eliminate any circadian effect. Quantification of time spent in the inner and outer zones in the open field during the habituation sessions was performed using the Etho-VisionXT software (Noldus Instruments) <ref type="bibr" target="#b59">60</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spatial transcriptomics sample preparation</head><p>After rapidly euthanized by cervical dislocation, the brains from 8 mice were rapidly extracted and flashfrozen with -70 °C isopentane for 5 min. Frozen brains were stored at -80 C until sectioning. Mousefrozen brains were embedded in an optimal cutting temperature medium (OCT) and cryosectioned at -20 °C with the Leica CM3050 S Cryostat. 10-microns of coronal sections from the brain region with dorsal hippocampus were placed on chilled Visium Tissue Optimization Slides (10X Genomics) and Visium Spatial Gene Expression Slides (10X Genomics). We used 8 brains (4 homecage and 4 SOR-trained animals), 1 slice per animal were placed on barcoded frames on a Visium slide (10X Genomics). Thus, we used 2 Visium slides with 4 frames each. Visium slides with the sections were fixed, stained, and imaged with Hematoxylin and Eosin using a 20X objective on an Olympus BX61 Upright Microscope. Tissue was then permeabilized for 18 min, which was established an optimal permeabilization time based on tissue optimization time-course experiments. The poly-A mRNAs from the slices were released and captured by the poly(dT) primers and precoated on the slide, including a spatial barcode and a Unique Molecular Identifiers (UMIs). After reverse transcription and second-strand synthesis, the amplificated cDNA samples from the Visium slides were transferred, purified, and quantified for library preparation. The fragmented cDNA samples were used to construct sequencing for Visium spatial transcriptome on a NovaSeq 6000 (Illumina) at a sequencing depth of 150 million total read pairs per mouse Visium sample.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spatial transcriptomics library preparation and sequencing</head><p>Sequencing libraries were prepared by the Iowa Institute of Human Genetics (IIHG) Genomics Division, according to the Visium Spatial Gene Expression User Guide. Each pooled library was sequenced on an Illumina NovaSeq 6000 using SBS chemistry v1.5 for 100 cycles, at a sequencing depth of 200 million total read pairs. Data processing of Visium data, raw FASTQ files and images were output with Space Ranger software (Version 1.3.1) and analyzed downstream by Partek Flow (Partek Inc.) with their single-cell analysis pipeline, mm10 reference genome was used for gene alignment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spatial transcriptomics data analysis</head><p>Space Ranger outputs were uploaded to Partek Flow (Build version 10.0.23.0720) for downstream analyses. The read counts were normalized by the counts per million (CPM) method and transformed to log2(CPM + 1). A general linear model was applied to correct for batch effect between the two sets of experiment. Hippocampal subregions were selected based on biological knowledge using anatomical structures apparent on the H&amp;E staining images. The pyramidal layers of CA1, CA2 + CA3 and the granular and molecular layer of DG were selected for their role in neuronal excitability, synaptic plasticity, and memory. Additionally, CA1 stratum radiatum and oriens were also selected due to their roles in neuronal circuitry. Differential gene expression analysis was performed using the non-parametric Kruskal-Wallis rank sum test because this type of tests have been the most widely used approach in the field of single-cell transcriptomics (Squair et al. 2021). Because each cell is assumed to be a biological replicate in scRNA-seq, the same assumption is made here for each visium spot, which generates a big sample size that is handled correctly by the Kruskal-Wallis test. Gene-specific analyses were filtered with false discovery rate (FDR) &lt; 0.05 and fold change &gt; |1.4 | . The spots assigned to the hippocampus of a Visium slide are spaced apart from each other (i.e., do not overlap) and correspond to a unique set of cells within the tissue sample. Therefore, the expression profile measured at each spot can be treated as an independent observation. This approach gives a sufficient sample size for statistical power to detect differences in gene expression <ref type="bibr" target="#b93">94</ref> . Statistical analyses of spots as sample sizes must account for spatial autocorrelation of gene expression levels and genes with statistically significant spatial patterns <ref type="bibr" target="#b94">95</ref> . Spatial autocorrelation is a statistical phenomenon that occurs when observations within a spatially defined region are more similar to each other than to observations from other regions. For our spatial transcriptomics, gene expression levels measured at adjacent spots on the Visium slide are likely to be more similar to each other than to spots that are further apart. By accounting for spatial autocorrelation, we can depict each spot as an independent observation for accurate and precise transcriptomic analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Bulk RNA extraction, cDNA preparation and gene expression analysis</head><p>Dorsal hippocampi were dissected and immediately stored at -80 °C in RNAlater solution (Ambion). For RNA total extraction, hippocampi were homogenized in Qiazol (Qiagen) using stainless steel beads (Qiagen). Chloroform was then added, and the homogenate was centrifuged at 12,000 × g at RT for 15 min. Aqueous phase containing RNA was precipitated using ethanol and then cleaned using the RNeasy kit (Qiagen). RNA was eluted in nuclease-free water, treated with DNase (Qiagen) at RT for 25 min and precipitated in ethanol, sodium acetate (pH 5.2) and glycogen overnight at -20 °C. Precipitated RNA samples were centrifuged at top speed at RT for 20 min, washed with 70% ethanol and centrifuged at top speed for 5 min, dried and resuspended in nuclease-free water. RNA concentrations were estimated using a Nanodrop (Thermo Fisher Scientific). cDNAs were prepared from 1 µg RNA using the SuperScript™ IV First-Strand Synthesis System (Ambion). Real-time RT-PCR reactions were performed in a 384-well optical reaction plate with optical adhesive covers (Life Technologies). Each reaction was composed of 2.25 μl cDNA (2 ng/ul), 2.5 μl Fast SYBR™ Green Master Mix (Thermo Fisher Scientific), and 0.25 μl of primer mix (IDT). Three technical replicates per reaction was performed on the QuantStudio 7 Flex Real-Time PCR system (Applied Biosystems, Life Technologies). Data was normalized to housekeeping genes (Tubulin, Pgk1 and Hprt) and 2 <ref type="bibr">(-ΔΔCt)</ref> method was used for gene expression analysis. The oligonucleotide sequence of the qRT-PCR primers used were: Sgk1 (FW: 5' GCCAAGTCCCTCTCAACAAA 3'; Rev 5' CCCTTTCCGAT-CACTTTCAA 3'), Nr4a1 (FW 5' AAAATCCCTGGCTTCATTGAG 3'; REV 5' TTTAGATCGGTATGCCAGGCG 3'), Tubulin (FW 5' ATGCGCGAGTG-CATTTCAG 3'; REV 5' CACCAATGGTCTTATCGCTGG 3'), Pgk1 (FW 5' CGAGCCTCACTGTCCAAACT 3'; REV 5' TCTGTGGCA-GATTCACACCC 3'), Hprt (FW 5' TTGCTGACCTGCTGGATTACA 3'; REV 5' CCCCGTTGACTGATCATTACA 3').</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Library preparation and sequencing from bulk RNA</head><p>RNA libraries were prepared at the Iowa Institute of Human Genetics (IIHG), Genomics Division, using the Illumina TruSeq Stranded Total RNA with Ribo-Zero gold sample preparation kit (Illumina, Inc., San Diego, CA). Library concentrations were measured using KAPA Illumina Library Quantification Kit (KAPA Biosystems, Wilmington, MA). Pooled libraries were sequenced on Illumina NovaSeq6000 sequencer with 150-bp Paired-End chemistry (Illumina) at the IIHG core.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Bulk RNA-seq analysis</head><p>Sequencing data was processed with the bcbio-nextgen pipeline (<ref type="url" target="https://github.com/bcbio/bcbio-nextgen">https://github.com/bcbio/bcbio-nextgen</ref>). The pipeline uses STAR <ref type="bibr" target="#b95">96</ref> to align reads to the genome and quantifies expression at the gene level with featureCounts <ref type="bibr" target="#b96">97</ref> . All further analyses were performed using R. For gene level count data, the R package EDASeq was used to account for sequencing depth (upper quartile normalization) <ref type="bibr" target="#b97">98</ref> . Latent sources of variation in expression levels were assessed and accounted for using RUVSeq (RUVs) <ref type="bibr" target="#b98">99</ref> . Appropriate choice of the RUVSeq parameter k was determined through inspection of RLE plots and PCA plots. Differential expression analysis was conducted using edgeR <ref type="bibr" target="#b99">100</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Single nuclei RNA-sequencing using SPLiT-pool barcoding</head><p>Frozen hippocampal tissue was homogenized in 700 μl of homogenization buffer (250 mM Sucrose, 25 mM KCl, 5 mM MgCl 2, 10 mM Tris buffer (pH-8), 1 μM DTT, and 0.1% Triton X-100; supplemented with RNAse Inhibitors) using Dounce homogenizers. The homogenate was filtered through 40 μm strainer and centrifuged at 600*g for 4 min at 4 °C. The pellet was resuspended in 1 ml of 1X PBS containing 1% BSA and centrifuged at 600*g for 4 minutes at 4 °C. The pellet was resuspended in 200 μl of 1X PBS and passed through a 40 μm cell strainer.</p><p>Postnuclear extraction, nuclear fixation was performed according to the manufacturer's manual (Fixation Kit, Parse Biosciences). A total of 4 million nuclei was transferred into a 15 mL falcon tube, centrifuged at 200*g for 10 min at 4 °C, and resuspended in ice-cold Nuclei Buffer containing 0.75% BSA. Resuspended nuclei were then strained through a 40 μm cell strainer, after which 250 μl of Nuclei Fixation Solution was added. After 10 minutes of incubation on ice, 80 μl od ice-cold Nuclei Permeabilization Buffer was added, and the nuclei were then centrifuged at 200*g for 10 min at 4 °C. The nuclear pellet was resuspended in 300 μl of Nuclei Buffer and passed through a 40 μm cell strainer. Nuclei DMSO was then added to the nuclei and stored in -80 °C until the commencement of single-nuclei RNA-Seq.</p><p>Single nuclei RNA-Seq was also performed according to the manufacturer's protocol (Single Whole Cell Transcriptome Kit, Parse Biosciences). Briefly, RNA from the fixed nuclei were subjected to multiple rounds of reverse transcription barcoding and ligation barcoding in customized 96-well thermocycler plates that contain barcoded primers in each well. After the final round of thermocycling, nuclei were pooled together and distributed into 8 sublibraries. Barcoded DNA in each sublibrary was then amplified, following which Template Switching and SPRI Clean-Up steps were performed. Sublibraries were then subjected to Fragmentation, End Repair, and A-Tailing; followed by Post-Fragmentation Double sided SPRI selection, Adaptor Ligation, and Sublibrary Index PCR. Finally, post-Amplification double-sided size selection was performed before sequencing them on an Illumina Novaseq Sequencer.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>SPLiT-seq analysis</head><p>Prior to running the pipeline, Fastq files of each sublibrary from separate lanes were concatenated into one (i.e. cat sub-library1_read1_L001.fastq.gz sublibrary1_read1_L002.fastq.gz &gt; sub-library1_read1_concat.fastq.gz). Pre-processing of SPLIT-seq data was performed using the split-pipe pipeline developed by Parse Bioscience (v0.9.6p), --mode comb --kit WT). First the data were processed by the pipeline from each sublibrary individually (using split-pipe --mode all). Then the processed data from each sublibrary were combined into a single dataset (using split-pipe --mode comb).</p><p>Downstream analyses were carried out using R programming language (version 4.2.2) and packages like Seurat. The raw count matrix was obtained by reading and parsing the pipeline output files using the "ReadParseBio" function. Empty gene names in the matrix were identified and replaced with the label "unknown". Cell metadata, including sample information, was read from a CSV file. A Seurat object was created, specifying minimum gene and cell thresholds for filtering, and the sample categories were assigned based on the original "sample" column in the metadata. Normalization of the expression data was performed using the NormalizeData function in Seurat. The most 2000 variable features were identified using the FindVariableFeatures function with the "vst" selection method. The data were then scaled using the ScaleData function. Principal component analysis (PCA) was conducted using the RunPCA function to reduce the dimensionality of the data (npcs = 50). The resulting principal components were used to find cell-to-cell relationships by calculating neighbors and clusters. The FindNeighbors function identified neighboring cells based on PCA dimensions (reduction = "pca", dims = 1:20), and the FindClusters function assigned cells to clusters using a 0.3 resolution. Cluster identities were assigned to cells using the Idents function. Clusters were reordered according to their similarity using the BuildCluster-Tree function. To visualize the cell clusters, non-linear dimensional reduction technique such as Uniform Manifold Approximation and Projection (UMAP) was applied using the RunUMAP function (reduction = "pca", dims = 1:20), and the DimPlot function was used to create a UMAP plot with clusters color-coded (reduction = "umap"). To assess the expression of specific genes in certain clusters, a list of marker genes was generated. The FeaturePlot function was used to visualize the expression of these marker genes. Additionally, a list of clusters was created to group related cell types for subsequent merging. Cells within clusters were merged based on the created list of cell types and corresponding clusters using a for loop. The merged clusters were assigned new identities. Differential gene expression analysis was performed using the FindMarkers function with the Wilcoxon statistical test, comparing samples from the HC and SOR conditions. Genes that surpass the 0.2 threshold log2FC and FDR &lt; 0.05 were considered significant.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Nuclei Isolation and single nuclei ATAC-Seq</head><p>Nuclei isolation for Single-Cell ATAC-Seq was performed according to the manufacturer's manual (Chromium Nuclei Isolation Kit, 10x Genomics). Briefly, frozen hippocampal tissue was homogenized in 500 μl of pre-chilled lysis buffer using Dounce homogenizers. The homogenate was then transferred into pre-chilled Nuclei Isolation Columns, and the columns were centrifuged at 16000*g for 30 seconds at 4 °C. The flowthrough was briefly vortexed for 10 seconds, followed by centrifugation at 500*g for 3 min at 4 °C. The nuclear pellet was resuspended in 500 μl of Debris Removal Buffer and centrifuged at 700*g for 10 min at 4 °C. The nuclear pellet was then resuspended in 1 ml of Wash Buffer, centrifuged at 500*g for 5 min at 4 °C, and finally resuspended in 50 μl of Resuspension Buffer. The Single Cell ATAC-Seq protocol, comprising of the Transposition, GEM Generation, Barcoding, and Library Construction steps were carried out according to the manufacturer's protocol (Chromium Next GEM Single Cell ATAC Kit, 10x Genomics). Libraries were sequenced in paired end in Illumina Novaseq.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Single nuclei ATAC-sequencing data analysis</head><p>scATAC-seq data analysis was performed using the R programming language (version 4.2.2) and packages like Seurat (version 4.3.0) and Signac (version 1.9.0). The analysis pipeline assumed that the cell ranger-ATAC pipeline (cellranger-atac-2.0.0) from 10x Genomics had already been run.</p><p>Seurat objects were created for each individual dataset (HC and SOR), using the peak/cell matrix and cell metadata files were generated by cellranger-atac. Fragment files were associated with each Seurat object. Quality control metrics were computed for each cell, including nucleosome signal score, TSS enrichment score, blacklist ratio, and fraction of reads in peaks. Outlier cells were removed based on predefined criteria (peak_region_fragments &gt;3000 &amp; peak_region_fragments &lt;20000 &amp; pct_reads_in_peaks &gt;15 &amp; nucleosome_signal &lt;4 &amp; TSS.enrichment &gt;2). Gene annotations for the mouse genome were added to the Seurat object using the Get-GRangesFromEnsDb function. Normalization and linear dimensional reduction were performed using the Seurat functions FindTopFeatures, RunTFIDF, and RunSVD. Non-linear dimension reduction was performed using the RunUMAP function (reduction = 'lsi', dims = 2:30). Clustering was performed using the FindNeighbors (reduction = 'lsi', dims = 2:30) and FindClusters (algorithm = 3, resolution = 1.2) functions. All samples were merged into one Seurat object using the Merge function. The combined data was visualized using UMAP to ensure that no cluster of cells were present in one condition and not the other. Gene activity matrix was created with a window of 2000 bp before and after the transcription start site of each gene and added as a new assay to the Seurat object, and the data were normalized using the NormalizeData function (assay = 'RNA', normalization.method = 'LogNormalize', scale.factor = median(seuratobject$nCount_RNA)). Identification of cell types was performed by loading previously processed SPLIT-seq data for homecage condition. Transfer anchors were then identified between the SPLIT-seq data and the gene activity matrix of the scATAC-seq data using the FindTransferAnchors function. Predicted labels from the SPLIT-seq data were transferred to the scATAC-seq data using the TransferData function. Finally, differential accessibility analysis was performed on the gene activity matrix to identify differentially accessible promoters between conditions for a specific cell type. Coverage plots were generated for specific genes of interest.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Molecular function enrichment analysis</head><p>The identified DEGs were analyzed for molecular function enrichment analysis by using the ClueGO and CluePedia plug-ins of the Cytoscape 3.9.0 software in "Functional analysis" mode against the Gene Ontology Molecular Function (4691 terms) database. The GO Term Fusion was used allowing for the fusion of GO parent-child terms based on similar associated genes. The GO Term Connectivity had a kappa score of 0.4. The enrichment was performed using a two-sided hypergeometric test. The p values were corrected with a Bonferroni step-down approach. Only significant molecular function with corrected p values &lt; 0.05 were displayed. UpSet plots were generated using the online software ExpressAnalyst. Data was plotted using the distinct mode.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In situ hybridization (RNAscope)</head><p>In situ hybridization was performed on 20 μm coronal brain sections from SOR-trained and homecaged animals using the RNAscope™ Multiplex Fluorescent Reagent Kit v2 (Advanced Cell Diagnostics). Briefly, fixed frozen brains were sectioned on a Cryostat and mounted on Superfrost™ Plus microscope slides (Fisherbrand). Slides then underwent serial dehydration in Ethanol, followed by Hydrogen Peroxide treatment, Target Retrieval, and Protease III treatment. Hybridization of probes was done at 40 °C for 2 h in an HybEZ oven using probes against Sgk1, Nr4a1, Nr4a2, and Arc. The probe signals were amplified with Preamplifier 1 (Amp 1-FL) and counterstained with OPAL dyes (Akoya Biosciences). The slides were mounted with Vectashield Antifade Mounting Medium with DAPI (Vector Laboratories) and stored in 4 °C until they were imaged.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Confocal imaging and RNAScope analysis</head><p>Following in situ hybridization, high magnification images of the hippocampus were obtained in an Olympus FV 3000 confocal microscope using a 40X NA = 1.25 oil immersion objective at 800 × 800-pixel resolution and 1.5X optical zoom. All images (16 bit) were acquired with identical settings for laser power, detector gain and pinhole diameter for each experiment and between experiments. Images from the different channels were stacked and projected at maximum intensity using ImageJ (NIH). Hippocampal subregion-specific Mean Fluorescence Intensity (MFI) and colocalization analyses were performed using ImageJ plugins.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Western blot analysis</head><p>Whole-cell lysates were run on a 4-20% Tris-HCl Protein Gel (BIO-RAD, # 3450033) and transferred to methanol-activated polyvinylidene difluoride membranes. Membranes were blocked with Odyssey® Blocking Buffer in TBS (LI-COR) and incubated overnight at 4 °C with the following primary antibodies: pan-HA (1:1000, Cell signaling), YFP (1:1000, Abcam), and Actin (1:10,000, ThermoFisher Scientific). Membranes were washed and incubated with anti-rabbit IRDye 800LT (1:5000, LI-COR, # 926-32211) and anti-mouse IRDye 680CW (1:5000, LI-COR, #926-68022). Images were acquired using the Odyssey Infrared Imaging System (LI-COR). Quantification of western blot bands was performed using Image Studio Lite ver5.2 (LI-COR).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunohistochemistry and confocal imaging</head><p>Animals were anesthetized using a steady flow of 5% isoflurane and perfused with 4% PFA, and 20 μm coronal brain sections were made in a cryostat. Free-floating sections were washed with PBS and mounted on on Superfrost™ Plus microscope slides (Fisherbrand). The sections were air-dried, followed by coverslip mounting with Vectashield® Antifade Mounting Medium with DAPI (Vector Laboratories). Slides were then imaged using the Olympus FV3000 confocal microscope with a 10X NA = 0.4 objective at 800 × 800pixel resolution.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics</head><p>Behavioral and biochemical data were analyzed using unpaired twotailed t tests and either one-way or two-way ANOVAs (in some cases with repeated measures as the within subject variable). Sidak's or Dunnett's multiple comparison tests were used for post hoc analyses where needed. Differences were considered statistically significant when p &lt; 0.05. As indicated for each figure panel, all data are plotted in either bar graphs, in which symbols represent each data point, or in dot plots, where each symbol represents an individual data point. Graphs were plotted as mean ± SEM.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | Pseudobulk RNA-seq analysis of spatial transcriptomic data defines learning-induced gene expression in the hippocampus. a Schematic of the spatial learning paradigm, followed by a graphic description of the Visium pipeline. b Visual depiction of spots across all the hippocampal subregions used for pseudobulk RNA-seq analysis. c Bar graph illustrating the total number of upregulated and downregulated genes computed from the pseudobulk RNA-seq data. d Heat map generated from individual Visium spots of the 40 top significant differentially expressed genes after learning. Red: upregulated, and blue: downregulation genes. e Gene Ontology (GO) enrichment analysis performed on all the differentially expressed genes based on their molecular function (MF). Total 7 mice/group, males only.</figDesc><graphic coords="3,60.49,273.09,480.02,397.59" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | Comparison of the pseudobulk RNA-seq with the bulk RNA-seq dataset after learning. a Volcano plot illustrating the most significant differentially expressed genes after learning from a bulk RNA-seq experiment performed from the dorsal hippocampus 1 h after learning. homecage (n = 4), SOR (n = 4), males only. b Quadrant plot depicting the correlation between differentially expressed genes identified in bulk RNA-seq and pseudobulk RNA-seq. c Heatmap showing expression of the top 15 genes from bulk RNA-seq in the pseudobulk samples. *Star indicates significant in both bulk-and pseudobulk-RNA-seq. Rpl7a-ps3, Gm19439, Olfr1344 genes were not detected in pseudobulk analysis. d Expression of Sgk1 and Nr4a1 in C57BL/6 J male mice trained in SOR and euthanized at the early timepoints after training (0.5 hour, 1 hour and 2 hours: n = 4 per group), expressed as fold difference from that of mice handled only in the homecage (HC) (baseline controls, n = 4). One-way ANOVA: Sgk1: F (3, 12) = 128.3, P &lt; 0.0001. Dunnett's multiple comparisons tests: ****P &lt; 0.0001 (HC versus 0.5-hour, P = 0.000000038587), ****P &lt; 0.0001 (HC versus 1 hour, P = 0.000000026741), P = 0.0972 (HC versus 2 hour). One-way ANOVA: Nr4a1: F (3, 12) = 43.31, P &lt; 0.0001. Dunnett's multiple comparisons tests: ****P &lt; 0.0001 (HC versus 0.5-hour, P = 0.00000064817), ***P = 0.0005 (HC versus 1 hour, P = 0.000495606787944), P = 0.331 (HC versus 2 hour). Error bars represent ± SEM. e Expression of Sgk1 and Nr4a1 in C57BL/6 J male mice trained in SOR and euthanized at the late timepoints after training (6 hours and 8 hours: n = 4 per group), expressed as fold difference from that of mice handled only in the homecage (HC) (baseline controls, n = 4). One-way ANOVA: Sgk1: F (2, 9) = 0.4798, P = 0.6339. Dunnett's multiple comparisons tests: P = 0.1623 (HC versus 6-hour), P = 0.488 (HC versus 8-hour). One-way ANOVA: Nr4a1: F (2,9) = 0.083, P = 0.921. Dunnett's multiple comparisons tests: P = 0.9931 (HC versus 6-hour), P = 0.8969 (HC versus 8-hour). Error bars represent ± SEM.</figDesc><graphic coords="4,60.49,48.76,480.02,353.42" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | Utilizing spatial transcriptomics to dissect subregion-specific transcriptomic signature of learning in the hippocampus. a Representative depiction of the Visium spots considered to distinguish hippocampal subregions. b UMAP plot showing spot-clusters demarcating the most prominent hippocampal subregions. Homecage (n = 7), SOR (n = 7). c Bar graph depicting the total number of differentially expressed genes corresponding to hippocampal subregions. d Gene Ontology (GO) enrichment analysis performed on the differentially upregulated genes in area CA1 pyramidal layer. e Gene Ontology (GO) enrichment analysis of all differentially upregulated genes in Dentate Gyrus (DG). f UpSet plot illustrating the spatial pattern of all the significantly upregulated learning-induced genes throughout the hippocampus. g Heatmap showing extent of expression of genes that are induced in two or more hippocampal subregions. Dots inside the box indicate the genes that pass the threshold of FDR &lt; 0.05 and log2 foldchange &gt;1.4.</figDesc><graphic coords="5,60.49,48.76,480.02,419.75" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 4 |</head><label>4</label><figDesc>Fig. 4 | Functional relevance of spatially reserved signatures of learning induced Nr4a family gene expression. a Design of the constructs packaged into Adeno-associated viruses (AAV) to ectopically express the dominant negative (DN) mutant of Nr4a and EGFP in the CA1 hippocampal subregion. b Western Blot analysis showing the time course of viral expression at 3-weeks and 4-weeks after viral infusion. One-way Anova: Šídák's multiple comparisons test: eGFP vs Nr4ADN; n = 2 for the 3-weeks Nr4ADN group; n = 3 for the eGFP and 4-weeks Nr4ADN groups; males only c Immunohistochemistry against YFP to detect the localization and spread of the AAV in the dorsal hippocampus. Scale bar represents 500 μm. d Experimental timeline of AAV-infusion into CA1 excitatory neurons followed by spatial learning paradigm. e Long-term memory assessment by evaluating preference for the displaced object (DO) in a spatial object recognition (SOR) task. 2-way Anova: Significant sessions (Train-Test) x virus (Nr4ADN-eGFP) interaction: F (1, 18) = 4.537, p = 0.0472, main effect of sessions: F (1, 18) = 29.93, p &lt; 0.0001 and main effect of virus: F (1, 18) = 10.26, p = 0.0049. Šídák's multiple comparisons test: eGFP: train vs test: p &lt; 0.0001 (p = 0.00000139139405), eGFP (test) vs Nr4ADN (Test): p = 0.0014. Nr4ADN (n = 10) and eGFP (n = 10), males only. Error bars represent ± SEM. f Total exploration time of all the objects during SOR for both the experimental groups. Unpaired t test: t (18) = 2.091, p = 0.0510. Nr4ADN (n = 10) and eGFP (n = 10), males only. All the bar and dot plots are mean ± SEM.</figDesc><graphic coords="6,60.49,48.76,480.02,162.94" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 5 |</head><label>5</label><figDesc>Fig. 5 | Region and cell type specific expression of Sgk1. a Venn diagram showing the overlap of upregulated genes exclusive to area CA1 pyramidal layer, Stratum Oriens, and Stratum Radiatum. b Representative heatmap of spatial gene expression data showing the expression of Sgk1. c In situ hybridization showing expression of Sgk1 in CA1 pyramidal later (CA1), CA1 stratum radiatum (SR) and CA1 stratum oriens (SO) in homecaged (HC) and SOR-trained animals. Scale bar represents 200 μm. d Quantification of the data from c showing Sgk1 expression in SR. Homecage (n = 4), learning (n = 4). Unpaired t test: t (6) = 3.613, p = 0.0112. Error bars represent ± SEM. e Quantification of the data from c showing Sgk1 expression in SO. Homecage (n = 4), learning (n = 4). Unpaired t test: t (6) = 2.541, p = 0.0440. Error bars represent ± SEM. f Quantification of the data from c showing Sgk1 expression in CA1 pyramidal layer. Homecage (n = 4), learning (n = 4). Unpaired t test: t (6) = 1.046, p = 0.3359. Error bars represent ± SEM. g Experimental design of single nuclei RNA seq using split-pool barcoding method. Homecage (n = 6 mice), SOR (n = 6 mice), males only. h UMAP from split-pool barcoding approach showing cell type-specific clusters from the dorsal hippocampus. i Violin plot showing expression of Sgk1 across all the cell types between home cage and learning. j Experimental design of the single nuclei ATAC seq using droplet capture method. (n = 4 mice), SOR (n = 4 mice), males only. k UMAP showing cell type-specific clusters from dorsal hippocampus based on promoter accessibility of marker genes. l Coverage plot showing expression of Sgk1 across all the cell types between home cage and learning. The quantification of differential accessibility (accessibility score) of the Sgk1 promoter after SOR is represented by the heatmap on the right. The accessibility score was calculated by multiplying fold change with -log10 p value.</figDesc><graphic coords="7,60.49,48.76,480.02,543.12" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature Communications | (2023) 14:6100</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>Spatial gene expression using the 10X Genomics Visium platform was performed at the <rs type="affiliation">Iowa NeuroBank Core in the Iowa Neuroscience Institute</rs>, and the <rs type="institution">Genomics Division in the Iowa Institute of Human Genetics</rs> which is supported, in part, by the <rs type="funder">University of Iowa Carver College of Medicine</rs>. We thank the Neural Circuits and Behavior Core at the <rs type="institution">Iowa Neuroscience Institute</rs> for use of their facilities. We thank <rs type="person">Emily N. Walsh</rs>, <rs type="person">Jordan Mumm</rs> and <rs type="person">Savannah Bliese</rs> for technical assistance, <rs type="person">Dr. Mahesh S. Shetty</rs> and <rs type="person">Dr. Lisa Lyons</rs> for advice on the manuscript. We thank <rs type="person">Xiaowen Wang</rs> (<rs type="affiliation">Partek Inc.</rs>) for technical support which was crucial for Visium spatial gene expression data analysis. This work was supported by grants from the <rs type="funder">National Institute of Health</rs> <rs type="grantNumber">R01 MH 087463</rs> to T.A., The <rs type="funder">National Institute of Health</rs> <rs type="grantNumber">K99/ R00 AG068306</rs> to S.C., and <rs type="funder">The University of Iowa Hawkeye Intellectual and Developmental Disabilities Research Center (HAWK-IDDRC</rs>) <rs type="grantNumber">P50 HD103556</rs> to T.A. T.A. is also supported by the <rs type="funder">Roy J. Carver Charitable Trust</rs>. J.J.M. is supported by the <rs type="person">Roy J. Carver</rs> associate professorship.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_pKXTDFa">
+					<idno type="grant-number">R01 MH 087463</idno>
+				</org>
+				<org type="funding" xml:id="_NS5Bw2d">
+					<idno type="grant-number">K99/ R00 AG068306</idno>
+				</org>
+				<org type="funding" xml:id="_CMVkmvJ">
+					<idno type="grant-number">P50 HD103556</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>The sequencing data generated in this study have been deposited in the NCBI Gene Expression Omnibus (GEO) database under accession code <ref type="url" target="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE223066">GSE223066</ref>. Sequencing files for bulk RNA-seq, spatial transcriptomic, SPLIT-seq and snATAC-seq have been made publicly available through GSE223066.</p><p>The mm10 reference genome for the respective transcriptomic approaches can be found in the following hyperlinks: <ref type="url" target="https://cf.10xgenomics.com/supp/spatial-exp/refdata-gex-mm10-2020-A.tar.gz">mm10 reference genome for spatial transcriptomic</ref>  <ref type="url" target="https://github.com/bcbio/bcbio-nextgen/blob/master/config/genomes/mm10-resources.yaml">mm10 reference genome for BCBio bulk RNA-seq pipeline</ref>  <ref type="url" target="https://cf.10xgenomics.com/supp/cell-atac/refdata-cellranger-arc-mm10-2020-A-2.0.0.tar.gz">mm10 reference genome for snATAC-seq</ref>  <ref type="url" target="https://ftp.ensembl.org/pub/release-109/">mm10 reference genome for split-pipe pipeline</ref>. Source data are provided with this paper.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Code availability</head><p>The code used for differential gene expression analysis related to RNAseq data as well as codes for single nuclei RNA seq using Split-poll barcoding and the single nuclei ATAC seq can be accessed through GitHub <ref type="bibr" target="#b100">101</ref> (<ref type="url" target="https://github.com/YannVRB/Visium-SOR-mouse">https://github.com/YannVRB/Visium-SOR-mouse</ref>).</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>T.A. serves on the Scientific Advisory Board of EmbarkNeuro and is a scientific advisor to Aditum Bio and Radius Health. The other authors declare no conflicting interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>S.C. and T.A. conceived the idea. S.C., L.L. and U.M. wrote the manuscript with inputs from all the authors. S.C and U.M. performed viral infusion, S.C., U.M., L.L. and S.E.B. performed behavior, biochemical and molecular biology experiments, analyzed and interpreted the data. Y.V. performed all the bioinformatic analysis, generated plots and analyzed the data with inputs from E.B. and J.J.M. L.C.L. processed the tissue for spatial gene expression.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics</head><p>All procedures on mice in this study were approved by the Institutional Care and Use Committee at the University of Iowa.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting summary</head><p>Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41467-023-41715-7">https://doi.org/10.1038/s41467-023-41715-7</ref>.</p><p>Correspondence and requests for materials should be addressed to Ted Abel or Snehajyoti Chatterjee.</p><p>Peer review information Nature Communications thanks the anonymous reviewers for their contribution to the peer review of this work. A peer review file is available.</p><p>Reprints and permissions information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Activity-Regulated Transcription: Bridging the Gap between Neural Activity and Behavior</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Yap</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Greenberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="page" from="330" to="348" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Immediate and deferred epigenomic signatures of in vivo neuronal activation in mouse hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Fernandez-Albert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1718" to="1730" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Different Neuronal Activity Patterns Induce Different Gene Expression Programs</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Tyssowski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="530" to="546" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Brain-wide mapping reveals that engrams for a single memory are distributed across multiple brain regions</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Roy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">1799</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Memory engrams: Recalling the past and imagining the future</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Josselyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">367</biblScope>
+			<biblScope unit="page">4325</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Localization of a stable neural correlate of associative memory</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Reijmers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Perkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Matsuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mayford</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">317</biblScope>
+			<biblScope unit="page" from="1230" to="1233" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Fos ensembles encode and shape stable spatial maps in the hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Pettit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Yap</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Greenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Harvey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">609</biblScope>
+			<biblScope unit="page" from="327" to="334" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Bidirectional switch of the valence associated with a hippocampal contextual memory engram</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Redondo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">513</biblScope>
+			<biblScope unit="page" from="426" to="430" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Direct reactivation of a coherent neocortical memory of context</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Cowansage</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="432" to="441" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Engrams and circuits crucial for systems consolidation of a memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kitamura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">356</biblScope>
+			<biblScope unit="page" from="73" to="78" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Environment-specific expression of the immediate-early gene Arc in hippocampal neuronal ensembles</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Worley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="1120" to="1124" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Redondo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Memory Engram Cells Have Come of Age. Neuron</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="918" to="931" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of a hippocampal engram activates fear memory recall</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">484</biblScope>
+			<biblScope unit="page" from="381" to="385" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Selective erasure of a fear memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Han</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">323</biblScope>
+			<biblScope unit="page" from="1492" to="1496" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Spatial memory, recognition memory, and the hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Broadbent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Clark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="14515" to="14520" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Spatial learning with a minislab in the dorsal hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Forrest</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="page" from="9697" to="9701" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Functional differentiation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="608" to="619" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Dentate gyrus circuits for encoding, retrieval and discrimination of episodic memories</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hainmueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bartos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="153" to="168" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Entorhinal projections to the hippocampal CA1 region in the rat: an underestimated pathway</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">W</forename><surname>Griffioen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Jorritsma-Byham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Krijnen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci. Lett</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="193" to="198" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The alvear pathway of the rat hippocampus</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Deller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Adelmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Nitsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Frotscher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Tissue Res</title>
+		<imprint>
+			<biblScope unit="volume">286</biblScope>
+			<biblScope unit="page" from="293" to="303" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Disruption of the direct perforant path input to the CA1 subregion of the dorsal hippocampus interferes with spatial working memory and novelty detection</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Vago</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Kesner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">189</biblScope>
+			<biblScope unit="page" from="273" to="283" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Role for a cortical input to hippocampal area CA1 in the consolidation of a long-term memory</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Remondes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Schuman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">431</biblScope>
+			<biblScope unit="page" from="699" to="703" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">NMDA signaling in CA1 mediates selectively the spatial component of episodic memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Place</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="164" to="169" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Formation of temporal memory requires NMDA receptors within CA1 pyramidal neurons</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Huerta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">D</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="473" to="480" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Topographic organization of the projections from the entorhinal area to the hippocampal formation of the rat</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Steward</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">167</biblScope>
+			<biblScope unit="page" from="285" to="314" />
+			<date type="published" when="1976">1976</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Schaffer collateral and perforant path inputs activate different subtypes of NMDA receptors on the same CA1 pyramidal cell</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Arrigoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Greene</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Pharm</title>
+		<imprint>
+			<biblScope unit="volume">142</biblScope>
+			<biblScope unit="page" from="317" to="322" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Hippocampus in health and disease: An overview</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Anand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Dhikav</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Indian Acad. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="239" to="246" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">P</forename><surname>Amaral David</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Hippocampus Book</title>
+		<editor>
+			<persName><forename type="first">Richard</forename><surname>Morris</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Per</forename><surname>Andersen</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">David</forename><surname>Amaral</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Tim</forename><surname>Bliss</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Oxford University Press</publisher>
+			<date type="published" when="2006">2006</date>
+			<biblScope unit="volume">3</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Adult neurogenesis in the mammalian hippocampus: why the dentate gyrus?</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="710" to="729" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Dentate gyrus NMDA receptors mediate rapid pattern separation in the hippocampal network</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">317</biblScope>
+			<biblScope unit="page" from="94" to="99" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Requirement for hippocampal CA3 NMDA receptors in associative memory recall</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nakazawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">297</biblScope>
+			<biblScope unit="page" from="211" to="218" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Young dentate granule cells mediate pattern separation, whereas old granule cells facilitate pattern completion</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakashiba</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">149</biblScope>
+			<biblScope unit="page" from="188" to="201" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Pattern Separation and Source Memory Engage Distinct Hippocampal and Neocortical Regions during Retrieval</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Stevenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">M</forename><surname>Reagh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Chun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="843" to="851" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Robust conjunctive item-place coding by hippocampal neurons parallels learning what happens where</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">W</forename><surname>Komorowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Manns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="9918" to="9929" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">CA1 and CA3 differentially support spontaneous retrieval of episodic contexts within human hippocampal subfields</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Dimsdale-Zucker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ritchey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Ekstrom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Yonelinas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ranganath</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">294</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Experience-dependent hippocampal pattern differentiation prevents interference during subsequent learning</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Favila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Chanales</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Kuhl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">11066</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Learning-related representational changes reveal dissociable integration and separation signatures in the hippocampus and prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Schlichting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Mumford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">8151</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Contextual fear conditioning induces differential alternative splicing</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Poplawski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">134</biblScope>
+			<biblScope unit="page" from="221" to="235" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Memory acquisition and retrieval impact different epigenetic processes that regulate gene expression</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Peixoto</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Genom</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">HDAC inhibitor-dependent transcriptome and memory reinstatement in cognitive decline models</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Benito</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Invest</title>
+		<imprint>
+			<biblScope unit="volume">125</biblScope>
+			<biblScope unit="page" from="3572" to="3584" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">DNA methylation changes in plasticity genes accompany the formation and maintenance of memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Halder</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="102" to="110" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">RNA-Sequencing Reveals Unique Transcriptional Signatures of Running and Running-Independent Environmental Enrichment in the Adult Mouse Dentate Gyrus</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Gregoire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Mol. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">126</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Mapping Gene Expression in Excitatory Neurons during Hippocampal Late-Phase Long-Term Potentiation</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">B</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Mol. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">39</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Nuclear RNA-seq of single neurons reveals molecular signatures of activation</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lacar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">11022</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Mapping the epigenomic and transcriptomic interplay during memory formation and recall in the hippocampal engram ensemble</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Marco</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="1606" to="1617" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Place units in the hippocampus of the freely moving rat</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'keefe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="78" to="109" />
+			<date type="published" when="1976">1976</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Bidirectional perisomatic inhibitory plasticity of a Fos neuronal network</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Yap</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">590</biblScope>
+			<biblScope unit="page" from="115" to="121" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">A novel environment-evoked transcriptional signature predicts reactivity in single dentate granule neurons</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Jaeger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">3084</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Single-cell analysis of experience-dependent transcriptomic states in the mouse visual cortex</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hrvatin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="120" to="129" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Detecting Activated Cell Populations Using Single-Cell RNA-Seq</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">E</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Hong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page">316</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Maynard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="425" to="436" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Hippocampal Subregions Express Distinct Dendritic Transcriptomes that Reveal Differences in Mitochondrial Function in CA2</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Farris</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page">526</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Spatial Transcriptomics and In Situ Sequencing to Study Alzheimer&apos;s Disease</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">T</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">182</biblScope>
+			<biblScope unit="page">919</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<monogr>
+		<title level="m" type="main">NEUROeSTIMator: Using Deep Learning to Quantify Neuronal Activation from Single-Cell and Spatial Transcriptomic Data</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">C S</forename><surname>Bahl</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2022.04.08.487573</idno>
+		<ptr target="https://doi.org/10.1101/2022.04.08.487573" />
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">The CBP KIX domain regulates long-term memory and circadian activity</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chatterjee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Biol</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page">155</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">NR4A nuclear receptors support memory enhancement by histone deacetylase inhibitors</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Hawk</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Invest</title>
+		<imprint>
+			<biblScope unit="volume">122</biblScope>
+			<biblScope unit="page" from="3593" to="3602" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">How many biological replicates are needed in an RNA-seq experiment and which differential expression tool should you use?</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Schurch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">RNA</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="839" to="851" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">RNA-seq differential expression studies: more sequence or more replication?</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>White</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="301" to="304" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Endoplasmic reticulum chaperone genes encode effectors of long-term memory</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chatterjee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Adv</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">6063</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Pharmacological activation of Nr4a rescues age-associated memory decline</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chatterjee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Aging</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="140" to="144" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Histone demethylase PHF2 activates CREB and promotes memory consolidation</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO Rep</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page">45907</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Mutations in JMJD1C are involved in Rett syndrome and intellectual disability</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Saez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genet Med</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="378" to="385" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Spred1, a negative regulator of Ras-MAPK-ERK, is enriched in CNS germinal zones, dampens NSC proliferation, and maintains ventricular zone structure</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">N</forename><surname>Phoenix</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Temple</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Dev</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="45" to="56" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Memory suppressor genes: inhibitory constraints on the storage of long-term memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Martin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bartsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">279</biblScope>
+			<biblScope unit="page" from="338" to="341" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Epigenetic regulation of the circadian gene Per1 contributes to age-related changes in hippocampal memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Kwapis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">3323</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Region-and Cell Type-Specific Facilitation of Synaptic Function at Destination Synapses Induced by Oligodendrocyte Depolarization</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yamazaki</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="4036" to="4050" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Messenger RNA and protein expression analysis of voltage-gated potassium channels in the brain of Abeta(25-35)-treated rats</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. Res</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="94" to="99" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Genomic analysis of sleep deprivation reveals translational regulation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Vecsey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Genom</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="981" to="991" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Altered hippocampal transcriptome dynamics following sleep deprivation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Gaine</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Brain</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">125</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Disruption of Oligodendrogenesis Impairs Memory Consolidation in Adult Mice</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Steadman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page">156</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">HDAC3-Mediated Repression of the Nr4a Family Contributes to Age-Related Impairments in Long-Term Memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Kwapis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="4999" to="5009" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Differential roles for Nr4a1 and Nr4a2 in object location vs. object recognition long-term memory</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Mcnulty</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="588" to="592" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">The role of NR4A transcription factors in memory formation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Hawk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res Bull</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="page" from="21" to="29" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Neuronal ensemble-specific DNA methylation strengthens engram stability</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Gulmez Karaca</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">639</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Engram reactivation during memory retrieval predicts longterm memory performance in aged mice</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Gulmez Karaca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">V C</forename><surname>Brito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kupke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zeuch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M M</forename><surname>Oliveira</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Aging</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="256" to="261" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Reinstating plasticity and memory in a tauopathy mouse model with an acetyltransferase activator</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chatterjee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">EMBO Mol. Med</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">8587</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Inhibitory suppression of heterogeneously tuned excitation enhances spatial coding in CA1 place cells</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Grienberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Milstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Bittner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Romani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Magee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="417" to="426" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Spatial Representations of Granule Cells and Mossy Cells of the Dentate Gyrus</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Goodsmith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page">675</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Physiological Properties and Behavioral Correlates of Hippocampal Granule Cells and Mossy Cells</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Senzai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Buzsaki</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page">695</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Parallel emergence of stable and dynamic memory engrams in the hippocampus</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hainmueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bartos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">558</biblScope>
+			<biblScope unit="page" from="292" to="296" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Nuclear receptor 4A (NR4A) family-orphans no more</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Safe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Steroid Biochem. Mol. Biol</title>
+		<imprint>
+			<biblScope unit="volume">157</biblScope>
+			<biblScope unit="page" from="48" to="60" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b81">
+	<analytic>
+		<title level="a" type="main">Pharmacological Activators of the NR4A Nuclear Receptors Enhance LTP in a CREB/CBP-Dependent Manner</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Bridi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Hawk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Chatterjee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Safe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="1243" to="1253" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b82">
+	<analytic>
+		<title level="a" type="main">HDAC3 is a critical negative regulator of long-term memory formation</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Mcquown</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="764" to="774" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b83">
+	<analytic>
+		<title level="a" type="main">The NR4A orphan nuclear receptors mediate transcription-dependent hippocampal synaptic plasticity</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Bridi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="151" to="158" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b84">
+	<analytic>
+		<title level="a" type="main">Nurr1 (NR4A2) regulates Alzheimer&apos;s diseaserelated pathogenesis and cognitive function in the 5XFAD mouse model</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Aging Cell</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page">12866</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b85">
+	<analytic>
+		<title level="a" type="main">Hippocampal expression of the orphan nuclear receptor gene hzf-3/ nurr1 during spatial discrimination learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pena De Ortiz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Maldonado-Vlaar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Carrasquillo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="page" from="161" to="178" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b86">
+	<analytic>
+		<title level="a" type="main">Memory reconsolidation engages only a subset of immediate-early genes induced during consolidation</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">S</forename><surname>Von Hertzen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Giese</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1935" to="1942" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b87">
+	<analytic>
+		<title level="a" type="main">Organization of intrahippocampal projections originating from CA3 pyramidal cells in the rat</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ishizuka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Weber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">295</biblScope>
+			<biblScope unit="page" from="580" to="623" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b88">
+	<analytic>
+		<title level="a" type="main">Serum-and glucocorticoid-inducible kinase 1 enhances zif268 expression through the mediation of SRF and CREB1 associated with spatial memory formation</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Tyan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Tsai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurochem</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="820" to="832" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b89">
+	<analytic>
+		<title level="a" type="main">Spatially resolved cell atlas of the mouse primary motor cortex by MERFISH</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">598</biblScope>
+			<biblScope unit="page" from="137" to="143" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b90">
+	<monogr>
+		<title level="m" type="main">Flexible spatial learning requires both the dorsal and ventral hippocampus and their functional interactions with the prefrontal cortex. Hippocampus</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Avigan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Cammack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Shapiro</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="733" to="744" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b91">
+	<analytic>
+		<title level="a" type="main">Hippocampal projections to the anterior olfactory nucleus differentially convey spatiotemporal information during episodic odour memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Aqrabawi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">2735</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b92">
+	<analytic>
+		<title level="a" type="main">Hippocampal-prefrontal input supports spatial encoding in working memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Spellman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">522</biblScope>
+			<biblScope unit="page" from="309" to="314" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b93">
+	<analytic>
+		<title level="a" type="main">High-definition spatial transcriptomics for in situ tissue profiling</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vickovic</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="987" to="990" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b94">
+	<analytic>
+		<title level="a" type="main">Visualization and analysis of gene expression in tissue sections by spatial transcriptomics</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Stahl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">353</biblScope>
+			<biblScope unit="page" from="78" to="82" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b95">
+	<analytic>
+		<title level="a" type="main">Mapping RNA-seq Reads with STAR</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dobin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Gingeras</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Protoc. Bioinforma</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="page" from="111411" to="111419" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b96">
+	<analytic>
+		<title level="a" type="main">featureCounts: an efficient general purpose program for assigning sequence reads to genomic features</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Smyth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="923" to="930" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b97">
+	<analytic>
+		<title level="a" type="main">GC-content normalization for RNA-Seq data</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Risso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sherlock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dudoit</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMC Bioinforma</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">480</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b98">
+	<analytic>
+		<title level="a" type="main">Normalization of RNAseq data using factor analysis of control genes or samples</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Risso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ngai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Speed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dudoit</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Biotechnol</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="896" to="902" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b99">
+	<analytic>
+		<title level="a" type="main">edgeR: a Bioconductor package for differential expression analysis of digital gene expression data</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Robinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Mccarthy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">K</forename><surname>Smyth</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="139" to="140" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b100">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">M U</forename><surname>Vanrobeys</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2023">GitHub, 2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

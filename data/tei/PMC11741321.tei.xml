@@ -1,0 +1,1204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Optimal sparsity in autoencoder memory models of the hippocampus</title>
+				<funder>
+					<orgName type="full">Kavli Foundation</orgName>
+				</funder>
+				<funder ref="#_Hqpm93s">
+					<orgName type="full">National Institute on Aging</orgName>
+				</funder>
+				<funder ref="#_uzvutP3">
+					<orgName type="full">National Science Foundation Graduate Research Fellowship</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Swartz Foundation</orgName>
+				</funder>
+				<funder ref="#_QgVhZWb">
+					<orgName type="full">Gatsby Charitable Foundation</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Abhishek</forename><surname>Shah</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Center for Theoretical Neuroscience</orgName>
+								<orgName type="department" key="dep2">Zuckerman Mind Brain Behavior Institute</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Neuroscience</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Kavli Institute for Brain Science</orgName>
+								<orgName type="institution">Columbia University Irving Medical Center</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">René</forename><surname>Hen</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Departments of Psychiatry and Neuroscience</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Division of Systems Neuroscience</orgName>
+								<orgName type="institution">New York State Psychiatric Institute</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Attila</forename><surname>Losonczy</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Neuroscience</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Mortimer B. Zuckerman Mind Brain Behavior Institute</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stefano</forename><surname>Fusi</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Center for Theoretical Neuroscience</orgName>
+								<orgName type="department" key="dep2">Zuckerman Mind Brain Behavior Institute</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Neuroscience</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country>USA;</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Mortimer B. Zuckerman Mind Brain Behavior Institute</orgName>
+								<orgName type="institution">Columbia University</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Kavli Institute for Brain Science</orgName>
+								<orgName type="institution">Columbia University Irving Medical Center</orgName>
+								<address>
+									<settlement>New York</settlement>
+									<region>NY</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Optimal sparsity in autoencoder memory models of the hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">4CAC5AF95B83E513E980C7AC3FD97EE0</idno>
+					<idno type="DOI">10.1101/2025.01.06.631574</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:40+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Memory</term>
+					<term>Compression</term>
+					<term>Sparsity</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,56.69,206.15,231.02,8.89;1,56.69,218.10,231.02,8.89;1,56.69,230.06,231.02,8.89;1,56.69,242.01,231.02,8.89;1,56.69,253.97,231.02,8.89;1,56.69,265.92,231.02,8.89;1,56.69,277.88,231.02,8.89;1,56.69,289.83,231.02,8.89;1,56.69,301.79,231.02,8.89;1,56.69,313.74,231.02,8.89;1,56.69,325.70,231.02,8.89;1,56.69,337.65,231.02,8.89;1,56.69,349.61,231.02,8.89;1,56.69,361.56,231.02,8.89;1,56.69,373.52,231.02,8.89;1,56.69,385.47,231.02,8.89;1,56.69,397.43,231.02,8.89;1,56.69,409.38,231.02,8.89;1,56.69,421.34,231.02,8.89;1,56.69,433.30,231.02,8.89;1,56.69,445.25,231.02,8.89;1,56.69,457.21,231.02,8.89;1,56.69,469.16,231.02,8.89;1,56.69,481.12,231.02,8.89;1,56.69,493.07,231.02,8.89;1,56.69,505.03,231.02,8.89;1,56.69,516.98,231.02,8.89;1,56.69,528.94,231.02,8.89;1,56.69,540.89,127.66,8.89">Storing complex correlated memories is significantly more efficient when memories are recoded to obtain compressed representations. Previous work has shown that compression can be implemented in a simple neural circuit, which can be described as a sparse autoencoder. The activity of the encoding units in these models recapitulates the activity of hippocampal neurons recorded in multiple experiments. However, these investigations have assumed that the level of sparsity is fixed and that inputs have the same statistics and, hence, that they are uniformly compressible. In contrast, biological agents encounter environments with vastly different memory demands and compressibility. Here, we investigate whether the compressibility of inputs determines optimal sparsity in sparse autoencoders. We find 1) that as the compressibility of inputs increases, the optimal coding level decreases, 2) that the desired coding level diverges from the observed coding level as a function of both memory demand and input compressibility, and 3) that optimal memory capacity is achieved when sparsity is weakly enforced. In addition, we characterize how sparsity and the strength of sparsity enforcement jointly control optimal performance. These results provide predictions for how sparsity in the hippocampus should change in response to environmental statistics and theoretical grounds for why sparsity is dynamically tuned in the brain.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,56.69,603.78,79.23,12.80">Introduction</head><p coords="1,56.69,625.73,231.02,8.75;1,56.69,637.69,231.02,8.75;1,56.69,649.64,231.02,8.75;1,56.69,661.60,231.02,8.75;1,56.69,673.55,231.02,8.75;1,56.69,685.51,231.02,8.75;1,56.69,697.46,231.02,8.75;1,56.69,709.42,231.02,8.75;1,56.69,721.37,231.02,8.75;1,56.69,733.33,98.90,8.75;1,225.27,733.33,4.28,8.75;1,283.44,733.33,4.28,8.75;1,151.99,745.28,135.72,8.75;1,56.69,757.24,231.02,8.75;1,307.56,206.24,231.02,8.75;1,307.56,218.20,231.02,8.75;1,307.56,230.15,231.02,8.75;1,307.56,242.11,63.41,8.75;1,425.24,266.02,113.34,8.75;1,307.56,277.97,231.02,8.75;1,307.56,289.93,231.02,8.75;1,307.56,301.88,231.02,8.75;1,307.56,313.84,127.72,8.75;1,534.30,313.84,4.28,8.75;1,307.56,325.79,231.02,8.75;1,307.56,337.75,231.02,8.75;1,307.56,349.70,231.02,8.75;1,307.56,361.66,231.02,8.75;1,307.56,373.61,231.02,8.75;1,307.56,385.57,180.00,8.75;1,355.69,397.52,4.28,8.75;1,464.35,397.52,4.28,8.75;1,333.26,409.48,4.28,8.75;1,414.98,409.48,123.60,8.75;1,307.56,421.43,231.02,8.75;1,307.56,433.39,231.02,8.75;1,307.56,445.34,57.73,8.75">The hippocampus clearly plays a fundamental role in memory consolidation. Several memory models of the hippocampus are based on the idea that efficiently compressing memories before they are stored can lead to a significantly higher memory capacity. Typically, theoretical studies on the memory capacity of artificial neural networks made a critical assumption about the nature of the memories that are stored: the patterns that represent memories were assumed to be random and uncorrelated (see, e.g. <ref type="bibr" target="#b12">Hopfield (1982)</ref>; <ref type="bibr" target="#b1">Amit (1989)</ref>; <ref type="bibr" target="#b2">Benna and Fusi (2016)</ref>; Fusi (2024)), mostly for convenience. However, most of our sensory experiences are highly correlated. To efficiently store these correlated experiences, it is essential to preprocess or recode the memory neural representations as suggested by previous research <ref type="bibr" target="#b18">(Marr, 1971;</ref><ref type="bibr" target="#b9">Gluck and Myers, 1993;</ref><ref type="bibr" target="#b36">Treves and Rolls, 1994;</ref><ref type="bibr" target="#b19">McClelland and Goddard, 1996;</ref><ref type="bibr" target="#b11">Hasselmo and Wyble, 1997)</ref>. Ideally, one would aim to extract the uncorrelated (and therefore incompressible) components of the new input patterns and store only those. This method of preprocessing and compression has been explicitly modeled in <ref type="bibr" target="#b3">Benna and Fusi (2021)</ref>, where the authors demonstrated 1) a significant improvement in memory performance and 2) that the neurons in the hippocampal model exhibit response properties that are similar to those observed in numerous experiments, including those of the place cells. Similar approaches have been recently studied in <ref type="bibr" target="#b28">Recanatesi et al. (2018)</ref>; <ref type="bibr" target="#b29">Santos-Pata et al. (2021)</ref>; <ref type="bibr" target="#b14">Levenstein et al. (2024)</ref>; <ref type="bibr" target="#b0">Amil et al. (2024)</ref> in which the authors modeled the hippocampus either as a sparse autoencoder, a predictive network that is trained to predict the next neural state, or both.</p><p coords="1,323.50,463.81,7.89,8.75;1,428.60,463.81,109.97,8.75;1,307.56,475.76,231.02,8.75;1,459.67,487.72,78.92,8.75;1,307.56,499.67,231.02,8.75;1,307.56,511.63,231.02,8.75;1,307.56,523.58,36.82,8.75;1,455.47,523.58,83.11,8.75;1,307.56,535.54,127.41,8.75;1,534.11,559.45,4.47,8.75;1,307.56,571.40,231.02,8.75;1,307.56,583.36,231.02,8.75;1,307.56,595.31,231.02,8.75;1,307.56,607.27,231.02,8.75;1,307.56,619.22,231.02,8.75;1,307.56,631.18,231.02,8.75;1,307.56,643.13,120.86,8.75;1,434.42,655.09,104.17,8.75;1,307.56,667.04,231.02,8.75;1,307.56,679.00,59.30,8.75;1,438.44,679.00,4.28,8.75;1,520.22,679.00,4.28,8.75">In <ref type="bibr" target="#b3">Benna and Fusi (2021)</ref>, compression is achieved by modeling the hippocampus as a sparse autoencoder <ref type="bibr">(Olshausen and</ref><ref type="bibr">Field, 1996, 1997)</ref>, which is trained to reconstruct the memory to be recalled. Modeling the hippocampus as an autoencoder was originally proposed in <ref type="bibr" target="#b9">Gluck and Myers (1993)</ref> and then studied in several other theoretical works <ref type="bibr" target="#b36">(Treves and Rolls, 1994;</ref><ref type="bibr" target="#b19">McClelland and Goddard, 1996;</ref><ref type="bibr" target="#b11">Hasselmo and Wyble, 1997;</ref><ref type="bibr" target="#b30">Schapiro et al., 2017;</ref><ref type="bibr" target="#b15">Lian and Burkitt, 2020)</ref>. In most of these models the representations are sparsified and orthogonalized in the intermediate layer of the autoencoder, making the memories more separable, which in turn facilitates their storage and reconstruction. Indeed, it is well known the memory capacity for sparse random patterns is significantly higher than in the case of dense patterns <ref type="bibr" target="#b38">(Tsodyks and Feigel'man, 1988;</ref><ref type="bibr" target="#b35">Treves and Rolls, 1991)</ref>. Moreover, orthogonalization is compatible with many experimental observations (see e.g. <ref type="bibr" target="#b34">Sun et al. (2023)</ref>; <ref type="bibr" target="#b4">Boyle et al. (2024)</ref>.</p><p coords="1,323.50,697.46,215.07,8.75;1,307.56,709.42,231.02,8.75;1,307.56,721.37,231.02,8.75;1,307.56,733.33,231.02,8.75;1,307.56,745.28,231.02,8.75;1,307.56,757.24,167.38,8.75">Here, we systematically studied how the level of sparseness imposed on a hippocampal autoencoder model determines memory capacity. We found that there is an optimal sparseness that depends on the total number of memories that have to be stored and, importantly, on their degree of compressibility.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,56.69,66.53,49.23,12.80">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,56.69,91.35,55.21,8.89">Model setup</head><p coords="2,56.69,107.48,231.02,8.75;2,151.37,119.44,136.33,8.75;2,56.69,131.39,231.02,8.75;2,56.69,143.35,15.64,8.75;2,168.79,143.35,45.56,8.75;2,225.97,143.35,61.74,8.75;2,56.69,155.24,231.02,8.82;2,56.69,167.26,231.02,8.75;2,56.69,179.21,231.02,8.75;2,56.69,191.17,231.02,8.75;2,56.69,203.12,63.88,8.75;2,190.24,203.12,97.47,8.75;2,56.69,215.01,231.02,8.82;2,56.69,227.03,231.02,8.75;2,56.69,238.92,231.02,8.82;2,56.69,250.94,231.02,8.75;2,56.69,262.77,231.01,8.88;2,56.69,274.85,231.02,8.75;2,56.69,286.81,231.02,8.75;2,56.69,298.76,231.02,8.75;2,56.69,310.72,231.02,8.75;2,56.69,322.68,231.02,8.75;2,56.69,334.63,31.46,8.75;2,102.19,346.59,4.47,8.75">Our memory benchmark is the same introduced in <ref type="bibr" target="#b3">Benna and Fusi (2021)</ref>: the set of patterns to be stored as memories is organized as an ultrametric tree (see e.g. <ref type="bibr" target="#b27">Rammal et al. (1986)</ref> and Figure <ref type="figure" target="#fig_0">1A</ref>). To generate correlated patterns, one starts with A uncorrelated random patterns, referred to as the ancestors at the top of the tree. In these patterns, each neuron is either active or inactive with equal probability, similar to the Hopfield model <ref type="bibr" target="#b12">(Hopfield, 1982)</ref>. From each ancestor, one can generate K descendants by randomly resampling the activation states of the neurons in the ancestors with a probability γ. K is known as the branching ratio of the tree. The total number of descendants will be P = A×K, and these are the patterns intended for storage in memory. Patterns that descend from the same ancestor are correlated, while those generated from distinct ancestors are uncorrelated. This basic method for generating correlations between patterns has been studied to extend the Hopfield model to correlated attractors <ref type="bibr" target="#b6">(Feigelman and Ioffe, 1996;</ref><ref type="bibr" target="#b10">Gutfreund, 1988;</ref><ref type="bibr" target="#b7">Fusi, 1995)</ref>.</p><p coords="2,72.63,360.56,215.07,8.82;2,56.69,372.58,231.02,8.75;2,56.69,384.54,231.02,8.75;2,56.69,396.49,231.02,8.75;2,56.69,408.45,231.02,8.75;2,56.69,420.34,231.02,8.82;2,56.69,432.29,231.02,8.82;2,56.69,444.31,231.02,8.75;2,56.69,456.27,208.36,8.75">For a fixed set of P total patterns, increasing the number of ancestors (and therefore decreasing the branching ratio) used to generate the final patterns leads to a decrease in the compressibility of the final set of patterns. For simplicity in the rest of the paper, we solely refer to the branching ratio K instead of the number of ancestors, as an increase in K corresponds to an increase in the compressibility of a set of patterns. Only descendants were fed as inputs to networks.</p><p coords="2,72.63,470.31,215.07,8.75;2,56.69,482.27,231.02,8.75;2,56.69,494.16,231.02,8.82;2,56.69,506.18,231.02,8.75;2,56.69,517.79,105.23,9.10;2,174.14,518.13,113.57,8.75;2,56.69,530.09,231.02,8.75;2,56.69,542.04,231.02,8.75;2,56.69,554.00,39.17,8.75;2,107.17,554.00,180.54,8.75;2,56.69,565.95,231.02,8.75;2,56.69,577.91,231.02,8.75;2,56.69,589.86,231.02,8.75;2,56.69,601.82,231.02,8.75;2,56.69,613.78,231.02,8.75;2,56.69,625.73,231.02,8.75;2,56.69,637.69,231.02,8.75;2,56.69,649.64,41.17,8.75;2,199.24,649.64,88.47,8.75;2,56.69,661.53,231.01,8.82;2,56.69,673.55,65.13,8.75;2,130.37,673.55,157.34,8.75;2,56.69,685.51,231.02,8.75;2,56.69,697.40,231.01,8.82;2,56.69,709.35,231.02,8.82;2,56.69,721.37,231.02,8.75;2,56.69,733.33,231.02,8.75;2,56.69,745.22,231.01,8.82;2,56.69,757.24,231.02,8.75">To impose sparsity, a penalty was added to the loss function if the average activation in the hidden layer deviated from the desired coding level f . The relative contribution of this component to the loss was controlled by the parameter β β β (Fig. <ref type="figure" target="#fig_0">1B</ref>). To test for memory performance, it was necessary to determine how well networks could recall learned patterns from degraded inputs (Fig. <ref type="figure" target="#fig_0">1C</ref>). To do this, memory cues were generated for the training set by noising each each training pattern. A support vector machine (SVM) was then trained to decode training patterns from hidden layer encodings. This trained SVM was then tested on the encodings of the noised patterns. Memory performance was defined as the proportion of patterns that were successfully reconstructed by the SVM. As has been previously described <ref type="bibr" target="#b3">(Benna and Fusi, 2021)</ref>, varying the desired coding level f led to shifts in the number of recalled memories (Fig. <ref type="figure" target="#fig_0">1D</ref>) when patterns had low compressibility, with the greatest number of recalled patterns at an f of 0.075. Interestingly, when patterns had high compressibility K, the greatest number of recalled memories resulted from networks trained with a desired coding level of 0.05 instead of 0.075, indicating that the optimal f for memory performance is contingent on the compressibility of patterns to be memorized (Figure1E).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,307.56,66.95,231.02,8.89;2,307.56,78.90,28.39,8.89">Optimal sparsity is tuned to the compressibility of inputs</head><p coords="2,307.56,93.57,231.02,8.75;2,307.56,105.52,231.02,8.75;2,307.56,117.48,231.02,8.75;2,307.56,129.31,209.10,8.88;2,511.24,129.09,27.34,9.01;2,307.56,141.39,231.02,8.75;2,307.56,153.34,231.02,8.75;2,307.56,165.30,231.02,8.75;2,307.56,177.25,74.14,8.75;2,393.47,177.25,145.11,8.75;2,307.56,189.21,231.02,8.75;2,307.56,201.16,231.02,8.75;2,307.56,213.12,231.02,8.75;2,307.56,225.07,231.02,8.75;2,307.56,237.03,231.02,8.75;2,307.56,248.98,231.02,8.75;2,307.56,260.94,231.02,8.75;2,307.56,272.89,231.02,8.75;2,307.56,284.78,231.02,8.82;2,307.56,296.80,231.02,8.75;2,307.56,308.76,231.02,8.75;2,307.56,320.59,200.64,8.88;2,520.13,320.71,8.68,8.75">To rigorously understand the dependence of optimal sparsity on the compressibility of inputs, multiple networks were trained with the number of patterns fixed at P = 400. In networks with strong enforcement (β β β = 5) of sparsity, an increase in the compressibility of inputs led to a decrease in the desired coding level (i.e., an increase in the sparsity) that yielded maximum memory performance (Fig. <ref type="figure" target="#fig_1">2A</ref>). Since memory performance was tested on memory cues that were noised versions of the original inputs, we were interested in whether the coding level of noised memory cues was aligned with the desired coding level with which networks were trained. We were also interested in whether the compressibilitydependent shift in the optimal desired coding level would persist for the observed coding level of memory cues. While there was an increase in the optimal observed coding level when the branching ratio K decreased from 100 to 25, there was an unexpected decrease in the optimal observed coding level when the branching ratio further decreased to K = 2 (Fig. <ref type="figure" target="#fig_1">2B</ref>).</p><p coords="2,323.50,333.29,215.07,8.75;2,307.56,345.25,231.02,8.75;2,307.56,357.07,103.43,8.88;2,424.70,357.07,113.88,8.88;2,307.56,369.16,231.02,8.75;2,307.56,381.11,108.18,8.75;2,431.45,381.11,107.13,8.75;2,307.56,393.07,231.02,8.75;2,307.56,405.02,231.02,8.75;2,307.56,416.98,231.02,8.75;2,307.56,428.93,231.02,8.75;2,307.56,440.89,231.02,8.75;2,307.56,452.84,231.02,8.75;2,307.56,464.80,231.02,8.75;2,307.56,476.75,231.02,8.75;2,307.56,488.71,231.02,8.75;2,307.56,500.66,163.62,8.75">As these results implied, the observed coding level for encodings of noised memory cues was roughly linear for K = 25, 100 (Fig. <ref type="figure" target="#fig_1">2C</ref>). However, for K = 2, the observed coding level was consistently lower than the desired coding level (Fig. <ref type="figure" target="#fig_1">2C</ref>). These results indicate that the optimal desired coding level for sparse autoencoders with strong sparsity enforcement has an inverse relation to the compressibility of inputs. Additionally, the coding level of noised memory cues does track the desired coding level, but the strength of this relation is contingent on the compressibility of inputs. Given that the coding levels of the noised cues strayed from the line of identity, we were interested in whether weaker enforcement of sparsity would allow networks to tend towards a more optimal observed sparsity level.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,307.56,527.38,231.02,8.89;2,307.56,539.34,213.93,8.89">Networks maintain memory performance at higher coding levels with weaker sparsity enforcement</head><p coords="2,307.56,554.00,96.19,8.75;2,411.51,554.00,127.07,8.75;2,307.56,565.89,231.02,8.82;2,307.56,577.91,63.99,8.75;2,366.14,577.57,172.44,9.10;2,307.56,589.74,231.02,8.88;2,307.56,601.82,231.02,8.75;2,307.56,613.65,231.02,8.88;2,307.56,625.60,115.28,8.88;2,430.90,625.73,107.67,8.75;2,307.56,637.69,231.02,8.75;2,307.56,649.64,231.02,8.75;2,307.56,661.60,115.74,8.75;2,439.86,661.60,98.71,8.75;2,307.56,673.55,231.02,8.75;2,307.56,685.51,231.02,8.75;2,307.56,697.46,231.02,8.75;2,307.56,709.42,231.02,8.75;2,307.56,721.37,231.02,8.75;2,307.56,733.33,231.02,8.75;2,307.56,745.28,184.89,8.75;2,505.04,745.28,33.55,8.75;2,307.56,757.24,231.02,8.75;3,56.69,411.86,481.89,6.22;3,56.69,420.83,481.89,6.22;3,56.69,429.88,481.88,6.13;3,56.69,438.80,481.89,6.17;3,56.69,447.54,481.89,6.40;3,56.69,456.78,481.88,6.13;3,56.69,465.75,481.88,6.13;3,56.69,474.72,481.88,6.13;4,56.69,67.04,231.02,8.75;4,56.69,79.00,231.02,8.75;4,56.69,90.95,231.02,8.75;4,56.69,102.91,155.98,8.75">Similar to as in Figure <ref type="figure" target="#fig_1">2</ref>, models were trained across a range of K and f , but this time with weak sparsity enforcement (β β β = 0.25). While a clear optimal desired coding level was present for K = 100, for lower compressibilities memory performance plateaued from the lowest tested desired coding levels (f = 0.001), all the way up to f = 0.075 (Fig. <ref type="figure">3A</ref>). When considering the observed coding level, it became clear that networks tended towards coding levels that were far greater than desired coding levels (Fig. <ref type="figure">3B</ref>,<ref type="figure">C</ref>). In spite of this, networks tended towards a lower optimal observed coding level for inputs with higher compressibility, mimicking the trend seen in networks with stronger enforcement of sparsity. However, this effect was far slighter than in models with strong sparsity enforcement, and a return to lower optimal coding levels for low compressibilities was not seen as was the case in Fig. <ref type="figure" target="#fig_1">2B</ref>. These results indicate that weaker enforcement of sparsity in- (A) Ultrametric trees are used to generate compressible inputs for autoencoders. On the left, a highly compressible environment is illustrated, where a total of P = 4 patterns are generated by randomly noising a single ancestor with a branching ratio K = 4. On the right, a less compressible environment is generated by using a lower branching ratio, such that to generate four patterns, two random ancestors are needed. (B) The sparse autoencoder takes in a single pattern and is trained to reconstruct that pattern, with the constraint that encoding units should have a certain coding level f . If the observed coding level F does not line up with the desired coding level, a penalty is applied during training, the strength of which is controlled by the parameter β β β (set to 1 in all plots in this figure). (C) To test whether networks accurately store memories, the original patterns that the network was trained on are noised. These noised inputs are then presented to the network, and a support vector machine (SVM) is used to decode the original pattern. If the decoded pattern has high overlap with the original pattern, it is considered a successful recollection. If the decoded pattern does not have high overlap -for instance, if it simply recreates the noised pattern -the pattern is considered to be unsuccessfully duces networks to tend towards the same optimal coding level for multiple desired coding levels, leading to a 'plateau' in performance and observed coding levels across multiple desired coding levels.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,56.69,127.01,231.02,8.89;4,56.69,138.96,96.67,8.89">Weak enforcement of sparsity generally increases memory performance</head><p coords="4,56.69,153.00,231.02,8.75;4,56.69,164.96,214.66,8.75;4,279.53,164.96,8.18,8.75;4,56.69,176.91,231.02,8.75;4,56.69,188.87,68.77,8.75;4,223.71,188.87,64.01,8.75;4,56.69,200.82,231.02,8.75;4,56.69,212.78,231.02,8.75;4,56.69,224.73,74.85,8.75;4,147.99,224.73,139.72,8.75;4,56.69,236.69,231.02,8.75;4,56.69,248.64,231.02,8.75;4,56.69,260.47,231.01,8.88;4,56.69,272.43,231.02,8.88;4,56.69,284.51,231.02,8.75;4,56.69,296.47,179.67,8.75;4,253.00,296.47,34.71,8.75;4,56.69,308.42,231.02,8.75;4,56.69,320.38,231.02,8.75;4,56.69,332.33,231.02,8.75;4,56.69,344.29,133.94,8.75;4,207.20,344.29,80.51,8.75;4,56.69,356.24,231.02,8.75;4,56.69,368.20,231.02,8.75;4,56.69,380.15,179.83,8.75">Paradoxically, while maintaining sparsity appears to be important for boosting memory capacity (Fig. <ref type="figure" target="#fig_0">1D</ref>), weaker enforcement of sparsity did not degrade memory performance <ref type="bibr" target="#b3">(Benna and Fusi, 2021)</ref>. In fact, strong enforcement of sparsity led to degraded memory performance across most tested coding values and input compressibilities (Fig. <ref type="figure">4A</ref>,<ref type="figure">B</ref>). However, depending on the total number of memories in the inputs, the optimal enforcement of sparsity also varied. At low memory capacities (P = 100), performance was generally uniform across all sparsity enforcement strengths at f &gt; 0.05, with a slight advantage for strong sparsity enforcement when compressibility was also high (Fig. <ref type="figure" target="#fig_3">5A</ref>,<ref type="figure">C</ref>). However, with higher memory demand, moderate sparsity enforcement was optimal at low compressibility, but both weak and moderate sparsity enforcement were optimal at higher compressibilities (Fig. <ref type="figure" target="#fig_3">5B</ref>,<ref type="figure">D</ref>). These data indicate that optimal sparsity enforcement is tuned not only to the compressibility of inputs but also to the total number of memories that a network must store.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,56.69,409.63,72.71,12.80">Discussion</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,56.69,432.36,231.02,8.89;4,56.69,444.32,95.28,8.89">Optimal sparsity is contingent on compressibility and memory demand</head><p coords="4,56.69,458.36,231.02,8.75;4,56.69,470.31,231.02,8.75;4,56.69,482.27,231.02,8.75;4,56.69,494.22,231.02,8.75;4,56.69,506.18,231.02,8.75;4,56.69,518.13,21.31,8.75;4,116.36,518.13,171.35,8.75;4,56.69,530.09,231.02,8.75;4,56.69,542.04,231.02,8.75;4,56.69,554.00,231.02,8.75;4,56.69,565.95,231.02,8.75;4,56.69,577.91,231.02,8.75;4,56.69,589.86,231.02,8.75;4,56.69,601.82,231.02,8.75;4,56.69,613.78,231.02,8.75;4,56.69,625.73,231.02,8.75;4,56.69,637.69,132.03,8.75;4,218.60,637.69,69.11,8.75;4,56.69,649.64,231.02,8.75;4,56.69,661.60,231.02,8.75;4,56.69,673.55,231.02,8.75;4,56.69,685.51,231.02,8.75;4,56.69,697.46,231.02,8.75;4,56.69,709.42,231.02,8.75;4,56.69,721.37,231.02,8.75;4,56.69,733.33,231.02,8.75;4,56.69,745.28,231.02,8.75;4,56.69,757.24,127.47,8.75;4,200.73,757.24,8.28,8.75">Across all models and parameters tested, there were clear optimal coding levels where memory performance was maximal. Optimal coding levels were present both when considering the desired coding level and the observed coding level during the memory task (Fig. <ref type="figure" target="#fig_1">2A</ref>,<ref type="figure">B</ref>,<ref type="figure">3A</ref>,<ref type="figure">B</ref>). The optimal desired coding level was contingent on the compressibility of the set of training patterns, with a decrease in the optimal coding level as compressibility increased. While strong enforcement of sparsity was able to control the coding level during memory tests, it was also possible to weakly enforce sparsity to observe what coding levels the network would evolve towards during training. Interestingly, weaker enforcement of sparsity led to higher memory performance, which was accompanied by an increase in observed coding levels (Fig. <ref type="figure">4A</ref>,<ref type="figure">B</ref>,<ref type="figure">3C</ref>). These results indicate that while maintaining sparsity is important for memory performance, penalizing networks too harshly for maintaining denser encodings prevents the training of an encoder that can properly generalize to noisy inputs. It is important to note here that simply achieving a higher coding level does not lead to better performance on the memory task: when sparsity was strongly enforced, networks trained with higher desired coding levels showed performance that was half of peak performance across all models (Fig. <ref type="figure" target="#fig_1">2B</ref>,<ref type="figure">C</ref>).</p><p coords="4,323.50,67.04,215.07,8.75;4,307.56,79.00,231.02,8.75;4,307.56,90.95,231.02,8.75;4,307.56,102.91,231.02,8.75;4,307.56,114.86,231.02,8.75;4,307.56,126.82,231.02,8.75;4,307.56,138.77,151.72,8.75;4,476.10,138.77,62.47,8.75;4,307.56,150.73,231.02,8.75;4,307.56,162.68,231.02,8.75;4,307.56,174.64,231.02,8.75;4,307.56,186.59,231.02,8.75;4,307.56,198.55,231.02,8.75;4,307.56,210.50,25.11,8.75">Memory demand was also important for determining the strength of sparsity enforcement: when networks were trained on fewer patterns, they generally achieved near-perfect memory performance across all tested sparsity enforcement strengths, but when memory demand increased, it became important to maintain weaker sparsity enforcement. (Fig. <ref type="figure" target="#fig_3">5A-D</ref>). As a whole, these results suggest that sparsity is tuned to the compressibility of inputs. However, it is also important for networks to be given leeway to tend towards a a higher coding level to maximize performance on the memory task, where it is important that encodings are robust to noise.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,307.56,236.31,200.92,8.89">Enforcing sparsity with alternative measures</head><p coords="4,307.56,250.75,231.02,8.75;4,307.56,262.70,231.02,8.75;4,307.56,274.66,231.02,8.75;4,307.56,286.54,231.01,8.82;4,307.56,298.57,231.02,8.75;4,307.56,310.52,231.02,8.75;4,307.56,322.48,231.02,8.75;4,307.56,334.43,231.02,8.75;4,307.56,346.39,231.02,8.75;4,307.56,358.34,231.02,8.75;4,307.56,370.30,231.02,8.75;4,307.56,382.25,231.02,8.75;4,307.56,394.21,60.52,8.75;4,468.53,394.21,70.05,8.75;4,307.56,406.16,231.02,8.75;4,307.56,418.05,226.33,8.82;4,533.89,416.16,4.20,6.51;4,307.56,430.07,231.02,8.75;4,307.56,442.03,231.02,8.75;4,307.56,453.98,22.62,8.75;4,325.45,465.94,213.13,8.75;4,307.56,477.89,231.02,8.75;4,307.56,489.85,231.02,8.75;4,307.56,501.74,122.23,8.82;4,429.79,499.85,4.20,6.51;4,434.49,501.80,104.09,8.75;4,307.56,513.76,231.02,8.75;4,307.56,525.71,231.02,8.75;4,307.56,537.67,231.02,8.75;4,307.56,549.62,231.02,8.75;4,307.56,561.58,231.02,8.75;4,307.56,573.53,63.69,8.75;4,428.14,573.53,4.47,8.75">In order to maintain a differentiable loss function, we utilized a loss function that penalized deviations in the sparsity of an encoding vector from the desired sparsity f by simply taking the average across activations in the encoding layer (Eq.1). There are other ways of enforcing sparsity: for instance, Kullback-Leibler divergence and similar measures of the distribution of activations are often used in sparse autoencoders, but they generally measure sparsity per-neuron (e.g., the coding level measures the proportion of patterns in the entire set that a given neuron is active for), rather than per-encoding (e.g. the proportion of active units in the encoding for a single pattern) <ref type="bibr" target="#b21">(Nair and Hinton, 2009)</ref>. Alternative approaches that can be applied per-vector include forcing sparsity by choosing the k-strongest activations, or L 0 norm minimization, which explicitly measures sparsity but requires approximation to be used with gradient descent <ref type="bibr" target="#b17">(Makhzani and Frey, 2014;</ref><ref type="bibr" target="#b39">Willmore and Tolhurst, 2001</ref>). It will be important for future work to test whether the dependency of optimal coding level on input compressibility is consistent across these alternate sparsity measures. We also utilized L 2 -approximate weight regularization in our models to prevent trivial readout of sparse codes. It is possible that this could play an important role in training an encoder that generalizes, and that the interplay between the sparsity loss and the impact of regularization has an important role in shaping these networks <ref type="bibr" target="#b33">(Steck, 2020)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,307.56,599.34,127.43,8.89">Flexible sparsity in the brain</head><p coords="4,307.56,613.78,231.02,8.75;4,307.56,625.73,231.03,8.75;4,307.56,637.69,231.02,8.75;4,307.56,649.64,231.02,8.75;4,307.56,661.60,231.02,8.75;4,307.56,673.55,231.02,8.75;4,307.56,685.51,29.98,8.75;4,436.84,685.51,101.74,8.75;4,307.56,697.46,231.02,8.75;4,307.56,709.42,209.18,8.75;4,512.71,721.37,25.87,8.75;4,307.56,733.33,231.02,8.75;4,307.56,745.28,231.02,8.75;4,307.56,757.24,57.34,8.75;5,134.87,404.80,22.95,9.41;5,227.39,405.33,26.64,9.41;5,149.85,416.40,86.44,9.41;5,376.01,406.80,22.95,9.41;5,468.53,407.33,26.64,9.41;5,390.99,418.40,86.44,9.41;5,56.69,441.06,367.22,6.22">Our model allowed for both a desired sparsity (f ) and the relative strength of sparsity enforcement (β) to be strictly controlled. How might the brain dynamically tune the level of sparsity in order to optimally match input statistics? In the hippocampus, a sparse code is maintained in the dentate gyrus (DG) via strong lateral inhibition <ref type="bibr" target="#b5">(Espinoza et al., 2018)</ref>. In addition to this lateral inhibition, a diverse set of inhibitory interneurons appear to be tuned to behavior, novelty, and stress <ref type="bibr" target="#b22">(Nitz and McNaughton, 2004;</ref><ref type="bibr" target="#b31">Schoenfeld et al., 2013)</ref>. Lateral inhibition has already been shown to play an important role in biologically plausible implementations of autoencoders <ref type="bibr" target="#b25">(Pehlevan and Chklovskii, 2015</ref> Weak Strong Sparsity Enforcement Weak Strong Sparsity Enforcement Figure 4. Weaker enforcement of sparsity is optimal for memory performance across all tested desired coding levels.</p><p coords="5,56.69,449.82,481.89,6.40;5,56.69,458.97,276.21,6.22;5,79.05,491.61,208.66,8.75;5,56.69,503.57,231.02,8.75;5,56.69,515.52,231.02,8.75;5,56.69,527.48,231.02,8.75;5,56.69,539.43,231.02,8.75;5,56.69,551.39,231.02,8.75;5,56.69,563.34,175.17,8.75;5,173.03,575.30,114.68,8.75;5,56.69,587.25,231.02,8.75;5,56.69,599.21,187.31,8.75">(A) Memory performance is plotted for a given desired coding level, split by β β β, for a weakly compressible set of patterns. (B) Same as (A), but with a highly compressible environment. P = 400 was used for all networks plotted here. Bars are 95% CI. <ref type="bibr">van et al., 2018;</ref><ref type="bibr" target="#b32">Sengupta et al., 2018;</ref><ref type="bibr" target="#b3">Benna and Fusi, 2021)</ref>. Both lateral and feedforward inhibition might be tuned dynamically to rapidly optimize DG coding level in response to acute input compressibility. Recent evidence also suggests that sparsity can be driven at longer timescales by neurogenesis in the DG, which in turn is tuned to the richness (and perhaps compressibility) of environments, as well as to stress <ref type="bibr" target="#b16">(Luna et al., 2019;</ref><ref type="bibr" target="#b20">McHugh et al., 2022)</ref>. Therefore, neurogenesis might provide a slower mechanism to tune sparsity as an animal integrates over many experiences.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,56.69,623.60,113.08,8.89">Experimental predictions</head><p coords="5,56.69,637.69,231.02,8.75;5,56.69,649.64,231.02,8.75;5,56.69,661.60,231.02,8.75;5,56.69,673.55,231.02,8.75;5,56.69,685.51,231.02,8.75;5,56.69,697.46,43.66,8.75;5,204.48,697.46,83.23,8.75;5,56.69,709.42,231.02,8.75;5,56.69,721.37,231.02,8.75;5,56.69,733.33,20.52,8.75;5,160.98,733.33,126.74,8.75;5,56.69,745.28,231.02,8.75;5,56.69,757.24,231.02,8.75;5,307.56,479.66,166.62,8.75;5,491.00,479.66,47.57,8.75;5,307.56,491.61,231.02,8.75;5,307.56,503.57,231.02,8.75;5,307.56,515.52,231.02,8.75;5,307.56,527.48,231.02,8.75;5,307.56,539.43,231.02,8.75;5,307.56,551.39,231.02,8.75;5,307.56,563.34,231.02,8.75;5,307.56,575.30,231.02,8.75;5,307.56,587.25,48.64,8.75">Our results indicate that in more compressible environments, the DG would favor a sparser code. While measuring the compressibility of an animal's experience can be difficult, it is known that when animals are stressed or in an unenriched environment, the sparsity of the DG decreases <ref type="bibr" target="#b13">(Karst and Joëls, 2003)</ref>. Traditionally, it is thought that this favors pattern completion rather than pattern separation, allowing for generalization of experience <ref type="bibr" target="#b37">(Treves et al., 2008)</ref>. While environments with low richness might appear to be highly compressible, in our framework, they might be better understood as environ-ments with low memory demand (Fig. <ref type="figure" target="#fig_3">5A-D</ref>). In these environments, it is likely that higher coding levels do not penalize memory performance, as our model predicts. In contrast, in richer environments, memory demand is likely higher, which drives down the optimal coding level. To test the effects of environmental compressibility on the coding level of the DG, it will be necessary to strictly control the statistics of experience, likely via virtual reality environments, while keeping the total memory demand fixed.</p><p coords="5,323.50,600.19,215.07,8.75;5,307.56,612.15,231.02,8.75;5,307.56,624.10,231.02,8.75;5,307.56,636.06,231.02,8.75;5,307.56,648.01,231.02,8.75;5,307.56,659.97,130.38,8.75">As a whole, our findings indicate that sparsity in the DG is likely tuned to both the compressibility and total memory demand of inputs and that changes in DG coding level in response to behavior, cognitive state, and environmental statistics could be adaptive responses to optimize memory performance.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,307.56,694.58,56.03,12.80">Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,307.56,718.30,169.78,8.89">Generating compressible pattern sets</head><p coords="5,307.56,733.33,231.02,8.75;5,307.56,745.28,130.32,8.75;5,534.30,745.28,4.28,8.75">Ultrametric trees were used to generate compressible sets of patterns as described in <ref type="bibr" target="#b3">Benna and Fusi (2021)</ref>.</p><p coords="5,307.56,757.17,231.02,8.82;6,56.69,470.19,231.01,8.88;6,56.69,482.27,231.02,8.75;6,56.69,494.23,231.02,8.75;6,56.69,506.12,231.01,8.82;6,56.69,518.14,231.02,8.75;6,56.69,529.97,60.07,8.88">To generate P patterns with a branching ratio of K, A = P/K total 300-unit ancestors were generated by randomly sampling each unit from the Rademacher distribution, such that each unit had an equal chance of being -1 or 1. K descendants were then generated from each ancestor pattern by resampling each unit w/ probability γ = 0.4.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,56.69,563.73,134.12,8.89">Training sparse autoencoders</head><p coords="6,56.69,580.12,231.02,8.75;6,56.69,592.08,231.02,8.75;6,56.69,604.03,231.02,8.75;6,56.69,615.99,231.02,8.75;6,56.69,627.94,231.02,8.75;6,56.69,639.90,231.02,8.75;6,56.69,651.85,231.02,8.75;6,56.69,663.74,231.03,8.82;6,56.69,675.70,231.01,8.82;6,56.69,687.72,231.02,8.75;6,56.69,699.68,231.02,8.75;6,56.69,711.56,148.11,8.82;6,211.12,711.63,7.36,8.75">All networks were trained in Python (3.11.8) using Pytorch (2.1.1). Networks consisted of a fully connected input (300 units), encoding (600 units), and output (300 units) layer, with sigmoid activations between the input and encoding layers. To maintain sparsity, the average activation value in the encoding layer was used as a proxy for the coding level, and a penalty was applied if this value differed from the desired sparsity f , weighted by the coefficient β. All networks were trained to reconstruct their input units by utilizing mean-squared error (MSE) loss, such that the final joint loss function for a batch of patterns X was: (Equation <ref type="formula">1</ref>).</p><formula xml:id="formula_0">L(X) = 1 N N i=1 (x i -xi ) 2 + β N N i=1 |f - J j=1 z ij J | (1)</formula><p coords="6,307.56,470.25,231.02,9.73;6,307.56,482.15,231.02,8.88;6,307.56,494.16,231.02,9.73;6,307.56,506.12,231.01,8.82;6,307.56,518.07,231.02,9.73;6,307.56,530.03,231.02,9.73;6,307.56,542.05,231.02,8.75;6,307.56,554.00,231.02,8.95;6,307.56,565.96,231.02,8.75;6,307.56,577.91,231.02,8.75;6,307.56,589.87,57.88,8.75">Where N is the number of patterns in the batch, x i is the i-th pattern in X, xi is the output from the network for an input x i , β is a constant, f is the desired coding level as a proportion, J is the number of units in the encoding layer and z ij is the activation of the j-th unit in the encoding for an input x i . Adam was used as the optimizer for all modeling, with weight regularization performed by setting weight_decay to 0.00001. The initial learning rate was set to 0.001, and training was performed for 3000 epochs or until the total loss dropped beneath 0.01.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,307.56,621.74,132.39,8.89">Testing memory performance</head><p coords="6,307.56,637.69,66.49,8.75;6,395.08,637.69,143.50,8.75;6,307.56,649.64,231.02,8.75;6,307.56,661.60,231.02,8.75;6,307.56,673.55,231.02,8.75;6,307.56,685.51,231.02,8.75;6,307.56,697.46,231.02,8.75;6,307.56,709.42,231.02,8.75;6,307.56,721.37,231.02,8.75;6,307.56,733.33,231.01,8.95;6,307.56,745.28,231.02,8.75;6,307.56,757.24,231.02,8.75;7,56.69,67.04,231.02,8.75;7,56.69,79.00,231.02,8.75;7,56.69,90.95,231.02,8.75;7,56.69,102.91,231.02,8.75;7,56.69,114.86,231.02,8.75;7,56.69,126.82,231.02,8.75;7,56.69,138.77,231.02,8.75;7,56.69,150.73,231.02,8.75;7,56.69,162.68,231.02,8.75;7,56.69,174.64,231.02,8.75;7,56.69,186.59,231.02,8.75;7,56.69,198.55,231.02,8.75;7,56.69,210.50,231.02,8.75">Refer to Figure <ref type="figure" target="#fig_1">2C</ref> for a graphical description of the memory performance procedure. First, memory cues were generated by inverting the value of each unit in the training set of patterns with probability 0.2, such that, on average, memory cues were 80% similar to patterns in the training set. Each memory cue was then presented to the trained network, and the hidden layer encoding was generated for each cue. A set of SVMs (Scipy 1.11.4, LinearSVC, C=0.005) was then trained to decode input patterns from the binarized hidden layer encodings of the original training patterns. Each SVM was trained to decode a single input unit from the entire encoding vector, and binarization was performed by mapping any value in the encoding layer greater than 0.5 to 1, and less than 0.5 to -1. These trained SVMs were then tested on the binarized encodings from the memory cues. A pattern was considered correctly recalled if more than 90% of units in the decoded pattern overlapped with the original pattern from the training set. Observed coding levels for the memory cues were obtained by binarizing the encodings using the same method mentioned above. Reported memory performance corresponds to the proportion of correctly recalled patterns from the full set of noised memory cues.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="3,56.69,402.92,342.85,6.22"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Sparse autoencoders can be trained with varying desired coding levels and input compressibilities.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="3,56.69,713.37,105.19,6.22;3,157.55,713.16,356.80,6.43;3,56.69,722.31,481.89,6.22;3,56.69,731.32,481.89,6.17;3,56.69,740.27,459.40,6.22"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Networks with strong (β β β =5) enforcement of sparsity have optimal desired coding levels that vary as a function of input compressibility. (A) Memory performance as a proportion of successfully retrieved memories for a fixed number of inputs P = 400, across various compressibilities, as a function of the desired coding level. (B) Similar to A, but instead of the desired coding level, the average observed coding level F for the noised memory cues for each network is plotted. C The observed coding level for each network as a function of the desired coding level provided during training. The dashed line is the identity line.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="5,56.69,226.73,107.18,6.22;5,159.54,226.53,363.48,6.43;5,56.69,235.72,481.89,6.17;5,56.69,244.73,481.88,6.13;5,56.69,253.63,428.76,6.22;5,77.10,270.99,12.05,18.23;5,320.06,271.54,12.05,18.23;5,275.25,300.76,31.38,9.11;5,275.25,310.10,42.91,7.24"><head>Figure 3 .Figure 4 .</head><label>34</label><figDesc>Figure 3. Networks with weaker (β β β =0.25) enforcement of sparsity develop distinct coding levels after training as a function of input compressibility. (A) Similar to Fig. 2A, but with weaker enforcement of sparsity. (B) Similar to A, but instead of the desired coding level, the average observed coding level F for memory cue encodings for each network is plotted. Note that lines are not censored -no observed coding levels fall below certain thresholds for each set of networks. C The observed coding level for each network as a function of the desired coding level provided during training. The dashed line is the identity line. A B f (Desired Coding Level)</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="6,56.69,431.72,293.16,6.22;6,56.69,440.76,481.88,6.13;6,56.69,449.45,456.34,6.40"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Optimal sparsity enforcement and sparsity are also contingent on memory demand. (A) Memory performance as a proportion of memories in the input set for low memory demand and low compressibility as a function of the desired coding level. Hues represent networks trained with different β β β. (B) Same as (A), but for higher memory demand. (C-D) Same as (A) and (B), but with high input compressibility.</figDesc></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="7,56.69,238.80,127.65,12.80">Acknowledgements</head><p coords="7,56.69,260.00,231.02,8.75;7,56.69,271.95,231.02,8.75;7,56.69,283.91,231.02,8.75;7,56.69,295.86,231.02,8.75;7,56.69,307.82,231.02,8.75;7,56.69,319.77,231.02,8.75;7,56.69,331.73,231.02,8.75;7,56.69,343.68,201.45,8.75">We thank <rs type="person">Jack Lindsay</rs>, <rs type="person">James Priestley</rs> and <rs type="person">Lorenzo Posani</rs> for many useful discussions. A.S. and S.F. were supported by the <rs type="funder">Gatsby Charitable Foundation</rs> (<rs type="grantNumber">GAT3708</rs>), the <rs type="funder">Kavli Foundation</rs> and the <rs type="funder">Swartz Foundation</rs>. A.S., S.F., R.H., and A.L. were supported by the <rs type="funder">National Institute on Aging</rs> (<rs type="grantNumber">1RF1AG080818</rs>). A.S. was also supported by the <rs type="funder">National Science Foundation Graduate Research Fellowship</rs> (<rs type="grantNumber">DGE-2036197</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_QgVhZWb">
+					<idno type="grant-number">GAT3708</idno>
+				</org>
+				<org type="funding" xml:id="_Hqpm93s">
+					<idno type="grant-number">1RF1AG080818</idno>
+				</org>
+				<org type="funding" xml:id="_uzvutP3">
+					<idno type="grant-number">DGE-2036197</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Amil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">T</forename><surname>Freire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Verschure</surname></persName>
+		</author>
+		<idno type="arXiv">arXiv:2405.14600</idno>
+		<title level="m">Discretization of continuous input spaces in the hippocampal autoencoder</title>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">arXiv preprint</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title level="m" type="main">Modeling brain function</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Amit</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1989">1989</date>
+			<publisher>Cambridge University Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Computational principles of synaptic memory consolidation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Benna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1697" to="1706" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Place cells may simply be memory cells: Memory compression leads to spatial tuning and history dependence</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Benna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">118</biblScope>
+			<biblScope unit="issue">51</biblScope>
+			<date type="published" when="2021">2021. 2018422118</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Tuned geometries of hippocampal representations meet the computational demands of social memory</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Boyle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Posani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Irfan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Siegelbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1358" to="1371" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Parvalbumin+ interneurons obey unique connectivity rules and establish a powerful lateral-inhibition microcircuit in dentate gyrus</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Espinoza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Guzman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jonas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Communications</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">4605</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<monogr>
+		<title level="m" type="main">The augmented models of associative memory asymmetric interaction and hierarchy of patterns. In 30 Years Of The Landau Institute Selected Papers</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Feigelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ioffe</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1996">1996</date>
+			<publisher>World Scientific</publisher>
+			<biblScope unit="page" from="270" to="287" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Prototype extraction in material attractor neural networks with stochastic dynamic learning</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Applications and Science of Artificial Neural Networks</title>
+		<imprint>
+			<publisher>International Society for Optics and Photonics</publisher>
+			<date type="published" when="1995">1995</date>
+			<biblScope unit="volume">2492</biblScope>
+			<biblScope unit="page" from="1027" to="1039" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<monogr>
+		<title level="m" type="main">Memory capacity of neural network models. The Oxford Handbook of Human Memory, Two Volume Pack: Foundations and Applications</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+			<biblScope unit="page" from="740" to="764" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Hippocampal mediation of stimulus representation: A computational theory</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Gluck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Myers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="491" to="516" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Neural networks with hierarchically correlated patterns</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gutfreund</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physical Review A</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">570</biblScope>
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Free recall and recognition in a network model of the hippocampus: simulating effects of scopolamine on human memory function</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">P</forename><surname>Wyble</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioural brain research</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="1" to="34" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Neural networks and physical systems with emergent selective computational abilities</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Hopfield</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page">2554</biblScope>
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Effect of Chronic Stress on Synaptic Currents in Rat Hippocampal Dentate Gyrus Neurons</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Karst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Joëls</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neurophysiology</title>
+		<imprint>
+			<biblScope unit="volume">89</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="625" to="633" />
+			<date type="published" when="2003">2003</date>
+			<publisher>American Physiological Society</publisher>
+		</imprint>
+	</monogr>
+	<note>Publisher</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Sequential predictive learning is a unifying theory for hippocampal representation and replay</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Levenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Efremov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Eyono</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Peyrache</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Richards</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">bioRxiv</title>
+		<imprint>
+			<biblScope unit="page" from="2024" to="2024" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<monogr>
+		<title level="m" type="main">Learning an efficient place cell map from grid cells using non-negative sparse coding</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Burkitt</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note>bioRxiv</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Adult-born hippocampal neurons bidirectionally modulate entorhinal inputs into the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Luna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Anacker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Burghardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Khandaker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Andreu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Millette</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Leary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ravenelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Jimenez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mastrodonato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Denny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Fenton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">E</forename><surname>Scharfman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">364</biblScope>
+			<biblScope unit="issue">6440</biblScope>
+			<biblScope unit="page" from="578" to="583" />
+			<date type="published" when="2019">2019</date>
+			<publisher>American Association for the Advancement of Science</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Makhzani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Frey</surname></persName>
+		</author>
+		<title level="m">k-sparse autoencoders</title>
+		<imprint>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Simple memory: a theory for archicortex</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marr</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philosophical Transactions of the Royal Society of London</title>
+		<imprint>
+			<biblScope unit="volume">262</biblScope>
+			<biblScope unit="page" from="23" to="81" />
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Considerations arising from a complementary learning systems perspective on hippocampus and neocortex</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcclelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">H</forename><surname>Goddard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="654" to="665" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Adult-born dentate granule cells promote hippocampal population sparsity</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Lopes-Dos Santos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">P</forename><surname>Gava</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hartwich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K E</forename><surname>Tam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dupret</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1481" to="1491" />
+			<date type="published" when="2022">2022</date>
+			<publisher>Nature Publishing Group</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">3d object recognition with deep belief nets</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Nair</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">E</forename><surname>Hinton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems</title>
+		<editor>
+			<persName><forename type="first">Y</forename><surname>Bengio</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">D</forename><surname>Schuurmans</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Lafferty</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">C</forename><surname>Williams</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Culotta</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Curran Associates, Inc</publisher>
+			<date type="published" when="2009">2009</date>
+			<biblScope unit="volume">22</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Differential modulation of ca1 and dentate gyrus interneurons during exploration of novel environments</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Nitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<idno type="PMID">14523073</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neurophysiology</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="863" to="872" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Emergence of simple-cell receptive field properties by learning a sparse code for natural images</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Olshausen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Field</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">381</biblScope>
+			<biblScope unit="issue">6583</biblScope>
+			<biblScope unit="page">607</biblScope>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<monogr>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Olshausen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Field</surname></persName>
+		</author>
+		<title level="m">Sparse coding with an overcomplete basis set: A strategy employed by v1? Vision research</title>
+		<imprint>
+			<date type="published" when="1997">1997</date>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="3311" to="3325" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">A normative theory of adaptive dimensionality reduction in neural networks</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pehlevan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Chklovskii</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 28th International Conference on Neural Information Processing Systems</title>
+		<meeting>the 28th International Conference on Neural Information Processing Systems</meeting>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="2269" to="2277" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Why do similarity matching objectives lead to hebbian/anti-hebbian networks?</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pehlevan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Sengupta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">B</forename><surname>Chklovskii</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural computation</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="84" to="124" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Ultrametricity for physicists</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Rammal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Toulouse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Virasoro</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Rev. Mod. Phys</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="page" from="765" to="788" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Signatures and mechanisms of low-dimensional neural predictive manifolds</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Recanatesi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Farrell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lajoie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Deneve</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rigotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Shea-Brown</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">bioRxiv</title>
+		<imprint>
+			<biblScope unit="page">471987</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Entorhinal mismatch: A model of self-supervised learning in the hippocampus</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Santos-Pata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>Amil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">G</forename><surname>Raikov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rennó-Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Soltesz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Verschure</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Iscience</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Complementary learning systems within the hippocampus: a neural network modelling approach to reconciling episodic memory with statistical learning</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Schapiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">B</forename><surname>Turk-Browne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Botvinick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Norman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philosophical Transactions of the Royal Society B: Biological Sciences</title>
+		<imprint>
+			<biblScope unit="volume">372</biblScope>
+			<biblScope unit="page">20160049</biblScope>
+			<date type="published" when="1711">2017. 1711</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Physical exercise prevents stress-induced activation of granule neurons and enhances local inhibitory mechanisms in the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Schoenfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Pieruzzini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hsueh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Gould</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">18</biblScope>
+			<biblScope unit="page" from="7770" to="7777" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Manifold-tiling localized receptive fields are optimal in similarity-preserving neural networks</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sengupta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pehlevan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tepper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Genkin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chklovskii</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="7080" to="7090" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Autoencoders that don&apos;t overfit towards the identity</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Steck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Larochelle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ranzato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hadsell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Balcan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems</title>
+		<imprint>
+			<publisher>Curran Associates, Inc</publisher>
+			<date type="published" when="2020">2020</date>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="19598" to="19608" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Learning produces a hippocampal cognitive map in the form of an orthogonalized state machine</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Winnubst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Natrajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kajikawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Michaelos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gattoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Stringer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Flickinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Fitzgerald</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">bioRxiv</title>
+		<imprint>
+			<biblScope unit="page" from="2023" to="2028" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">What determines the capacity of autoassociative memories in the brain?</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Treves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">T</forename><surname>Rolls</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Network: Computation in Neural Systems</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="371" to="397" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Computational analysis of the role of the hippocampus in memory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Treves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">T</forename><surname>Rolls</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="374" to="391" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">What is the mammalian dentate gyrus good for?</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Treves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tashiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">154</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1155" to="1172" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">The enhanced storage capacity in neural networks with low activity level</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Tsodyks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">V</forename><surname>Feigel'man</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Europhysics Letters (EPL)</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="101" to="105" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Characterizing the sparseness of neural codes</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Willmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tolhurst</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Network: Computation in Neural Systems</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="255" to="270" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

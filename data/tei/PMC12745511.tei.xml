@@ -1,0 +1,1079 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Interaction of insula and hippocampus in memory dysfunction in Alzheimer&apos;s disease</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Michelle</forename><forename type="middle">M</forename><surname>Coleman</surname></persName>
+							<email>michelle.coleman@hsc.wvu.edu</email>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Neurology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Marc</forename><forename type="middle">W</forename><surname>Haut</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Neurology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Departments of Behavioral Medicine and Psychiatry</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Camila</forename><surname>Vieira</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<addrLine>33 Medical Center Dr</addrLine>
+									<postCode>26505</postCode>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ligo</forename><surname>Teixeira</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cierra</forename><forename type="middle">M</forename><surname>Keith</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Departments of Behavioral Medicine and Psychiatry</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Rashi</forename><forename type="middle">I</forename><surname>Mehta</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Departments of Neuroradiology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Holly</forename><forename type="middle">E</forename><surname>Phelps</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Departments of Medicine</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Patrick</forename><surname>Worhunsky</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Melanie</forename><surname>Ward</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Neurology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joseph</forename><surname>Malone</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Neurology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mark</forename><surname>Miller</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Departments of Behavioral Medicine and Psychiatry</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Osvaldo</forename><surname>Navia</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Departments of Medicine</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Gary</forename><forename type="middle">D</forename><surname>Marano</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="department">Departments of Radiology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Stephanie</forename><surname>Pockl</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Departments of Neuroradiology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nafiisah</forename><surname>Rajabalee</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department">Departments of Medicine</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">William</forename><forename type="middle">T</forename><surname>Mccuddy</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Neuropsychology</orgName>
+								<orgName type="institution" key="instit1">Barrow Neurological Institute</orgName>
+								<orgName type="institution" key="instit2">St Joseph Hospital and Medical Center</orgName>
+								<address>
+									<settlement>Phoenix</settlement>
+									<region>AZ</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pierre-Francois</forename><surname>D'haese</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Departments of Neuroradiology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ali</forename><surname>Rezai</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff7">
+								<orgName type="department">Department of Neurosurgery</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kirk</forename><surname>Wilhelmsen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution" key="instit1">Rockefeller Neuroscience Institute</orgName>
+								<orgName type="institution" key="instit2">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Neurology</orgName>
+								<orgName type="institution">West Virginia University</orgName>
+								<address>
+									<settlement>Morgantown</settlement>
+									<region>WV</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Interaction of insula and hippocampus in memory dysfunction in Alzheimer&apos;s disease</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">AE3A92C1D1440D497DCC454031C41B92</idno>
+					<idno type="DOI">10.1177/25424823251407323</idno>
+					<note type="submission">Received: 16 July 2025; accepted: 25 November 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:40+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Alzheimer&apos;s disease</term>
+					<term>amyloid-β</term>
+					<term>gyrification</term>
+					<term>insula</term>
+					<term>memory</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,62.36,297.79,483.30,9.11;1,62.36,309.75,483.29,9.11;1,62.36,321.77,483.32,9.11;1,62.36,333.79,483.28,9.11;1,62.36,345.75,483.28,9.11;1,62.36,357.09,483.27,10.00;1,62.36,369.79,147.00,9.11">The insula, classically linked with emotion and perception, has recently been associated with memory function in Alzheimer's disease (AD). However, its role in memory remains unclear. This study investigated whether the insula contributes directly to memory consolidation or is indirectly involved in memory-related brain regions. We systematically increased diagnostic specificity in memory-impaired patients to assess the role of the insula in memory. Gyrification of the insula was associated with memory consolidation in Aβ+ individuals, only in combination with hippocampal atrophy. These findings suggest insular atrophy interacts with degeneration of the hippocampus in memory dysfunction in AD, but not necessarily in other pathologies.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="793.701"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,62.36,468.43,69.38,10.93">Introduction</head><p coords="1,62.36,487.01,235.59,8.80;1,62.36,499.02,235.59,8.80;1,62.36,511.04,226.20,8.80;1,62.36,523.06,235.57,8.80;1,62.36,535.08,235.58,8.80;1,62.36,547.10,235.52,8.80;1,62.36,559.12,235.63,8.80;1,62.36,571.14,35.49,8.80;1,112.31,571.14,185.62,8.80;1,62.36,583.16,235.57,8.80;1,62.36,595.18,235.61,8.80;1,62.36,607.20,235.63,8.80;1,62.36,619.21,235.58,8.80;1,62.36,631.23,133.68,8.80;1,207.04,631.23,90.97,8.80;1,62.36,643.25,235.57,8.80;1,62.36,655.27,235.65,8.80;1,62.36,667.29,235.62,8.80;1,62.36,679.31,235.62,8.80;1,62.36,691.33,17.90,8.80;1,95.19,691.33,49.82,8.80;1,152.39,691.33,145.58,8.80;1,62.36,703.35,235.65,8.80;1,62.36,715.36,235.57,8.80;1,310.00,467.96,235.62,8.80;1,310.00,479.98,235.65,8.80;2,49.61,74.34,235.64,8.80;2,49.61,86.36,235.62,8.80;2,49.61,98.32,235.61,8.80;2,49.61,110.34,177.49,8.80;2,233.01,110.34,52.20,8.80;2,49.61,122.36,235.67,8.80;2,49.61,134.32,235.67,8.80;2,49.61,146.34,235.63,8.80;2,49.61,158.36,167.82,8.80;2,225.69,158.36,59.45,8.80;2,49.61,170.32,231.82,8.80;2,49.61,182.34,235.60,8.80;2,49.61,194.36,235.62,8.80;2,49.61,206.32,36.64,8.80">Alzheimer's disease (AD) typically presents with impaired storage and consolidation of new memories, with pathology centering around the entorhinal cortex and hippocampus. <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b1">2</ref> Atrophy in these regions strongly correlates with disordered memory consolidation, and measures such as hippocampal volume and entorhinal cortical thinning are well-established magnetic resonance imaging (MRI) markers of memory dysfunction. <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref> More recently, additional measures of cortical surface morphology have been developed. For example, the degree of cortical folding, quantified by the gyrification index (GI), has been used as an additional morphometric measure of AD. Gyrification has been shown to correlate with memory in aging and disease. <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> A higher GI might indicate a larger number of neurons and more efficient cortical communication, potentially enhancing cognition. While GI often declines with age and neurodegeneration, some studies report positive associations with cognitive function. <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref> Nunez et al. <ref type="bibr" target="#b3">4</ref> reported that the folding patterns in AD change depending on the extent of memory impairment: the entorhinal cortex demonstrated increased folding, while the insula had lower GI. Notably, individuals with AD who had better memory function had higher insular GI, and individuals with mild cognitive impairment (MCI) showed an intermediate folding pattern between those of healthy and AD participants. While the insula is known to be associated with salience, emotion and perception, <ref type="bibr" target="#b6">7</ref> identification of the insula's role with memory is more recent and is less understood. Recently, using direct electrical brain stimulation, interactions between the insula and hippocampus during memory encoding were reported. <ref type="bibr" target="#b7">8</ref> Prior literature also implicates the insula in consolidation of memory. <ref type="bibr" target="#b8">9</ref> How and why the insula is involved in memory, independent of emotional context, requires further investigation, however.</p><p coords="2,61.63,217.46,223.59,10.00;2,49.61,230.36,235.61,8.80;2,49.61,242.32,235.61,8.80;2,49.61,254.34,235.51,8.80;2,49.61,266.36,235.62,8.80;2,49.61,278.32,235.61,8.80;2,49.61,290.34,235.65,8.80;2,49.61,302.36,235.60,8.80;2,49.61,314.32,235.62,8.80;2,49.61,326.34,235.64,8.80;2,49.61,338.36,235.65,8.80;2,49.61,350.32,235.58,8.80;2,49.61,362.34,235.62,8.80;2,49.61,374.30,235.61,8.80;2,49.61,386.32,228.94,8.80">The current study sought to replicate the finding of the insula's gyrification association with memory and to investigate how insular gyrification may play a role in memory consolidation along the continuum of memory-impaired individuals. We started by examining a large sample of patients clinically diagnosed with AD to determine if the relationship of the insula with memory consolidation is broadly observed in memory impairment. By narrowing the sample from clinically diagnosed individuals to those diagnosed with the addition of AD biomarkers, we sought to determine if the relationship between the insula and memory is specific to amyloid. Furthermore, by concurrently examining the role of well-established brain regions for memory consolidation, we aimed to determine if the insula is an independent factor in memory consolidation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,49.61,429.32,47.57,10.93">Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,49.61,451.77,51.42,10.93">Participants</head><p coords="2,49.61,470.34,235.65,8.80;2,49.61,482.36,235.63,8.80;2,49.61,494.38,235.61,8.80;2,49.61,506.34,44.22,8.80;2,104.49,506.34,180.73,8.80;2,49.61,518.36,235.59,8.80;2,49.61,530.38,235.57,8.80;2,49.61,542.34,235.60,8.80;2,49.61,554.36,235.53,8.80;2,49.61,566.38,235.59,8.80;2,49.61,578.34,235.61,8.80;2,49.61,589.48,235.61,10.00;2,49.61,601.50,235.64,10.60;2,49.61,614.34,228.06,8.80;2,49.61,626.36,104.89,8.80;2,160.16,624.14,7.50,5.87;2,167.64,626.36,117.53,8.80;2,49.61,638.38,235.58,8.80;2,49.61,650.34,235.61,8.80;2,49.61,662.36,235.62,8.80;2,49.61,674.38,235.57,8.80;2,49.61,686.34,235.61,8.80;2,49.61,698.36,58.76,8.80;2,128.98,698.36,156.24,8.80;2,49.61,710.38,235.61,8.80;2,49.61,722.34,137.50,8.80">We retrospectively analyzed clinical data from 659 participants seen in a memory clinic and clinically diagnosed with probable MCI or dementia due to Alzheimer's disease (NIA-AA). <ref type="bibr" target="#b9">10</ref> Fifty-one individuals made up a healthy participant (HP) group. Diagnosis was established by consensus (neurologists, neuropsychologists, neuroradiologists, psychiatrists, geriatricians). For inclusion in the analysis, the California Verbal Learning Test and a high-resolution 3T MRI were required. A subset was utilized with known amyloid-β (Aβ) biomarker status by amyloid PET or cerebrospinal fluid (CSF) (162 participants Aβ+, 61 Aβ-). Abnormal Aβ 42 level or ptau/Aβ 42 ratio for CSF findings was based upon the standard Mayo Laboratory cutoffs. <ref type="bibr" target="#b10">11</ref> For PET imaging, using 18 F-florbetaben and following ADNI acquisition parameters, standard uptake value ratio (SUVr) was calculated using the cerebellar gray matter to normalize the standard uptake value. We used a cutoff of 1.18 SUVr for participants with symptom onset before age sixty-five and 1.20 for participants with symptom onset after 65. <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13</ref> This study was approved by the West Virginia University Institutional Review Board and all participants signed informed consent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,297.24,74.47,43.44,10.93">Measures</head><p coords="2,297.24,93.05,235.67,8.80;2,297.24,105.01,172.40,8.80;2,481.61,105.01,51.25,8.80;2,297.24,117.03,95.03,8.80;2,392.26,114.81,5.77,5.87;2,406.83,117.03,126.00,8.80;2,297.24,129.05,38.27,8.80;2,352.23,129.05,180.58,8.80;2,297.24,141.01,35.37,8.80;2,346.11,141.01,186.71,8.80;2,297.24,153.03,28.91,8.80;2,339.14,153.03,193.73,8.80;2,297.24,165.05,83.28,8.80;2,392.43,165.05,140.44,8.80;2,297.24,177.01,235.61,8.80;2,297.24,189.03,174.15,8.80">The cohort was clinically characterized with the Mini-Mental State Examination (MMSE), <ref type="bibr" target="#b13">14</ref> Wide Range Achievement Test, 4 th edition-word reading subtest (WRAT), <ref type="bibr" target="#b14">15</ref> Neuropsychiatric Inventory Questionnaire (NPI-Q), <ref type="bibr" target="#b15">16</ref> and the Functional Activities Questionnaire (FAQ). <ref type="bibr" target="#b16">17</ref> The California Verbal Learning Test-II Short Form (CVLT II-SF) <ref type="bibr" target="#b17">18</ref> was used to assess memory, with long-delay free-recall (CVLT LD FR) as the dependent variable to examine memory consolidation. <ref type="bibr" target="#b18">19</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,297.24,239.11,163.98,10.93">MRI data acquisition and processing</head><p coords="2,297.24,257.68,235.66,8.80;2,297.24,269.70,235.68,8.80;2,297.24,280.78,104.13,10.00;2,401.39,279.45,3.75,5.87;2,407.62,281.66,125.30,8.80;2,297.24,292.80,235.61,10.00;2,297.24,304.82,82.75,10.00;2,380.01,303.43,3.75,5.87;2,385.11,305.70,147.74,8.80;2,297.24,316.78,235.64,10.00;2,297.24,328.80,235.64,10.00;2,297.24,341.70,235.63,8.80;2,297.24,353.66,235.61,8.80;2,297.24,365.68,130.17,8.80;2,427.46,363.47,3.75,5.87;2,434.44,365.68,98.41,8.80;2,297.24,377.70,235.63,8.80;2,297.24,389.66,235.65,8.80;2,297.24,401.68,235.68,8.80;2,297.24,413.70,150.15,8.80;2,458.48,413.70,74.38,8.80;2,297.24,425.66,235.61,8.80;2,297.24,437.68,14.77,8.80;2,324.40,437.68,208.50,8.80;2,297.24,449.70,235.60,8.80;2,297.24,461.66,22.04,8.80;2,331.43,461.66,201.49,8.80;2,297.24,473.68,235.66,8.80;2,297.24,485.70,235.63,8.80;2,297.24,497.66,235.62,8.80;2,297.24,509.68,57.35,8.80;2,364.42,509.68,142.55,8.80">Structural MRI was obtained on a Siemens Prisma 3T scanner. A T1-weighted MPRAGE sequence with a minimum of 1 × 1 × 1 mm 3 voxel size was acquired using a 20-channel head coil (TR = 2300 ms, TE = 2.26 ms). A comparable 1 × 1 × 1 mm 3 T1-weighted sequence was completed on a GE Architect 3T scanner for some participants (TR = 8.5 ms, TE = 3.3 ms). Image quality rating was measured through CAT12, and was comparable between the Siemens and GE scanners (F &lt; 1). Analysis of cortical thickness included the AD signature areas 2 (middle frontal, superior frontal, middle temporal, inferior temporal, temporal pole, superior parietal lobule, angular gyrus, supramarginal gyrus, precuneus), and entorhinal cortex, as well as GI of the insula, and inferior temporal gyrus. <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> Thickness and gyrification were calculated using the standard CAT12 pipeline <ref type="bibr" target="#b19">20</ref> with the DKT40 atlas. Hippocampal volume was calculated using SLANT (spatially localized atlas network tiles). <ref type="bibr" target="#b20">21</ref> All measures were averaged across hemispheres and hippocampal volume was corrected for total intracranial volume based on CAT12. We additionally measured white matter hyperintensity (WMH) volumes using the lesion segmentation tool <ref type="bibr" target="#b21">22</ref> based upon 3D FLAIR acquisitions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,297.24,559.77,79.82,10.93">Statistical analysis</head><p coords="2,297.24,578.34,235.66,8.80;2,297.24,590.36,235.60,8.80;2,297.24,601.50,235.62,10.00;2,297.24,614.34,235.60,8.80;2,297.24,625.48,235.62,10.00;2,297.24,638.38,235.63,8.80;2,297.24,650.34,235.62,8.80;2,297.24,662.36,235.61,8.80;2,297.24,674.38,235.60,8.80;2,297.24,686.34,235.62,8.80;2,297.24,698.36,235.63,8.80;2,297.24,709.50,235.61,10.00;2,297.24,722.34,235.61,8.80;3,62.36,74.34,235.64,8.80;3,62.36,86.36,217.25,8.80">SPSS 29.0 was used for statistical analyses. Relationships between brain measures (hippocampal volume, entorhinal thickness, insula GI) and CVLT LD FR were first assessed with Pearson's correlations. Stepwise linear regressions were conducted first with individual brain regions, then with calculated interaction terms for the insula GI with hippocampal volume and entorhinal thickness. After examining the whole sample, regressions were repeated in the biomarker cohort (including both positive and negative for amyloid), and then separately in the amyloid-positive and negative sets. Age, sex, education, scanner type, and WMH volume were entered first in the regression, to control for these effects, before the stepwise procedure. We analyzed if there was any difference between amyloid-positive (Aβ+) and amyloid-negative (Aβ-) groups on the brain measures.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,62.36,115.80,39.31,10.93">Results</head><p coords="3,62.36,134.32,235.63,8.80;3,62.36,146.34,235.61,8.80;3,62.36,158.36,149.25,8.80;3,217.99,158.36,80.01,8.80;3,62.36,170.32,235.64,8.80;3,62.36,182.34,235.63,8.80;3,62.36,194.36,235.57,8.80;3,62.36,206.32,235.61,8.80;3,62.36,218.34,144.73,8.80">Demographic and clinical information, including hippocampal volume, entorhinal thickness, and gyrification index, of the sample is listed in Table <ref type="table" target="#tab_0">1</ref>. Of the 223 participants clinically diagnosed with AD, 162 were Aβ+ and 61 Aβ-. Overall, the sample included more females than males, was well-educated with average estimated intelligence, and exhibited minimal neuropsychiatric symptoms. WMH were common in the sample.</p><p coords="3,74.38,230.36,223.61,8.80;3,62.36,242.32,235.62,8.80;3,62.36,254.34,72.26,8.80;3,140.44,254.34,157.55,8.80;3,62.36,266.36,235.64,8.80;3,62.36,278.32,235.67,8.80;3,62.36,290.34,235.58,8.80;3,62.36,302.36,235.57,8.80;3,62.36,314.32,235.64,8.80;3,62.36,326.34,235.55,8.80;3,62.36,338.36,235.62,8.80;3,62.36,350.32,235.63,8.80;3,62.36,362.34,138.37,8.80;3,208.53,362.34,89.47,8.80;3,62.36,374.36,160.27,8.80">Correlations between memory performance (CVLT LD FR) and measures of atrophy in the combined sample are presented in Table <ref type="table" target="#tab_1">2</ref>. While all correlations were significant, the strongest correlation was with entorhinal thickness, followed by insula GI and then hippocampal volume. Linear stepwise regression after controlling for age, sex, scanner type, education, and WMH volume revealed the interaction of insula GI with entorhinal thickness accounted for an additional 9% of variance in predicting memory consolidation (medium effect size of 0.26), while the interaction of insula GI and hippocampal volume accounted for an additional 1% of the variance (Table <ref type="table" target="#tab_2">3</ref>, combined set). This last interaction is not likely meaningful.</p><p coords="3,74.38,386.32,223.52,8.80;3,62.36,398.34,235.63,8.80;3,62.36,410.36,235.61,8.80;3,62.36,422.32,235.57,8.80;3,62.36,434.34,235.57,8.80;3,62.36,446.36,235.61,8.80;3,62.36,458.32,118.30,8.80;3,187.80,458.32,92.19,8.80">In the biomarker-known set, using the same predictors, the combined effect of age, sex, education, scanner type, and WMH volume accounted for 8% of variance. The results of the linear stepwise regression revealed the interaction of insula gyrification, and hippocampal volume accounted for an additional 12% of the variance in memory consolidation (Table <ref type="table" target="#tab_3">4</ref>) (medium effect size).</p><p coords="3,74.38,470.34,223.58,8.80;3,62.36,482.36,235.67,8.80;3,62.36,494.32,235.64,8.80;3,62.36,506.34,235.62,8.80;3,62.36,518.36,167.83,8.80;3,236.81,518.36,7.15,8.80">In the Aβ+ set, using the same measures and procedures, covariates accounted for 7% of variance in this sample. The significant interaction of hippocampal volume and insula GI accounted for an additional 15% of the variance in memory consolidation (medium effect size) (Table <ref type="table" target="#tab_4">5</ref>).</p><p coords="3,74.38,530.32,223.53,8.80;3,62.36,542.34,190.79,8.80;3,260.88,542.34,37.11,8.80;3,62.36,554.36,235.55,8.80;3,62.36,566.32,170.18,8.80">Finally, in the Aβ-set, the linear stepwise regression failed to produce any significant results (Table <ref type="table" target="#tab_5">6</ref>) beyond the 24% of the variance accounted for by the covariates, and showing a very small effect size 0.07.</p><p coords="3,74.38,578.34,223.55,8.80;3,62.36,590.36,235.61,8.80;3,62.36,602.32,235.54,8.80;3,62.36,613.46,235.61,10.00;3,62.37,626.36,235.61,8.80;3,62.37,638.32,193.20,8.80">Group comparisons of brain measures (hippocampal volume, entorhinal thickness, and insula GI) within the biomarker-known set revealed no significant differences between Aβ+ and Aβ-patients (p = 0.09, 0.91, 0.11, respectively). Memory performance was significantly better in the Aβ-compared to Aβ+ (p &lt; 0.001).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,62.36,667.77,57.79,10.93">Discussion</head><p coords="3,62.36,686.34,235.61,8.80;3,62.36,698.36,235.62,8.80;3,62.36,709.50,235.62,10.00;3,62.36,722.34,235.62,8.80;3,310.00,458.32,235.64,8.80;3,310.00,470.28,235.63,8.80;3,310.00,482.30,235.57,8.80;3,310.00,494.32,235.65,8.80;3,310.00,506.28,235.68,8.80;3,310.00,518.30,235.63,8.80;3,310.00,530.32,235.61,8.80;3,310.00,542.28,235.61,8.80;3,310.00,554.30,52.93,8.80;3,368.22,554.30,177.41,8.80;3,310.00,566.32,235.68,8.80;3,310.00,578.28,235.62,8.80;3,310.00,590.30,204.33,8.80">This study aimed to replicate and further investigate the association of the insular cortex in memory performance across the AD continuum. First, we replicated prior findings as insula GI was significantly correlated with delayed memory recall. Next, after controlling for age, sex, scanner type, education, and WMH, we observed the most significant contributor to memory consolidation involved the interaction of insula GI and entorhinal thickness. However, with each successive refining of the sample, the interaction of insula GI and hippocampal volume accounted for the most variance. Thus, insula GI interactions with the well-known brain regions are associated with memory consolidation. Like previous reports, <ref type="bibr" target="#b4">5</ref> this data suggests that the brain changes in AD should be studied with various morphometric and volumetric measures (volume, thickness, GI) to obtain a more comprehensive view of the pathologic or adaptive changes.</p><p coords="3,322.02,602.32,223.63,8.80;3,310.00,614.28,235.64,8.80;3,310.00,626.30,235.61,8.80;3,310.00,637.44,235.60,10.00;3,310.00,650.28,235.60,8.80;3,310.00,662.30,235.67,8.80;3,310.00,674.32,235.67,8.80;3,310.00,686.28,235.63,8.80;3,310.00,698.30,235.63,8.80;3,310.00,710.32,235.63,8.80;3,310.00,722.28,180.02,8.80;3,490.05,720.07,3.75,5.87;3,500.60,722.28,45.00,8.80;4,49.61,434.28,235.59,8.80;4,49.61,446.30,235.59,8.80;4,49.61,458.32,235.61,8.80;4,49.61,470.28,235.62,8.80;4,49.61,482.30,235.61,8.80;4,49.61,494.32,235.58,8.80;4,49.61,506.28,235.66,8.80;4,49.61,518.30,235.64,8.80;4,49.61,530.32,235.56,8.80;4,49.61,542.28,235.57,8.80;4,49.61,554.30,78.71,8.80;4,61.63,566.32,223.60,8.80;4,49.61,578.28,235.61,8.80;4,49.61,590.30,235.64,8.80;4,49.61,602.32,235.65,8.80;4,49.61,614.28,235.64,8.80;4,49.61,626.30,235.65,8.80;4,49.61,638.32,235.58,8.80;4,49.61,650.28,228.06,8.80;4,49.61,662.30,235.61,8.80;4,49.61,674.32,235.58,8.80;4,49.61,686.28,235.61,8.80;4,49.61,698.30,235.64,8.80;4,49.61,710.32,43.60,8.80;4,104.03,710.32,181.21,8.80;4,49.61,722.28,235.60,8.80;4,297.24,434.28,235.62,8.80;4,297.24,446.30,235.67,8.80;4,297.24,458.32,235.60,8.80;4,297.24,470.28,235.61,8.80;4,297.24,482.30,235.68,8.80;4,297.24,494.32,172.00,8.80;4,480.25,494.32,52.65,8.80;4,297.24,506.28,235.61,8.80;4,297.24,518.30,235.69,8.80;4,297.24,530.32,235.59,8.80;4,297.24,542.28,235.61,8.80;4,297.24,554.30,92.31,8.80;4,405.35,554.30,127.50,8.80;4,297.24,566.32,235.68,8.80;4,297.24,578.28,235.63,8.80;4,297.24,590.30,235.65,8.80;4,297.24,602.32,235.61,8.80;4,297.24,614.28,235.69,8.80;4,297.24,626.30,235.67,8.80;4,297.24,638.32,235.67,8.80;4,297.24,650.28,58.53,8.80">This interaction of hippocampal volume and insular GI accounted for the most variance in predicting memory consolidation in the amyloid-positive individuals. The moderate size effect (f² = 0.17) improves mechanistic understanding, though its clinical impact is likely modest given the multifactorial nature of memory. This relationship was not present in Aβ-individuals. Taken together, this indicates that insular atrophy, as measured by GI, is related to memory only as a function of the degree of hippocampal atrophy and when amyloid pathology is present. While the hippocampus has been well-established as relating to AD, 1 the insula,  particularly its folding pattern, is a more novel association observed in memory dysfunction in AD. Importantly, post-hoc analysis did not reveal significant differences in hippocampal volume, entorhinal thickness, or insula GI between clinically diagnosed AD patients with and without amyloid pathology. However, the Aβ-group exhibited better memory performance, suggesting distinct pathological mechanisms or compensatory processes. This could represent differences in the impact of amyloid deposition, considering the frontal area and thus insula has earlier amyloid deposition. <ref type="bibr" target="#b22">23</ref> Longitudinal studies comparing AD, MCI, and healthy participants without biomarker data have reported regionspecific changes in GI over time. In patients with AD, decreases in GI were observed in the left superior and middle temporal gyri and the right postcentral gyrus, while increases were noted in the left medial occipital and insula regions. Conversely, individuals with MCI showed no significant GI changes compared to healthy controls. <ref type="bibr" target="#b23">24</ref> Cognitive decline in MCI correlated with GI reductions in the insula region. Notably, in MCI, those who progressed to AD dementia within two years exhibited extensive cortical thinning but reduced insula GI compared to nonconverters. <ref type="bibr" target="#b23">24</ref> We observed a positive relationship between insula GI and memory consistent with these prior reports of declines in GI being associated with worse memory. Functional connectivity further implicates the insula in memory. Frontal regions, including the insula, are activated during memory encoding tasks and deactivation is associated with successful encoding, suggesting that excessive activity in this region may be detrimental. <ref type="bibr" target="#b24">25</ref> Additionally, there is an interplay between the default mode network and salience network, which includes the anterior insula, with increased connectivity in amyloid-positive individuals with low neocortical tau but declining connectivity as tau pathology progresses. <ref type="bibr" target="#b25">26</ref> Insula connectivity with the limbic system may play a role in our observed interaction between the hippocampus and insula. Insula atrophy may disrupt the salience and default mode networks and impact the extent of memory consolidation problems when the hippocampus has atrophied. Future work linking of salience and default mode networks dysfunction to insular atrophy is needed to determine if this is a viable biomarker in AD.</p><p coords="4,309.26,662.30,223.76,8.80;4,297.24,674.32,235.73,8.80;4,297.24,686.28,235.65,8.80;4,297.24,698.30,235.67,8.80;4,297.24,710.32,235.69,8.80;4,297.24,722.28,235.76,8.80;5,62.36,185.85,224.02,8.80;5,295.31,185.85,2.70,8.80;5,62.36,196.99,235.72,10.00;5,62.36,209.89,235.65,8.80;5,62.36,221.85,235.63,8.80;5,62.36,233.87,166.47,8.80">Limitations of this study include a lack of racial diversity in the sample; however, the sample represents the oftenunderstudied Appalachian population. The cross-sectional design limits causal inference of hippocampal-insula associations over time. Use of different MRI scanners and the CAT12 pipeline may affect generalizability, though image quality and   processing were controlled. CAT12 is widely used for GI <ref type="bibr" target="#b3">4,</ref><ref type="bibr" target="#b4">5</ref> ; however, the findings should be replicated using different imaging pipelines. Finally, stepwise regression may overfit the data, however, this was mitigated by theory-driven approach with refined diagnostic grouping.</p><p coords="5,74.38,245.89,223.61,8.80;5,62.36,257.85,235.68,8.80;5,62.36,269.87,235.57,8.80;5,62.36,281.89,235.63,8.80;5,62.36,293.85,214.47,8.80">In conclusion, insular atrophy contributes only as a function of hippocampal volume loss in memory consolidation, specific to symptomatic amyloid-positive patients. Further studies should investigate how this relationship may change over time and contribute to cognitive decline. </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0" coords="3,310.00,73.74,235.70,233.89"><head>Table 1 .</head><label>1</label><figDesc>Demographics and neuroimaging characteristics of the combined set (n = 659).</figDesc><table coords="3,310.00,102.09,235.70,205.55"><row><cell>Variables</cell><cell>Mean (SD)</cell></row><row><cell>Age</cell><cell>71.5 (8.9)</cell></row><row><cell>Sex</cell><cell>296 M / 363F</cell></row><row><cell>Education</cell><cell>14.5 (2.8)</cell></row><row><cell>MMSE (n = 655)</cell><cell>25.4 (3.7)</cell></row><row><cell>WRAT (n = 646)</cell><cell>101.1 (14.5)</cell></row><row><cell>NPI (n = 519)</cell><cell>3.8 (2.8)</cell></row><row><cell>FAQ (n = 602)</cell><cell>9.3 (8.1)</cell></row><row><cell>MRI descriptives (n = 659)</cell><cell></cell></row><row><cell>WMH volume</cell><cell>7.6 (10.6)</cell></row><row><cell>Hippocampal volume</cell><cell>0.025 (0.0)</cell></row><row><cell>Entorhinal thickness</cell><cell>3.1 (0.4)</cell></row><row><cell>Insula GI</cell><cell>24.5 (1.9)</cell></row><row><cell cols="2">Participants with their average demographics and neuroimaging</cell></row><row><cell>characteristics.</cell><cell></cell></row><row><cell cols="2">MMSE: Mini-Mental State Exam; WRAT: Wide Range Achievement; NPI:</cell></row><row><cell cols="2">Neuropsychiatric Inventory, total number of symptoms; FAQ: Functional</cell></row><row><cell cols="2">Activity Questionnaire; MRI: magnetic resonance imaging; WMH: white</cell></row><row><cell>matter hyperintensities volume; GI: Gyrification Index.</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1" coords="3,310.00,325.46,235.64,110.87"><head>Table 2 .</head><label>2</label><figDesc>Correlations between memory performance and brain measures in the combined set (n = 659).</figDesc><table coords="3,310.00,353.75,235.64,47.03"><row><cell>Area</cell><cell>Correlations</cell></row><row><cell>Hippocampal volume</cell><cell>0.20**</cell></row><row><cell>Entorhinal thickness</cell><cell>0.33**</cell></row><row><cell>Insula GI</cell><cell>0.32**</cell></row></table><note><p>Memory consolidation as assessed by California Verbal Learning Test long-delay free-recall (CVLT LD FR). GI: Gyrification index. ** p &lt; 0.001.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2" coords="4,49.61,73.13,483.34,100.99"><head>Table 3 .</head><label>3</label><figDesc>Brain areas predicting memory consolidation in the combined set (n = 659).</figDesc><table coords="4,49.61,91.54,483.34,82.58"><row><cell>Model</cell><cell>R</cell><cell>R2</cell><cell>SEE</cell><cell>Delta R2</cell><cell>Delta F</cell><cell>Significance</cell><cell>f²</cell></row><row><cell>WMH, Sex, Scanner, Education, Age</cell><cell>0.43</cell><cell>0.19</cell><cell>2.7</cell><cell>0.18</cell><cell>30.2</cell><cell>&lt;0.001</cell><cell></cell></row><row><cell>Insula GI × Entorhinal Thickness</cell><cell>0.53</cell><cell>0.28</cell><cell>2.6</cell><cell>0.09</cell><cell>79.2</cell><cell>&lt;0.001</cell><cell>0.26</cell></row><row><cell>Insula GI × Hippocampal Volume</cell><cell>0.54</cell><cell>0.29</cell><cell>2.6</cell><cell>0.01</cell><cell>10.2</cell><cell>0.001</cell><cell>0.07</cell></row><row><cell cols="7">Linear stepwise regressions predicting memory consolidation (CVLT LD FR) with different morphometric and volumetric measures.</cell><cell></cell></row><row><cell cols="8">GI: Gyrification index; WMH: white matter hyperintensities volumes; R: multiple correlation coefficient; R 2 : coefficient of determination; SEE: standard</cell></row><row><cell>error of the estimate; f 2 : effect size.</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3" coords="4,49.61,197.80,483.34,90.50"><head>Table 4 .</head><label>4</label><figDesc>Brain areas predicting memory consolidation in the biomarker-known set (n = 223).</figDesc><table coords="4,49.61,216.21,483.29,53.10"><row><cell>Model</cell><cell>R</cell><cell>R2</cell><cell>SEE</cell><cell>Delta R2</cell><cell>Delta F</cell><cell>Significance</cell><cell>f²</cell></row><row><cell>WMH, Sex, Scanner, Education, Age</cell><cell>0.29</cell><cell>0.08</cell><cell>2.7</cell><cell>0.08</cell><cell>3.8</cell><cell>0.002</cell><cell></cell></row><row><cell>Insula GI × Hippocampal Volume</cell><cell>0.45</cell><cell>0.21</cell><cell>2.5</cell><cell>0.12</cell><cell>33.5</cell><cell>&lt;0.001</cell><cell>0.17</cell></row><row><cell cols="7">Linear stepwise regressions predicting memory consolidation (CVLT LD FR) with different morphometric and volumetric measures.</cell><cell></cell></row></table><note><p>GI: Gyrification index; WMH: white matter hyperintensities volumes; R: multiple correlation coefficient; R 2 : coefficient of determination; SEE: standard error of the estimate; f 2 : effect size.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4" coords="4,49.61,316.06,483.34,90.45"><head>Table 5 .</head><label>5</label><figDesc>Brain areas predicting memory consolidation in the amyloid-positive set (n = 162).</figDesc><table coords="4,49.61,334.47,483.29,36.68"><row><cell>Model</cell><cell>R</cell><cell>R2</cell><cell>SEE</cell><cell>Delta R2</cell><cell>Delta F</cell><cell>Significance</cell><cell>f²</cell></row><row><cell>WMH, Education, Sex, Scanner, Age</cell><cell>0.27</cell><cell>0.07</cell><cell>2.7</cell><cell>0.07</cell><cell>2.4</cell><cell>0.043</cell><cell></cell></row><row><cell>Insula GI × Hippocampal volume</cell><cell>0.47</cell><cell>0.22</cell><cell>2.5</cell><cell>0.15</cell><cell>28.8</cell><cell>&lt;0.001</cell><cell>0.16</cell></row></table><note><p>Linear stepwise regressions predicting memory consolidation (CVLT LD FR) with different morphometric and volumetric measures. GI: Gyrification index; WMH: white matter hyperintensities volumes; R: multiple correlation coefficient; R 2 : coefficient of determination; SEE: standard error of the estimate; f 2 : effect size.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_5" coords="5,62.36,73.13,483.34,90.50"><head>Table 6 .</head><label>6</label><figDesc>Brain areas predicting memory consolidation in the amyloid-negative set (n = 61).Linear stepwise regressions predicting memory consolidation (CVLT LD FR) with different morphometric and volumetric measures. GI: Gyrification index; WMH: white matter hyperintensities volumes; R: multiple correlation coefficient; R 2 : coefficient of determination; SEE: standard error of the estimate; f 2 : effect size.</figDesc><table coords="5,62.36,91.54,483.29,36.73"><row><cell>Model</cell><cell>R</cell><cell>R2</cell><cell>SEE</cell><cell>Delta R2</cell><cell>Delta F</cell><cell>Significance</cell><cell>f²</cell></row><row><cell>WMH, Sex, Education, Scanner, Age</cell><cell>0.49</cell><cell>0.24</cell><cell>2.31</cell><cell>0.24</cell><cell>3.4</cell><cell>0.010</cell><cell></cell></row><row><cell>Insula GI × Hippocampus Volume</cell><cell>0.54</cell><cell>0.29</cell><cell>2.3</cell><cell>0.05</cell><cell>4.1</cell><cell>0.05</cell><cell>0.07</cell></row></table></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="5,62.36,316.84,90.61,9.11">Acknowledgements</head><p coords="5,62.36,331.20,235.63,7.92;5,62.36,343.16,235.62,7.92;5,62.36,355.18,155.71,7.92">We thank all the <rs type="institution">Memory Health Clinic</rs> patients and their loved ones, along with staff members of the <rs type="institution">Memory Health Clinic</rs> and the <rs type="institution">Rockefeller Neuroscience Institute</rs>.</p></div>
+			</div>
+			
+			<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,310.00,396.61,37.02,9.11">Funding</head><p coords="5,310.00,410.23,235.65,9.00;5,310.00,422.98,137.96,7.92">The authors received no financial support for the research, authorship, and/or publication of this article.</p></div>
+			</div>
+
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,310.00,510.84,124.83,9.11">Data availability statement</head><p coords="5,310.00,525.25,235.66,7.92;5,310.00,537.22,123.01,7.92">The data presented here will be made available upon reasonable requests to qualified investigators.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,310.00,453.75,161.31,9.11">Declaration of conflicting interests</head><p coords="5,310.00,468.11,235.65,7.92;5,310.00,480.13,218.41,7.92">The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,62.36,567.99,105.93,9.11">Author contribution(s)</head><note type="other">Michelle</note><p coords="5,97.57,582.22,200.44,8.05;5,62.36,593.57,235.64,9.00;5,62.36,606.33,63.48,7.92;5,62.36,618.22,235.63,8.05;5,62.36,629.57,235.63,9.00;5,62.36,642.32,26.97,7.92;5,62.36,654.22,235.63,8.05;5,62.36,665.57,212.08,9.00;5,62.36,677.53,235.64,9.00;5,62.36,690.34,63.48,7.92;5,62.36,701.57,213.61,9.00;5,62.36,713.53,215.59,9.00;5,310.00,185.10,235.69,9.00;5,310.00,197.85,63.48,7.92;5,310.00,209.08,213.95,9.00;5,310.00,221.09,215.99,9.00;5,310.00,233.06,206.35,9.00;5,310.00,245.08,223.75,9.00;5,310.00,257.09,220.75,9.00;5,310.00,269.06,219.73,9.00;5,310.00,281.07,230.33,9.00;5,310.00,293.09,235.66,9.00;5,310.00,305.05,235.64,9.00;5,310.00,317.87,63.48,7.92;5,310.00,329.09,235.63,9.00;5,310.00,341.85,26.97,7.92;5,310.00,353.74,235.63,8.05;5,310.00,365.09,152.60,9.00">M Coleman: Conceptualization; Data curation; Formal analysis; Investigation; Writingoriginal draft; Writingreview &amp; editing. Marc W Haut: Conceptualization; Data curation; Formal analysis; Investigation; Writingoriginal draft; Writingreview &amp; editing. Camila Vieira Ligo Teixeira: Conceptualization; Formal analysis; Writingoriginal draft; Writingreview &amp; editing. Cierra M Keith: Conceptualization; Investigation; Writingreview &amp; editing. Rashi I Mehta: Investigation; Writingreview &amp; editing. Holly E Phelps: Investigation; Writingreview &amp; editing. Patrick Worhunsky: Formal analysis; Investigation; Writingreview &amp; editing. Melanie Ward: Investigation; Writingreview &amp; editing. Joseph Malone: Investigation; Writingreview &amp; editing. Mark Miller: Investigation; Writingreview &amp; editing. R Osvaldo Navia: Investigation; Writingreview &amp; editing. Gary D Marano: Investigation; Writingreview &amp; editing. Stephanie Pockl: Investigation; Writingreview &amp; editing. Nafiisah Rajabalee: Investigation; Writingreview &amp; editing. William T McCuddy: Data curation; Writingreview &amp; editing. Pierre-Francois D'Haese: Data curation; Software; Writingreview &amp; editing. Ali Rezai: Formal analysis; Resources; Writingreview &amp; editing. Kirk Wilhelmsen: Conceptualization; Formal analysis; Investigation; Writingreview &amp; editing.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,62.36,442.07,101.82,9.11">Ethical considerations</head><p coords="5,62.36,456.43,235.63,7.92;5,62.36,468.45,99.65,7.92">This study was reviewed by the West Virginia University Institutional Review Board.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,62.36,490.72,105.44,9.11">Consent to participate</head><p coords="5,62.36,505.07,142.50,7.92">All participants gave informed consent.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,62.36,529.33,109.84,9.11">Consent for publication</head><p coords="5,62.36,543.74,54.87,7.92">Not applicable.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Gray matter deterioration pattern during Alzheimer&apos;s disease progression: a regions-of-interest based surface morphometry study</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Peng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Aging Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">593898</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The cortical signature of Alzheimer&apos;s disease: regionally specific cortical thinning relates to symptom severity in very mild to mild AD dementia and is detectable in asymptomatic amyloidpositive individuals</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Dickerson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bakkour</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Salat</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb Cortex</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="497" to="510" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Is the Alzheimer&apos;s disease cortical thickness signature a biological marker for memory</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Busovaca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Zimmerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">B</forename><surname>Meier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Imaging Behav</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="517" to="523" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Different cortical gyrification patterns in Alzheimer&apos;s disease and impact on memory performance</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Núñez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Callén</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Lombardini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann Neurol</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="page" from="67" to="80" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Surface-based correlates of cognition along the Alzheimer&apos;s continuum in a memory clinic population</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Coleman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Keith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wilhelmsen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front Neurol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">1214083</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Cortical gyrification in relation to age and cognition in older adults</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lamballais</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Vinke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Vernooij</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">212</biblScope>
+			<biblScope unit="page">116637</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Altered local gyrification index and corresponding functional connectivity in Alzheimer disease</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">F</forename><surname>Shao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimers Dement</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page">52771</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Direct interactions between the human insula and hippocampus during memory encoding</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Lyu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Stieger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="1763" to="1771" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Insular cortex is involved in consolidation of object recognition memory</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bermudez-Rattoni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Okuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Roozendaal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="447" to="449" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The diagnosis of mild cognitive impairment due to Alzheimer&apos;s disease: recommendations from the National Institute on Aging-Alzheimer&apos;s Association workgroups on diagnostic guidelines for Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Albert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Dekosky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dickson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimers Dement</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="270" to="279" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Executive function and cortical thickness in biomarker aMCI</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Scarisbrick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Keith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ligo</forename><surname>Vieira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Teixeira</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/23279095.2024.2389255</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Appl Neuropsychol Adult</title>
+		<imprint>
+			<date type="published" when="2024-08">2024. Aug 2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Existing Pittsburgh compound-B positron emission tomography thresholds are too high: statistical and pathological evaluation</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Villeneuve</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Rabinovici</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">I</forename><surname>Cohn-Sheehy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="2020" to="2033" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The sporadic early-onset Alzheimer&apos;s disease signature of atrophy: preliminary findings from the Longitudinal Early-onset Alzheimer&apos;s Disease Study (LEADS) Cohort</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Touroutoglou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Katsumi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brickhouse</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimers Dement</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="74" to="S88" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Mini-mental state</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Folstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Folstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Mchugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Psychiatr Res</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="189" to="198" />
+			<date type="published" when="1975">1975</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Quality of education predicts performance on the Wide Range Achievement Test-4th Edition Word Reading Subtest</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sayegh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Arentoft</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S</forename><surname>Thaler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Arch Clin Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="731" to="736" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<monogr>
+		<title level="m" type="main">The Halstead-Reitan neuropsychological test battery: theory and clinical interpretation. 2nd ed</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Reitan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Wolfson</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1993">1993</date>
+			<publisher>Neuropsychology Press</publisher>
+			<pubPlace>South Tucson, AZ</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Measurement of functional activities in older adults in the community</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">I</forename><surname>Pfeffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename><surname>Kurosaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Harrah</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Gerontol</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="323" to="329" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<monogr>
+		<title level="m" type="main">California verbal learning test. 2nd ed. Adult version. Manual</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Delis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kramer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kaplan</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2000">2000</date>
+			<publisher>The Psychological Corporation</publisher>
+			<pubPlace>San Antonio, TX</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">The Item-Specific Deficit Approach to evaluating verbal memory dysfunction: rationale, psychometrics, and application</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Wright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Woo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schmitter-Edgecombe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Clin Exp Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="790" to="802" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">CAT: a computational anatomy toolbox for the analysis of structural MRI data</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gaser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Dahnke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Thompson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Gigascience</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">e049</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">3D Whole brain segmentation using spatially localized atlas network tiles</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xiong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">194</biblScope>
+			<biblScope unit="page" from="105" to="119" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">An automated tool for detection of FLAIR-hyperintense white-matter lesions in multiple sclerosis</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gaser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Arsic</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="3774" to="3783" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Regional amyloid accumulation predicts memory decline in initially cognitively unimpaired individuals</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Collij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Mastenbroek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Salvadó</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Alzheimers Dement (Amst)</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">12216</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Longitudinal changes in surface based brain morphometry measures in amnestic mild cognitive impairment and Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bachmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Schroeter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Chen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage Clin</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page">103371</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Cognitive reserve against Alzheimer&apos;s pathology is linked to brain activity during memory formation</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Vockert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Machts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kleineidam</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat Commun</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">9815</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Phases of hyperconnectivity and hypoconnectivity in the default mode and salience networks track with amyloid and tau in clinically normal individuals</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Schultz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Chhatwal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hedden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="4323" to="4331" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

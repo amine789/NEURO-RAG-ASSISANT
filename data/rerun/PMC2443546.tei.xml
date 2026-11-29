@@ -1,0 +1,1777 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Complementary Roles of Hippocampus and Medial Entorhinal Cortex in Episodic Memory</title>
+				<funder ref="#_7PVE3QT">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_ESKqezB">
+					<orgName type="full">National Institute of Mental Health</orgName>
+				</funder>
+				<funder ref="#_9YzZtKR">
+					<orgName type="full">National Science Foundation Science of Learning Center</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Lipton</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Center for Memory and Brain</orgName>
+								<orgName type="department" key="dep2">Department of Psychology</orgName>
+								<orgName type="institution">Boston University</orgName>
+								<address>
+									<addrLine>2 Cummington street</addrLine>
+									<postCode>02215</postCode>
+									<settlement>Boston</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Center for Memory and Brain</orgName>
+								<orgName type="department" key="dep2">Department of Psychology</orgName>
+								<orgName type="institution">Boston University</orgName>
+								<address>
+									<addrLine>2 Cummington street</addrLine>
+									<postCode>02215</postCode>
+									<settlement>Boston</settlement>
+									<region>MA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Complementary Roles of Hippocampus and Medial Entorhinal Cortex in Episodic Memory</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">8DB17B96E39BD6ED3EED63D5568E10D6</idno>
+					<idno type="DOI">10.1155/2008/258467</idno>
+					<note type="submission">Received 30 December 2007; Revised 13 March 2008; Accepted 20 May 2008 Recommended by Min Jung</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:30+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Spatial mapping and navigation are figured prominently in the extant literature that describes hippocampal function. The medial entorhinal cortex is likewise attracting increasing interest, insofar as evidence accumulates that this area also contributes to spatial information processing. Here, we discuss recent electrophysiological findings that offer an alternate view of hippocampal and medial entorhinal function. These findings suggest complementary contributions of the hippocampus and medial entorhinal cortex in support of episodic memory, wherein hippocampal networks encode sequences of events that compose temporally and spatially extended episodes, whereas medial entorhinal networks disambiguate overlapping episodes by binding sequential events into distinct memories.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.">THE BRAIN'S GPS</head><p>Does hippocampal activity embody the cognitive map? One should expect the neural instantiation of Tolman's <ref type="bibr" target="#b0">[1]</ref> cognitive map to contain units (neurons) that are fully allocentric, that is, identify places in the environment independent of the subject's perspective (egocentric direction) and ongoing behavior. Furthermore, one should expect that the neural ensemble composed of these units would be holistic; that is, all the neuronal representations should be tied to one another and change together between environments. And, if the map is to suit the purpose Tolman proposed in guiding behavior according to expectancies, the map should signal the locations of current goals.</p><p>Initially, hippocampal place cells seemed to satisfy key criteria for elements of Tolman's cognitive map. The first complete study characterized place cells as signaling an animal's location in the environment independent of egocentric direction and ongoing behavior, as would be expected of the units in an allocentric representation <ref type="bibr" target="#b1">[2]</ref>. An expansive literature followed on the initial observations, and many interpreted the results as support for the claim that the neural substrate for the cognitive map lies in the circuitry of the hippocampus <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref><ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref>.</p><p>However, even in the early data there were loose ends. Location related hippocampal neuronal activity tells us only where the animal is, not where it plans to go, as is Tolman's intended function of a cognitive map <ref type="bibr" target="#b9">[10]</ref>. Succeeding studies directly refuted the idea that the hippocampal network contains purely allocentric representations and a holistic map. Inconsistent with a holistic representation, simultaneously recorded place cells respond differently and independently to changes in environmental cues or task demands (e.g., <ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref>). Furthermore, inconsistent with allocentric representation, the activity of most hippocampal neurons is dependent on egocentric spatial parameters, including the direction and speed of the animal's movements <ref type="bibr" target="#b14">[15]</ref>. Indeed, place cells reliably provide an allocentric signal only under highly constrained conditions where all perceptual cues, behaviors, and cognitive demands are held constant. In addition, hippocampal neuronal activity has been associated with a variety of nonspatial cues, behaviors, and task demands <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref>, consistent with additional findings showing a critical role for the hippocampus in nonspatial as well as spatial learning and memory <ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref>. Also, several recent studies have provided compelling evidence that so-called place cells are strongly influenced by nonspatial cognitive demands in animals performing spatial memory tasks <ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref><ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref><ref type="bibr" target="#b34">[35]</ref><ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref>, and thus signal where the animal is only in particular circumstances associated with a behaviorally salient task.</p><p>In sum, place cells do identify where the animal is when important things happen. But place cells do not carry a reliable allocentric signal, and populations of place cells do not operate as a holistic representation of space or anticipate the locations of goals. Therefore, hippocampal neurons do not have the requisite properties to support Tolman's cognitive map. By contrast, the findings indicate that hippocampal neurons represent events in the places where they occur, consistent with current views of hippocampal involvement in episodic memory (e.g., <ref type="bibr" target="#b37">[38,</ref><ref type="bibr" target="#b38">39]</ref>).</p><p>The recent discovery of spatial firing patterns in the cortex immediately adjacent to the hippocampus has refocused the search for the cognitive map to a zone within the medial entorhinal area <ref type="bibr" target="#b35">[36,</ref><ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref>. A majority of the data describes the spatial firing patterns of principal neurons in the medial entorhinal cortex, and more specifically how a proportion of these neurons, the so-called "grid cells," exhibit an intriguing and unique spatial firing pattern with several interesting properties. First, the relative angles and densities of peaks within grids of neighboring cells remain invariant both across environments and in response to changes in local cues <ref type="bibr" target="#b40">[41]</ref>. Second, while grid fields of medial entorhinal neurons remain stable in response to modest environmental manipulation, hippocampal CA3 neurons change their rate of firing ("rate remapping," <ref type="bibr" target="#b43">[44]</ref>). In response to more significant environmental change, grid fields of local ensembles of medial entorhinal neurons rotate while maintaining relative geometric consistency, whereas CA3 neurons fire in a different location ("global remapping"), <ref type="bibr" target="#b43">[44]</ref>. Thus, in response to environmental manipulation, changes in medial entorhinal activity are more systematic and predictable than corresponding hippocampal CA3 responses, and consequently more stable as sensory inputs change. Third, while lacking any obvious topographic organization of space, the relative size of medial entorhinal grid fields changes systematically along a dorsal-ventral axis <ref type="bibr" target="#b40">[41]</ref>. Although medial entorhinal cells are influenced by egocentric parameters of head direction and velocity, <ref type="bibr" target="#b41">[42]</ref>, these findings modestly suggest that some version of the cognitive map may reside within the medial entorhinal cortex, rather than the immediately adjacent hippocampus. This interpretation will be argued in several other papers of the current volume. However, here we will suggest an alternate view driven by recent data that includes our own experiment wherein sensory cues were held constant throughout the experiment <ref type="bibr" target="#b35">[36]</ref>-that spatial representations observed in medial entorhinal cortex may make a specific contribution to episodic memory.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.">EPISODIC MEMORY</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1.">Memory for order</head><p>The hippocampus is strongly implicated in spatial memory and navigation as evidenced by both behavioral and physiological studies. At the same time, a convergent stream of behavioral, physiological, and computational modeling data indicate that hippocampal processing is critical for episodic memory <ref type="bibr" target="#b44">[45]</ref><ref type="bibr" target="#b45">[46]</ref><ref type="bibr" target="#b46">[47]</ref><ref type="bibr" target="#b47">[48]</ref><ref type="bibr" target="#b48">[49]</ref><ref type="bibr" target="#b49">[50]</ref><ref type="bibr" target="#b50">[51]</ref><ref type="bibr" target="#b51">[52]</ref><ref type="bibr" target="#b52">[53]</ref><ref type="bibr" target="#b53">[54]</ref><ref type="bibr" target="#b54">[55]</ref><ref type="bibr" target="#b55">[56]</ref><ref type="bibr" target="#b56">[57]</ref>. How can these two seemingly distinct lines of evidence be reconciled?</p><p>Current conceptions of episodic memory emphasize the temporal organization of sequences of events as they unfold over time and space <ref type="bibr" target="#b57">[58]</ref>. Representations of events are composed as associations between specific objects, actions, and the locations where they occur. Complete episodes are composed of unique sequences of events <ref type="bibr" target="#b37">[38]</ref>. Recent experiments have revealed a critical role of the hippocampus in memory for sequences of events that compose unique episodes <ref type="bibr" target="#b46">[47,</ref><ref type="bibr" target="#b58">59]</ref>. In addition, episodic memory also relies on the capacity to distinguish event sequences that share common elements <ref type="bibr" target="#b59">[60]</ref>. This property of episodic memory is especially evident in spatial memories, for example, we are usually very good at remembering unique events that occur day by day as we take the same route to work each day. Computational models suggest that the ability to disambiguate overlapping elements from multiple experiences may be a critical feature of hippocampal function that contributes to episodic memory <ref type="bibr" target="#b52">[53]</ref>. Consistent with this view, rats with hippocampal lesions fail on a sequence disambiguation task that involved two series of events that contain overlapping items <ref type="bibr" target="#b44">[45]</ref>.</p><p>Additional support for sequencing and disambiguation of serial events by hippocampal networks comes from analyses of hippocampal neuronal activity in animals performing spatial memory tasks. In one study, rats were trained on the classic spatial T-maze alternation task in which successful performance depends on distinguishing left-and rightturn episodes to guide each subsequent choice <ref type="bibr" target="#b36">[37]</ref>. If hippocampal neurons encode each sequential behavioral event within one type of episode, then neuronal activity at locations that overlap in left-and right-turn trials should vary according to trial type. Indeed, virtually all cells that were active as the rat traversed these common locations were differentially active on left-versus right-turn trials. Despite modest differences in the proportion of neurons that exhibit this pattern of activity across studies-likely due to differences in training protocols-similar results have been observed in several versions of this task <ref type="bibr">[31-35, 37, 61]</ref>. These findings suggest a reconciliation of the spatial and episodic memory views of hippocampal function: place cells represent the series of places where events occur in sequences that compose distinct episodic memories.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2.">Temporal context</head><p>In order to correctly trigger a series of event representations within a particular episode, the hippocampus requires a mechanism to bind its representations of event sequences according to the appropriate episode they compose. One suggestion is that sequences are bound by a shared temporal context <ref type="bibr" target="#b48">[49,</ref><ref type="bibr" target="#b61">62]</ref> and that the mechanism for contextual binding involves context sensitive neurons that fire for prolonged periods to bridge sequences of events that occur within a particular context <ref type="bibr" target="#b62">[63]</ref>. Here, we review evidence suggesting that the context sensitive neurons exist in the medial entorhinal cortex and serve a function complementary to that of hippocampal place cells which encode discrete events.</p><p>Thus far, all observations of grid field activity patterns in medial entorhinal cortex are derived from animals foraging in random directions within an open field. In fact, Derdikman et al. <ref type="bibr" target="#b63">[64]</ref> report that the grid structure breaks down when animals are constrained to make hairpin turns within the previously unconstrained open field. This is notable because in the standard, random foraging experimental protocol, spatial cues provide the only regularities and constraints. In contrast, what differed between the hairpin turn maze and the open field condition was the imposition of behavioral constraints; spatial cues were held constant. Importantly, it is only under the unconstrained open field condition that hippocampal cells display purely allocentric spatial firing patterns. Perhaps where stimulus or behavioral regularities are imposed, the activity of neurons in medial entorhinal cortex, like neurons in the hippocampus, might reflect the corresponding regularities embedded in the task protocol.</p><p>In a recent study, we adopted the same spatial memory task used previously <ref type="bibr" target="#b36">[37]</ref> to compare the activity of hippocampal and medial entorhinal neurons in animals performing a continuous spatial alternation on a T-maze in which hippocampal neurons encode sequences of locations traversed and disambiguate overlapping routes <ref type="bibr" target="#b35">[36]</ref>. Two important considerations are worth mentioning here. First, we were explicitly interested in comparing how medial entorhinal and hippocampal neurons uniquely represent aspects of the continuous spatial alternation, rather than in an analysis of grid cell properties. Our interpretation of our data therefore addresses the contribution of medial entorhinal cortex to episodic memory, not whether a grid field forms on a T-maze. Second, just as the expansive place cell literature relies almost exclusively on observations of hippocampal activity in situations that neither require any manner of hippocampal processing nor impose any memory demands, our experimental design exploited the capacity of medial entorhinal neurons to encode spatial information. Whether the task is hippocampal or entorhinal dependent is not relevant to our interpretations. Insofar as the continuous spatial alternation is not a hippocampal dependent-task, it is worth noting that hippocampal dependence is neither an operational definition of, nor a pre-requisite for, memory.</p><p>We trained rats to perform the spatial alternation task on a T-maze that included return arms that connected the end of each goal arm to the starting end of the central stem (Figure <ref type="figure" target="#fig_0">1</ref>). A left-turn trial began as the animal departed the right goal area, ran down the return arm to the central stem, traversed the central stem, and made a left-turn into the left goal area to retrieve a water reward. Similarly, a right-turn trial began when the animal departed the left goal area, returned to and traversed the central stem, and made a right turn into the right goal area. Drawing on the model of episodic memory noted above, each left-or right-turn trial can be considered a unique episode, constructed by connecting sequential behavioral events identified by a series of loci along the maze. Areas that lie along the central stem constitute overlapping elements of both types of episodes, and are indeed represented differently by hippocampal neurons depending on the ongoing episode (Figure <ref type="figure">2</ref>, <ref type="bibr" target="#b35">[36,</ref><ref type="bibr" target="#b36">37]</ref>). Furthermore, consistent with previous reports <ref type="bibr" target="#b39">[40,</ref><ref type="bibr" target="#b64">65]</ref>, activity of neurons in medial entorhinal cortex also signals an animal's position along the maze. Though we did not witness the development of a grid-like firing pattern on the T-maze, a proportion of our medial entorhinal neurons did exhibit a high degree of spatial specificity <ref type="bibr" target="#b35">[36]</ref>. For example, the medial entorhinal cell shown in Figure <ref type="figure">3</ref> fired predominantly at the proximal end of the central stem during both left-and right-turn trials, while remaining largely silent through other regions of the maze. Many of our medial entorhinal neurons that exhibited spatial specificity also exhibited differential firing along the central stem of the maze during left-and right-turn trials, similar to hippocampal neurons <ref type="bibr" target="#b35">[36]</ref>. The patterns of neuronal activity illustrated in Figure <ref type="figure" target="#fig_2">4</ref> represent typical trialtype specific activity exhibited by medial entorhinal neurons. Some medial entorhinal cells fired selectively during the trial and distinguished left-turn and right-turn trials. For example, the cell shown in Figure <ref type="figure" target="#fig_2">4</ref>(a) was selectively active when the rat was near the end of the central stem and fired at a higher rate during right-turn compared to left-turn trials. However, most medial entorhinal neurons showed only crude spatial specificity. For example, the cell shown in Figure <ref type="figure" target="#fig_2">4</ref>(b) fired somewhat indiscriminately through different regions of the maze, and although active along the entire central stem, was significantly more active on leftturn trials. This pattern of activity was an exclusive feature of medial entorhinal neurons, such that we observed no hippocampal units with poorly localized, trial-type specific firing that extended the length of the central stem <ref type="bibr" target="#b35">[36]</ref>.</p><p>We used a two-way ANOVA and log-likelihood estimation to quantitatively compare the incidence and robustness of trial-type disambiguation in medial entorhinal and hippocampal neurons. Dividing the central stem into seven equal segments, we used a two-way ANOVA to compare the spatial firing patterns on segments of the central stem between left-turn and right-turn trial types for each cell <ref type="bibr" target="#b36">[37]</ref>. We considered that a significant main effect of trial Left-turn trial Right-turn trial 0 2 4 6 Figure 3: Location related firing of a medial entorhinal neuron that did not fire differentially on left-versus right-turn trials. Significant main effect of segment (F 6,238 = 44.43; P &lt; .00001); loglikelihood ratio = 2.5; p correct = 0.72; p chance = 0.006. Color bars indicate firing rate in Hz.</p><p>type or a trial type by segment interaction qualified a cell as differentiating left-from right-turn trials. A significant main effect of segment without a significant main effect of trial type or trial type by segment interaction denoted location-specific activity only. The log-likelihood ratio <ref type="bibr" target="#b65">[66]</ref>, on the other hand, represented the degree to which firing patterns on left-turn and right-turn trials differed, and thus allowed us to measure the difference in the firing patterns across trial types, rather than knowing simply that they differed. The log-likelihood ratio was calculated as follows: 1np[r | L, x]/ p[r | R, x], where p[r | L, x] is the probability density function of left-turn (L) trials at position x, evaluated at the observed firing rate r, and p[r | R, x] is the equivalent function for right-turn (R) trials <ref type="bibr" target="#b65">[66]</ref>. For each cell, loglikelihood ratios were summed over all central stem bins for each trial. Where the log-likelihood sum is greater than zero, maximum likelihood analysis predicts that the data came from a left-turn trial; otherwise, a right-turn trial is predicted. We calculated the average absolute value of the summed log-likelihood ratio, such that larger values of this term indicate firing-rate patterns that are statistically more distinct (for a more detailed description, see <ref type="bibr" target="#b35">[36]</ref>). Using the two-way ANOVA, we identified neurons in the hippocampus and medial entorhinal area that distinguished trial type as animals traversed the central stem. Based on the two-way ANOVA, 56% of medial entorhinal neurons (23/41 with place fields on the central stem) were significantly more active on either right-or left-turn trials, whereas 33% (16/48) of hippocampal neurons exhibited differential firing on the central stem. Moreover, the log-likelihood estimation revealed that medial entorhinal neurons more robustly distinguished left-from right-turn trials than did hippocampal neurons, such that the average log-likelihood ratio for medial entorhinal neurons was significantly greater than for hippocampal neurons (MEC, 2.82; Hippocampus, 1.7; Wilcoxon rank-sum test, P &lt; .003). In other words, firing patterns of medial entorhinal neurons were on average more distinct on either left-or right-turn trials than were hippocampal neurons.</p><p>Two additional measures were applied to describe how the patterns of activity in hippocampal and medial entorhinal neurons differed along the central stem during left-and right-turn trials <ref type="bibr" target="#b35">[36]</ref>. The first measure, p correct , is based on a maximum-likelihood guess performed for each trial compared against the actual outcome of that trial, and thus describes how accurate the log-likelihood estimate is for each trial type. To calculate p correct , we performed a maximum likelihood analysis using the conditional density functions as described above. p correct represents the number of times that prediction was correct, divided by the total number of trials. Therefore, p correct is the average trial-bytrial probability that the log-likelihood analysis gives the correct answer for each trial type: a population that more consistently and significantly differentiates left-from rightturn trials will have a higher p correct . The second measure, p chance , is the average probability that firing patterns across left-and right-turn trials arose by chance, given a p correct of 0.5 (i.e., the firing rate contains no trial-specific information, which is necessary to avoid biasing the calculation). To calculate p chance , we evaluated the following formula: Pnk = n!/k!/(nk)!(0.5 k )0.5 (1-k) , where n is the number of trials, and k is the number of apparently correct answers from maximal likelihood analysis. To get p chance , we summed Pnk for all values of k greater than or equal to the number associated with our measured value of p correct . A p chance = 0.05 determined that a cell could successfully distinguish trial type.</p><p>Again, medial entorhinal neurons had a significantly higher mean p correct than hippocampal neurons (MEC, 70%; Hippocampus, 63%; Wilcoxon rank-sum test, P &lt; .0001), indicating that the activity of medial entorhinal neurons along the central stem more successfully predicted trial type than hippocampal neurons. Correspondingly, the difference in firing among left-and right-turn trials of medial entorhinal neurons was on average less likely to have occurred by chance than that of hippocampal neurons (p chance equal to or less than 0.05: 90% MEC; 50% Hippocampus).</p><p>While the ANOVA and log-likelihood estimation did not always agree on specific units, together they converged on the same conclusion; just as hippocampal units did not exclusively encode information about space, medial entorhinal neurons likewise exhibited location-related firing modulated by mnemonic demands. Furthermore, medial entorhinal neurons performed better than hippocampal neurons at distinguishing trial type on our version of the continuous spatial alternation <ref type="bibr" target="#b35">[36]</ref>.</p><p>Conversely, hippocampal neurons showed greater spatial specificity than medial entorhinal neurons, as is evident by directly comparing the spatial firing patterns displayed in Figures <ref type="figure">3</ref> and <ref type="figure" target="#fig_2">4</ref>. Our visual observations were bolstered by three quantitative measures-performed on all hippocampal and medial entorhinal units with a firing field somewhere on the maze-meant to assess spatial selectivity: place field size, spatial tuning, and spatial information rate. On all three measures hippocampal and medial entorhinal activity differed significantly. For example, average hippocampal place field size for all units with location related activity on the maze was significantly smaller than that of medial entorhinal neurons (256.8 cm 2 versus 330.8 cm 2 , resp.; Wilcoxon rank-sum test, P &lt; .0003). The degree of spatial tuning, or the ratio of firing inside versus outside a place field, for hippocampal neurons was on average significantly higher than for medial entorhinal neurons (11.5 versus 3.0, resp.; Wilcoxon rank-sum test, P &lt; 8.8E-16). The amount of spatial information conveyed by hippocampal neurons also was significantly greater than that of medial entorhinal neurons (2.02 bits/second versus 0.89 bits/second, resp.; Wilcoxon rank-sum test, P &lt; .00001).</p><p>Together the results of this study suggest that disambiguation of overlapping experiences occurs prior to the hippocampus, and that hippocampal and medial entorhinal circuits play distinct and complementary roles in the continuous spatial alternation. Medial entorhinal neurons more successfully distinguished task related episodes in the context of left-versus right-turn trial type, whereas hippocampal neurons provided a greater degree of spatial specificity. Together both regions supply requisite elements of a neural code for particular events as they occur within unique episodes.</p><p>Since the neural circuitry among these brain regions constitutes a series of loops <ref type="bibr" target="#b66">[67]</ref>, it is difficult to positively attribute specific functions to individual brain regions. However, very recent evidence from observations of CA1 neuronal activity in animals with lesions to layer III of medial entorhinal cortex offers crucial support <ref type="bibr" target="#b67">[68]</ref>. The results demonstrate that precise spatial coding of CA1 neurons is more dependent on this direct entorhinal input than on projections from CA3 which provide indirect input from layer II of medial entorhinal cortex <ref type="bibr" target="#b67">[68]</ref>, indicating that the manner of spatial information processing most commonly observed in CA1 is the result of a clear progression from medial entorhinal cortex to hippocampus.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.">HOW DOES THE MEDIAL ENTORHINAL CORTEX CONTRIBUTE TO EPISODIC MEMORY?</head><p>Our recent experimental results confirm that medial entorhinal neurons carry a spatial signal. However, as noted above, most of these neurons do not fire at discrete locations associated with particular trial events, as do hippocampal neurons. Instead, many medial entorhinal cells show strong context sensitivity, outperforming hippocampal neurons in distinguishing left-turn and right-turn trials. Furthermore, the prolonged firing periods of medial entorhinal cells are consistent with the characterization of context sensitive neurons that could bind a series of hippocampal representations of punctate events <ref type="bibr" target="#b62">[63]</ref>.</p><p>A growing body of evidence supports the notion that the medial entorhinal area is part of the parahippocampal region that processes contextual representations. This evidence is derived from knowledge about the anatomical pathways of the hippocampal system and from recent functional imaging Neural Plasticity studies <ref type="bibr" target="#b38">[39]</ref>. Inputs to the hippocampus arrive via the surrounding cortical areas that compose the parahippocampal region <ref type="bibr" target="#b66">[67]</ref>. This region can be subdivided into the perirhinal cortex, the parahippocampal cortex (called postrhinal cortex in rodents), and the entorhinal cortex. Most neocortical inputs to the perirhinal cortex are derived from association areas that process unimodal sensory information about qualities of objects (i.e., "what" information), whereas most of the neocortical inputs to the parahippocampal cortex (called postrhinal cortex in rats) originate in areas that process polymodal spatial (where) information.</p><p>Subsequently, the "what" and "where" streams of processing remain largely segregated as the perirhinal cortex projects primarily to the lateral entorhinal area, whereas the parahippocampal cortex projects mainly to the medial entorhinal area. While there are also some connections between the perirhinal and parahippocampal cortices and between the entorhinal areas, the "what" and "where" information mainly converge within the hippocampus. Hippocampal efferents back to the cortex involve feedback connections from the hippocampus successively back to the parahippocampal region and thence to neocortical areas from which the inputs originated. This anatomical evidence suggests that, during encoding, "what" information carried in the perirhinal-lateral entorhinal stream is combined with "where" information carried in the parahippocampal-medial entorhinal stream and the hippocampus associates items and their spatial context. When an item is subsequently presented as a memory cue, the hippocampus completes the full pattern and mediates a recovery of the contextual representation in the parahippocampal cortex and medial entorhinal area, and the recovery of context constitutes the experience of episodic recollection.</p><p>In support of this model, evidence from functional imaging studies in humans indicates that the parahippocampal cortex component of the "where" stream represents spatial context. One line of evidence comes from the work of Kanwisher and colleagues, showing that the parahippocampal region is activated when people view spatial scenes and not objects or faces <ref type="bibr" target="#b68">[69]</ref>. The other line of evidence comes from work of Bar and colleagues, showing that the parahippocampal cortex is activated when people view objects that have strong spatial contextual associations (e.g., a refrigerator, a roulette wheel, <ref type="bibr" target="#b69">[70]</ref>). Similarly, a cellular (fos) imaging study indicates that the postrhinal cortex also is activated in rats by novel spatial arrangements of cues <ref type="bibr" target="#b70">[71]</ref>. In addition, Aminoff et al. <ref type="bibr" target="#b71">[72]</ref> reported that adjacent components of the parahippocampal cortex are activated by spatial context, and that this activity emerges as people view abstract patterns that were elements of newly learned spatial patterns or simply temporally associated. These findings extend the potential role of the parahippocampal cortex to temporal contextual representations as well as spatial context. Such a view is consistent with the frequent observation that the parahippocampal region is activated when humans recollect items in the context in which they were learned (reviewed in <ref type="bibr" target="#b38">[39]</ref>).</p><p>We lack studies that compare response properties of the parahippocampal cortex and the medial entorhinal area.</p><p>However, the combined data from functional imaging of the parahippocampal cortex in humans and animals and our recent study of spatial firing properties of medial entorhinal neurons suggest that both the parahippocampal cortex and medial entorhinal area components of the "where" pathway may be specialized for the processing of spatial and temporal context in humans and animals. Much work remains to be done to test this hypothesis. However, we believe there is sufficient evidence to consider the medial entorhinal area as part of a contextual representation system rather than the embodiment of a cognitive map that guides spatial navigation.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 :</head><label>1</label><figDesc>Figure 1: T-maze continuous alternation. Blue line indicates leftturn trial; red line indicates right-turn trial. Small green circles represent reward sites.</figDesc><graphic coords="3,366.69,83.74,127.54,132.43" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 :Figure 3 :</head><label>23</label><figDesc>Figure2: The activity of two example hippocampal neurons represented as false-color rate maps to illustrate differential firing on left-versus right-turn trials. (a). This unit was significantly more active on left-turn trials: significant main effect of segment (F 6,420 = 91.05; P &lt; .00001) and interaction (F 6,420 = 2.58; P &lt; .02); log-likelihood ratio = 0.2; p correct = 0.6; p chance = 0.08. (b). This unit was significantly more active on right-turn trials: significant main effect of segment F 6,252 = 68.3; P &lt; .00001) and interaction F 6,252 = 2.92; P = 0.009); log-likelihood ratio = 1.22; p correct = 0.63; p chance = 0.07. Color bars indicate firing rate in Hz.</figDesc><graphic coords="4,89.43,207.13,186.76,90.52" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 4 :</head><label>4</label><figDesc>Figure4: Firing patterns of two representative medial entorhinal neurons that reflect both trial disambiguation and a low degree of spatial specificity. (a). This unit was significantly more active on right-turn trials: significant main effect of segment (F 6,392 = 11.73; P &lt; .00001), trial type (F 1,392 = 7.32; P &lt; .00071) and interaction (F 6,392 = 2.22; P &lt; .04); log-likelihood ratio = 4.62; p correct = 0.67; p chance = 0.006. (b). This unit was significantly more active on left-turn trials: significant main effect of segment (F 6,280 = 3.83; P &lt; .0011), trial type (F 1,280 = 4.87; P &lt; .03) and interaction (F 6,280 = 1.83; P &lt; .09); log-likelihood ratio = 1.29; p correct = 0.71; p chance = 0.004. Color bars indicate firing rate in Hz.</figDesc><graphic coords="4,346.86,203.74,187.27,87.91" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>ACKNOWLEDGMENT</head><p>This work was supported by <rs type="funder">National Institute of Mental Health</rs> Grants <rs type="grantNumber">MH51570</rs> and <rs type="grantNumber">MH071702</rs> and <rs type="funder">National Science Foundation Science of Learning Center</rs> grant <rs type="grantNumber">SBE-0354378</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_ESKqezB">
+					<idno type="grant-number">MH51570</idno>
+				</org>
+				<org type="funding" xml:id="_9YzZtKR">
+					<idno type="grant-number">MH071702</idno>
+				</org>
+				<org type="funding" xml:id="_7PVE3QT">
+					<idno type="grant-number">SBE-0354378</idno>
+				</org>
+			</listOrg>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Cognitive maps in rats and men</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">C</forename><surname>Tolman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Review</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="189" to="208" />
+			<date type="published" when="1948">1948</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Place units in the hippocampus of the freely moving rat</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'keefe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Experimental Neurology</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="78" to="109" />
+			<date type="published" when="1976">1976</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">A quarter of a century of place cells</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Muller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="813" to="822" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The effects of changes in the environment on the spatial firing of hippocampal complexspike cells</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">U</forename><surname>Muller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Kubie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1951" to="1968" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Single unit activity in the rat hippocampus during a spatial memory task</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'keefe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Speakman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Experimental Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="27" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Do hippocampal pyramidal cells signal nonspatial as well as spatial information?</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'keefe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="352" to="364" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'keefe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Nadel</surname></persName>
+		</author>
+		<title level="m">The Hippocampus as a Cognitive Map</title>
+		<meeting><address><addrLine>Oxford, UK</addrLine></address></meeting>
+		<imprint>
+			<publisher>Clarendon Press</publisher>
+			<date type="published" when="1978">1978</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The positional firing properties of medial entorhinal neurons: description and comparison with hippocampal place cells</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Quirk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">U</forename><surname>Muller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Kubie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Ranck</surname><genName>Jr</genName></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1945" to="1963" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Long-term stability of the place-field activity of single units recorded from the dorsal hippocampus of freely behaving rats</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">T</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Best</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">509</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="299" to="308" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Does the hippocampus play a disproportionate role in spatial memory?</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G M</forename><surname>Morris</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Discussions in Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="39" to="45" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Cues that hippocampal place cells encode: dynamic and hierarchical representation of local and distal stimuli</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Shapiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Tanila</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="624" to="642" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Hippocampal place fields: relationship between degree of field overlap and cross-correlations within ensembles of hippocampal neurons</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Byrd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Konstantopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bunn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="281" to="293" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Hippocampal place fields are altered by the removal of single visual cues in a distance-dependent manner</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Hetherington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Shapiro</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="20" to="34" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Spatial firing properties of hippocampal CA1 populations in an environment containing two visually identical regions</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Skaggs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="8455" to="8466" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">The contributions of position, direction, and velocity to single unit activity in the hippocampus of freely-moving rats</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'keefe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Experimental Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="41" to="49" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Hippocampal ensemble activity during spatial delayed-nonmatch-to-sample performance in rats</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bunn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="354" to="372" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Cue-sampling and goal-approach correlates of hippocampal unit activity in rats performing an odor-discrimination task</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kuperstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fagan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Nagode</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="716" to="732" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Sequence of single neuron changes in CA1 hippocampus of rabbits during acquisition of trace eyeblink conditioned responses</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Mcechron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Disterhoft</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neurophysiology</title>
+		<imprint>
+			<biblScope unit="volume">78</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="1030" to="1044" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Hippocampal cell firing correlates of delayed-match-to-sample performance in the rat</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hampson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Heyser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Deadwyler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">107</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="715" to="739" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Neuronal activity in the hippocampus during delayed non-match to sample performance in rats: evidence for hippocampal processing in recognition memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Otto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="323" to="334" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Hippocampal cells have behavioral correlates during the performance of an auditory working memory task in the rat</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sakurai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="253" to="263" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Involvement of auditory cortical and hippocampal neurons in auditory working memory and reference memory in the rat</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sakurai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="2606" to="2623" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Hippocampal and neocortical cell assemblies encode memory processes for different types of stimuli in the rat</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sakurai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="2809" to="2819" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Mnemonic correlates of unit activity in the hippocampus</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Wible</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Findling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shapiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Crane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Olton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">399</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="97" to="110" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Spatial and behavioral correlates of hippocampal neuronal activity</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">I</forename><surname>Wiener</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Paul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="2737" to="2763" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">The global record of memory in hippocampal neuronal activity</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Wood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Dudchenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">397</biblScope>
+			<biblScope unit="issue">6720</biblScope>
+			<biblScope unit="page" from="613" to="616" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Correlates of hippocampal complex-spike cell activity in rats performing a nonspatial radial maze task</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="6553" to="6563" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Anterograde and retrograde amnesia in rats with dorsal hippocampal or dorsomedial thalamic lesions</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Winocur</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioural Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="145" to="154" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Selective damage to the hippocampal region blocks long-term retention of a natural and nonspatial stimulus-stimulus association</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bunsey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="546" to="556" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Conservation of hippocampal memory function in rats and humans</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bunsey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">379</biblScope>
+			<biblScope unit="issue">6562</biblScope>
+			<biblScope unit="page" from="255" to="257" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Sequential-context-dependent hippocampal activity is not necessary to learn sequences with repeated elements</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Bower</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Euston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1313" to="1323" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Prospective and retrospective memory coding in the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ferbinteanu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Shapiro</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1227" to="1239" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Trajectory encoding in the hippocampus and entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Frank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">N</forename><surname>Brown</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wilson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="169" to="178" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Spatial representations of hippocampal CA1 neurons are modulated by behavioral context in a hippocampus-dependent memory task</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Griffin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="2416" to="2423" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Gradual translocation of spatial correlates of neuronal firing in the hippocampus toward prospective locations</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Griffin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Zilli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="639" to="650" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Disambiguation of overlapping experiences by neurons in the medial entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Lipton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>White</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">21</biblScope>
+			<biblScope unit="page" from="5787" to="5795" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Hippocampal neurons encode information about different types of memory episodes occurring in the same location</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Wood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Dudchenko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Robitsek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="623" to="633" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Hippocampus: cognitive processes and neural representations that underlie declarative memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="109" to="120" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">The medial temporal lobe and recognition memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Yonelinas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ranganath</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annual Review of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="123" to="152" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Spatial representation in the entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fyhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Molden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-B</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">305</biblScope>
+			<biblScope unit="issue">5688</biblScope>
+			<biblScope unit="page" from="1258" to="1264" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Microstructure of a spatial map in the entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hafting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fyhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Molden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">436</biblScope>
+			<biblScope unit="issue">7052</biblScope>
+			<biblScope unit="page" from="801" to="806" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Conjunctive representation of position, direction, and velocity in entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Sargolini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fyhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hafting</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">312</biblScope>
+			<biblScope unit="issue">5774</biblScope>
+			<biblScope unit="page" from="758" to="762" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Spatial memory in the rat requires the dorsolateral band of the entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">H.-A</forename><surname>Steffenach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="301" to="313" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Hippocampal remapping and grid realignment in entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fyhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hafting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Treves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">446</biblScope>
+			<biblScope unit="issue">7132</biblScope>
+			<biblScope unit="page" from="190" to="194" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">The hippocampus and disambiguation of overlapping sequences</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Agster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Fortin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="5760" to="5768" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Memory for spatial location as a function of temporal lag in rats: role of hippocampus and medial prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Chiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Kesner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Reynolds</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral and Neural Biology</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="123" to="131" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Critical role of the hippocampus in memory for sequences of events</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Fortin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Agster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">B</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="458" to="462" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">What is the function of hippocampal theta rhythm?-Linking bahavioral data to phasic properties of field potential and unit recording data</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="936" to="949" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Hippocampal mechanisms for the context-dependent retrieval of episodes</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Networks</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1172" to="1190" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Differential involvement of the hippocampus and temporal lobe cortices in rapid and slow learning of new semantic information</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Holdstock</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Mayes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Isaac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Gong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Roberts</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="748" to="768" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">The temporal context model in spatial navigation and relational learning: toward a common explanation of medial temporal lobe function across domains</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Howard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Fotedar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Datey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Review</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="75" to="116" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Serial position curve in rats: role of the dorsal hippocampus</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Kesner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Novak</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">218</biblScope>
+			<biblScope unit="issue">4568</biblScope>
+			<biblScope unit="page" from="173" to="175" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">A sequence predicting CA3 is a flexible associator that learns and uses context to solve hippocampal-like tasks</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Levy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="579" to="590" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Evidence for semantic learning in profound amnesia: an investigation with patient H.M</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>O'kane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Kensinger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Corkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="417" to="425" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Episodic and declarative memory: role of the hippocampus</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Tulving</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Markowitsch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="198" to="204" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Differential effects of early hippocampal pathology on episodic and semantic memory</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Vargha-Khadem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Gadian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Watkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Connelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Van Paesschen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mishkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">277</biblScope>
+			<biblScope unit="issue">5324</biblScope>
+			<biblScope unit="page" from="376" to="380" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Acquisition of novel semantic information in amnesia: effects of lesion location</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Verfaellie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Koseff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Alexander</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="484" to="492" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Episodic memory: from mind to brain</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Tulving</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annual Review of Psychology</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="1" to="25" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">The role of the hippocampus in memory for the temporal order of a sequence of odors</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Kesner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Gilbert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Barua</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="286" to="290" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<monogr>
+		<title level="m" type="main">Hippocampal function and interference</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Shapiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Olton</surname></persName>
+		</author>
+		<editor>Memory Systems, E. Tulving and D. L. Schacter</editor>
+		<imprint>
+			<date type="published" when="1994">1994</date>
+			<publisher>MIT Press</publisher>
+			<biblScope unit="page" from="87" to="117" />
+			<pubPlace>Cambridge, Mass, USA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Hippocampal CA1 place cells encode intended destination on a maze with multiple choice points</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Ainge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tamosiunaite</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Woergoetter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Dudchenko</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">36</biblScope>
+			<biblScope unit="page" from="9769" to="9779" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Grid cell firing may arise from interference of theta frequency membrane potential oscillations in single neurons</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Giocomo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Zilli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1252" to="1271" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">The hippocampus as an associator of discontiguous events</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">V</forename><surname>Wallenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hasselmo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends in Neurosciences</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="317" to="323" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Breaking up the entorhinal grid in a hairpin maze</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Derdikman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fyhn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hafting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Neuroscience Meeting Planner</title>
+		<meeting><address><addrLine>Atlanta, GA</addrLine></address></meeting>
+		<imprint>
+			<publisher>Online</publisher>
+			<date type="published" when="2006">2006. 2006</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Program No. 68</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Neuroscience: major dissociation between medial and lateral entorhinal input to dorsal hippocampus</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">L</forename><surname>Hargreaves</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Knierim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">308</biblScope>
+			<biblScope unit="issue">5729</biblScope>
+			<biblScope unit="page" from="1792" to="1794" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<monogr>
+		<author>
+			<persName><forename type="first">P</forename><surname>Dayan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Abbott</surname></persName>
+		</author>
+		<title level="m">Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems</title>
+		<meeting><address><addrLine>Cambridge, Mass, USA</addrLine></address></meeting>
+		<imprint>
+			<publisher>MIT Press</publisher>
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">The parahippocampal region: corticocortical connectivity</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Burwell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annals of the New York Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">911</biblScope>
+			<biblScope unit="page" from="25" to="42" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Impaired spatial representation in CA1 after lesion of direct input from entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">H</forename><surname>Brun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leutgeb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-Q</forename><surname>Wu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="290" to="302" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">A cortical representation of the local visual environment</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Epstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kanwisher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">392</biblScope>
+			<biblScope unit="issue">6676</biblScope>
+			<biblScope unit="page" from="598" to="601" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Cortical analysis of visual context</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Aminoff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="347" to="358" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Different contributions of the hippocampus and perirhinal cortex to recognition memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Aggleton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Brown</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1142" to="1148" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">The parahippocampal cortex mediates spatial and nonspatial associations</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Aminoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Gronau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral Cortex</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1493" to="1503" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

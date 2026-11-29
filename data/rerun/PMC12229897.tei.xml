@@ -1,0 +1,1547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Formation of an expanding memory representation in the hippocampus</title>
+				<funder>
+					<orgName type="full">Cullen Foundation</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Howard Hughes Medical Institute</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2025-06-04">4 June 2025</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Sachin</forename><forename type="middle">P</forename><surname>Vaidya</surname></persName>
+							<idno type="ORCID">0000-0002-1299-9347</idno>
+							<affiliation key="aff0">
+								<orgName type="department">Medical Institute</orgName>
+								<orgName type="institution">Baylor College of Medicine</orgName>
+								<address>
+									<settlement>Houston</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Guanchu</forename><surname>Li</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Medical Institute</orgName>
+								<orgName type="institution">Baylor College of Medicine</orgName>
+								<address>
+									<settlement>Houston</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Raymond</forename><forename type="middle">A</forename><surname>Chitwood</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Medical Institute</orgName>
+								<orgName type="institution">Baylor College of Medicine</orgName>
+								<address>
+									<settlement>Houston</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yiding</forename><surname>Li</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Medical Institute</orgName>
+								<orgName type="institution">Baylor College of Medicine</orgName>
+								<address>
+									<settlement>Houston</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Jeffrey</forename><forename type="middle">C</forename><surname>Magee</surname></persName>
+							<email>jcmagee@bcm.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department">Medical Institute</orgName>
+								<orgName type="institution">Baylor College of Medicine</orgName>
+								<address>
+									<settlement>Houston</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Howard</forename><surname>Hughes</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Medical Institute</orgName>
+								<orgName type="institution">Baylor College of Medicine</orgName>
+								<address>
+									<settlement>Houston</settlement>
+									<region>TX</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Formation of an expanding memory representation in the hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2025-06-04">4 June 2025</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">9E4F93E1A04BD4DE5C280B30A4341112</idno>
+					<idno type="DOI">10.1038/s41593-025-01986-3</idno>
+					<note type="submission">Received: 6 September 2024 Accepted: 18 April 2025</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:29+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract/>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>How brain networks connected by labile synapses store new information without catastrophically overwriting previous memories remains poorly understood. To examine this, we tracked the same population of hippocampal CA1 place cells (PCs) as mice learned a task for 7 days. We found evidence of memory formation as both the number of PCs maintaining a stable place field and the stability of individual PCs progressively increased across the week until most of the representation was composed of long-term stable PCs. The stable PCs disproportionately represented task-related learned information, were retrieved earlier within a behavioral session and showed a strong correlation with behavioral performance. Both the initial formation of PCs and their retrieval on subsequent days were accompanied by prominent signs of behavioral timescale synaptic plasticity (BTSP), suggesting that even stable PCs were re-formed by synaptic plasticity each session. Further experimental evidence supported by a cascade-type state model indicates that CA1 PCs increase their stability each day they are active, eventually forming a highly stable population. The results suggest that CA1 memory is implemented by an increase in the likelihood of new neuron-specific synaptic plasticity, as opposed to extensive long-term synaptic weight stabilization.</p><p>Beneficial information learned by animals during a behavioral episode should be retained and later retrieved during similar experiences to improve behavior <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b1">2</ref> . In the hippocampus, a brain area thought to be involved in episodic memory <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> , learning during an experience produces environment-specific neural activity (context discriminability) <ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref> . In addition, learning has been previously reported to be associated with an increased representation of task variables in the CA1 (ref. 12), which includes high densities of place cells (PCs) at reward sites and salient feature locations (over-representations) <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref> . How this information is retained across time remains an open question as PC coding across days has been reported to be noisy with minor, if any, statistical structure or conserved elements <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref><ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref> . Neuronal tagging studies (for example, c-Fos) provide some evidence that memory retrieval, and by implication storage, may occur within active hippocampal PCs <ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref> , but the principles of stable memory formation remain elusive.</p><p>The generation of experience-specific hippocampal PC activity patterns during learning is currently thought to involve alterations to synaptic weights within the main subregions (CA3 and CA1) via a plasticity form known as behavioral timescale synaptic plasticity (BTSP) <ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref> . The long-term stabilization of these learned weights could underlie memory formation. However, a complexity that arises with extensive synapse stabilization is that, although it facilitates long-term information storage by protecting against subsequent overwriting, it can quickly saturate network capacity and limit additional learning in neural networks <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b33">34</ref> . Thus, some balance of synaptic stability and plasticity must be achieved within networks to facilitate continual learning <ref type="bibr" target="#b34">[35]</ref><ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref> . One proposed solution for this stability-plasticity dilemma is for synapses to have multiple stability states that they can transition through in an experience-dependent manner, with only a small fraction of synapses ultimately reaching high levels of stability (sparseness) <ref type="bibr" target="#b37">[38]</ref><ref type="bibr" target="#b38">[39]</ref><ref type="bibr" target="#b39">[40]</ref> . Currently, it remains unknown how Article <ref type="url" target="https://doi.org/10.1038/s41593-025-01986-3">https://doi.org/10.1038/s41593-025-01986-3</ref> experimental day for the entire week (see Methods for PC criteria). The total population of active PCs for any given day was relatively constant (average PC count per day from 10 mice combined = 767 ± 8 PCs, n = 14; per reward condition over 7 days; PCs are 30.5% of imaged pyramidal neurons). CA1 neurons showed a varying degree of PC activity across days, with most cells having no place fields (PFs) and a smaller fraction having PF activity across multiple days. This long-tail distribution of PF activity was markedly different from what would be expected if all PCs had an equal chance of PF formation each day (Fig. <ref type="figure" target="#fig_1">2a</ref>,b) <ref type="bibr" target="#b19">20</ref> . A closer look revealed that the history of prior PC activity was a strong determinant of PF formation on subsequent days. Cells with established PFs on prior days not only were more likely to form new PFs but also tended to do so at the same location whenever they reappeared (Fig. <ref type="figure" target="#fig_1">2c</ref>,<ref type="figure">d</ref>).</p><p>We next systematically followed the activity of PCs across the week and found that the percentage of PCs active on day 1 that maintained a consistent PF location for consecutive days decreased progressively from ~35% on the next day (day 2) to ~6% by day 7 (PF on each subsequent day within ±30 cm of the location on the first day; Methods and Extended Data Fig. <ref type="figure" target="#fig_5">3</ref>). Performing this same analysis for each of the subsequent days (that is, days 2-7) showed a similar rate of decrease in PC counts for each day (Fig. <ref type="figure" target="#fig_1">2e</ref>). The decay of consistently active PCs that first appeared on days 1 and 2 was well fit by double exponential functions (τ fast = 0.67 ± 0.02 day; τ slow = 4.6 ± 0.19 days; n = 4, two reward conditions for each day; Fig. <ref type="figure" target="#fig_1">2e</ref> and Extended Data Fig. <ref type="figure" target="#fig_5">3</ref>). The differential decay in PC populations was reflective of enhanced stability in a subset of PCs, suggesting that PCs could be distinguished based on the duration of their sustained activity across days. The presence of PCs with enhanced stability (presumably those producing t slow ) was further evident in the accumulation of PCs that were previously present (past PCs), whereas the number of newly appearing PCs (new PCs) decreased through the week (Fig. <ref type="figure" target="#fig_1">2f-h</ref>). The quantity of past PCs was higher than that expected from a random memoryless process (past PC total = 2,284 versus expected = 490; Fig. <ref type="figure" target="#fig_1">2h</ref> and Extended Data Fig. <ref type="figure" target="#fig_5">3</ref>).</p><p>The two different decay rates described above suggest a relatively straightforward method for isolating PCs into separate populations neuronal networks in general and the hippocampus in particular maintain stable memory storage in the face of continuous learning.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Neural representations reflect task-related information</head><p>To examine this issue, we used two-photon Ca 2+ imaging to longitudinally record the activity of a single hippocampal CA1 neuronal population for 7 days as head-fixed transgenic mice expressing GCaMP6f <ref type="bibr" target="#b40">41</ref> learned two separate reward locations (RL1 and RL2) on a linear treadmill that was enriched in tactile features (2,511 total pyramidal neurons tracked; 126 ± 5 laps per session; 70 sessions over 7 days, n = 10 mice; Fig. <ref type="figure" target="#fig_0">1a</ref> and Extended Data Fig. <ref type="figure" target="#fig_0">1</ref>). The mice were first habituated on a featureless track as a sucrose-water reward was delivered at random locations. On day 1, the habituated mice were exposed to a new feature-containing track with the two alternating reward locations given in 12-to 18-lap blocks. The reward location was contingent on a specific light cue given to either the left or right eye at a set location (Fig. <ref type="figure" target="#fig_0">1b</ref>). Behavioral performance, as assessed by running and licking patterns, improved over the 7 days (Fig. <ref type="figure" target="#fig_0">1c-e</ref>). Both single-neuron (Fig. <ref type="figure" target="#fig_0">1f</ref>,g and Extended Data Fig. <ref type="figure" target="#fig_1">2a</ref>) and population (Fig. <ref type="figure" target="#fig_0">1h</ref> and Extended Data Fig. <ref type="figure" target="#fig_1">2b-d</ref>) PC activity also evolved over the recording days such that by day 7, two highly distinct and stable neuronal activity patterns had developed (discriminability), each with its own PC spatial density profile (over-representations; Fig. <ref type="figure" target="#fig_0">1i</ref> and Extended Data Fig. <ref type="figure" target="#fig_1">2e-g</ref>). In addition, we observed a subtle increase in the day-to-day correlations of the PC representation across the week, suggesting a potential stabilization process occurring during repeated learning (Extended Data Fig. <ref type="figure" target="#fig_1">2h-j</ref>). These data are similar to those found in most previous studies that have used comparable recording techniques and behavioral conditions <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b20">21,</ref><ref type="bibr" target="#b24">25</ref> (but also see Rubin et al. <ref type="bibr" target="#b25">26</ref> ).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Emergence of a stable memory representation with experience</head><p>To look for the formation of a memory representation in this neuronal population, we identified active PCs for each reward location on each Article <ref type="url" target="https://doi.org/10.1038/s41593-025-01986-3">https://doi.org/10.1038/s41593-025-01986-3</ref> </p><p>based on the number of days that they maintained consistent PFs (transient PCs ≤ 2 days; sustained PCs &gt; 2 days). Separation of PCs using this criterion revealed the accumulation of PCs within the sustained group at the expense of the transient population (Fig. <ref type="figure" target="#fig_1">2i-k</ref>). Indeed, the proportion of the total active PC population provided by sustained PCs increased nearly threefold after 5 days of repeated learning, and this was congruent with a similar increase in the stability of the total PC population over the same days (Fig. <ref type="figure" target="#fig_1">2j</ref> and Extended Data Fig. <ref type="figure" target="#fig_6">4a-c</ref>). Together, these data suggest that PC formation on each day involves a plastic group that rapidly becomes inactive or has an unstable PF tuning and a more stable population that forms the basis of a progressively expanding memory representation of the animal's past experience over time.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sustained PCs encode learned task information</head><p>For the sustained PCs to function as a memory of what was previously learned, we would expect to find properties of the sustained representations that reflect the animals' prior experience. Thus, we determined the spatial density profiles of the two groups of PCs (transient PCs &lt; 2 days; sustained PCs &gt; 2 days to minimize classification error; Fig. <ref type="figure" target="#fig_9">3a</ref>) and found that the PC density (PC count per cm) around salient regions (reward and cue) was substantially more elevated in the sustained group than in the transient population (see confidence intervals in Fig. <ref type="figure" target="#fig_9">3b</ref> and Extended Data Fig. <ref type="figure" target="#fig_6">4d</ref>,<ref type="figure">e</ref>). In addition, we determined the level at which each individual neuron (cellular discrimination index (CDI)) as well as the entire population (population discrimination index (PDI)) was able to discriminate the two different reward conditions and found that sustained PCs were more discriminative than transient PCs (mean CDI: sustained 0.172 ± 0.003, n = 2,455 cells; transient 0.089 ± 0.002, n = 1,874 cells, P ≤ 1.0 × 10 -7 unpaired two-tailed Student's t-test; mean PDI: sustained 0.14 ± 0.02, 10 mice; transient 0.09 ± 0.01, 10 mice, P = 1.0 × 10 -3 paired two-tailed Student's t-test; Fig. <ref type="figure" target="#fig_9">3c-e</ref> and Extended Data Fig. <ref type="figure" target="#fig_6">4f</ref>). Thus, the experience-dependent development of both the spatial over-representation of salient regions and reward condition discrimination was found to be markedly elevated in the sustained PC group compared to the transient PC group. We next asked if the sustained population was active over the same range of trials during a given behavioral session as the transient population <ref type="bibr" target="#b41">42,</ref><ref type="bibr" target="#b42">43</ref> . We found that although the range of PC onset trials was similar between the two groups on the first day that a PC appeared (Kolmogorov-Smirnov (KS) test P = 0.9541; Fig. <ref type="figure" target="#fig_9">3f</ref> and Extended Data Fig. <ref type="figure" target="#fig_6">4g</ref>), on all subsequent days, the sustained PCs became active much earlier in the session than the transient population (KS test P = 3.63 × 10 -6 ; Fig. <ref type="figure" target="#fig_9">3g</ref> and Extended Data Fig. <ref type="figure" target="#fig_6">4h</ref>). This caused the fraction of the total representation contributed by the sustained population to be higher at the beginning of each session, particularly on later days (Fig. <ref type="figure" target="#fig_9">3h</ref>). Thus, stable PCs appear to be immediately retrieved into activity during each new day's experience. Finally, we found that the daily increase in the selectivity of licking that occurred across the week of behavior was highly correlated with the proportion of the total PC population made up of sustained PCs on a given day (Fig. <ref type="figure" target="#fig_9">3i</ref> and Extended Data Fig. <ref type="figure" target="#fig_6">4i</ref>). These data suggest that the daily rapid retrieval of a growing memory representation could contribute to the progressive enhancement of the behavior observed in these mice.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>PCs are established and reconstituted daily by BTSP</head><p>Accumulating evidence suggests that BTSP is the primary mechanism of PC formation and learning-related changes in CA1 population activity <ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref> . BTSP is a directed form of synaptic weight plasticity that is induced when input from the entorhinal cortex drives Ca 2+ plateau potentials in the dendrites of CA1 neurons. Thus, we next examined the activity of all PCs for the known signatures of BTSP <ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref> , which include an abrupt PF appearance that is associated with a large-amplitude Ca 2+ signal, as expected for strong burst firing driven by dendritic plateau potentials, and a backward-shifted PF, whose width correlates with the velocity at plateau induction (Fig. <ref type="figure" target="#fig_6">4a</ref>,<ref type="figure">e-g</ref>). The fraction of neurons with detected BTSP events as well as the number of observed plateaus per cell were significantly higher in sustained PCs than in transient PCs on the first day of appearance (Fig. <ref type="figure" target="#fig_6">4b</ref>; 5-day mean, sustained: 5.40 ± 0.27 plateaus per session; 5-day mean, transient: 3.55 ± 0.17 plateaus per session (n = 100 sessions); P ≤ 1.0 × 10 -15 , paired two-tailed Student's t-test; see Extended Data Fig. <ref type="figure" target="#fig_7">5</ref> for calibration and confirmation studies for plateau detection criteria) <ref type="bibr" target="#b43">44</ref> . We also observed that the rate of putative plateau potentials increased with the number of days a given neuron exhibited PC activity (Extended Data Fig. <ref type="figure">6</ref>), which also correlated well with the observed increase in the probability of PF formation (Fig. <ref type="figure" target="#fig_1">2c</ref>; R 2 = 0.76, P ≈ 0.00, data from RL1 and RL2, n = 10 animals).</p><p>Remarkably, the signatures of BTSP induction were also prominent in almost all of the sustained PCs on each of the subsequent days that they were active (Fig. <ref type="figure" target="#fig_6">4b</ref>,<ref type="figure">c</ref>), and this was so common that a pronounced backward shift in the day-to-day location of sustained PCs was observed at the population level (Fig. <ref type="figure" target="#fig_6">4d</ref>). Moreover, this plateau-induced synaptic plasticity appeared to be needed for robust PF firing on each subsequent day as only weak residual PC activity, if any at all, was observed in the sustained PCs at the start of the session (Fig. <ref type="figure" target="#fig_6">4h-j</ref>; mean event amplitude, pre-BTSP trials: 0.54 ± 0.01 ΔF/F, post-BTSP trials: 1.38 ± 0.02 ΔF/F; mean PC activity reliability, pre-BTSP trials: 0.50 ± 0.006, post-BTSP trials: 0.86 ± 0.003; fraction of cells meeting PC criteria, pre-BTSP trials: 0.52, post-BTSP trials: 1.00; n = 3,016 events from sustained PCs on subsequent days; 10 mice). We hypothesize that this residual PF activity may have resulted from initially low levels of intracellular membrane potential (V m ) depolarization (Extended Data Fig. <ref type="figure" target="#fig_7">5a</ref>,<ref type="figure">b</ref>) that may function to both enhance plateau probability and bias plateau location (Extended Data Fig. <ref type="figure">6a-d</ref>; see refs. 45-48 for similar observations). These data suggest that the 'stable' PC activity of sustained neurons across days is produced by additional BTSP induction at the same PF location that heavily increases the event amplitude and reliability to generate robust PC firing. The somewhat unexpected finding that the stability of sustained PC firing across days is not solely produced on the first day of induction but also requires additional plasticity at the  same location suggests that stable memory formation and retrieval is primarily achieved through the daily reconstitution of robust PCs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cascade model with history dependence captures PC dynamics</head><p>To better understand the above PC dynamics, we generated several theoretical models and assessed their ability to adequately capture the properties of observed data. We first examined a competitive interaction between three pools of model 'neurons', which simulated (1) available pyramidal cells, (2) transient cells and (3) sustained cells (Methods and Extended Data Fig. <ref type="figure" target="#fig_11">7a-e</ref>). The different decay rates in the model (based on the double exponential fits in Fig. <ref type="figure" target="#fig_1">2e</ref>) produced a sustained group that decayed back to the available population nearly an order of  magnitude more slowly (t sust = 4.6 days) than the transient population (t trans = 0.67 days; Extended Data Fig. <ref type="figure" target="#fig_11">7f</ref>,<ref type="figure">g</ref>). The resulting accumulation of the sustained model cell group over 7 days simulated the activity of real PCs and accurately predicted the PC counts over the week (mean squared error (m.s.e.) = 182, n = 28; Extended Data Fig. <ref type="figure" target="#fig_11">7h-j</ref>). However, an extension of the three-pool model using individual model neurons could not account for various properties of individual PCs, such as the distribution of the number of days a given neuron had PF activity or the probability of reappearance after a missed day of PF activity (Fig. <ref type="figure" target="#fig_7">5a</ref>,<ref type="figure">b</ref>), and this is most likely due to the lack of any history dependence in PF formation in this model. Cascade models of synapses featuring a gradient of stability or metaplastic states are known to optimize memory retention in neural networks <ref type="bibr" target="#b37">[38]</ref><ref type="bibr" target="#b38">[39]</ref><ref type="bibr" target="#b39">[40]</ref> . We followed a similar approach by modeling the formation of PCs across days using a cascade of states that increased the likelihood of PF reconstitution with each day of PF activity. Briefly, following activity on a given day, PCs transitioned either to a state from which their activity and PF location was reliably reconstituted the next day (right side, red arrows, Fig. <ref type="figure" target="#fig_7">5c</ref>) or to a less reliable state from which they were probabilistically recruited (left side, blue arrows, Fig. <ref type="figure" target="#fig_7">5c</ref>). The likelihood of an active cell transitioning to the reliable state as well as the probability of being recruited to be active from the unreliable state increased with the number of days a PC was active (Methods, Fig. <ref type="figure" target="#fig_7">5c</ref> and Extended Data Fig. <ref type="figure">6</ref>). This resulted in a gradient of probability for PF formation based on prior PF history that was similar to that of observed plateau potential rates in the experimental data (Extended Data Fig. <ref type="figure">6</ref>). Moreover, the cascade model adequately captured the influence of history not only with the distribution of days with PF activity but also in the probability of reappearance for previously active PCs when they missed a single day of activity (Fig. <ref type="figure" target="#fig_7">5a</ref>,<ref type="figure">b</ref>). The latter result along with the observation that experimental data could be reproduced by a model featuring no backward transitions suggest that the decay times for the observed stability are substantially longer than 1 week. The probabilistic reconstitution of PFs in the cascade model replicated the observed slow decay of PCs maintaining the same location of PF activity over days as well as the gradual buildup of sustained PCs over time (Fig. <ref type="figure" target="#fig_7">5d</ref>,<ref type="figure">e</ref>). An alternative model with progressive stability where decay rates decrease with each day a PC is active accounted for PF counts across days but failed to replicate the distribution of days with PF activity (Extended Data Fig. <ref type="figure">8</ref>). These results suggest that during repeated learning, hippocampal CA1 representations are progressively stabilizing both at the population and individual neuron levels and that this stabilization is based on past experience. Moreover, evidence suggests that the mechanism of this PC stabilization may be an enhanced probability of dendritic plateau potential initiation and subsequent BTSP-induced PC reconstitution.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Summary</head><p>The evidence presented here indicates that CA1 representations are stabilized over the course of repeated learning as the likelihood that particular PCs will exhibit consistent PF activity increases continuously. The long-term stable population of PCs encodes learned task information better than the less stable population as stable PCs are biased to the salient regions of the environment and have higher context discriminability. This stable population is also retrieved earliest in each behavioral session, and a strong correlation between the size of the stable group and behavioral performance suggests that the immediate access to learned information from the animal's past is useful for performance. Interestingly, we found evidence that these stable cells are reconstituted every day by BTSP, just as in de novo PC formation. Finally, a cascade-type state model that accounts for past PC activity by progressively increasing the probability of subsequent PF formation adequately explains our experimental findings, adding further support to the idea that PC stability increases with each day of activity to yield a population of highly stable PCs. Together, these data indicate that the size of a highly stable, information-rich, readily retrievable PC representation that is behaviorally useful grows with repeated learning and that the cellular-and circuit-level mechanisms may be somewhat at odds with classical views where memory formation is achieved via an extensive, long-term synaptic weight stabilization <ref type="bibr" target="#b48">49,</ref><ref type="bibr" target="#b49">50</ref> .</p><p>Instead we find evidence that substantial weight decay occurs overnight with subsequent new plasticity required for robust PF activity, which is conceptually similar to mechanisms used in memory models proposed to deal with the large amount of instability inherent within nervous systems <ref type="bibr" target="#b50">[51]</ref><ref type="bibr" target="#b51">[52]</ref><ref type="bibr" target="#b52">[53]</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Comparison with past results</head><p>Numerous labs have tracked CA1 hippocampal PC activity over days, and most of them report a progressive decrease in the similarity of population activity from a given day onward (decreases in population vector correlations or increases in decoding error). In general, most PCs only transiently join the representation, but there is usually a second population that maintains consistent PF activity for many days <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26</ref> . This is very similar to what we describe as different pools of PCs that can be distinguished by their stability. As no other group has specifically examined how the size of the stable PC population changes over days, it is not currently known if the progressive expansion of this group reported here is also present in these data. However, several studies have observed increases in pairwise consecutive session activity correlations, or the equivalent, with experience, which could indicate increases in the stability of the activity of the PC population across learning (most show increases during learning <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b18">19,</ref><ref type="bibr" target="#b20">21,</ref><ref type="bibr" target="#b24">25</ref> , but see Rubin et al. <ref type="bibr" target="#b25">26</ref> ). A similar analysis of our data produced correlation values and daily changes in them that were within the range of most of the above studies, suggesting comparable levels of stable/unstable PFs for our conditions (Extended Data Fig. <ref type="figure" target="#fig_1">2</ref>). It is possible, however, that greater levels of pretraining may saturate this stabilization process before the recording period, thus limiting its observability (see the recall phase in ref. 13). Two groups report that the average stability of PFs is elevated around reward sites, but it is unclear if this is due to an elevated density of stable PCs encoding the salient region or to simply an elevation of the stability of all PCs at that region <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b20">21</ref> . Interestingly these groups do separate out PCs either into a group experiencing more sharp-wave/ripple activity <ref type="bibr" target="#b20">21</ref> or Fos expression <ref type="bibr" target="#b6">7</ref> levels, and both of these PC groups seem to preferentially encode the nonsalient regions of the environment. Finally, the hippocampal population map is known to be generated each day with new PCs being added progressively during a session <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b41">42,</ref><ref type="bibr" target="#b42">43</ref> , but we are unaware of any other studies that have compared the rate of PC appearance between stable and unstable PCs. The fraction of PCs exhibiting BTSP signatures during this process that we report here is comparable to that of another study (~55% versus ~75%) <ref type="bibr" target="#b26">27</ref> , and the plateau potential rates we observed are very similar to those previously reported for novel conditions (~0.065 versus ~0.074 plateau potentials per lap) <ref type="bibr" target="#b43">44</ref> .</p><p>In the end, we think that most of the findings reported in this manuscript will be present within the data collected by other groups with any substantial discrepancies being due to differences in learning behavior or in the PC grouping (sharp-wave/ripple activity or Fos expression).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Increased likelihood of new plasticity versus extensive synaptic weight stabilization</head><p>As mentioned above, PF formation and associated representation learning in the hippocampus is thought to be implemented by BTSP modification of synaptic weights within the main subregions (recurrent CA3 synapses and Schaffer collateral synapses from CA3 to CA1) <ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref> .</p><p>The classical hypothesis would be that stabilization of learned Schaffer collateral synaptic weights on CA1 PCs produces the long-term storage needed for memory formation and retrieval in this network <ref type="bibr" target="#b48">49,</ref><ref type="bibr" target="#b49">50</ref> . More recent theoretical work on network models of memory storage have found that it is advantageous to stabilize only a fraction of learned synaptic weights while leaving the majority available for overwriting during continuous learning conditions <ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b36">[37]</ref><ref type="bibr" target="#b37">[38]</ref><ref type="bibr" target="#b38">[39]</ref><ref type="bibr" target="#b39">[40]</ref> . Indeed, the above evidence suggests that in all PCs, including those maintaining stable representations across days, many of the synaptic weights modified during learning do not maintain their strength between sessions. This may also include the CA3 network, although previous work suggests that activity there is relatively stable on subsequent days <ref type="bibr" target="#b21">22</ref> . Either way, a large amount of neuron-specific Schaffer collateral weight adjustment appears to be needed to recreate past activity patterns, suggesting that most weights in the network remain fully available for new plasticity with only a sparse set being highly stabilized.</p><p>An increased probability of burst firing has been observed in putative memory-encoding CA1 neurons <ref type="bibr" target="#b5">6</ref> , and the correlation between dendritic plateau potential rate and PC stability observed here suggests that the main locus of the long-term stability could be in the likelihood of dendritic plateau initiation. Similarly, given that plateau initiation and the burst firing that it produces is controlled by various circuit components, including excitation, inhibition and neuromodulation, many elements may be involved here. One possibility is that long-term information storage is achieved not through the stabilization of an extensive fraction of synaptic inputs sufficient to directly drive activity but instead in the conjunction between a small subset of stabilized weights from different input pathways to control the induction of new plasticity (for example, Schaffer collateral and perforant path synapses). This new plasticity then, because it is both neuron and location specific, reforms past activity patterns during retrieval. It may in fact turn out that the most important stabilization is within the perforant path input, which is a potent regulator of dendritic plateau potentials in CA1 neurons. This is particularly intriguing given previous experimental work on the importance of distal dendrite synapses for learning in the neocortex and theoretical work on the capabilities of weight adjustments to synaptic inputs from teaching signals that target distal dendrites <ref type="bibr" target="#b53">[54]</ref><ref type="bibr" target="#b54">[55]</ref><ref type="bibr" target="#b55">[56]</ref><ref type="bibr" target="#b56">[57]</ref> . Finally, neuron-specific dendritic inhibition and modulation mechanisms may also be involved <ref type="bibr" target="#b57">[58]</ref><ref type="bibr" target="#b58">[59]</ref><ref type="bibr" target="#b59">[60]</ref> , and future work examining these theoretical and experimental ideas is needed.</p><p>In sum, our observations suggest that the increasing stabilization of certain PCs produces an informative, readily retrievable and progressively expanding memory representation in the mouse hippocampus that when retrieved is useful for behavior. Here, memory formation may proceed through the progressive stabilization of a sparse set of synapses that, instead of directly driving activity, induces new plasticity that then recovers past activity patterns during retrieval. This may represent an efficient mechanism based on past experience for the encoding and maintenance of episodic memories in the hippocampus <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b60">61</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Online content</head><p>Any methods, additional references, Nature Portfolio reporting summaries, source data, extended data, supplementary information, acknowledgements, peer review information; details of author contributions and competing interests; and statements of data and code availability are available at <ref type="url" target="https://doi.org/10.1038/s41593-025-01986-3">https://doi.org/10.1038/s41593-025-01986-3</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Mice and surgery</head><p>All experiments were performed according to methods approved by the Baylor College of Medicine Institutional Animal Care and Use Committee (protocol AN-7734) and in compliance with the Guide for Animal Care and Use of Laboratory Animals. The data were collected from 29 GP5.17 mice of either sex (The Jackson Laboratory, 025393). All experiments were performed in adult (&gt;10 weeks) mice. Mice were housed under an inverse 12-h dark/12-h light cycle (lights off at 9 a.m.) with temperature (~21 °C) and humidity (~30-60%) controlled. All surgical procedures were performed under deep isoflurane anesthesia as described before <ref type="bibr" target="#b27">28</ref> . After locally applying topical anesthetics, the scalp was removed, and the skull was cleaned. A craniotomy (3 mm in diameter) was centered at 2.0 mm posterior from bregma and 2.0 mm lateral from the midline above the hippocampus. Cortical tissue within the craniotomy was slowly aspirated under repeated irrigation with warmed 0.9% sterile saline. Once the external capsule was exposed, the cannula (3 mm in diameter and 1.7 mm in height) with a window (CS-3R, Warner Instruments) on the bottom was inserted and cemented to the skull. Finally, a custom-made titanium head bar was attached to the skull parallel to the plane of the imaging window using dental acrylic (Ortho-Jet, Lang Dental). Mice were given a recovery period of 1 week before any further behavioral training.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral apparatus</head><p>A linear treadmill apparatus with stationary head-fixation posts and a self-propelled belt of length 180 cm was used to train the animals to run and perform subsequent behavioral experiments. The treadmill was equipped with a rotary encoder coupled to an Arduino-based microcontroller to quantify the animal's position and velocity. The location data were interfaced with a behavioral control system using a BPod module (Sanworks) that delivered rewards through a solenoid valve (quiet operation, Lee valves) or light cues through an LED system at appropriate locations on the belt. All behavioral variables (position, velocity, lap markers, licks and trial types) were digitized at 10 kHz via a PCIe-6343, X series DAQ system (National Instruments) using Wave-Surfer software (<ref type="url" target="http://wavesurfer.janelia.org">wavesurfer.janelia.org</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral task and training</head><p>After a 7-day recovery period, mice were placed on water restriction (1.5 ml day -1 ). The behavioral training started with habituation to the experimenter for water rewards for 30 min per day for at least 5 days. The mice were then introduced to the treadmill and trained to run for water rewards at random locations on a blank belt with no sensory features. The mice were accustomed to the light cue (a blue LED light positioned in front of both eyes, flashing at 10 Hz for 500 ms) as well as two-photon imaging during later parts of the training regimen. The mice were trained for 5-7 days and had to run 100 laps in 1 h before they were deemed ready to be introduced to the experimental task.</p><p>On day 1 of the behavioral task, the mice were introduced to a new featured belt (six varying sensory cue patterns of approximately 15 cm equidistantly placed on a new belt). A light cue on either side of the animal was triggered at 40 cm (flashing at 10 Hz for 500 ms) that predicted the RL at 100 cm when activated on the left side and 160 cm when activated on the right side. Trials for each location were grouped in epochs of 12-18 laps and were randomly switched. Mice performed one session per day of this task for a succession of 7 days.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Two-photon Ca 2+ longitudinal image acquisition and signal processing</head><p>All in vivo Ca 2+ imaging recordings were performed in the dark using a custom-made two-photon microscope ( Janelia MIMMS design). Transgenically expressed GCaMP6f was excited at 920 nm (typically 40-60 mW) by a Ti:Sapphire laser (Chameleon Ultra II, Coherent) and imaged through a Nikon ×16/0.8-NA objective. Emission light passed through a 565 DCXR dichroic filter (Chroma) and was detected by GaAsP photomultiplier tubes (11706P-40SEL, Hamamatsu). Images (512 × 512 pixels) were acquired at ~30 Hz using ScanImage software (Vidrio Technologies).</p><p>A reference field of view (FOV) was chosen and registered before the start of the experiment for every animal. Each day, the FOV was aligned to this reference, and the experiment was aborted if differences were noted in the imaging plane on subsequent days. Acquired two-photon images were motion corrected using Suite2p <ref type="bibr" target="#b61">62</ref> (Python version, <ref type="url" target="https://github.com/MouseLand/suite2p">https://github.com/MouseLand/suite2p</ref>). Images were registered across days, and only data from mice with stable FOVs across 7 days were considered for further processing. Image segmentation into regions of interest (ROIs) to identify neuronal somata was performed manually in ImageJ (version 2.3.0) to ensure that each ROI could be reliably tracked across all days. Briefly, frames were subsampled from across all sessions to form a composite image across days. Image segmentation was performed on this composite image with subsequent manual verification that every ROI adequately and exclusively represented the given cell on each day. Signal extraction was performed using custom code in Python (scipy.ndimage). Raw fluorescence was converted to ΔF/F, where ΔF/F was calculated as (F -F 0 )/F 0 , and F 0 is the 50th percentile of a 25-s moving window. Only significant Ca 2+ transients, defined as transients larger than 3 s.d. above the baseline noise, were considered functional activity for any further analysis. Baseline noise was estimated from deviations below peak histogram values of all ΔF/F activity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Determination of PF activity</head><p>Spatial maps of neural activity were formed by dividing the 180-cm track into 50 spatial bins of 3.6 cm each. For each spatial bin, for every lap, the mean ΔF/F was calculated when the velocity of the animal was above 2 cm s -1 .</p><p>A behavioral epoch was determined to have PF activity if (1) spatial activity in the epoch had spatial information that exceeded the 95% confidence interval determined by shuffling the epoch activity as previously described <ref type="bibr" target="#b62">63</ref> , (2) only laps with a peak ΔF/F within 54 cm (15/50 bins) of the peak average epoch activity were considered for further PF analysis, (3) an onset lap could be determined as the first instance where three of five laps showed PF activity, and (4) the reliability of PF activity after the onset lap was 40% for the rest of the epoch.</p><p>The PF location for a given RL was determined as the peak of the average lap activity for all laps within the active behavioral epochs for that RL.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Determination of day-to-day PF stability criteria and stability index</head><p>To determine the amount of day-to-day PF shifting or jitter that should be tolerated for a PC to be considered as having a consistent PF, we generated a distribution of the day-to-day PF shifts of the population of PCs. This distribution was generally normal (however, with a slight negative shift from 0) and thus was fit with a Gaussian function from which 3 s.d. was found to be 25 cm (Extended Data Fig. <ref type="figure" target="#fig_1">2a</ref>). Based on this, we used a window of ±30 cm to fully capture the PCs within this central process. Thus, to be considered a stable PC, the neuron had to express a consistently active PF on each consecutive day as defined by its PF location being within 30 cm of that on the first day of appearance. We calculated the expected results (as in Fig. <ref type="figure" target="#fig_1">2a</ref>) of a random, memoryless process that used the ±30-cm window of PF jitter (A × 0.3 d × 0.33 d -1 ), where A is the available population of neurons on a given day (starting at 2,511 on day 1 and decreasing as A minus past PCs on a given day), 0.3 is the probability of any particular neuron becoming a PC (given the fraction of average PC count and total imaged neurons or 767/2,511), 0.33 is the jitter window (60 cm/180 cm), and d is the day of the 'recording'. The difference between the analysis shown in Extended Data Fig. <ref type="figure" target="#fig_9">3b</ref> and that in Fig. <ref type="figure" target="#fig_1">2e</ref> gives confidence that using the ±30-cm window does not cause our data to be heavily impacted by a random process. Finally, we analyzed the PC data using a ±20-cm window and found that, although there were fewer PCs in the stable populations, the data were still well fit by a double exponential with similar time constants as found using the ±30-cm window (Extended Data Fig. <ref type="figure" target="#fig_9">3e</ref>,<ref type="figure">f</ref>). We surmise that the tighter window slightly reduced the time constants as more PCs were removed from the stable groups on later days because they had shifted outside the window for 1 day during the week (even if they returned the next day; see Extended Data Fig. <ref type="figure" target="#fig_9">3d</ref>, cell 909). In this way, the tighter time window can be viewed as overly restrictive.</p><p>For calculations of sustained and transient PC numbers (Fig. <ref type="figure" target="#fig_1">2</ref>), we identified transient cells as those that had a stable PF for 1 or 2 days (≤2 days) and sustained cells as those with a stable PF for 3 or more days (&gt;2 days). For calculations of sustained and transient PC properties (Figs. <ref type="figure" target="#fig_9">3</ref> and <ref type="figure" target="#fig_6">4</ref>), we identified transient cells as those that had a stable PF for 1 day (1 day) and sustained cells as those that had a stable PF for 3 or more days (&gt;2 days).</p><p>PC stability index was the fractional difference between the number of PCs per mouse that had a minimum level of shift (&lt;20 cm) and that expected from random. To calculate this, we subtracted the upper 99% confidence interval of a random distribution from the total number of PCs with a 2-day interval (d versus d + 2) shift &lt;20 cm (first three 5-cm bins) and divided this by the total number of PCs in that mouse for the given day (Extended Data Fig. <ref type="figure" target="#fig_6">4a</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Behavioral data quantification</head><p>Velocity and licking behavior were mapped into 50 spatial bins per running lap for quantification of behavior. For licking selectivity, the probability of licking at a given location bin was quantified as the percentage of laps with at least one lick inside the given spatial bin for the entire session. The reward anticipatory zone was defined as three bins before the RL (the first bin after reward release), and the random zone consisted of three bins not overlapping the active or alternate reward zone around the light stimulus. Licking selectivity was quantified as</p><p>Licking selectivity = P lick (anticipatory reward zone) -P lick (random zone) P lick (anticipatory reward zone)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Trial-by-trial cosine similarity and discrimination indices</head><p>Cosine similarity matrices for individual cells and across populations were calculated as previously described <ref type="bibr" target="#b10">11</ref> . Briefly, for the cosine similarity matrix of an individual cell, every row of the cell's spatial activity map, Ã, was divided by its l 2 norm to give the matrix Ā . The cosine similarity matrix for each cell was then given by C = Ā Ā T . For population similarity matrices, the single-cell spatial activity maps were horizontally concatenated to form a fat matrix</p><formula xml:id="formula_0">A = [A 1 |A 2 | … , |, A N ],</formula><p>where N is the number of neurons recorded in that session. Each row of A was divided by its l 2 norm to give the matrix Ā . The population similarity matrix was then given by C = Ā Ā T .</p><p>The CDI was calculated for each cell from C. For each row of C, the average 'within RL' cosine similarity per row was calculated as the average value from all trials of the same RL, and 'between Rl' cosine similarity per row was calculated as the average value from all trials of the alternate RL. The difference in the within RL and between RL averages across all rows was deduced as the CDI. The PDI was likewise calculated using the population similarity matrix C as the starting matrix.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>BTSP and plateau analysis</head><p>A putative BTSP event was identified using the following criteria: (1) it was a strong Ca 2+ event with an amplitude in the top 20th percentile for all Ca 2+ events in that cell for a given session with a minimum amplitude of 1 ΔF/F, (2) only laps with a peak ΔF/F within 45 cm of the putative BTSP event peak were considered for further BTSP analysis, (3) the event was associated with three of five subsequent laps actively firing, and (4) the average COM of the postfiring laps had a negative shift compared to the putative BTSP event. The first events in a session for each context identified with these simple criteria showed other independent signs of BTSP, namely, (1) an abrupt increase in PF amplitude before and after and (2) a strong correlation of induction velocity during the event and PF width (Fig. <ref type="figure" target="#fig_6">4</ref>).</p><p>The Ca 2+ signal threshold for a plateau potential was the minimum of all identified BTSP events (if any) detected during a given session, in a given cell and for a particular context. These criteria produced plateau events with average amplitudes (3.14 ± 0.008 ΔF/F; n = 8,370 PCs, 10 mice, 7 days) compared to PF events of average amplitude (1.16 ± 0.001 ΔF/F; n = 8,370 PCs, 10 mice, 7 days). These numbers are from only those cells with a detected BTSP event. We provide independent measurements of ΔF/F amplitude for PF-like firing with and without identified Ca 2+ plateau events in ex vivo physiology experiments and that of in vivo plateau rate in behaving mice using whole-cell patch clamp recordings. These values coarsely corroborate the relative differences found between average PF event and plateau event amplitudes (roughly three times in vivo versus roughly four times in vitro) as well as the plateau rates observed during in vivo Ca 2+ imaging using the above criteria (in vivo imaging: 0.06 ± 0.001 plateaus per lap; n = 10,743 active PCs for both context and 7 days; in vivo V m recording: 0.08 ± 0.02 plateaus per lap, n = 22 cells; Extended Data Fig. <ref type="figure" target="#fig_7">5</ref>; see also ref. 44 for similar plateau rates under novel conditions).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In vitro whole-cell methods</head><p>Transverse hippocampal slices (400 µm) were cut from 8-to 16-week-old male and female GP5.17 mice expressing GCaMP using a Leica Vibratome VT1200S after perfusing an isoflurane-anesthetized animal with ice-cold solution containing 210 mM sucrose, 25 mM NaHCO 3 , 2.5 mM KCl, 1.25 mM NaH 2 PO 4 , 0.75 mM CaCl 2 , 7 mM MgCl 2 and 7 mM glucose. Slices were incubated for 30 min at 35 °C and then recorded at 35 °C in a solution containing 125 mM NaCl, 25 mM NaHCO 3 , 3 mM KCl, 1.25 mM NaH 2 PO 4 , 1 mM MgCl 2 , 2 mM CaCl 2 and 16 mM dextrose. All solutions contained fresh sodium pyruvate (3 mM) and ascorbic acid (1 mM) and were bubbled with 95% O 2 and 5% CO 2 . To enhance plateau initiation, 250 nM muscarine was bath applied after recording began. Cells were visualized using an Olympus BX-61 microscope using a water-immersion lens (×60/0.9-NA, Olympus). Whole-cell current clamp recordings were performed using a Dagan BVC-700 in active 'bridge' mode and analog filtered at 10 kHz before being digitized at 40 kHz. The pipette solution was the same as described for the in vivo electrophysiology experiments but also included 20-40 µM Alexa 594 (Invitrogen). Attempts were made to maintain R series above 20 MΩ to avoid excessive dialysis. Imaging was performed using a resonant galvanometer-based two-photon laser-scanning system (Ultima, Bruker Technologies, using Chameleon Ultra II, Coherent). Full-field scans for Ca 2+ imaging were performed at 30 Hz using excitation at 920 nm. Repetitive action potentials without plateau were elicited by a train of current injections (2 nA, 2 ms) that mimicked a strong PF recorded in vivo <ref type="bibr" target="#b31">32</ref> . Plateaus were added by including an additional 500-ms, 400-to 600-pA current step in the middle of the action potential train.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>In vivo whole-cell methods</head><p>Intracellular recordings were performed as previously reported <ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref><ref type="bibr" target="#b31">[32]</ref><ref type="bibr" target="#b46">47</ref> . Data were collected for Qian et al. <ref type="bibr" target="#b46">47</ref> and reanalyzed here. Briefly, an extracellular local field potential electrode was first lowered into the dorsal hippocampus using a micromanipulator until prominent theta-modulated spiking and increased ripple amplitude were detected after passing through the neocortex, usually to a depth of 1.0-1.2 mm. A glass intracellular recording pipette was then lowered to the same depth while applying positive pressure (~9.5 psi). The intracellular solution contained 134 mM potassium gluconate, 6 mM KCl, 10 mM HEPES, 4 mM NaCl, 0.3 mM MgGTP, 4 mM MgATP, 14 mM Tris-phosphocreatine and 0.2% biocytin. Current clamp recordings of V m were amplified and digitized at 20 kHz, without correction for liquid junction potential.</p><p>Mouse behavior was assessed as described above except that reward switch occurred once, and only tactile cues were present. To analyze the spatial location of the action potential rate, the spatially binned action potential rate was determined (action potential number / time in bin) using a spatial bin size of 1.8 cm for each trial and averaged over the duration of the recording. To analyze V m ramps, action potentials were removed by deleting all points 0.26 ms before and 3 ms after a threshold value (dV m /dt = 25 V s -1 ), and resulting traces were linearly interpolated, baseline corrected on a trial-by-trial basis by subtracting the difference in the recorded action potential threshold (the most negative fifth percentile) and -50 mV and spatially binned and averaged as described above. The spatially binned action potential rates and V m ramps in the heat map were smoothed with a Gaussian of 5 bins (5 cm) and 11 bins (11 cm), respectively. Spontaneous naturally occurring plateau events were detected from action potential-removed traces as events where V m crossed -35 mV, and duration was determined as the time above this threshold. These events were counted as a long-lasting plateau if the duration of a single plateau potential was longer than 150 ms or if the duration of multiple plateaus occurring on consecutive theta cycles (threshold crossings were separated by &lt;150 ms) was longer than 150 ms (Extended Data Fig. <ref type="figure" target="#fig_7">5</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Three-pool computational model</head><p>To simulate the production of two groups of active PCs with distinct PF activity decay rates, we used a standard first-order competitive interaction between three cellular pools, which modeled (1) available pyramidal cells, (2) transient cells and (3) sustained cells, as schematized in Extended Data Fig. <ref type="figure" target="#fig_11">7a</ref>. The reactions were separated into two phases to reproduce the two components of the behavior (time on-track and off-track). Forward rate equations (activations) were</p><formula xml:id="formula_1">d [A] dt = -(k 1 + k 2 ) [A] , d [T ] dt = k 1 [A]</formula><p>and</p><formula xml:id="formula_2">d [S] dt = k 2 [A] ,</formula><p>where initial [A] was 2,511 and dt was 0.01 h for 100 time steps (1 h), after which the elements were allowed to decay back to the available population for an additional 2,300 time steps (23 h) according to rate equations (decay</p><formula xml:id="formula_3">) d [T] dt = -k 3 [T], d [S] dt = -k 4 [S]</formula><p>and</p><formula xml:id="formula_4">d [A] dt = k 3 [T ] + k 4 [S].</formula><p>Rate constants (k 1 , k 2 , k 3 and k 4 ) are shown in Extended Data Fig. <ref type="figure" target="#fig_11">7</ref>. The values of each of these were determined from the data where k 3 and k 4 were set by the fast and slow time constants, respectively, produced in Fig. <ref type="figure" target="#fig_1">2.</ref> [A] was initialized to the total number of imaged neurons and k 1 and k 2 by the initial, fractional amplitude of the slow component (Amp 2 ) determined in Fig. <ref type="figure" target="#fig_0">1</ref>.</p><p>Initial [A] = 2,511</p><formula xml:id="formula_5">k 1 = ln (<label>2</label></formula><p>, 511total PCs day 1 2, 511 ) ⋅ ( Amp 1 Amp 1 + Amp 2 ) , k 2 = ln ( 2, 511total PCs day 1 2, 511 ) ⋅ ( Amp 2 Amp 1 + Amp 2 ) , k 3 = 1 τ 1 and</p><formula xml:id="formula_6">k 4 = 1 τ 2 .</formula><p>To reproduce multiple days of on-and off-track experience, repeated activations and decays were given, and k 1 and k 2 were scaled daily by the fraction of the population present at the beginning of each day and the desired daily total population from data</p><formula xml:id="formula_7">k 1 × a; a = 1 -( [S] d + [T] d expected daily total PCs ) ,</formula><p>where d is day.</p><formula xml:id="formula_8">k 2 × b; b = a × 0.6.</formula><p>b was the only free parameter in the model and was adjusted to minimize the m.s.e. between the model results and the data shown in Fig. <ref type="figure" target="#fig_1">2e</ref>.</p><p>To generate the data to compare with the data in Fig. <ref type="figure" target="#fig_1">2e</ref>, we ran the model for single-day activations, starting at day 1 and progressing through day 7. The daily values of k 1 , k 2 and [A] t calculated from the multiple-day run of the model were used. To determine how well the model corresponded to the data, we calculated residuals (total residual = -10.1, n = 28; m.s.e. = 182, n = 28) between the model results and the 28 data points shown in Fig. <ref type="figure" target="#fig_1">2e</ref> (Extended Data Fig. <ref type="figure" target="#fig_11">7j</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cascade-type state model</head><p>The cascade model (Fig. <ref type="figure" target="#fig_7">5c</ref>) classifies the cells in a series of states determined by the number of days a cell has exhibited an active PF. For instance, a state denoted as '3' implies that the cell has shown an active PF for 3 days, which need not be consecutive or at the same location. It further divides the cells in the resting state (between sessions) into two distinct groups: those that reliably reappear at the same location in the next session, 'reliable PFs' (red), and those that probabilistically reappear, 'unreliable PFs' (blue). The transitions between different states within the cascade model are conceptualized as discrete, one-step jumps occurring on a daily basis. Similar to the three-pool model, each day is composed of two distinct phases: the 'activation' phase and the 'decay' phase. At the start of the simulation, the cells are initialized 88% to unreliable state '0' and the remaining 12% to unreliable state '1' to mimic the potential training effect on memory formation. During the 'activation' phase, unreliable cells at a given state 'i' can transit to a state 'i + 1' as an active PF with probability p i . This transition, represented by a blue arrow in the diagram, involves the acquisition of a random PF location, influenced by the salience and historical context of PFs (see below). Concurrently, reliable cells at state i progress to state i + 1 as an active PF while maintaining their previous PF with a probability f i (assumed to be 1).</p><p>In the decay phase, active PFs at state i transition with a probability q i to unreliable PFs at state i, while the remaining proportion (1 -q i ) transit to reliable PFs at state i (black arrows). Notably, q i decreases as the state i increases (Extended Data Fig. <ref type="figure">6e</ref>), reminiscent of previous work on cascade models of synaptic memory.</p><p>This p i pathway plays a pivotal role in modulating cell representations based on salience and the history of the PF. For any given day k, unreliable PFs at state i have a probability p i to transition into a PC. The formula of p i is given as</p><formula xml:id="formula_9">p i = 1 -Π N j=1 [1 -r i,k Sal (x j ) Loc (x j )] ,</formula><p>where</p><formula xml:id="formula_10">r i,k = 1 -(1 -α i β k ) 1 N .</formula><p>Here, N is the number of spatial bins, and x j = j * L/N denotes the location of the jth spatial bin. It is noteworthy that when both Sal (x j ) and Loc (x j ) are equal to 1, p i then equals α i β k .</p><p>The PF location of these appearing PCs is determined randomly from N spatial bins, following a specific probability distribution described by the formula</p><formula xml:id="formula_11">Pr ( j) = Sal (x j ) Loc (x j ) Σ N j=1 Sal (x j ) Loc (x j ) .</formula><p>The rate α i represents the likelihood of a plasticity event occurring for a cell at state i. This probability rate increases with the state (Extended Data Fig. <ref type="figure">6e</ref>). It implies that cells with a stronger history of active PFs in previous days have a higher probability of becoming a PC on the current day. Furthermore, the rate β k serves as a global modulation factor that influences the frequency of plasticity events on a day-to-day basis, which maintains a nearly constant number of PCs every day. This factor is analogous to the factors 'a' and 'b' in the three-pool model and is shown to decrease over time as more sustained PCs are established, as depicted in Extended Data Fig. <ref type="figure">6e</ref>.</p><p>The probability of a plasticity event and its dependence on the animal's location are further modulated by salience, following the formula</p><formula xml:id="formula_12">Sal (x j ) = 1 1 + (δ -1) s × { δ, x j ∈ S, 1, x j ∉ S.</formula><p>where S is the range of the salience region, s is the ratio of the salience region compared to the total lap length, and δ denotes the modulation factor by the contribution of salience. δ is chosen to be 1.7 in this simulation. An illustrative example of this modulation by salience in regions between [30, 60] cm and [120, 150] cm is presented in Extended Data Fig. <ref type="figure">6f</ref>. In addition, the history of a previously sustained PF also influences this probability, governed by the formula Loc (x j ) = 1 1 + (γ -1) /3 × { γ, dist (x j , x) ≤ 30 cm, 1, dist (x j , x) &gt; 30 cm.</p><p>where x is the location of the previously sustained PF. An example showcasing the modulation effect for a previous PF with location at 90 cm and γ equal to 2 is displayed in Extended Data Fig. <ref type="figure">6f</ref>. Notably, the amplitude of modulation γ varies depending on the duration for which the previous PF was sustained (within a limit of a 30-cm shift per day). The relationship between the degree of PF sustainedness and modulation amplitude is detailed in Extended Data Fig. <ref type="figure">6e</ref>. The parameters shown in the model are set up with the following formulas: q i = 0.5353e -0.3327(i-1) + 0.2912, α i = 6.6259 * (1q i ) <ref type="bibr" target="#b1">2</ref> and γ l = 1 + min (l/6, 1) 1 -0.5 min(l/6, 1) .</p><p>The value of β k is set slightly differently for each run of the simulation and keeps the expected number of PCs every day consistent with the experiment data. The average value of β k satisfies the formula β k = 0.4927e -0.1289(k-1) + 0.7032e <ref type="bibr">-1.1846(k-1)</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Alternate progressive stabilization model</head><p>Another multipool model where the stability of PFs increases with consecutive days of presence was also studied (Extended Data Fig. <ref type="figure">8</ref>). We categorized cells into two groups: those without a detectable PF within a given day, termed 'no PF', and those that exhibited a detectable PF, referred to as 'active PF'. For active PF, cells were further classified into different states based on their stability, which was quantified by the number of days a cell exhibited an active and consistent PF. For instance, a cell in state '3' maintained an active PF at the same location for 3 days.</p><p>The transitions between different states within the model were also conceptualized as discrete, one-step jumps that occurred daily, similar to the cascade model. The transitions are illustrated through directed arrows in the model diagram in Extended Data Fig. <ref type="figure">8a</ref>. Each day is composed of two distinct phases: the 'activation' phase and the 'decay' phase. During the activation phase, cells lacking a PF ('no PF') possess a probability p 1 to transit to state '1' as a PC ('active PF'). This transition, represented by a blue arrow in the diagram, involves the acquisition of a random PF location. Simultaneously, cells already exhibiting a PF (active PF) at state 'i' can progress to state 'i + 1' while maintaining their PF with a probability f i (assumed to be 1), as depicted by the red arrows. The p 1 is set at 0.3186 × β k (where k is the day index), with the rate β k serving as a global modulation factor to ensure a constant number of PCs across days.</p><p>In the decay phase, cells showing a PF within the session (active PF) at state i have a probability q i (illustrated by a black arrow) to revert to the state of 'no PF' without a detectable PF. Notably, q i decreases as the state i increases as a power function q i = 0.67 i . This formula suggests that the stability of PCs increases as they persist in their activity across days, reminiscent of previous works on cascade models of synaptic memory <ref type="bibr" target="#b33">34,</ref><ref type="bibr" target="#b37">38,</ref><ref type="bibr" target="#b38">39</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics and reproducibility</head><p>The exact sample size (n) for each experimental group is indicated in the figure legend or in the main text. No statistical methods were used to predetermine sample sizes, but our sample sizes are similar to those reported in previous publications <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b63">64</ref> using a similar behavioral task and by the expected number of active neurons that can be imaged with a two-photon microscope in awake, behaving mice. Data normality was tested with a KS test before using any parametric statistical testing. If not otherwise indicated in the figure, data are shown as mean ± s.e.m. The raw data are available for reproducibility at figshare at <ref type="url" target="https://doi.org/10.6084/m9.figshare.28628939">https://doi.org/10.6084/m9.figshare.28628939</ref> (ref. 65). Distribution of CDI values in a given animal across day 1, 4 and 7. e, Representative Cosine Similarity Matrices for population data for two animals across 7 days. PDI (Population Discrimination Index) was calculated from these matrices (see Methods). f &amp; g, Normalized PF spatial density on day 7 for PFs in RL1 and RL2. Data is from all active PFs. h, Population Vector Correlation Matrix calculated as the average of 10 animals (RL1 and RL2) separate (n=20). i, PV correlation with activity on day 1. j, PV correlation for activity on successive days. Data presented as mean +/-SEM in panels b,d,I,j. 800 600 400 200 0 5 4 3 2 1 7 A1=167.2 t1=4.76 A2=581 t2=0.68 a1/A2=0.22 A1=271.2 t1=3.83 A2=540.7 t2=0.53 A1/A2=0.33 A1=136.6 t1=4.35 A2=324.4 t2=0.64 A1/A2=0.30 A1=90.3 t1=5.26 A2=380.8 t2=0.87 A1/A2=0.20 A1=191.0±40.0 t1=4.60±0.31 A2=456±61.5 t2=0.67±0.06 A1/A2=0.26±0.031 Avg±SEM PC # Day A1=132.7 t1=3.70 A2=615.2 t2=0.61 A1/A2=0.18 A1=113.8 t1=3.41 A2=403.2 t2=0.75 A1/A2=0.22 A1=241 t1=3.07 A2=570.9 t2=0.42 A1/A2=0.30 A1=146.7 t1=3.53 A2=382.3 t2=0.62 A1/A2=0.28 Avg±SEM A1=158.6±28.3 t1=3.42±0.15 A2=492.9±58.7 t2=0.60±0.07 A1/A2=0.24±0.03 PF COM ±30 cm from PF location on 1st day to appear PF COM ±20 cm from PF location on 1st day to appear 800 600 400 200 0 6 5 4 3 2 1 7 PC # Day Expectation from random process (±30 cm) a b e f Day to day PF COM shift (cm) count A1=246.2; A2=518.8 t1=0.44; t2=0.44 Avail*(0.3 d *0.33 d-1 ) -n e w p a s t -490 total past Day to day PF COM shift (cm) count All PCs constant=76.3 Amp=765.7 xoffset=-4.45 width=11.9 4.62 cm bins 3•SD=25 cm  <ref type="figure" target="#fig_0">1e</ref>) for a random process (that is no memory) where mean probability of any PC being active is 0.30 (mean PCs/total imaged pyramidal cells) and fraction of track for ±30 cm window (0.33). Count for given day = available neurons•(0.30 day •0.33 <ref type="bibr">day-1)</ref> where for cells first appearing on day 1 (red), d increments from 1-7. For cells first appearing on day 2 (black), d increments from 1-6, etc. Available neurons reduced by count of cells in past pool on each day. c, Distribution of day-to-day PF location shifts for all PCs from both reward location conditions (black). Gaussian fit to distribution (red) with listed parameters. d, PF locations for example PCs that had PF for 7 consecutive days in RL2. Cell 909 is example of PC that would have dropped out on day 3 (red asterisk) due to ±20 cm window (gray shade) but not ±30 cm window. Cell 444 is example of PC that would have dropped out on day 4 (two red asterisks) due to ±30 cm window (gray shade). Cell 112 falls outside of ±30 cm window every day except day 3 (blue asterisk). Cell 884 and 880 are inside of ±30 cm window all 7 days. e, Data from cells that appeared first on day1 and day 2 for each reward condition when using ±30 cm consistency criteria (as in Fig. <ref type="figure" target="#fig_0">1e</ref>). Parameters of double exponential fits are shown for each group. f, Data from cells that appeared first on day1 and day 2 for each reward condition when using ±20 cm consistency criteria. Parameters of double exponential fits are shown for each group.  </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Extended</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | Daily evolution of behavior and single-neuron and population activity. a,b, Schematics of the experimental apparatus (a) and two different cue-RL conditions (b). c, Average velocity profiles for mice during condition RL1 (blue; shading indicates s.e.m.) and RL2 (orange) on day 7. Note the selective slowing near RLs. d, Licking probability in reference to RLs with anticipatory licking shown in red for day 7. e, Licking selectivity (Methods) as a function of behavior day. f, Example PCs with RL2 preference (left), RL1 preference</figDesc><graphic coords="2,54.98,178.87,163.49,76.10" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | Emergence of a stable memory representation. a, Example cells with varying PC activity across days. b, Distribution of PC activity across 7 days. The solid line indicates actual PC data with a long-tail distribution (average RL1 and RL2), and the dashed line indicates the expected distribution with uniform PC formation probability each day. c, Probability of PC formation as a function of the number of days the PC was previously active; data from all 7 days were sorted together (n = 20 and 10 animals, RL1 and RL2, separately; data are shown as mean ± s.e.m.). d, Distance from the previous PF appearance if a PC reappears on a subsequent day (n = 7,853 reappearances (RL1 and RL2 combined)). e, Counts for PCs that first appear on day 1 and maintain a consistent PF on subsequent days (consistent PF present on each day from days 1 to 7 (red), days 2 to 7 (black), days 3 to 7 (dark blue), days 4 to 7 (dark green), days 5 to 7 (dark red), days 6 and 7 (light blue) and day 7 (light green)). Circles indicate RL1, and squares indicate RL2. Solid lines over PC counts for days 1 and 2 are double exponential functions produced by fits of data; dblexp, double exponential. f, Left, PCs active on day 1 sorted by PF location. Right, PCs active on day 7 separated into new PCs (top) and past PCs (bottom; consistent PFs from previous days). g, PCs (average RL1 and RL2) divided into past PCs (red), new PCs (blue) and total PCs (black). h, Ratio of past PC to new PC counts for each experimental day (gray circles) and from a random process (black line). i, Visualization of transient PCs and sustained PC evolution for each experimental day using PC activity heat maps for each group sorted by PF location in that population. Color bars on the sides resemble those in e. j, PC counts for sustained group (red circles) and total PC count (black circles). The solid line (red) is a projection using a double exponential fit. Blue shading is the transient model pool count, and red shading is sustained pool count. k, Fraction of total PC counts that are sustained PCs versus experimental days (circles). The solid line is a projection using a double exponential fit.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>Article https://doi.org/10.1038/s41593-025-01986-3</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fraction</head></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>/doi.org/10.1038/s41593-025-01986-3</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | Properties of sustained and transient PC groups. a, PC activity heat maps for sustained (left) and transient (right) groups under the RL2 condition on days 1-5 combined. b, PF densities for sustained PCs (left, red) and transient PCs (right, blue) under RL1 (dark colors) and RL2 (light colors) conditions. Gray lines are 99% confidence intervals of a random distribution produced by bootstrapping 10,000 times. Sustained groups include identified PFs from days 1 to 7, and transient groups include identified PFs from days 1 to 5. c, Cosine similarity (Cos sim) matrices for sustained (left) and transient (right) populations on day 5 from a single mouse. d, PDI versus experimental day. P values calculated by two-way paired t-tests are shown for each day. e, CDI versus experimental day. n (sustained, top; transient, middle) and P values (bottom) from two-way unpaired t-tests are shown for each day. f, Cumulative distribution of onset lap (the first trial that PCs appeared) for the first days that PCs appeared for sustained (days 1-5) and transient groups (days 1-6). g, Sustained group on subsequent days (2-7). The transient group is the same as in f. h, Ratio of the number of sustained PCs to the number of transient PCs for a given lap for days 2-5 (gray dashed line, day 2; gray solid line, day 3; black dashed line, day 4; black solid line, day 5). The inset shows ratios normalized (norm.) to the peak amplitude of each day. i, Reward licking selectivity versus fraction of the total population that is composed of sustained PCs (days 1-5, n = 10 animals). The P value for the linear regression is shown. Data in d-g and i are presented as mean ± s.e.m.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 4 |</head><label>4</label><figDesc>Fig. 4 | PFs are established and reconstituted daily by BTSP. a, Example of a sustained cell from its first day of appearance, day 2 to day 5, with the first detected putative plateau potentials shown in the insets. b, Percentage of cells per session detected with BTSP (Methods) on the first day of transient (Trans; blue) and sustained (Sust; red) cell appearance and when sustained (Sust (Subseq)) cells were subsequently active. Data are from 100 sessions (n = 10 animals, days 1-5, RL1 and RL2; 80 sessions, days 2-5 for equivalent sessions for subsequent). c, Percentage of cells per session with detected BTSP for sustained cells that were reconstituted for each day (20 sessions per day, n = 10 animals, RL1 and RL2). d, Predictive skew in distribution of day-to-day PF location shifts, RL1 and RL2 combined. e-g, Signatures of BTSP in transient (blue, n = 2,261</figDesc><graphic coords="6,53.07,63.89,68.55,373.02" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>Fig. 5 |</head><label>5</label><figDesc>Fig. 5 | Cascade model with history dependence captures PC dynamics. a, Distribution of the proportion of cells that had PF activity for a given number of days for the experimental data (average RL1 and RL2) and that were observed in the three-pool model and cascade-like state model. b, Probability of PF formation for PCs that were inactive for 1 day but were subsequently active, sorted by days of previous PF activity for the experimental data, three-pool model and cascade-like state model. c, Schematic of the cascade model. The left (blue) and right (red) sides signify the resting state of the PC in between days with PF activity. The center (black) depicts days with active PF activity. d,e, The cascade model adequately captures the distribution of sustained and transient cells observed in the experimental data across days. Data in b, d and e are shown as mean ± s.e.m. from 1,000 simulations.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><figDesc>Data Fig. 1 | Multi-day imaging of CA1 neuron population. a-e, 2-photon imaging Field of View (FOV) of the CA1 area from 5 representative animals across the duration of longitudinal imaging (7 days). The last panel in (a) shows representative ROIs used for signal extraction. The representative animals were randomly chosen and each FOV is a z-stack of 500 frames randomly chosen from the middle of the imaging session on each representative imaging day. Extended Data Fig. 2 | Characterization of single neuron and population activity. a, Cosine Similarity Matrices for 6 representative cells with their Cell Discrimination Index (CDI) describing their discriminative ability between RL1 and RL2 (see Methods). b, Distribution of CDI values in a given animal on day 7 (n=10 animals). c, A discriminability threshold for CDI was established using a supervised learning model on real and shuffled data. Model accuracy shown here for non-shuffled data. The model could discriminate above chance level when CDI of the cell was &gt;0.1. This was set as discriminatory threshold in Fig. 1g. d,</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><head>. 3 |</head><label>3</label><figDesc>See next page for caption. Extended Data Fig. 3 | Probability of location for PC reappearance and determination of PF stability. a, Probability distribution for reappearance location of a previous PF after missing 1-3 days of activity as a function of the previous PF location (RL1 and RL2 data from 10 animals combined). Dashed line indicates expected distribution from random remapping after reappearance. b, Expected cell counts (plotted as in Fig.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><head>. 4 |. 5 |</head><label>45</label><figDesc>PC stability and animal-wise comparisons. a, Histogram of PF location shift from day 1 to day 3 (light red) with upper 99% CI (gray) and from day 5 to day 7 (dark red) with 99% CI (black) for mouse 7. b, Stability index for PC population versus sustained PCs fraction of total PCs for sessions on days 1-5 for 10 mice (total sessions n=50; 10 mice and 5 days). Means from sessions color coded by day. Line indicates linear regression with r-squared and p values listed. c, Mean stability index (n=10 mice) versus mean sustained PCs fraction of total for sessions on days 1-5. d, PF distribution as percentage of sustained PCs for each RL condition, for 10 mice. e, same as d but for transient population. f, Cellular level discrimination index for days 1-5. Each point is mean CDI of 10 mice. P values from two-tailed, paired students t-tests are shown at bottom. g, Cumulative distribution of onset lap (first trial PC appeared) for the first days that PC appeared for sustained (days 1-5) and transient groups (days 1-6). Each bin is mean of 10 mice. h, Sustained group on subsequent days (2-7). Transient group is same as in panel (g). p-values in g,h determined by 2-sample KS test, p = 0.9541,3.62e-6 respectively. i, Lick probability versus sustained PC as fraction of total PCs for all 50 sessions. Each point is the mean from a single mouse color coded as above (b). Line indicates linear regression with r-squared and p values listed. Data presented as mean +/-SEM in panels c-h. https://doi.org/10.1038/s41593-025-01986-3 long-duration plateau on 8 of 69 laps (*) Dendritic plateau potential rates and GcaMP6 calibration. a, Firing rate heat map showing plateau potential initiation (red arrow) converts weak activity into strong PF (data from ref 30). b, Vm for consecutive laps (7, 8 &amp; 9) where red are raw data and black is V m trace with APs removed to show slow depolarization associated with plateau. c, AP removed V m traces for all laps. d, Average AP rate and V m versus position (100 bins) for before (gray) and after (black) plateau. e, expanded V m from lap 8 showing long duration plateau. f, V m from neuron after reward location switch showing the identification of 8 of 69 laps with long-duration plateau (single or cumulative duration during sequential theta cycles &gt;150 ms). g, expanded V m from lap 32 showing long duration plateau. h, population data from 22 CA1 neurons showing long-duration plateau potential counts (pps) and rate (pps/lap). The fraction of neurons showing at least one long-duration plateau (fract) is listed. i, ex vivo image of CA1 neurons expressing GCaMP6 (from GP5.17 mice). ROI from recorded neuron indicated (red circle). j, Ca 2+ signal (upper) and Vm (lower) recorded from neuron during current injection train (2 nA for 2 ms) designed to reproduce activity of a large amplitude PF recorded in vivo 32 (maximum interspike rate = 172 Hz; average rate = 37Hz for 500 ms period at peak). k, Ca 2+ signal (upper) and Vm (lower) recorded from same neuron during current injection of AP train (2 nA for 2 ms) plus current step to evoke plateau (400 ms, 600 pA) designed to reproduce activity of a large amplitude PF with plateau potential. l, Population data of ΔF/F for AP train w/o and with plateau (n=9 cells). m, Fold change of Ca 2+ signals between AP train without and with plateau (n=9 cells; mean +/-SEM).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>b. 7 |</head><label>7</label><figDesc>Number of previous days w/ PF Extended Data Fig. 6 | See next page for caption. Extended Data Fig. 6 | History dependent increase in putative plateau potentials, residual PC firing and parameters of cascade-type state model. a, Top, Average plateau rate per lap determined each day as a function of past PC activity from the experimental data. Bottom, same distribution determined as probability for PF formation from the red and blue pools in the cascade model (Fig. 5c). b, Number of putative plateau potentials observed per lap sorted by the previous PF activity for the given PC (n=20, 10 animals, RL1 and RL2) (Combined data from all days). c, Amplitude of neuronal activity before BTSP induction event as a function of past PC activity in days (n=20, 10 animals, RL1 and RL2). d, Abrupt establishment of a robust PC after a strong Ca 2+ event showing increase in pre-event amplitudes with number of days of past PC activity (black, n= 1987 events; 0 past PCs) (blue, n= 1118 events; 3 past PCs) (red, n = 314 events; 6 past PCs). e, Visualization of the parameters of the cascade model. Top left: Probability of an active PF transitioning to the 'unreliable' resting state as a function of PF state (prior PF activity). Bottom left: Reactivation rate (α) of PFs as a function of PF state. Top right: Scaling factor for PF activation (β) as a function of PF state. Bottom right: Modulation factor (γ) for location specificity as a function of PF state. f, Illustration of factors influencing PF location specificity. Top: An example showing modulation by previously sustained PF with previous PF location at 90 cm and a modulation factor (γ) of 2. Bottom: An example showing modulation by salience with salience regions located between [30,60] cm and [120,150] cm. g, Count of model cells for transient (blue), sustained (red) and available (black) pools during a continuous model run for 7 days. h, PF densities for sustained PFs (top, red) and transient PFs (bottom, blue) estimated from 1000 model runs. Solid runs represent the average with the shaded area depicting the standard deviation. Dashed lines depict a single run example. Gray lines are 99% confidence intervals of random distribution produced by bootstrapping 10,000 time (averaged from 1000 runs). Sustained groups include identified PFs from days 1-7 and transient groups includes identified PFs from days 1-5. Data presented as mean +/-SEM in panels b-d. Three Pool Model. a, Schematic of model with three pools. b, Continuous model run for 14 days showing various pools. c, table showing model parameters used. d, K1, K2 scaling factors versus days. e, Calculation of scale factors. f, Single day runs based on continuous model showing transient (blue) and sustained (red) pools for days 2 and 5. Dashed lines indicate pool values on day where the actual data populations will be distinguished. g, transient and sustained components for each single day run. h, PC numbers for transient and sustained components from data (symbols). Solid lines are actual sustained and transient pools from model and dashed lines are estimates using the same procedure as used for data. i, Model cell counts for transient (blue), sustained (red) and available (black) pools for continuous model run for 7 days. At top, 1 hour on-track, (100 time-steps for activation; Black rectangles) and 23 hours off-track (2300 timesteps for decay; gray rectangles) are shown for each day. j, PC numbers (average of two RL conditions), color scheme same as panel Fig. 2e. Gray lines are from single day runs of model with sustained and transient components combined.</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Extended Data Fig. 2 | See next page for caption.</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We thank <rs type="person">B. Ujfalussy</rs> for suggesting progressively stabilizing model schemes, <rs type="person">S. Romani</rs> for helpful discussions and <rs type="person">C. Grienberger</rs>, <rs type="person">S. Romani</rs> and <rs type="person">H. Zoghbi</rs> for comments on the manuscript. This work was supported by the <rs type="funder">Howard Hughes Medical Institute</rs> and the <rs type="funder">Cullen Foundation</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>Data from this study are available at <ref type="url" target="https://doi.org/10.6084/m9.figshare.28628939">https://doi.org/10.6084/  m9.figshare.28628939</ref> (ref. <ref type="bibr" target="#b64">65</ref>). Source data are provided with this paper.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Code availability</head><p>Analysis code for the results is available at <ref type="url" target="https://doi.org/10.6084/m9.figshare.28628939">https://doi.org/10.6084/  m9.figshare.28628939</ref> (ref. <ref type="bibr" target="#b64">65)</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>S.P.V., R.A.C. and J.C.M. designed the experiments. S.P.V. performed the imaging experiments, and S.P.V. and J.C.M. analyzed the data. J.C.M. created the three-pool model. G.L. created the cascade model and contributed to the analysis of history dependence. R.A.C. performed slice experiments and analyzed the data. Y.L. performed the in vivo voltage recordings, and Y.L. and J.C.M. analyzed the data. S.P.V. and J.C.M. wrote the paper with comments from all authors.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting summary</head><p>Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head><p>Extended data is available for this paper at <ref type="url" target="https://doi.org/10.1038/s41593-025-01986-3">https://doi.org/10.1038/s41593-025-01986-3</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41593-025-01986-3">https://doi.org/10.1038/s41593-025-01986-3</ref>.</p><p>Correspondence and requests for materials should be addressed to Jeffrey C. Magee. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Peer review information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics</head><p>For all statistical analyses, confirm that the following items are present in the figure legend, table legend, main text, or Methods section. n/a Confirmed The exact sample size (n) for each experimental group/condition, given as a discrete number and unit of measurement A statement on whether measurements were taken from distinct samples or whether the same sample was measured repeatedly The statistical test(s) used AND whether they are one-or two-sided Only common tests should be described solely by name; describe more complex techniques in the Methods section.</p><p>A description of all covariates tested A description of any assumptions or corrections, such as tests of normality and adjustment for multiple comparisons A full description of the statistical parameters including central tendency (e.g. means) or other basic estimates (e.g. regression coefficient) AND variation (e.g. standard deviation) or associated estimates of uncertainty (e.g. confidence intervals) For null hypothesis testing, the test statistic (e.g. F, t, r) with confidence intervals, effect sizes, degrees of freedom and P value noted</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Give P values as exact values whenever suitable.</head><p>For Bayesian analysis, information on the choice of priors and Markov chain Monte Carlo settings For hierarchical and complex designs, identification of the appropriate level for tests and full reporting of outcomes Estimates of effect sizes (e.g. Cohen's d, Pearson's r), indicating how they were calculated Our web collection on statistics for biologists contains articles on many of the points above.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Software and code</head><p>Policy information about availability of computer code Data collection The Ca2+ imaging data was acquired using a National Instruments PCI system, controlled by ScanImage(R2020, Vidrio). The behavioral data was acquired via a PCIe-6343, X series DAQ system (National Instruments) using WaveSrufer software (wavesurfer.janelia.org). The behavioral system was controlled by a BPOD module (Sanworks LLC) that interfaced with arduino-based microcontrollers using custom written Arduino and Matlab code.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data analysis</head><p>Acquired Calcium imaging data was motion corrected using Suite2P (Python version, <ref type="url" target="https://github.com/MouseLand/suite2p">https://github.com/MouseLand/suite2p</ref>). Image segmentation was manually performed using ImageJ(version 2.9.0), and calcium traces extracted using custom code in Python(scipy.ndimage). Further analysis of CA1 neuronal activity was performed using custom functions written in MATLAB (Version 2018a, 2020a). The modeling was performed in IGOR 8.04. The code used to analyze the experimental data and modeling will be available on FigShare at 10.6084/m9.figshare.28628939</p><p>For manuscripts utilizing custom algorithms or software that are central to the research but not yet described in published literature, software must be made available to editors and reviewers. We strongly encourage code deposition in a community repository (e.g. GitHub). See the Nature Portfolio guidelines for submitting code &amp; software for further information.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>nature portfolio | reporting summary</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>April 2023</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Policy information about availability of data</head><p>All manuscripts must include a data availability statement. This statement should provide the following information, where applicable:</p><p>-Accession codes, unique identifiers, or web links for publicly available datasets -A description of any restrictions on data availability -For clinical datasets or third party data, please ensure that the statement adheres to our policy Raw Data will be available on FigShare at 10.6084/m9.figshare.28628939 after publication</p><p>Research involving human participants, their data, or biological material Policy information about studies with human participants or human data. See also policy information about sex, gender (identity/presentation), and sexual orientation and race, ethnicity and racism.</p><p>Reporting on sex and gender</p><formula xml:id="formula_13">N/A</formula><p>Reporting on race, ethnicity, or other socially relevant groupings</p><formula xml:id="formula_14">N/A Population characteristics N/A Recruitment N/A Ethics oversight N/A</formula><p>Note that full information on the approval of the study protocol must also be provided in the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Field-specific reporting</head><p>Please select the one below that is the best fit for your research. If you are not sure, read the appropriate sections before making your selection.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Life sciences Behavioural &amp; social sciences Ecological, evolutionary &amp; environmental sciences</head><p>For a reference copy of the document with all sections, see nature.com/documents/nr-reporting-summary-flat.pdf</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Life sciences study design</head><p>All studies must disclose on these points even when the disclosure is negative.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sample size</head><p>No statistical methods were used to predetermine sample sizes, but our sample sizes are similar to those reported in previous publications29,30,64 using a similar behavioral task and by the expected number of active neurons that can be imaged with the two-photon microscope in awake behaving mice Data exclusions Animals were excluded from further analysis for three reasons: 1) extensive z-motion that precluded imaging of the same population throughout the session. 2) Significant inter-day shift in imaging FOV that barred imaging of the same neurons on subsequent days. 3) an animal that failed to run 4 epochs (~60 laps) in a recording session of 60 minutes on any day of longitudinal imaging.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Replication</head><p>All experiments were performed independently. Our main findings are maintained across all animals (Extended Data Fig. <ref type="figure">4</ref>), serving as inherent biological replicates.</p><p>Randomization Differential experimental groups were not established for the primary findings, so randomization was not needed. Blinding Differential experimental groups were not established for the primary findings, so randomization was not needed. Reporting for specific materials, systems and methods We require information from authors about some types of materials, experimental systems and methods used in many studies. Here, indicate whether each material, system or method listed is relevant to your study. If you are not sure if a list item applies to your research, read the appropriate section before selecting a response. nature portfolio | reporting summary April 2023 Materials &amp; experimental systems n/a Involved in the study Antibodies Eukaryotic cell lines Palaeontology and archaeology Animals and other organisms Clinical data Dual use research of concern Plants Methods n/a Involved in the study ChIP-seq Flow cytometry MRI-based neuroimaging Animals and other research organisms Policy information about studies involving animals; ARRIVE guidelines recommended for reporting animal research, and Sex and Gender in Research Laboratory animals</p><p>All experiments were performed in GP5.17 mice (&gt;10 weeks, Jackson Laboratory, stock no. 025393).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Wild animals</head><p>The study does not involve wild animals</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting on sex</head><p>Mice of either sex were used for this study.</p><p>Field-collected samples No Field-collected samples were used for this study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics oversight</head><p>All experiments were performed according to methods approved by Baylor College of Medicine's (Protocol AN-7734) IACUC committee.</p><p>Note that full information on the approval of the study protocol must also be provided in the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Novel plant genotypes</head><p>N/A Seed stocks N/A Authentication N/A Plants</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>. 8 |</head><label>8</label><figDesc>Nature Neuroscience thanks the anonymous reviewers for their contribution to the peer review of this work.Reprints and permissions informationis available at www.nature.com/reprints. Alternative Progressive Stabilization Model. a, Alternate progressive stabilization (PS) model where decay rates (q) decrease with each day a PC is active also fits some aspects of data such as the double exponential decay of stable PC activity b, but fails to fit others such as (c) the number of days with a PF. 1 nature portfolio | reporting summary April 2023 Corresponding author(s): Jeffrey Magee Last updated by author(s): Mar 20, 2025 Reporting Summary Nature Portfolio wishes to improve the reproducibility of the work that we publish. This form provides structure for consistency and transparency in reporting. For further information on Nature Portfolio policies, see our Editorial Policies and the Editorial Policy Checklist.</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Still searching for the engram</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Behav</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="209" to="222" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Memory engrams: recalling the past and imagining the future</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Josselyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">367</biblScope>
+			<biblScope unit="page">4325</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of a hippocampal engram activates fear memory recall</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">484</biblScope>
+			<biblScope unit="page" from="381" to="385" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Creating a false memory in the hippocampus</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">341</biblScope>
+			<biblScope unit="page" from="387" to="391" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Cortical representations are reinstated by the hippocampus during memory retrieval</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Z</forename><surname>Tanaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="347" to="354" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The hippocampal engram maps experience but not place</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Z</forename><surname>Tanaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">361</biblScope>
+			<biblScope unit="page" from="392" to="397" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Fos ensembles encode and shape stable spatial maps in the hippocampus</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Pettit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E.-L</forename><surname>Yap</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Greenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Harvey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">609</biblScope>
+			<biblScope unit="page" from="327" to="334" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Interactions between location and task affect the spatial and directional firing of hippocampal neurons</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Markus</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="7079" to="7094" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Learning-related development of context-specific neuronal responses to places and events: the hippocampal role in context processing</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Mizumori</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="3154" to="3163" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Membrane potential dynamics underlying context-dependent sensory responses in the hippocampus</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Spruston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Magee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="881" to="891" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Experience-dependent contextual codes in the hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Plitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Giocomo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="705" to="714" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Distinct mechanisms of over-representation of landmarks and rewards in the hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sato</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page">107864</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Task-selective place cells show behaviorally driven dynamics during learning and stability during memory recall</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Zemla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Moore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Hopkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Basu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page">111700</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">The reorganization and reactivation of hippocampal maps predict spatial memory performance</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dupret</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'neill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Pleydell-Bouverie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Csicsvari</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="995" to="1002" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Accumulation of hippocampal place fields at the goal location in an annular watermaze task</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Hollup</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Molden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Donnett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="1635" to="1644" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Vasoactive intestinal polypeptide-expressing interneurons in the hippocampus support goal-oriented spatial learning</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Turi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="1150" to="1165" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Impaired hippocampal place cell dynamics in a mouse model of the 22q11.2 deletion</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Zaremba</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="1612" to="1623" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Long-term dynamics of CA1 hippocampal place codes</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ziv</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="264" to="266" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Parallel emergence of stable and dynamic memory engrams in the hippocampus</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hainmueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bartos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">558</biblScope>
+			<biblScope unit="page" from="292" to="296" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The statistical structure of the hippocampal code for space as a function of time, context, and value</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">183</biblScope>
+			<biblScope unit="page">22</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Reactivation predicts the consolidation of unbiased long-term cognitive maps</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Grosmark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">T</forename><surname>Sparks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Losonczy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1574" to="1585" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Distinct place cell dynamics in CA1 and CA3 encode experience in new environments</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Dong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Madar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E J</forename><surname>Sheffield</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">2977</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">The representation of context in mouse hippocampus is preserved despite neural drift</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">T</forename><surname>Keinath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Mosser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Brandon</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">2415</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Representational drift: emerging theories for continual learning and experimental future directions</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Driscoll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Duncker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Harvey</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="page">102609</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Persistence of neuronal representations through time and damage in the hippocampus</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">G</forename><surname>Gonzalez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">365</biblScope>
+			<biblScope unit="page" from="821" to="825" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<monogr>
+		<title level="m" type="main">Hippocampal ensemble dynamics timestamp events in long-term memory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rubin</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">12247</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Signatures of rapid plasticity in hippocampal CA1 representations during novel experiences</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Priestley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Bowler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Rolotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Losonczy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<date type="published" when="1978">1978-1992.e6 (2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Entorhinal cortex directs learning-related changes in CA1 representations</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Grienberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Magee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">611</biblScope>
+			<biblScope unit="page" from="554" to="562" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">All optical physiology resolves a synaptic basis for behavioral timescale plasticity</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">Z</forename><surname>Fan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">186</biblScope>
+			<biblScope unit="page" from="543" to="559" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Behavioral timescale synaptic plasticity underlies CA1 place fields</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Bittner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Milstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Grienberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Romani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Magee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">357</biblScope>
+			<biblScope unit="page" from="1033" to="1036" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Conjunctive input processing drives feature selectivity in hippocampal CA1 neurons</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Bittner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="1133" to="1142" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<monogr>
+		<title level="m" type="main">Bidirectional synaptic plasticity rapidly modifies hippocampal representations</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Milstein</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2021">2021</date>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">73046</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Learning in neural networks with material synapses</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Amit</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="957" to="982" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<monogr>
+		<title level="m" type="main">Memory capacity of neural network models</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<ptr target="https://arxiv.org/abs/2108.07839v2" />
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Preprint at</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Catastrophic forgetting in connectionist networks</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>French</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="128" to="135" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">The stability-plasticity dilemma: investgating the continuum from catastrophic forgetting to age-limited learning effects</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mermillod</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bugaiska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bonin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">504</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Continual lifelong learning with neural networks: a review</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">I</forename><surname>Parisi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kemker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Part</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kanan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wermter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Netw</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="54" to="71" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Cascade models of synaptically stored memories</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Abbott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="599" to="611" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Computational principles of synaptic memory consolidation</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Benna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1697" to="1706" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">A memory frontier for complex synapses</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lahiri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ganguli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Advances in Neural Information Processing Systems</title>
+		<editor>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Burges</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Curran Associates</publisher>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="1034" to="1042" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Thy1-GCaMP6 transgenic mice for neuronal population imaging in vivo</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Dana</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">108697</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Calcium transient prevalence across the dendritic arbour predicts place field properties</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E J</forename><surname>Sheffield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Adoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Dombeck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">517</biblScope>
+			<biblScope unit="page" from="200" to="204" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Increased prevalence of calcium transients across the dendritic arbor during place field formation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E J</forename><surname>Sheffield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Adoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Dombeck</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="490" to="504" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<monogr>
+		<title level="m" type="main">Experience-dependent shaping of hippocampal CA1 intracellular activity in novel and familiar environments</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bolstad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">23040</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Preexisting hippocampal network dynamics constrain optogenetically induced place fields</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mckenzie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="1040" to="1054" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Perpetual step-like restructuring of hippocampal circuit dynamics</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Zheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page">114702</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Mechanisms of experience-dependent place-cell referencing in hippocampal area CA1</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">K</forename><surname>Qian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Magee</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41593-025-01930-5</idno>
+		<idno>41593-025- 01930-5</idno>
+		<ptr target="https://doi.org/10.1038/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<monogr>
+		<title level="m" type="main">Diverse calcium dynamics underlie place field formation in hippocampal CA1 pyramidal cells</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sumegi</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2024.10.01.616005</idno>
+		<ptr target="https://doi.org/10.1101/2024.10.01.616005" />
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Preprint at bioRxiv</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Simple memory: a theory for archicortex</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marr</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Phil. Trans. R. Soc. B</title>
+		<imprint>
+			<biblScope unit="volume">262</biblScope>
+			<biblScope unit="page" from="23" to="81" />
+			<date type="published" when="1971">1971</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Neural networks and physical systems with emergent collective computational abilities</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Hopfield</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="2554" to="2558" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Synaptic reentry reinforcement based network model for long-term memory consolidation</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Wittenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Sullivan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Tsien</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="637" to="647" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<monogr>
+		<title level="m" type="main">Self-organized reactivation maintains and reeinforces memories despite synaptic turnover</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Fauth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C W</forename><surname>Van Rossum</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">43717</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Stochastic consolidation of lifelong memory</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Shaham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chandra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kreiman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sompolinsky</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">13107</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Backpropagation and the brain</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Lillicrap</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Santoro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Marris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Akerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hinton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="335" to="346" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Random synaptic feedback weights support error backpropagation for deep learning</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lillicrap</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">13276</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Perirhinal input to neocortical layer 1 controls learning</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Doron</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">370</biblScope>
+			<biblScope unit="page">3136</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Burst-dependent synaptic plasticity can coordinate learning in hierarchical circuits</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Payeur</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1010" to="1019" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Control of timing, rate and bursts of hippocampal place cells by dendritic and somatic inhibition</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Royer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="769" to="775" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">CREB regulates excitability and the allocation of memory to subsets of neurons in the amygdala</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="1438" to="1443" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Intracellular determinants of hippocampal CA1 place and silent cell activity in a novel environment</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Epsztein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Brecht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">70</biblScope>
+			<biblScope unit="page" from="109" to="120" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Neurophysiology of remembering</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Buzsáki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mckenzie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Davachi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">73</biblScope>
+			<biblScope unit="page" from="187" to="215" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<monogr>
+		<title level="m" type="main">Suite2p: beyond 10,000 neurons with standard two-photon microscopy</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pachitariu</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/061507</idno>
+		<ptr target="https://doi.org/10.1101/061507" />
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Preprint at bioRxiv</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">A dedicated population for reward coding in the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Gauthier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Tank</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="179" to="193" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">The hippocampus converts dynamic entorhinal inputs into stable spatial maps</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Cholvin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hainmueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bartos</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="3135" to="3148" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<monogr>
+		<title level="m" type="main">Formation of an expanding memory representation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Vaidya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Chitwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Magee</surname></persName>
+		</author>
+		<idno type="DOI">10.6084/m9.figshare.28628939</idno>
+		<ptr target="https://doi.org/10.6084/m9.figshare" />
+		<imprint>
+			<date type="published" when="2025">2025</date>
+			<biblScope unit="page">28628939</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

@@ -1,0 +1,2106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Exploring memory-related network via dorsal hippocampus suppression</title>
+				<funder ref="#_FpcarB2">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_N29AyuB">
+					<orgName type="full">National Institute of Neurological Disorders and Stroke</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Xu</forename><surname>Han</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">The Pennsylvania State University</orgName>
+								<address>
+									<settlement>University Park</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Samuel</forename><forename type="middle">R</forename><surname>Cramer</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">The Neuroscience Graduate Program</orgName>
+								<orgName type="institution" key="instit1">The Huck Institutes of the Life Sciences</orgName>
+								<orgName type="institution" key="instit2">The Pennsylvania State University</orgName>
+								<address>
+									<addrLine>University Park</addrLine>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Dennis</forename><forename type="middle">C Y</forename><surname>Chan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">The Pennsylvania State University</orgName>
+								<address>
+									<settlement>University Park</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Center for Neural Engineering</orgName>
+								<orgName type="institution">The Pennsylvania State University</orgName>
+								<address>
+									<settlement>University Park</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nanyin</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Biomedical Engineering</orgName>
+								<orgName type="institution">The Pennsylvania State University</orgName>
+								<address>
+									<settlement>University Park</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">The Neuroscience Graduate Program</orgName>
+								<orgName type="institution" key="instit1">The Huck Institutes of the Life Sciences</orgName>
+								<orgName type="institution" key="instit2">The Pennsylvania State University</orgName>
+								<address>
+									<addrLine>University Park</addrLine>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Center for Neural Engineering</orgName>
+								<orgName type="institution">The Pennsylvania State University</orgName>
+								<address>
+									<settlement>University Park</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution" key="instit1">Center for Neurotechnology in Mental Health Research</orgName>
+								<orgName type="institution" key="instit2">The Pennsylvania State University</orgName>
+								<address>
+									<settlement>University Park</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Exploring memory-related network via dorsal hippocampus suppression</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">339D427780807AB68F07F71048D5BC5F</idno>
+					<idno type="DOI">10.1162/netn_a_00401</idno>
+					<note type="submission">Received: 22 February 2024 Accepted: 14 June 2024</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:40+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Spatial memory</term>
+					<term>Dorsal hippocampus</term>
+					<term>Resting-state fMRI</term>
+					<term>Chemogenetics</term>
+					<term>Rat</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,198.03,303.85,377.96,8.16;1,198.03,316.89,350.35,8.16;1,198.03,329.87,373.92,8.16;1,198.03,342.85,377.94,8.16;1,198.03,355.89,363.28,8.16;1,198.03,368.88,377.96,8.16;1,198.03,381.86,365.04,8.16;1,198.03,394.90,377.53,8.16;1,198.03,407.88,371.13,8.16;1,198.03,420.86,230.96,8.16">Memory is a complex brain process that requires coordinated activities in a large-scale brain network. However, the relationship between coordinated brain network activities and memory-related behavior is not well understood. In this study, we investigated this issue by suppressing the activity in the dorsal hippocampus (dHP) using chemogenetics and measuring the corresponding changes in brain-wide resting-state functional connectivity (RSFC) and memory behavior in awake rats. We identified an extended brain network contributing to the performance in a spatial memory related task. Our results were cross-validated using two different chemogenetic actuators, clozapine (CLZ) and clozapine-N-oxide (CNO). This study provides a brain network interpretation of memory performance, indicating that memory is associated with coordinated brain-wide neural activities.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="10" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="11" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="12" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="13" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="14" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="15" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="16" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="17" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="18" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="19" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="20" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="21" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,198.03,619.50,75.25,8.46">INTRODUCTION</head><p coords="1,198.03,639.42,377.94,8.16;1,198.03,652.46,377.91,8.16;1,198.03,665.44,125.67,8.16;1,308.16,678.42,267.94,8.16;1,198.03,691.46,240.45,8.16;1,362.93,704.44,213.02,8.16;1,198.03,717.42,286.71,8.16;2,209.99,93.46,365.98,8.16;2,198.03,106.45,378.05,8.16;2,198.03,119.43,377.94,8.16;2,198.03,132.47,378.00,8.16;2,198.03,145.45,377.95,8.16;2,198.03,158.43,261.08,8.16;2,402.63,171.41,173.35,8.16;2,198.03,184.45,184.30,8.16;2,219.15,197.44,356.86,8.16;2,198.03,210.42,377.95,8.16;2,198.03,223.46,146.31,8.16;2,531.95,223.46,44.05,8.16;2,198.03,236.44,378.00,8.16;2,198.03,249.42,287.42,8.16;2,571.80,249.42,4.20,8.16;2,198.03,262.46,378.05,8.16;2,198.03,275.44,378.05,8.16;2,198.03,288.43,363.75,8.16">Memory is a complex mental process in the mammalian brain. Extensive research has been carried out to identify individual brain regions involved in memory, such as the hippocampus, thalamus, and prefrontal cortex <ref type="bibr" target="#b9">(Danet et al., 2015;</ref><ref type="bibr" target="#b13">Euston et al., 2012;</ref><ref type="bibr" target="#b18">Hainmueller &amp; Bartos, 2020;</ref><ref type="bibr" target="#b34">Murray et al., 2007)</ref>. In addition, successful memory processes require coordinated large-scale communication between these key brain regions <ref type="bibr" target="#b1">(Aggleton et al., 2010;</ref><ref type="bibr" target="#b38">Opalka &amp; Wang, 2020;</ref><ref type="bibr" target="#b42">Rajasethupathy et al., 2015)</ref>. However, how brain regions in the memory-related network orchestrate their activity for memory process remains elusive. To begin unraveling the relationship between brain network activity and memory performance, one research strategy involves the intentional perturbation of a brain node in the memory network, along with subsequent measurement of the corresponding changes in network activity/ connectivity that covary with perturbation-induced memory changes at the behavioral level. For this purpose, the dorsal hippocampus (dHP) is an ideal candidate region because of its pivotal role in multiple memory processes: encoding, storage, and retrieval <ref type="bibr" target="#b18">(Hainmueller &amp; Bartos, 2020;</ref><ref type="bibr" target="#b26">Liu et al., 2012;</ref><ref type="bibr" target="#b43">Restivo et al., 2015;</ref><ref type="bibr" target="#b39">Park et al., 2016)</ref>. Additionally, spatial and object information are encoded in the dHP as neural ensembles <ref type="bibr" target="#b10">(Danielson et al., 2016;</ref><ref type="bibr" target="#b17">Hainmueller &amp; Bartos, 2018)</ref>. Anatomically, dHP is composed of dorsal regions of the dentate gyrus (DG), CA3, and CA1. It receives input from the entorhinal cortex (EC) via the perforant pathway, which is in turn connected with the rest of the cortex <ref type="bibr" target="#b45">(Sewards &amp; Sewards, 2003;</ref><ref type="bibr" target="#b54">Witter et al., 2017)</ref>. The dHP, through complex neural pathways mediated by the fornix, communicates with various brain structures such as the thalamus and mammillary complex, as well as the cortex <ref type="bibr" target="#b0">(Aggleton et al., 2022)</ref>. These interactions facilitate the hippocampus' role in memory and spatial navigation. Given this extensive connectivity structure that might be implicated in memory process, a perturbation to the dHP could impart a widespread effect to other regions in the memory-related network.</p><p coords="2,209.99,306.46,366.03,8.16;2,198.03,319.44,378.03,8.16;2,198.03,332.42,378.00,8.16;2,198.03,345.46,377.96,8.16;2,198.03,358.44,270.76,8.16;2,571.61,358.44,4.34,8.16;2,198.03,371.42,377.98,8.16;2,198.03,384.46,378.07,8.16;2,198.03,397.45,377.89,8.16;2,198.03,410.43,320.12,8.16;2,294.12,423.41,281.89,8.16;2,198.03,436.45,377.96,8.16;2,198.03,449.43,378.07,8.16;2,198.03,462.41,133.47,8.16;2,219.67,475.45,356.33,8.16;2,198.03,488.44,36.19,8.16;2,483.42,488.44,92.59,8.16;2,198.02,501.42,377.97,8.16;2,198.02,514.46,377.94,8.16;2,198.02,527.44,377.99,8.16;2,198.02,540.42,293.05,8.16">In order to provide a targeted, local perturbation of the dHP, here we employed a chemogenetic approach in rats. In combination with neuroimaging techniques and behavioral assessment, we aimed to establish a relationship between memory network dynamics and memory performance. More specifically, neural activity of the dHP was suppressed using the designer receptors exclusively activated by designer drugs (DREADD) technique <ref type="bibr" target="#b4">(Armbruster et al., 2007)</ref>. Resting-state functional magnetic resonance imaging (rsfMRI) experiments were conducted to measure brain-wide changes in the spontaneous blood oxygen level-dependent (BOLD) signal and resting-state functional connectivity (RSFC) following acute DREADD-induced suppression. On separate days from imaging, spatial memory behavioral testing ( Y-maze) <ref type="bibr" target="#b8">(Conrad et al., 1996;</ref><ref type="bibr" target="#b23">Jung et al., 2008)</ref> also took place after DREADD-induced suppression to investigate relationships between neural network changes and the corresponding changes in memory performance. rsfMRI data was acquired without the use of anesthesia, permitting a linkage between the imaging and behavioral data <ref type="bibr" target="#b6">(Beloate &amp; Zhang, 2022;</ref><ref type="bibr" target="#b12">Dopfel &amp; Zhang, 2018;</ref><ref type="bibr" target="#b51">Tu et al., 2021)</ref>. Moreover, as DREADD actuators can interact with multiple and diverse endogenous receptors <ref type="bibr" target="#b21">(Jendryka et al., 2019;</ref><ref type="bibr" target="#b31">Martinez et al., 2019;</ref><ref type="bibr" target="#b35">Nagai et al., 2020)</ref>, we separately utilized two DREADD actuators (CLZ and CNO) across all experiments to control for possible off-target effects. Our results show that dHP suppression causes brain-wide alterations of RSFC that are correlated with spatial memory performance. This data offers new insights into structures of the memory network that may be necessary for proper memory function.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,198.03,571.48,127.20,8.46">METHODS AND MATERIALS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,198.03,588.09,29.17,7.74">Animals</head><p coords="2,198.03,604.44,377.91,8.16;2,198.03,617.42,377.94,8.16;2,198.03,630.46,377.91,8.16;2,198.03,643.44,377.89,8.16;2,198.03,656.42,254.84,8.16">Data were collected from 36 male Long-Evans rats weighing between 300 and 400 g. Rats were singly housed postsurgeries with food and water provided ad libitum. The housing room was maintained at constant room temperature and adhered to a 12-hour light and 12-hour dark cycle. All experiments in the current study were approved by the Institutional Animal Care and Use Committee at the Pennsylvania State University.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,198.03,688.10,27.76,7.74">Surgery</head><p coords="2,198.03,704.44,377.90,8.16;2,198.03,717.43,377.97,8.16;2,36.00,306.56,61.33,7.73;2,36.00,317.56,129.26,7.73;2,36.00,328.56,121.66,7.73;2,36.00,339.56,92.28,7.73">The rat brain was injected with adeno-associated viral vectors (AAVs) by way of aseptic stereotaxic surgery. Following a brief induction of isoflurane anesthesia, an intramuscular Chemogenetics: A technique that uses engineered receptors and designer drugs to manipulate cell activity.</p><p coords="2,36.00,359.40,141.94,7.73;2,36.00,370.40,107.96,7.73;2,36.00,381.40,142.01,7.73;2,36.00,392.39,136.69,7.73;2,36.00,403.39,142.01,7.73;2,36.00,414.39,103.50,7.73">Designer receptors exclusively activated by designer drugs (DREADD): Genetically modified G protein-coupled receptors (GPCRs) used to selectively and reversibly control neuronal activity with specific actuator drugs.</p><p coords="2,36.85,435.93,127.39,7.73;2,36.85,446.93,108.13,7.73;2,36.85,457.93,120.10,7.73;2,36.85,468.93,132.91,7.73;2,36.85,479.93,109.08,7.73">Resting-state functional magnetic resonance imaging (rsfMRI): An fMRI method that measures spontaneous fluctuations of neural activities at the resting state.</p><p coords="2,36.00,501.13,89.31,7.73;2,36.00,512.13,77.62,7.73;2,36.00,523.13,128.92,7.73;2,36.00,534.12,138.06,7.73;2,36.00,545.12,141.80,7.73;2,36.00,556.12,132.00,7.73">Resting-state functional connectivity (RSFC): Measurement of co-fluctuation of neuronal activities in different brain regions, reflecting how these regions are functionally connected at rest.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,36.00,673.76,75.06,7.73">Stereotaxic surgery:</head><p coords="2,36.00,684.76,140.54,7.73;2,36.00,695.75,141.71,7.73;2,36.00,706.75,140.29,7.73;2,36.00,717.75,52.73,7.73">A precise surgical technique using a three-dimensional coordinate system for injecting substances into specific brain regions.</p><p coords="3,198.03,93.46,377.96,8.16;3,198.03,106.45,377.92,8.16;3,198.03,119.43,377.96,8.16;3,198.03,132.47,377.90,8.16;3,198.03,145.45,377.97,8.16;3,198.03,158.43,377.97,8.16;3,198.03,171.41,377.95,8.16;3,198.03,184.45,377.93,8.16;3,198.03,197.44,377.97,8.16;3,198.03,209.58,183.43,9.47;3,381.26,208.31,7.84,5.44;3,392.20,210.42,183.90,8.16;3,198.03,222.62,377.99,9.47;3,198.03,236.44,377.92,8.16;3,198.03,249.42,377.98,8.16;3,198.03,261.62,298.85,9.47;3,496.86,260.30,7.84,5.44;3,507.40,262.46,68.57,8.16;3,198.03,275.45,377.93,8.16;3,198.03,288.43,377.94,8.16;3,198.03,301.41,74.53,8.16;3,339.34,301.41,4.34,8.16">injection of ketamine (40 mg/kg) and xylazine (12 mg/kg) was administered to maintain the anesthetic state during surgery. Buprenorphine ER-LAB (1 mg/kg) was subcutaneously administered to provide postsurgery analgesia. Dexamethasone (0.5 mg/ kg) and Enrofloxacin (2.5 mg/kg) were subcutaneously administered as an anti-inflammatory drug and antibiotic, respectively. Bupivacaine (4 mg/kg) was injected under the scalp for local analgesia. Heart rate and SpO2 were continuously monitored using a pulse oximeter (MouseSTAT Jr., Kent Scientific Corporation) during surgery while a heating pad (PhysioSuite, Kent Scientific Corporation) placed underneath the rat maintained the body temperature at ~37°C. Craniotomies were made on the skull for viral injection. For animals in the DREADD groups, AAV8-hSyn-hM4Di-mCherry (1 μL per site, titer ≥ 3 × 10 12 vg/mL, Addgene) was stereotactically injected into the dHP (coordinates: AP -3.5 mm, ML ± 2 mm, DV -2.5 to -2.9 mm). Thirteen rats received unilateral injection in the right dHP (termed unilateral DREADD group hereafter), and 15 rats received bilateral injection in the dHP (termed bilateral DREADD group hereafter). For the sham group (n = 8), AAV8-hSyn-EGFP (1 μL per site, titer ≥ 3 × 10 12 vg/mL, Addgene) was injected bilaterally in the dHP. Bone wax (Ethicon Inc.) was used to prevent bleeding from the burr holes. Animals were given at least 4 weeks for full recovery and sufficient DREADD protein expression <ref type="bibr" target="#b51">(Tu et al., 2021)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,198.03,337.11,70.35,7.74">Actuator Injections</head><p coords="3,198.03,353.46,377.93,8.16;3,198.03,366.44,377.96,8.16;3,198.03,379.42,377.94,8.16;3,198.03,392.46,377.90,8.16;3,198.03,405.44,378.01,8.16;3,198.03,418.43,377.94,8.16;3,198.03,431.47,377.94,8.16;3,198.03,444.45,377.99,8.16;3,198.03,457.43,377.98,8.16;3,198.03,470.41,279.58,8.16;3,571.58,470.41,4.38,8.16;3,198.03,483.45,377.97,8.16;3,198.03,496.43,284.94,8.16">Two DREADD actuators were separately used in this study: clozapine (CLZ, Sigma-Aldrich) and clozapine N-oxide (CNO, Sigma-Aldrich). CLZ was dissolved in DMSO and 0.1 N HCl and then diluted with saline to the concentration of 0.1 mg/ml. CNO was dissolved in DMSO and then diluted with saline to the concentration of 1 mg/ml. Control vehicles were saline solution with 0.5% DMSO. Across all experiments, the CLZ (0.1 mg/kg), CNO (1 mg/kg), and saline injections were administered intraperitoneally (IP) while animals were anesthetized with isoflurane vapor. For all behavior tests, isoflurane exposure was brief and immediately discontinued following IP injection. For saline and CLZ, animals were given at least 10 minutes to wake up before behavior tests commenced. In accordance with the literature, at least 30 minutes were given for behavior tests involving CNO injections <ref type="bibr" target="#b21">(Jendryka et al., 2019)</ref>. For imaging experiments, due to subject set up and prerequisite imaging sequences, at least 30 minutes elapsed between IP injection and rsfMRI data acquisition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,198.03,532.08,61.96,7.74">fMRI Experiment</head><p coords="3,198.03,548.42,377.93,8.16;3,198.03,561.46,377.97,8.16;3,198.03,574.45,378.00,8.16;3,198.03,587.43,50.70,8.16;3,402.97,587.43,172.95,8.16;3,198.03,600.47,377.92,8.16;3,198.03,613.45,377.98,8.16;3,198.03,626.43,377.95,8.16;3,198.03,639.41,377.95,8.16;3,198.03,652.45,377.96,8.16;3,198.03,665.44,88.00,8.16;3,286.13,663.33,3.92,5.44;3,290.15,665.44,285.82,8.16;3,198.03,678.42,377.94,8.16;3,198.03,691.46,378.02,8.16;3,198.03,704.44,377.92,8.16;3,198.03,717.42,34.48,8.16">To minimize animals' stress and motion during awake fMRI imaging, rats were habituated to the restraining and fMRI scanning environment for 7 days (15, 30, 45, 60, 60, 60, and 60 min/day, respectively). Detailed acclimation procedures can be found in our previous publications <ref type="bibr" target="#b19">(Han et al., 2022;</ref><ref type="bibr" target="#b51">Tu et al., 2021)</ref>. All fMRI data were acquired on a 7T Bruker BioSpec 70/30 scanner interfaced with ParaVision 6.0.1 (Bruker, Billerica, MA). Prior to imaging, rats received IP injections with either saline, CLZ or CNO. T2*-weighted gradient-echo images covering the whole brain were acquired with an echo plana imaging (EPI) sequence using the following parameters: flip angle = 60°, repetition time (TR) = 1,000 ms, echo time (TE) = 15 ms, slice thickness = 1 mm, slice number = 20, field of view (FOV) = 3.2 × 3.2 cm 2 , in-plane matrix size = 64 × 64. 600 volumes were collected for each fMRI scan, and three scans were collected for each fMRI session. A given animal was subjected to at least three fMRI sessions, allowing for each rat to have at least one session with each of the three types of injection solutions (saline, CLZ, or CNO), which were randomly ordered.</p><p coords="3,36.00,532.31,120.76,7.73;3,36.00,543.31,59.08,7.73;3,36.00,554.31,140.90,7.73;3,36.00,565.31,103.40,7.73;3,36.00,576.31,138.15,7.73;3,36.00,587.30,112.17,7.73">Functional magnetic resonance imaging (fMRI): An imaging tool that measures brain activity by detecting blood oxygenation level changes resulting from neural activity changes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,198.03,94.12,91.76,7.74">fMRI Data Preprocessing</head><p coords="4,198.03,110.41,314.15,8.16;4,226.49,123.45,15.19,8.16;4,305.69,123.45,270.29,8.16;4,198.03,136.44,377.96,8.16;4,198.03,149.42,377.98,8.16;4,198.03,162.46,377.91,8.16;4,198.03,175.44,377.93,8.16;4,198.03,188.42,377.90,8.16;4,198.03,201.46,377.93,8.16;4,198.03,214.44,377.98,8.16;4,198.03,227.43,378.04,8.16;4,198.03,240.47,231.87,8.16;4,516.31,240.47,59.61,8.16;4,198.03,253.45,104.87,8.16;4,400.14,253.45,175.81,8.16;4,198.03,266.43,377.93,8.16;4,198.03,279.41,377.93,8.16;4,198.03,292.45,377.90,8.16;4,198.03,305.44,336.88,8.16">The fMRI signal preprocessing used an in-lab developed pipeline detailed in <ref type="bibr" target="#b29">Ma and Zhang (2018)</ref> and <ref type="bibr" target="#b27">Liu et al. (2020)</ref>. The first 10 volumes were removed to ensure a steady state of MR signal. Framewise displacement (FD) was calculated to estimate the motion level of each fMRI volume. Volumes with FD &gt; 0.5 mm were discarded together with their two previous and five following volumes. Volumes with FD in the range of 0.3-0.5 mm were discarded with one previous and three following volumes. Volumes with FD in the range of 0.2-0.3 mm were discarded with their immediate neighboring volumes. Scans that had over 20% of volumes removed were excluded from further analysis. Motion-scrubbed fMRI images were registered to a predefined T2-weighted image template through rigid body transformation. Registered images were motion corrected using SPM12 package, and distortions of the images were corrected using the Advanced Normalization Tools (ANTs) <ref type="bibr" target="#b5">(Avants et al., 2008)</ref>. Independent component analysis (ICA) <ref type="bibr" target="#b7">(Calhoun et al., 2001)</ref> was applied to identify nonneural artifacts. Time courses of noise IC components, motion parameters, and signals from the white matter and cerebrospinal fluid (CSF) were voxel-wise regressed out from the fMRI signal. fMRI data were then spatially smoothed (FWHM = 1 mm). Finally, for RSFC analysis, fMRI data were temporally bandpass (0.01-0.1 Hz) filtered and truncated to the first 480 volumes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,198.03,340.85,95.02,7.74">fMRI Data Postprocessing</head><p coords="4,198.03,357.20,378.02,8.16;4,198.03,370.18,377.92,8.16;4,198.03,383.16,133.32,8.16;4,406.71,383.16,169.22,8.16;4,198.03,396.20,377.94,8.16;4,198.03,409.19,166.99,8.16;4,433.23,409.19,142.74,8.16;4,198.03,422.17,377.95,8.16;4,198.03,435.21,377.92,8.16;4,198.03,448.19,377.93,8.16;4,198.03,461.17,193.29,8.16">Fractional amplitude of low-frequency fluctuations (fALFF) was voxel-wise calculated by normalizing the signal amplitude in the low-frequency range (0.01-0.08 Hz) to the signal amplitude in the full frequency range <ref type="bibr" target="#b57">(Zou et al., 2008)</ref>. This quantity was used to estimate the BOLD amplitude at the resting state. For RSFC analysis, the whole brain was parcellated into 65 bilateral ROIs using the Swanson atlas <ref type="bibr" target="#b48">(Swanson, 2004)</ref>. RSFC between pairwise ROIs was calculated using the Pearson correlation of their BOLD time series. To generate group level results for z-transformed RSFC, we employed multiple linear mixed effects (LME) models. Firstly, to control for off-target effects of CNO and CLZ in RSFC analysis, sham control data were analyzed using the following LME model:</p><formula xml:id="formula_0">y sham;i;s ¼ β sham;i þ b sham;i;s þ ε sham;i;s<label>(1)</label></formula><p coords="4,198.03,498.93,378.00,9.12;4,198.03,511.91,377.98,8.16;4,198.03,524.11,141.71,9.47;4,340.04,524.95,236.02,9.12;4,198.03,537.94,377.97,9.12;4,198.03,550.08,4.63,9.47;4,202.62,550.92,373.37,9.12;4,198.03,563.11,46.53,9.47;4,244.86,563.11,170.68,9.90;4,415.84,563.11,64.27,9.90;4,480.42,563.96,95.58,9.06;4,198.03,576.10,377.99,9.47;4,198.03,589.92,377.95,8.16;4,198.03,602.12,162.07,9.47;4,360.40,602.96,215.63,9.06;4,198.03,615.94,377.82,8.16;4,198.03,628.93,68.90,8.16">Here, y sham,i,s represents observation i of sham subject s, where each observation represents a scan-derived parameter (i.e., RSFC value for a given pairwise ROI) from individual saline, CNO, or CLZ scans in sham rats. β sham,i represents the grand mean of the whole-model average, b sham,i,s is the subject-based mean difference with the grand mean for sham subject s, and ε sham,i,s is the observation error for each scan of the subject. After model approximation, the estimated β sham,i,saline was subtracted from both the β sham,i,CNO and β sham,i,CLZ estimates. The resulting 'sham difference in RSFC' was then subtracted from the corresponding DREADD data sets to account for any suprathreshold or subthreshold effects of each actuator. Once this correction was applied (measured as β 0,corrected,i in DREADD datasets), each group (sham/ unilateral/bilateral) was then modeled separately. For each DREADD group, the following model was used:</p><formula xml:id="formula_1">y i;s ¼ β 0;corrected;i þ β 1 treatment i;s þ b i;s þ ε i;s<label>(2)</label></formula><p coords="4,198.03,666.69,206.10,8.16">In the sham group, the following model was used:</p><formula xml:id="formula_2">y i;s ¼ β 0;i þ β 1 treatment i;s þ b i;s þ ε i;s<label>(3)</label></formula><p coords="4,198.03,704.44,377.95,9.12;4,198.03,717.43,377.94,8.16">where treatment i,s was modeled separately and categorically represented as 0 for saline condition and 1 in CNO/CLZ conditions. After algorithmic estimation of all coefficients, the</p><p coords="4,36.57,241.08,94.54,7.73;4,36.57,252.08,54.80,7.73;4,36.57,263.08,127.62,7.73;4,36.57,274.08,142.10,7.73;4,36.57,285.07,120.72,7.73;4,36.57,296.07,141.49,7.73;4,36.00,430.72,131.88,7.73;4,36.00,441.72,138.83,7.73;4,36.00,452.71,141.99,7.73;4,36.00,463.71,141.99,7.73;4,36.00,474.71,50.15,7.73">Independent component analysis (ICA): A computational method used to separate fMRI signal into components with maximal independence by identifying consistent spatial patterns. Linear mixed effects (LME) model: A statistical model that accounts for both fixed effects and random effects to analyze data with multiple sources of variability.</p><p coords="5,198.03,92.62,66.43,9.47;5,264.76,92.62,197.05,9.90;5,462.10,93.46,113.85,9.06;5,198.03,106.45,377.96,8.16;5,198.03,119.43,377.97,8.16;5,198.03,131.62,211.33,9.47">significance of β 1 was calculated against the null hypothesis of β 1 = 0. The model compared saline scans to CNO and CLZ scans, respectively, to assess whether the given actuator produced a statistically significant effect on z-transformed RSFC values for a particular group. MATLAB function 'fitlme' was used for the analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,198.03,160.46,60.58,7.74">Locomotion Test</head><p coords="5,198.03,176.80,377.88,8.16;5,198.03,189.78,377.91,8.16;5,198.03,202.77,377.99,8.16;5,198.03,215.75,377.95,8.16;5,198.03,228.79,377.95,8.16;5,198.03,241.77,377.95,8.16;5,198.03,254.75,335.03,8.16">After all imaging experiments, each rat was tested in three locomotion-assessment sessions with either saline, CLZ (0.1 mg/kg), or CNO (1 mg/kg) injection; all rats received all injection types in a randomized fashion. A given rat's sessions were separated by at least 7 days. Prior to each test, rats were habituated to the testing room for 15 minutes in their home cages. In each session, following the injection of saline/CLZ/CNO, home cage locomotion was recorded by an infrared camera for 30 minutes. Locomotor parameters including total head distance traveled and total body distance traveled were analyzed by ANY-maze (Stoelting Co).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,198.03,282.74,27.01,7.74">Y-Maze</head><p coords="5,198.03,299.09,377.93,8.16;5,279.59,312.13,296.36,8.16;5,198.03,325.11,377.95,8.16">After all locomotion experiments, spatial memory was examined using two-trial Y-maze tests <ref type="bibr" target="#b8">(Conrad et al., 1996)</ref>. Like locomotion tests, each rat was tested in all three different treatment conditions (saline/CLZ/CNO), which were randomly ordered and separated by at least 7 days.</p><p coords="5,209.99,343.08,288.10,8.16;5,498.10,340.97,3.92,5.44;5,502.07,343.08,73.87,8.16;5,198.03,356.12,313.82,8.16;5,220.21,369.10,355.84,8.16;5,198.03,382.09,377.88,8.16;5,198.03,395.13,377.95,8.16;5,198.03,408.11,377.88,8.16;5,198.03,421.09,378.04,8.16;5,198.03,434.13,41.10,8.16">The Y-maze was composed of three identical arms (50 × 16 × 32 cm 3 ) made of opaque black acrylic plastic plates with a 120° angle separating neighboring arms <ref type="bibr" target="#b8">(Conrad et al., 1996)</ref>. The three arms are labeled with distinct names: Start Arm, Novel Arm, and Other Arm. There were no visual cues inside the arms. However, outside the boundaries of the Y-maze, colored paper and lab equipment with different shapes could be used as visual cues, which were rearranged across different treatment conditions (saline/CLZ/CNO) for each rat. For each subject, the order of visual cue presentation was randomized across treatment condition.</p><p coords="5,209.99,452.10,365.97,8.16;5,198.03,465.08,377.94,8.16;5,198.03,478.12,377.93,8.16;5,198.03,491.11,377.98,8.16;5,198.03,504.09,377.94,8.16;5,198.03,517.13,377.98,8.16;5,198.03,530.11,377.93,8.16;5,198.03,543.09,377.95,8.16;5,198.03,556.13,377.97,8.16;5,198.03,569.11,377.95,8.16;5,198.03,582.10,377.94,8.16;5,198.03,595.08,377.94,8.16;5,198.03,608.12,377.96,8.16;5,198.03,621.10,78.66,8.16">Each Y-maze test was composed of two trials. In Trial 1, an opaque black plastic plate was used to block the Novel Arm. After the injection of saline/CLZ/CNO, the rat was placed into the Start Arm and allowed to explore the Y-maze for 15 minutes. The Start Arm, Novel Arm, and Other Arm were randomly assigned for each test but remained fixed between the two trials. At the end of Trial 1, the rat was returned to its home cage outside of the testing room for a fixed intertrial interval (ITI = 2 hours). After the ITI elapsed, Trial 2 then began by placing the rat in the Start Arm; this time, though, all arms were available for exploration. The rat was allowed to explore all three arms for 5 minutes. The movement of the rat was recorded by an infrared camera fixed directly above the Y-maze. The first new arm entered (the Novel arm or the Other arm) and total time spent in each arm were analyzed by ANY-maze (Stoelting Co); 2 × 2 chi-square tests were applied to compare the number of first entries to the Novel arm between saline-and actuator-treated conditions. Percentage of total time spent in each arm was calculated for each rat and compared between saline and each actuator-treated condition using paired t tests.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,198.03,649.09,143.84,7.74">Correlating Y-Maze Data to RSFC Data</head><p coords="5,198.03,665.44,377.90,8.16;5,198.03,678.42,377.94,8.16;5,198.03,691.46,377.96,8.16;5,198.03,704.44,377.93,8.16;5,198.03,717.42,243.94,8.16;5,435.23,716.58,140.76,9.47;5,36.00,582.83,59.65,7.73;5,36.00,593.82,140.22,7.73;5,36.00,604.82,123.03,7.73;5,36.00,615.82,134.51,7.73">In order to establish a relationship between Y-maze outcomes and RSFC data, a correlative analysis was carried out for each group (sham/unilateral/bilateral). Within each group, for a given injection (saline/CNO/CLZ), the RSFC between a given ROI pair A, B, measured by the z-transformed Pearson correlation (r) of their rsfMRI time series was averaged across an individual subject's scans. The average correlation coefficient r ð Þ produced from the saline scans Chi-square test: A statistical test used to determine if there is a significant association between two categorical variables.</p><p coords="6,198.03,92.62,377.96,9.47;6,198.03,106.45,377.97,8.16;6,198.03,118.59,377.99,9.47;6,198.03,132.47,377.94,8.16;6,198.03,144.61,39.54,9.85;6,238.05,144.61,19.08,9.85;6,257.61,144.61,35.63,9.85;6,219.00,144.61,3.65,9.47;6,293.73,144.61,57.78,9.96;6,351.50,144.61,37.59,9.96;6,389.14,145.45,186.85,9.12;6,198.03,158.43,377.96,9.12;6,198.03,171.42,377.91,8.16;6,198.03,184.46,55.68,8.16">was then subtracted from that of both CNO and CLZ to produce Δ r. For the same subject, the Y-maze novel arm time spent in the saline condition (t) was subtracted from the novel arm time spent in the corresponding actuator condition (CNO/CLZ) to produce Δt. This process was repeated across all n subjects in the group generating a collection of values of the form Δ r 1 ; Δ r 2 ; Á Á Á ; Δ r n ð Þ and (Δt 1 , Δt 2 , Á Á Á, Δt n ). Subsequently, Pearson correlation was calculated between the two lists to generate a correlation coefficient P A,B . This process was completed across all ROI pairs, resulting in a group-specific, actuator-specific matrix of correlation coefficients P.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,198.03,213.12,64.34,7.74">Electrophysiology</head><p coords="6,198.03,229.41,377.95,8.16;6,198.03,242.45,377.89,8.16;6,198.03,255.43,377.91,8.16;6,198.03,268.42,378.00,8.16;6,198.03,281.46,377.94,8.16;6,198.03,293.60,377.99,9.47;6,198.03,306.58,377.97,9.47;6,198.03,320.46,377.94,8.16;6,198.03,333.44,377.93,8.16;6,198.03,346.43,377.95,8.16;6,198.03,359.46,377.95,8.16;6,198.03,372.45,377.96,8.16;6,198.03,385.43,377.97,8.16;6,198.03,398.41,377.94,8.16;6,198.03,411.45,377.90,8.16;6,198.03,424.43,317.05,8.16">At the conclusion of all imaging and behavior experiments, a subset of animals was subjected to nonsurvival electrophysiology to validate viral expression functionality. Electrophysiology was recorded in four sham rats and four bilateral DREADD rats in the anesthetized condition. Rats were initially anesthetized using 3%-4% isoflurane and xylazine (12 mg/kg). The isoflurane concentration was then lowered to 0.5% and maintained at this level. In this condition, a single-channel electrode (NeuroNexus) was gradually inserted into the dHP (AP -3.5 mm, ML 2 mm, DV -2.7 mm). A reference wire was attached to the skull tissue, and a grounding wire was connected to the stereotaxic frame. Following the initiation of isoflurane administration, at least 40 minutes elapsed before the experiment proceeded; heart rate and electrophysiological signal were monitored to ensure that the animal reached a stable, lightly anesthetized state. Subsequently, the animal received an injection of saline, and the electrophysiological signal was recorded for 20 minutes as a baseline measurement. After 20 minutes of baseline recording, 0.1 mg/kg CLZ was injected intraperitoneally; electrophysiology recordings continued for another 40 minutes. The total length of recording (NeuroNexus, sampling rate = 20 kHz) was 60 min. CNO was not evaluated because appropriate responses to CLZ would necessarily imply appropriate responses to CNO (hM4Di is responsive to both actuators).</p><p coords="6,209.99,442.46,365.97,8.16;6,198.03,455.44,377.93,8.16;6,198.03,468.43,377.96,8.16;6,198.03,481.41,377.91,8.16;6,198.03,494.45,179.31,8.16;6,444.11,494.45,4.34,8.16">Raw data were notch filtered at 60 Hz to filter out power line noise. Multiunit activity (MUA) signal was obtained by high-pass filtering the data at 1000 Hz. Individual points of the recorded signals were classified as spikes if signal amplitude exceeded 4 times the standard deviation of the entire high-passed filtered signal, with a minimal window of 10 milliseconds following the previous spike-classified point <ref type="bibr" target="#b51">(Tu et al., 2021)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,198.03,523.12,34.72,7.74">Histology</head><p coords="6,198.03,539.47,377.92,8.16;6,198.03,552.45,302.32,8.16;6,510.52,552.45,65.44,8.16;6,198.03,565.43,377.96,8.16;6,198.03,578.41,377.94,8.16;6,198.03,591.45,364.12,8.16">Histology was carried out following the completion of all experiments in all animals to confirm the location of DREADD protein expression (Supporting Information Figure <ref type="figure" target="#fig_1">S1</ref>). Animals were first anesthetized and then perfused with saline and 4% paraformaldehyde (PFA) solution. The brains were stored in 4% PFA and 30% sucrose solution for a week and cut into 60-μm thick slices. Fluorescence signal was imaged using a Leica SP8 DIVE multiphoton microscope.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,198.03,619.50,40.14,8.46">RESULTS</head><p coords="6,198.03,639.42,377.93,8.16;6,198.03,652.46,377.96,8.16;6,198.03,665.44,377.97,8.16;6,198.03,678.42,63.31,8.16;6,272.52,678.42,303.48,8.16;6,198.03,691.46,377.94,8.16;6,198.03,704.44,377.98,8.16;6,198.03,717.42,377.99,8.16;6,36.00,443.65,99.57,7.73;6,36.00,454.64,138.31,7.73;6,36.00,465.64,114.22,7.73;6,36.00,476.70,37.99,7.73">AAVs expressing inhibitory G-protein coupled hM4Di receptors with a pan-neuronal synapsin promoter (AAV8-hSyn-hM4Di-mCherry) were stereotactically injected into the bilateral (bilateral DREADD group, n = 15) or unilateral (right hemisphere, unilateral DREADD group, n = 13) dHP. Figure <ref type="figure" target="#fig_1">1</ref> shows the DREADD protein expressed in regions that coincide with dorsal DG and CA3, prominent subregions of the dHP. Control null virus vectors (AAV8-hSyn-EGFP) were injected into the bilateral dHP in sham animals (n = 8). Animals were given at least 4 weeks for recovery and protein expression. Two DREADD actuators, CLZ (0.1 mg/kg) and Multi-unit activity (MUA): Combined neural spikes of multiple neurons nearby the recording electrode.</p><p coords="7,198.03,386.62,377.98,8.16;7,198.03,399.66,256.44,8.16;7,546.10,399.66,4.34,8.16">CNO (1 mg/kg), were used in different sessions for fMRI and behavior experiments to account for potential off-target effects, as suggested by a previous study <ref type="bibr" target="#b21">(Jendryka et al., 2019)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,198.03,436.10,178.47,7.74">hM4Di DREADDs Suppress dHP Neural Activity</head><p coords="7,198.03,452.44,377.91,8.16;7,198.03,465.43,377.92,8.16;7,198.03,478.46,377.96,8.16;7,198.03,491.45,377.97,8.16;7,198.03,504.43,377.92,8.16;7,198.03,517.41,377.93,8.16;7,198.03,530.45,377.92,8.16;7,198.03,543.43,85.25,8.16;7,294.13,543.43,281.84,8.16;7,198.03,556.42,377.95,8.16;7,198.03,569.46,377.94,8.16;7,198.03,582.44,377.97,9.12;7,198.03,595.42,377.94,9.12;7,198.03,608.46,27.59,8.16;7,237.07,608.46,338.90,8.16;7,198.03,621.44,377.96,8.16;7,198.03,634.43,210.88,8.16;7,420.36,634.43,155.63,8.16;7,198.03,647.47,377.96,8.16">To validate the neuronal suppression effect of hM4Di-DREADDs, we recorded the electrophysiological signal in the dHP before and after actuator administration in a lightly anesthetized state (isoflurane 0.5%, sham rats, n = 4; bilateral DREADD rats, n = 4). After the animal reached a stable anesthetized state, the dHP electrophysiological signal was first recorded for 20 minutes as a baseline measurement. Subsequently, 0.1 mg/kg CLZ was injected intraperitoneally as the electrophysiology recording continued for another 40 minutes. Raw data of neural recording show that the firing rate was markedly reduced after CLZ administration in DREADD rats (Figure <ref type="figure" target="#fig_2">2A</ref>). Two-way mixed-effect ANOVAs with rat group (DREADD vs. sham) and time (baseline vs. post-CLZ window) as between and within factors, respectively, revealed that the firing rate was significantly reduced from 10 minutes after CLZ injection in DREADD animals (10-20 min window, p interaction = 0.015) and the suppression effect persisted throughout the recording session (20-30 min, p interaction = 0.0055; 30-40 min, p interaction = 0.0042) (Figure <ref type="figure" target="#fig_2">2B</ref>). In contrast, sham rats did not show significant changes in the firing rate (paired t tests: baseline vs. 0-10 min, p = 0.70; baseline vs. 10-20 min, 0.68; baseline vs. 20-30 min, p = 0.40; baseline vs. 30-40 min, p = 0.28, Figure <ref type="figure" target="#fig_2">2B</ref>). These data confirmed the neuronal suppression effect of hM4Di-DREADDs in the dHP and null effect of CLZ alone in sham rats.</p><p coords="7,209.99,665.44,365.98,8.16;7,198.03,678.42,377.93,8.16;7,198.03,691.46,362.64,8.16;7,571.83,691.46,4.18,8.16;7,360.10,704.44,215.86,8.16;7,198.03,717.42,377.95,8.16;8,198.03,639.30,377.99,8.16;8,198.03,652.29,67.12,8.16;8,334.87,652.29,31.75,8.16;8,382.90,652.29,193.06,8.16;8,198.03,665.27,377.90,8.16;8,198.03,678.31,25.66,8.16;8,237.64,678.31,338.46,8.16;8,198.03,691.29,377.94,8.16;8,198.03,704.27,377.94,8.16;8,198.03,717.31,226.13,8.16;8,436.40,717.31,139.57,8.16;8,36.00,495.29,539.96,7.73;8,36.00,506.29,539.94,7.73;8,36.00,517.29,539.95,8.61;8,36.00,528.29,239.00,8.61;9,198.03,93.46,377.96,8.16;9,198.03,106.45,377.86,8.16;9,198.03,119.43,215.34,9.12;9,413.23,116.76,8.17,6.31;9,421.34,119.43,154.68,9.12;9,198.03,132.47,378.05,9.06;9,198.03,145.45,349.59,8.16;9,547.48,142.78,8.12,6.31;9,555.48,145.45,20.55,8.16;9,198.03,158.43,87.84,8.16;9,285.68,155.76,8.12,6.31;9,293.73,158.43,199.23,8.16;9,492.89,155.76,8.12,6.31;9,500.88,158.43,75.11,8.16;9,198.03,171.42,34.59,8.16;9,232.55,168.75,8.12,6.31;9,240.55,171.42,30.29,8.16;9,282.50,171.42,8.68,8.16">The suppression of dHP activity by hM4Di-DREADDs was also confirmed based on the rsfMRI data. We first confirmed the actuators do not have biased influence on motion or respiration rates, as these factors could alter the rsfMRI signal (Supporting Information Figure <ref type="figure" target="#fig_2">S2</ref>) <ref type="bibr" target="#b41">(Power et al., 2014;</ref><ref type="bibr" target="#b50">Teichert et al., 2010)</ref>. Subsequently, the activity of the dHP was quantified by fALFF, which measures the amplitude of spontaneous BOLD activity by calculating the ratio of signal amplitude in the low-frequency (0.01-0.08 Hz) range to the total signal amplitude in the full spectrum <ref type="bibr" target="#b57">(Zou et al., 2008)</ref>. Figure <ref type="figure" target="#fig_2">2C</ref> shows the raw voxel-wise fALFF values in sham, unilateral, and bilateral DREADD rats after the administration of saline, CLZ, or CNO. In Figure <ref type="figure" target="#fig_2">2D</ref>, voxel-wise fALFF values were averaged throughout the dHP, and the effect of the actuators was assessed by LME models. In sham rats, no statistically significant difference of fALFF in the dHP was observed between saline and either actuator-treated condition (t tests: SAL vs. CLZ, p = 0.62; SAL vs. CNO, p = 0.60; Figure <ref type="figure" target="#fig_2">2D</ref>). Both CLZ and CNO treatments Actuator effect in DREADD rats was analyzed using multiple two-way mixed-effect ANOVAs with the rat group (DREADD vs. Sham) and time (baseline vs. postactuator window) as between and within factors, respectively. The spiking rate was averaged over the 20 minutes of baseline and averaged over each 10-min window following CLZ administration (0-10 min, p interaction = 0.077; 10-20 min, p interaction = 0.015; 20-30 min, p interaction = 0.0055; 30-40 min, p interaction = 0.0042). significantly decreased the fALFF in the dHP of unilateral and bilateral DREADD animals, as confirmed by two-way ANOVAs with virus type and treatment as main factors (unilateral DREADD rats: CLZ treatment, p interaction = 4.09 × 10 -4 ; CNO treatment, p interaction = 0.0094; bilateral DREADD rats: CLZ treatment, p interaction = 0.012; CNO treatment, p interaction = 0.037. Post hoc t tests within each rat group: unilateral DREADD rats, SAL vs. CLZ, p = 1.6 × 10 -9 ; SAL vs. CNO, p = 2.4 × 10 -8 ; bilateral DREADD rats, SAL vs. CLZ, p = 6.2 × 10 -6 ; SAL vs. CNO, p = 3.4 × 10 -5 ; Figure <ref type="figure" target="#fig_2">2D</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,198.03,210.06,202.21,7.74">dHP Suppression Induces Brain-Wide RSFC Alterations</head><p coords="9,198.03,226.41,377.87,8.16;9,198.03,239.39,377.88,8.16;9,198.03,252.37,278.97,8.16;9,488.22,252.37,87.79,8.16;9,198.03,265.41,377.95,8.16;9,198.03,278.39,27.59,8.16;9,238.45,278.39,337.51,8.16;9,198.03,291.38,377.96,8.16;9,198.03,304.42,36.64,8.16;9,234.82,301.69,16.45,6.31;9,251.43,304.42,324.58,8.16;9,198.03,317.40,378.02,8.16;9,198.03,330.38,377.93,8.16;9,198.03,343.42,377.90,8.16;9,198.03,356.40,218.42,8.16">After confirming the suppression effects of DREADDs on local brain activities, we further assessed the impact of DREADDs on brain-wide connectivity. Consistent with the result of no significant fALFF suppression effect in the dHP in sham rats (Figure <ref type="figure" target="#fig_2">2D</ref>), we did not observe any significant RSFC change between saline-and either actuator-treated condition in sham rats (Figure <ref type="figure" target="#fig_4">3A</ref>, threshold: p &lt; 0.05, FDR corrected), and the subthreshold off-target effects from the two actuators are similar (entry-to-entry Pearson correlation of their t matrices: r = 0.55, p = 1.9 × 10 -156 ). To control for subthreshold off-target effects of CLZ and CNO, we created sham-derived RSFC difference matrices between saline and CLZ/CNO-treated conditions. These maps were then respectively subtracted from both DREADD groups' CLZ and CNO RSFC matrices. The resulting corrected DREADD RSFC values were compared against their corresponding saline RSFC values using LME models.</p><p coords="9,209.99,374.38,365.95,8.16;9,198.03,387.42,99.87,8.16;9,309.21,387.42,266.80,8.16;9,198.03,400.40,377.96,8.16;9,198.03,413.38,377.94,8.16;9,198.03,426.42,377.96,8.16;9,198.03,439.40,377.93,8.16;9,281.41,452.38,294.57,8.16;9,198.03,465.37,377.95,8.16;9,198.03,478.41,377.96,8.16;9,198.03,491.39,377.95,8.16;9,198.03,504.37,156.16,8.16;9,354.16,501.70,16.07,6.31;9,370.20,504.37,137.84,8.16;9,508.03,501.70,16.07,6.31;9,524.13,504.37,32.98,8.16;9,567.95,504.37,8.06,8.16;9,198.03,517.41,378.02,8.16;9,198.03,530.40,257.02,8.16;9,465.76,530.40,7.52,8.16">Both CLZ and CNO elicited widely spread RSFC changes in both unilateral and bilateral DREADD groups (Figure <ref type="figure" target="#fig_4">3B</ref>). To assess cross-animal consistency of DREADD-induced RSFC changes, for each actuator we calculated the entry-to-entry Pearson correlation between the DREADD-induced RSFC difference matrix for each individual animal and the RSFC difference matrix averaged across all animals within the same group. In addition, given that both CLZ and CNO can be used to activate DREADDs, but through different pharmacokinetic mechanisms <ref type="bibr" target="#b16">(Gomez et al., 2017)</ref>, in DREADD animals, we first examined the potential difference in the effects on brain-wide RSFC between the two actuators. Our data show that within each DREADD group, the overall effects of the two actuators on RSFC matrices are consistent, reflected by significant entry-to-entry Pearson correlations of their corresponding t-value matrices (unilateral: r = 0.58, p = 4.71 × 10 -175 ; bilateral: r = 0.49, p = 2.08 × 10 -120 ) (Figure <ref type="figure" target="#fig_4">3B</ref>). This conclusion was replicated even when off-target effects of CLZ and CNO were not removed from DREADD groups (Supporting Information Figure <ref type="figure" target="#fig_4">S3</ref>).</p><p coords="9,209.99,548.37,366.00,8.16;9,198.03,561.41,377.96,8.16;9,198.03,574.39,377.94,8.16;9,198.03,587.37,377.98,8.16;9,198.03,600.41,377.91,8.16;9,198.03,613.39,377.95,8.16;9,198.03,626.38,377.96,8.16;9,198.03,639.41,182.70,8.16;9,391.44,639.41,184.53,8.16;9,198.03,652.40,327.92,8.16;9,537.98,652.40,38.02,8.16;9,198.03,665.38,377.94,8.16;9,198.03,678.42,27.59,8.16;9,236.50,678.42,339.48,8.16;9,198.03,691.40,377.93,8.16;9,198.03,704.38,377.98,8.16;9,198.03,717.37,377.98,8.16;11,198.03,93.46,211.16,8.16;11,419.99,93.46,156.00,8.16;11,198.03,106.45,154.43,8.16">To gain a global view of the impact of DREADD suppression of dHP on RSFC, we divided the entire brain into eight systems: the hippocampus, retrohippocampus, thalamus, hypothalamus, basal ganglia, polymodal association cortex, sensory-motor cortex, and midbrain. We then assessed RSFC changes within and between these systems. Our data revealed several prominent patterns of RSFC changes that are consistent between the unilateral and bilateral DREADD groups. First, DREADD suppression of dHP dampened the RSFC within the hippocampus system in both unilateral and bilateral DREADD groups, and this effect was more pronounced in the CLZ-treated condition (Figure <ref type="figure" target="#fig_4">3B</ref>). Second, both actuators strongly suppressed RSFC between the basal ganglia and cortex in both DREADD groups (Figure <ref type="figure" target="#fig_4">3B</ref>). Lastly, DREADD suppression of dHP also reduced the thalamic connectivity with basal ganglia (Figure <ref type="figure" target="#fig_4">3B</ref>). Taken together, our data indicate that dHP suppression produces a global impact on an extended hippocampal network comprised of the hippocampus, basal ganglia, thalamus, and cortex. To further validate these results, we ran a group ICA on the rsfMRI data in sham rats. Two ICA components display clear involvement of hippocampus, basal ganglia, thalamus and cortex (Supporting Information Figure <ref type="figure" target="#fig_5">S4</ref>), suggesting these brain areas indeed belong to an extended brain network.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,198.03,144.07,195.16,7.74">dHP Suppression Impairs Spatial Memory in Animals</head><p coords="11,198.03,160.42,377.95,8.16;11,198.03,173.40,377.97,8.16;11,198.03,186.38,377.99,8.16;11,198.03,199.42,377.94,8.16;11,198.03,212.40,258.84,8.16;11,467.89,212.40,108.09,8.16;11,198.03,225.39,377.99,8.16;11,198.03,238.43,171.38,8.16;11,380.50,238.43,195.43,8.16;11,198.03,251.41,309.32,8.16">We next examined the effect of suppressing dHP activity on the animal's memory performance at the behavioral level. We first asked whether any of the actuators affects locomotor activity, because it could influence the exploration behavior in Y-maze tests. At the same doses as in the fMRI experiment (CLZ, 0.1 mg/kg; CNO, 1 mg/kg), the locomotion of sham rats was not affected by any of the actuators (Supporting Information Figure <ref type="figure" target="#fig_6">S5</ref>). Likewise, DREADD rats did not display any difference in home cage locomotion between saline-and actuator-treated conditions (Supporting Information Figure <ref type="figure" target="#fig_6">S5</ref>). These data demonstrate that neither actuator affects locomotion in rats regardless of the presence of the hM4Di receptor.</p><p coords="11,209.99,269.38,366.00,8.16;11,198.03,282.42,78.21,8.16;11,289.23,282.42,286.72,8.16;11,198.03,295.40,377.95,8.16;11,198.03,308.38,145.15,8.16;11,427.08,308.38,148.90,8.16;11,198.03,321.42,377.95,8.16;11,198.03,334.41,377.94,8.16;11,198.03,346.55,328.60,9.47;11,526.90,345.28,3.92,5.44;11,530.87,347.39,45.12,8.16;11,198.03,360.37,377.93,8.16;11,198.03,372.57,284.95,9.47;11,483.31,371.30,3.92,5.44;11,487.22,373.41,88.78,8.16;11,198.03,385.55,89.59,9.47;11,287.94,384.29,3.92,5.44;11,291.86,386.40,147.61,8.16;11,451.77,386.40,124.17,8.16;11,198.03,399.38,377.91,8.16;11,198.03,412.42,377.96,8.16;11,198.03,425.40,377.96,8.16;11,198.03,438.38,172.89,8.16;11,382.12,438.38,193.87,8.16;11,198.03,451.42,344.33,8.16">The spatial recognition memory of the rat was measured using a two-trial Y-maze task (depicted in Figure <ref type="figure" target="#fig_5">4A</ref>) by recording the choice of first entry and percentage of time spent in the Novel Arm during Trial 2. Animals with intact spatial memory would exhibit preference to the Novel Arm to the Other Arm <ref type="bibr" target="#b8">(Conrad et al.,1996)</ref>. Across all treatment conditions, all sham rats exhibited strong preference to the Novel Arm in all conditions, indicated by both measures. First, in the choice of the first-arm entry, a significant bias toward the Novel Arm was observed, as indicated by the results of the chi-square tests: for saline treatment, χ 2 (1, n = 8) = 4.5, p = 0.034. Compared with the saline condition, actuator-treated sham rats did not show significant difference in the choice of the first-arm entry: SAL vs. CLZ, χ 2 (1, n = 16) = 1.07, p = 0.30; SAL vs. CNO, χ 2 (1, n = 16) = 1.07, p = 0.30 (Figure <ref type="figure" target="#fig_5">4B</ref>, left). Second, sham rats with saline treatment spent significant more time in the Novel Arm compared to a chance level (i.e., 33.3% of total duration, a one-sample t test, t(7) = 2.59, p = 0.036), and this measure remains similar in both actuator-treated conditions (paired t tests; SAL vs. CLZ, t(7) = 1.08, p = 0.30; SAL vs. CNO, t(7) = 0.11, p = 0.92, Figure <ref type="figure" target="#fig_5">4C</ref>). Taken together, these results indicate that the spatial memory of sham animals remained intact when treated with actuators alone.</p><p coords="11,209.99,469.39,365.96,8.16;11,198.03,481.53,112.09,9.47;11,310.45,480.27,3.92,5.44;11,314.36,481.53,166.18,9.47;11,480.81,480.27,3.92,5.44;11,484.78,482.38,91.21,8.16;11,198.03,495.42,33.59,8.16;11,231.59,492.69,8.23,6.31;11,239.81,495.42,336.19,8.16;11,198.03,508.40,377.92,8.16;11,198.03,521.38,377.99,8.16;11,198.03,533.58,168.16,9.47;11,366.46,532.26,3.92,5.44;11,370.32,533.58,175.59,9.47;11,546.18,532.26,3.92,5.44;11,550.03,534.42,25.96,8.16;11,198.03,547.40,377.94,8.16;11,198.03,560.39,378.00,8.16;11,198.03,573.42,107.11,8.16;11,321.17,573.42,150.07,8.16;11,481.33,573.42,94.58,8.16;11,198.03,586.41,377.92,8.16;11,198.03,599.39,377.93,8.16;11,198.03,612.37,378.00,8.16;11,198.03,625.41,377.90,8.16;11,198.03,638.39,377.91,8.16;11,198.03,650.53,221.85,9.47;11,420.15,649.27,3.92,5.44;11,424.12,651.38,151.88,8.16;11,198.03,663.57,31.59,9.47;11,229.95,662.25,3.92,5.44;11,233.86,664.42,342.08,8.16;11,198.03,677.40,377.97,8.16;11,198.03,689.54,331.91,9.47;11,571.53,690.38,4.48,8.16;11,198.03,703.42,130.01,8.16;11,339.95,703.42,236.06,8.16;11,198.03,716.40,224.49,8.16;13,209.99,587.32,366.04,8.16;13,198.03,600.30,377.93,8.16;13,198.03,613.28,377.95,8.16;13,198.03,626.26,377.92,8.16;13,198.03,639.30,377.97,8.16;13,198.03,652.28,377.91,8.16;13,198.03,665.27,377.95,8.16;13,198.03,678.31,107.24,8.16;13,317.71,678.31,258.27,8.16;13,198.03,691.29,377.92,8.16;13,198.03,703.43,377.97,9.47;13,198.03,717.31,38.39,8.16;13,236.58,714.59,8.34,6.31;13,245.03,717.31,34.72,8.16;13,287.43,717.31,288.53,8.16;14,198.03,93.46,377.97,8.16;14,198.03,106.45,51.99,8.16;14,257.42,106.45,318.50,8.16;14,198.03,119.43,377.97,8.16;14,198.03,132.47,40.33,8.16;14,238.39,129.74,16.01,6.31;14,254.44,132.47,33.32,8.16;14,294.86,132.47,281.07,8.16;14,198.03,145.45,268.72,8.16">For DREADD rats treated with saline, the spatial memory also remained intact (first entry: chi-square test, unilateral: χ 2 (1, n = 13) = 9.3, p = 0.0023; bilateral: χ 2 (1, n = 15) = 11.3, p = 7.9 × 10 -4 ; time spent in the Novel Arm: one-sample t tests, unilateral: t(12) = 1.93, p = 0.079; bilateral: t(14) = 3.16, p = 0.0069). For unilateral DREADD rats, after CLZ or CNO injection, the distribution of the first-arm entry was not significantly different from that of saline injection (2-by-2 chi-square test: SAL vs. CLZ, χ 2 (1, n = 26) = 2.23, p = 0.14; SAL vs. CNO, χ 2 (1, n = 26) = 0.38, p = 0.54). Consistently, the time spent in the Novel Arm after actuator injection was also indifferent from that after saline injection (paired t tests: SAL vs. CLZ, p = 0.13; SAL vs. CNO, p = 0.16) (Figure <ref type="figure" target="#fig_5">4B</ref> and C, Supporting Information Figure <ref type="figure" target="#fig_7">S6</ref>), indicating DREADDinduced suppression of dHP in one hemisphere is not sufficient to cause significant spatial memory loss. In contrast, for bilateral DREADD rats, both actuators caused significant loss of memory in the Y-maze test, as evidenced by the lack of preference for the Novel arm during their first entry: eight rats entered the Novel Arm, and seven rats entered the Other Arm under both CLZ and CNO treatments. This distribution significantly differed from that observed with saline treatment (2-by-2 chi-square test: SAL vs. CLZ, χ 2 (1, n = 30) = 6.14, p = 0.013; SAL vs. CNO, χ 2 (1, n = 30) = 6.14, p = 0.013). Additionally, both actuators caused significant reduction of the time spent in the Novel Arm relative to the saline treatment (paired t tests: CLZ vs. SAL, t(14) = -2.89, p = 0.007; CNO vs. SAL, t(14) = -3.46, p = 0.002) (Figure <ref type="figure" target="#fig_5">4B</ref> and <ref type="figure">C</ref>, Supporting Information Figure <ref type="figure" target="#fig_7">S6</ref>). These results collectively demonstrate that bilateral suppression of the dHP impairs spatial memory in rats. Next, we tested the hypothesis that changes in memory-related behavior are related to RSFC changes in brain networks. To do this, for each treatment condition RSFC matrices from repeated scans were first averaged for each animal. Then, for each actuator we calculated the correlation between actuator-induced RSFC changes for each connection in the whole-brain network and changes in time spent in the Novel Arm across all animals within the same group. This correlation analysis was conducted across all three groups of animals, comparing how each connection's RSFC change corresponded to the behavioral change in response to each actuator treatment. Figure <ref type="figure" target="#fig_6">5</ref> shows behavior-RSFC correlation matrices in CLZ-and CNOtreated conditions in all three groups of animals. In sham rats, these behavior-RSFC correlations derived from CLZ-and CNO-treated conditions are weakly anticorrelated (r = -0.13, p = 6.19 ×10 -9 ) (Figure <ref type="figure" target="#fig_6">5</ref>, upper panel). For unilateral DREADD rats, the two behavior-RSFC correlation matrices from CLZ-and CNO-treated conditions are uncorrelated (r = 0.02, p = 0.46) (Figure <ref type="figure" target="#fig_6">5</ref>, middle panel). In contrast, the behavior-RSFC correlations are highly correlated in CLZ-and CNO-treated conditions for the bilateral DREADD group (r = 0.65, p = 1.38 × 10 -235 ) (Figure <ref type="figure" target="#fig_6">5</ref>, lower panel), indicating CLZ-and CNO-generated memory deficits share a similar underlying brain connectivity change architecture.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="14,198.03,172.25,278.75,7.74">Brain Network-Level Interpretation of DREADD-Induced Impaired Memory</head><p coords="14,198.03,188.59,192.85,8.16;14,397.73,188.59,178.23,8.16;14,198.03,201.58,377.92,8.16;14,198.03,214.56,377.96,8.16;14,198.03,227.60,377.89,8.16;15,198.03,93.46,377.92,8.16;15,198.03,106.45,377.99,8.16;15,198.03,119.43,377.91,8.16;15,198.03,132.47,377.96,8.16;15,198.03,145.45,129.97,8.16;15,339.62,145.45,236.35,8.16;15,198.03,158.43,377.95,8.16;15,198.03,171.41,377.94,8.16;15,198.03,184.45,35.41,8.16;15,239.96,184.45,335.99,8.16;15,198.03,197.44,377.95,8.16;15,198.03,210.42,377.96,8.16;15,198.03,223.46,377.95,8.16;15,198.03,236.44,377.93,8.16;15,198.03,249.42,377.93,8.16;15,198.03,262.46,377.95,8.16;15,198.03,275.44,378.00,8.16;15,198.03,288.43,378.01,8.16;15,198.03,301.41,377.96,8.16;15,198.03,314.45,377.98,8.16;15,198.03,327.43,377.92,8.16;15,198.03,340.41,333.15,8.16">Considering the robust behavioral effect (Figure <ref type="figure" target="#fig_5">4</ref>) and consistent behavior-RSFC correlations between the two actuators in bilateral DREADD animals, we further explored the networklevel interpretation of impaired memory in this group. For this purpose, we constructed the brain network associated with the Y-maze memory performance by selecting connections exhibiting significant RSFC-behavior correlations under both CLZ and CNO-treated conditions ( p &lt; 0.05 for each condition). This thresholding process generated a network comprised of 45 connections. Given that all of these connections showed consistent trends in RSFC-behavior correlations between the two actuator-treated conditions in the bilateral DREADD group (Supporting Information Figure <ref type="figure">S7</ref>), we calculated one aggregated correlation coefficient between RSFC changes and behavior change (time spent in the novel arm) by pooling these data from both CNO-and CLZ-treated conditions for all individual 45 connections, as shown in Figure <ref type="figure" target="#fig_7">6</ref>. In this network model, RSFC changes between the sensory-motor cortex (predominantly confined to the visual cortex ( VIS)) and hippocampus, as well as thalamus, positively correlate with the memory performance change in bilateral DREADD rats, indicating that decreased RSFC is associated with poorer memory performance. RSFC changes between the thalamus and hypothalamus, including anterior dorsal/ventral thalamus nuclei (AD and AV) and the mammillary complex (MAM), also positively correlate with memory performance changes. In addition, RSFC changes within the midbrain show positive correlations with the memory change. Conversely, multiple thalamic nuclei display negative correlation with memory performance through their RSFC with the retrohippocampus, polymodal association cortex, basal ganglia and sensory-motor cortex (i.e., stronger RSFC is associated with worse memory performance). Taken together, our data provide a comprehensive brain network model that is linked to memory performance alteration, and support the notion that the memory function involves a properly coordinated network spanning the entire brain.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="15,198.03,367.50,58.44,8.46">DISCUSSION</head><p coords="15,198.03,387.42,377.98,8.16;15,198.03,400.46,378.04,8.16;15,198.03,413.44,378.08,8.16;15,198.03,426.42,377.93,8.16;15,198.03,439.46,377.92,8.16;15,198.03,452.44,377.98,8.16;15,198.03,465.42,378.02,8.16;15,198.03,478.46,313.22,8.16;15,313.22,491.45,262.77,8.16;15,198.03,504.43,377.98,8.16;15,198.03,517.41,377.99,8.16;15,198.03,530.45,377.94,8.16;15,198.03,543.43,378.02,8.16;15,198.03,556.41,377.98,8.16;15,198.03,569.45,377.94,8.16;15,198.03,582.44,378.05,8.16;15,198.03,595.42,378.02,8.16;15,198.03,608.46,377.97,8.16;15,198.03,621.44,378.05,8.16;15,198.03,634.42,35.41,8.16;15,412.10,634.42,163.97,8.16;15,198.03,647.46,34.94,8.16;15,319.00,647.46,257.03,8.16;15,198.03,660.44,234.32,8.16">Studying the brain-behavior relationship is a central theme in neuroscience. Conventional methods use focal stimulation (e.g., electrical stimulation) or lesion to investigate how a brain region is involved in certain behavior. Although situationally useful, these historical approaches are notoriously unspecific. More modern neuroscience approaches such as optogenetics and chemogenetics allow for more spatially precise brain manipulations with cell-type specificity, which enable scientists to intentionally explore the role of specific neural circuits in behavior. However, these approaches alone are not sufficient for the investigation of large-scale brain networks, in which coordinated activity is key to mediating complex behaviors <ref type="bibr" target="#b25">(Liégeois et al., 2019;</ref><ref type="bibr" target="#b55">Yamashita et al., 2015)</ref>. To tackle this issue, here we incorporated chemogenetic manipulation, rsfMRI, and behavioral tests to study how changes in memory performance are caused by targeted perturbation of an extended hippocampal network in a rodent model. Our data reveal that suppressing dHP activity has a significant impact on local and global connectivity in a large-scale brain network, along with the memory performance. Interestingly, neural connections associated with the memory behavioral changes are not confined to the hippocampal formation itself but are widely distributed across other, more distant brain systems such as the cortex, thalamus, and hypothalamus. This result suggests that the impact of dHP inhibition on memory behavior is mediated by complex interactions between multiple brain systems. Additionally, we showed that two different DREADD actuators, CLZ and CNO, induced consistent effects on both brain networks and behavior tests, despite having distinct metabolic processes in the body <ref type="bibr" target="#b16">(Gomez et al., 2017;</ref><ref type="bibr" target="#b30">Manvich et al., 2018)</ref> and different off-target binding profiles in the brain <ref type="bibr" target="#b21">(Jendryka et al., 2019)</ref>. These data highlight the utility of the DREADD-fMRI technology and its application in studying brain-behavior relationship.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="15,198.03,688.10,244.74,7.74">Relating Brain Network RSFC to Spatial Memory-Related Behavior</head><p coords="15,198.03,704.44,377.93,8.16;15,198.03,717.43,328.55,8.16;16,253.40,93.46,322.58,8.16;16,276.56,106.45,299.42,8.16;16,198.03,119.43,377.98,8.16;16,198.03,132.47,377.94,8.16;16,198.03,145.45,280.72,8.16;16,490.79,145.45,85.18,8.16;16,198.03,158.43,377.90,8.16;16,198.03,171.41,61.41,8.16">The brain network possesses small-world properties: some brain regions have more extensive connections and play a central role in neuronal communication and integration <ref type="bibr" target="#b37">(Oldham &amp; Fornito, 2019)</ref>. Thus, inhibiting the dHP, a central node in the network for memory processing <ref type="bibr" target="#b15">(Geib et al., 2017)</ref>, is expected to have an overall impact on brain-wide networks and memory-related behavior. Our findings are consistent with this theoretical expectation, as we observed significant network alterations not only within the hippocampal formation but also in numerous areas essential for learning and memory (Figure <ref type="figure" target="#fig_4">3B</ref>). As a result, these network/circuit-level changes can contribute to altered performances in the spatial memory test in animals.</p><p coords="16,209.99,189.44,365.91,8.16;16,198.03,202.43,377.94,8.16;16,198.03,215.46,377.93,8.16;16,198.03,228.45,377.95,8.16;16,198.03,241.43,38.73,8.16;16,322.96,241.43,253.01,8.16;16,198.03,254.41,173.66,8.16;16,536.73,254.41,39.20,8.16;16,198.03,267.45,377.97,8.16;16,198.03,280.43,66.99,8.16;16,427.67,280.43,148.32,8.16;16,198.03,293.42,377.95,8.16;16,198.03,306.46,130.00,8.16;16,424.90,306.46,151.09,8.16;16,198.03,319.44,377.98,8.16;16,198.03,332.42,377.97,8.16;16,198.03,345.46,377.97,8.16;16,198.03,358.44,243.19,8.16;16,447.86,358.44,6.89,8.16">To further investigate this issue, we first hypothesize that DREADD-induced connectivity change between the dHP and visual cortex influences the spatial memory performance. Anatomically, the dHP receives inputs from all sensory cortices via the EC and subsequently processes the information in neural ensembles through the trisynaptic pathway of EC-DG-CA3-CA1 <ref type="bibr" target="#b3">(Amaral et al., 2007)</ref>. During visual field mapping, the hippocampus establishes a spatial representation for the visual cortex <ref type="bibr" target="#b20">(Hindy et al., 2016;</ref><ref type="bibr" target="#b47">Silson et al., 2021)</ref>, and the interplay between the hippocampus and visual cortex facilitates memory consolidation during slow-wave sleep <ref type="bibr">(Rothschild et al., 2017;</ref><ref type="bibr" target="#b56">Yu et al., 2023)</ref>. In addition, it has been shown that impaired hippocampal-visual cortex connectivity is related to compromised spatial representation precision in hippocampus <ref type="bibr" target="#b11">(Domenico et al., 2021)</ref>. In the current study, the long-lasting effects of actuators can compromise the memory consolidation process during the 2-hour ITI in the Y-maze test. Consistent with this hypothesis, our data show that deactivation of the dHP markedly influences its RSFC with the visual cortex, and this RSFC change is significantly associated with changes in spatial memory performance (Figure <ref type="figure" target="#fig_7">6</ref>).</p><p coords="16,209.99,376.41,366.00,8.16;16,198.03,389.45,377.95,8.16;16,198.03,402.44,377.96,8.16;16,198.03,415.42,377.96,8.16;16,198.03,428.46,377.90,8.16;16,198.03,441.44,377.96,8.16;16,198.03,454.42,99.63,8.16;16,481.53,454.42,94.45,8.16;16,198.03,467.46,377.90,8.16;16,198.03,480.44,377.92,8.16;16,198.03,493.43,377.92,8.16;16,198.03,506.41,30.27,8.16;16,327.95,506.41,248.03,8.16;16,198.03,519.45,113.97,8.16;16,390.03,519.45,185.96,8.16;16,198.03,532.43,224.58,8.16;16,536.30,532.43,39.70,8.16;16,198.03,545.41,377.87,8.16;16,198.03,558.45,377.95,8.16;16,198.03,571.43,377.95,8.16;16,198.03,584.42,102.50,8.16">We also hypothesize that the RSFC between nodes in the Papez circuit is essential for spatial memory performance. The Papez circuit is a critical brain network involved in memory process, comprising the hippocampal formation, MAM, anterior thalamic nuclei (ATN), and retrosplenium (RSP). Anatomically, the ATN receives its main ascending projection from the subcortical MAM, which in turn receives input from the hippocampal formation. The ATN sends efferent projections to the RSP, which projects back to the hippocampal formation, completing the Papez circuit <ref type="bibr" target="#b2">(Aggleton et al., 2016;</ref><ref type="bibr" target="#b22">Jones &amp; Witter, 2007)</ref>. Our data support this hypothesis, showing that changes in RSFC involving the MAM and AD/AV are significantly associated with altered spatial memory performance. These results are well in line with previous literature findings. The involvement of ATN in spatial memory has been well documented <ref type="bibr" target="#b40">(Perry &amp; Mitchell, 2019)</ref>. Lesions to the ATN are associated with impair performance in spatial memory in rodents <ref type="bibr" target="#b28">(Lopez et al., 2009)</ref>. A recent human fMRI study also showed that the ATN is activated during visual information encoding <ref type="bibr" target="#b49">(Sweeney-Reed et al., 2021)</ref>. Besides, we found that changes in spatial memory performance are positively correlated with RSFC changes between the visual cortex and the AD and AV. Although the visual cortex is not considered part of the Papez circuit, this correlation might be mediated by other nodes within the memory-related network.</p><p coords="16,209.99,602.44,365.99,8.16;16,198.03,615.43,377.98,8.16;16,198.03,628.41,377.90,8.16;16,401.93,641.45,174.06,8.16;16,198.03,654.43,377.94,8.16;16,198.03,667.41,122.77,8.16;16,374.45,667.41,4.33,8.16">Moreover, we identified the midline thalamic nuclei (MID) as a participating node in the memory-related network, consistent with the literature that the nucleus reuniens (RE), a part of MID, receives input from the MAM and serves as a relaying center for memory information <ref type="bibr" target="#b32">(Mathiasen et al., 2020;</ref><ref type="bibr" target="#b33">McKenna &amp; Vertes, 2004)</ref>. Other nodes found to be involved in the spatial memory-associated network such as the ventral tegmental area ( VTA) are also in agreement with the literature report <ref type="bibr" target="#b52">(Vann, 2009)</ref>.</p><p coords="16,209.99,685.44,365.90,8.16;16,198.03,698.42,377.82,8.16;16,198.03,711.41,377.95,8.16;17,198.03,93.46,377.95,8.16;17,198.03,106.45,377.94,8.16;17,198.03,119.43,377.96,8.16;17,198.03,132.47,183.55,8.16;17,466.51,132.47,109.48,8.16;17,198.03,145.45,179.37,8.16;17,492.02,145.45,83.96,8.16;17,198.03,158.43,377.98,8.16;17,198.03,171.41,378.04,8.16;17,198.03,184.45,377.95,8.16;17,198.03,197.44,377.98,8.16;17,198.03,210.42,211.64,8.16">In addition to testing specific hypotheses, the whole-brain coverage provided by fMRI makes the DREADD-fMRI-behavior approach a valuable tool for identifying circuits that may have previously been overlooked. In the current study we discovered that spatial memory performance is positively associated with RSFC between visual and odor processing regions. Specifically, this includes previously unreported connections between the VIS and the piriform area (PIR), as well as the ventral temporal association areas (TEV) and taenia tecta (TT). The VIS and TEV are critical for visual processing <ref type="bibr" target="#b24">(Kravitz et al., 2013)</ref>, while the TT and PIR are involved in processing olfactory information <ref type="bibr" target="#b53">(Wilson &amp; Stevenson, 2003)</ref>. Efficient communication between these sensory systems likely creates a more comprehensive representation of the environment, facilitating better encoding and retrieval of spatial information. In our experiment, although the Y-maze apparatus was cleaned with alcohol after each use, some residual odors may have remained detectable to the rats. These findings suggest that the integration of sensory information might enhance spatial memory.</p><p coords="17,209.99,228.45,365.97,8.16;17,198.03,241.43,377.95,8.16;17,198.03,254.41,377.93,8.16;17,198.03,267.45,377.95,8.16;17,198.03,280.43,269.09,8.16;17,535.24,280.43,40.72,8.16;17,198.03,293.42,377.98,8.16;17,198.03,306.46,377.92,8.16;17,198.03,319.44,333.86,8.16;17,253.36,332.42,322.66,8.16;17,198.03,345.46,377.95,8.16;17,198.03,358.44,377.92,8.16;17,198.03,371.42,377.99,8.16;17,198.03,384.46,377.92,8.16;17,198.03,397.45,377.94,8.16;17,198.03,410.43,377.97,8.16;17,198.03,423.41,233.43,8.16">Collectively, our results present an extensive memory-associated network that extends well beyond the hippocampal formation itself and underscores the importance of coordinated activity within this network in memory process. This finding highlights the power of wholebrain analysis in studying the neural mechanisms underlying complex behaviors. This advantage has also been demonstrated in previous studies. For instance, <ref type="bibr" target="#b51">Tu et al. (2021)</ref> combined fMRI and chemogenetics with behavioral tests and found that RSFC within the default mode network (DMN) is linked to restfulness behavior, illustrating how the whole-brain approach can uncover critical functional connections for understanding behavior. Similarly, <ref type="bibr" target="#b55">Yamashita et al. (2015)</ref> highlighted the role of the frontal-parietal network in task execution, further emphasizing the efficacy of whole-brain analyses in identifying networks involved in cognitive processes. These findings showcase the potential of combining whole-brain imaging and neuromodulation tools to advance our understanding of brain function by revealing how circuits can causally contribute to behavior and task performance. However, it is important to note that not all connections exhibiting RSFC-behavior correlations in our study play a causal role in memory performance, as RSFC changes in some connections can covary with behavior due to indirect effects from other critical nodes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="17,198.03,454.12,115.17,7.74">DREADDs and Actuator Effects</head><p coords="17,198.03,470.41,377.97,8.16;17,198.03,483.45,377.97,8.16;17,198.03,496.44,377.96,8.16;17,198.03,509.42,377.96,8.16;17,198.03,522.46,142.54,8.16;17,435.90,522.46,140.07,8.16;17,198.03,535.44,377.95,8.16;17,198.03,548.42,48.51,8.16;17,338.78,548.42,237.19,8.16;17,198.03,561.46,377.89,8.16;17,198.03,574.44,27.60,8.16;17,395.36,574.44,180.57,8.16;17,198.03,587.43,377.93,8.16;17,198.03,600.47,211.66,8.16;17,421.66,600.47,154.32,8.16;17,198.03,613.45,229.53,8.16;17,438.04,613.45,137.96,8.16;17,198.03,626.43,319.90,8.16;17,524.51,626.43,51.50,8.16;17,198.03,639.41,377.99,8.16;17,198.03,652.45,377.96,8.16;17,198.03,665.43,318.25,8.16;17,527.42,665.43,48.59,8.16;17,274.17,678.42,301.83,8.16;17,198.03,691.46,377.90,8.16;17,198.03,704.44,377.98,8.16;17,198.03,717.42,377.95,8.16;18,198.03,93.46,319.48,8.16;18,391.46,106.45,184.49,8.16;18,198.03,119.43,150.59,8.16">In the current study, we utilized the DREADD technique to suppress brain activity by taking advantage of its reversibility and long-lasting effect. Nonetheless, the off-target effect of actuators used in DREADDs may represent a limitation of this system. CLZ is a sedative drug that treats schizophrenia by binding to several endogenous targets, including serotoninergic, dopaminergic and adrenergic receptors <ref type="bibr" target="#b31">(Martinez et al., 2019)</ref>. Similarly, CNO binds to a wide range of receptors, such as adrenergic, histaminergic, and muscarinic receptors, with relatively high affinity <ref type="bibr" target="#b21">(Jendryka et al., 2019)</ref>. To minimize the potential off-target effects, we administered low-dose CNO and CLZ (CNO, 1 mg/kg; CLZ, 0.1 mg/kg), as recommended by literature studies <ref type="bibr" target="#b16">(Gomez et al., 2017;</ref><ref type="bibr" target="#b21">Jendryka et al., 2019)</ref>. In addition, our results were cross-validated using both actuators (CLZ and CNO). For both actuators, we observed consistent subthreshold alterations in brain-wide RSFC in sham rats (Figure <ref type="figure" target="#fig_4">3A</ref>). In addition, within each DREADD group, both actuators had similar impact on RSFC (Figure <ref type="figure" target="#fig_4">3B</ref>). In the bilateral DREADD group, both actuators impaired the spatial memory of rats in a similar manner (Figure <ref type="figure" target="#fig_5">4</ref>). Moreover, our data show that significant correlations between behavioral and RSFC changes in both actuator-treated conditions exhibit similar trends, indicating that CLZ and CNO induce comparable effects on the brain-behavior relation (Supporting Information Figure <ref type="figure">S7</ref>). Recently, <ref type="bibr" target="#b35">Nagai et al. (2020)</ref> introduced deschloroclozapine (DCZ) as another potent DREADD actuator. DCZ is noted for its stability and reduced off-target effects. However, its pharmacokinetics indicate that the DCZ concentrations in the plasma and brain decrease significantly within 2 hours postinjection, and it is metabolized into C21 and DCZ-N-oxide. Some studies have reported equivalent or superior results with DCZ compared to other actuators <ref type="bibr" target="#b14">(Ferrari et al., 2022;</ref><ref type="bibr" target="#b36">Nentwig et al., 2022;</ref><ref type="bibr" target="#b46">Shimizu et al., 2023)</ref>. Therefore, DCZ could be a useful alternative worth considering in future research.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="18,198.03,146.11,34.29,7.74">Summary</head><p coords="18,198.03,162.46,377.94,8.16;18,198.03,175.44,377.95,8.16;18,198.03,188.42,377.95,8.16;18,198.03,201.46,377.96,8.16;18,198.03,214.45,377.96,8.16;18,198.03,227.43,377.94,8.16;18,198.03,240.47,114.14,8.16">By combining DREADDs, fMRI, and behavioral tests, we have demonstrated that suppressing a central node in the memory-related network induces whole-brain RSFC changes, and a subset of these changes correlate with relevant behavioral changes. Based on the associated changes triggered by the same experimental manipulation, we constructed a brain network model that is linked to memory performance. These results provide a broader and more comprehensive framework for better understanding of the neural mechanism of memory function, particularly from a network perspective.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="1,26.02,266.00,69.72,6.84;1,112.93,266.00,32.06,6.84;1,26.02,432.92,116.84,5.94;1,26.02,440.41,117.57,5.94;1,26.02,447.95,107.27,5.94;1,26.02,455.15,111.17,6.48;1,26.02,462.63,118.56,6.48;1,26.02,470.46,90.45,5.94"><figDesc>a n o p e n a c c e s s j o u r n a l Citation: Han, X., Cramer, S. R., Chan, D. C. Y., &amp; Zhang, N. (2024). Exploring memory-related network via dorsal hippocampus suppression. Network Neuroscience, 8(4), 1310-1330. https:// doi.org/10.1162/netn_a_00401</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="7,198.03,326.31,377.92,8.81;7,198.03,337.91,377.95,7.73;7,198.03,348.91,378.01,7.73;7,198.03,359.91,168.50,7.73;7,237.03,86.68,300.00,228.24"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Schematic diagram of the experimental setup and paradigm. hM4Di-expressing AAVs were injected in either the unilateral or bilateral dorsal hippocampus (dHP) of the rat brain. The sham group received bilateral dHP injection of EGFP-expressing AAVs. Rats were subjected to rsfMRI imaging and Y-maze behavioral test.</figDesc><graphic coords="7,237.03,86.68,300.00,228.24" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="8,36.00,450.70,540.08,8.81;8,36.00,462.30,539.94,7.73;8,36.00,473.30,539.96,7.73;8,36.00,484.29,539.95,7.73;8,36.00,495.29,539.96,7.73;8,36.00,506.29,539.94,7.73;8,36.00,517.29,539.95,8.61;8,36.00,528.29,539.95,8.61;8,36.00,539.29,539.96,7.73;8,36.00,549.49,51.16,8.97;8,87.48,550.29,488.51,8.61;8,36.00,561.28,539.97,8.61;8,36.00,572.28,38.93,7.73;8,75.00,569.76,7.80,5.98;8,82.77,572.28,493.20,8.61;8,36.00,583.28,496.99,7.73;8,533.08,580.76,7.85,5.98;8,541.02,583.28,34.96,7.73;8,36.00,594.28,76.46,7.73;8,112.42,591.76,7.80,5.98;8,120.19,594.28,218.02,7.73;8,338.17,591.76,7.80,5.98;8,345.94,594.28,113.88,7.73;8,459.78,591.76,7.80,5.98;8,467.55,594.28,108.43,7.73;8,36.00,605.28,122.38,7.73"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Validation of neuronal suppressing effect of hM4Di-DREADDs. (A) Representative electrophysiological signal in a bilaterally hM4Di-DREADD expressed rat. Upper: Raw electrophysiological data. Lower: Firing rate per minute. (B) Statistical analysis of the actuator effect on the spiking rate in sham (n = 4) and DREADD (n = 4) rats. The effect of actuator in sham rats was evaluated by multiple paired t tests (baseline vs. 0-10 min, p = 0.70; baseline vs. 10-20 min, p = 0.68; baseline vs. 20-30 min, p = 0.40; baseline vs. 30-40 min, p = 0.28).Actuator effect in DREADD rats was analyzed using multiple two-way mixed-effect ANOVAs with the rat group (DREADD vs. Sham) and time (baseline vs. postactuator window) as between and within factors, respectively. The spiking rate was averaged over the 20 minutes of baseline and averaged over each 10-min window following CLZ administration (0-10 min, p interaction = 0.077; 10-20 min, p interaction = 0.015; 20-30 min, p interaction = 0.0055; 30-40 min, p interaction = 0.0042). (C) Group-level raw fALFF maps across different injection conditions. Arrows indicate the location of the dHP. (D) Comparison of dHP fALFF between saline-and actuator-treated conditions using LME models (null hypothesis: β 1 = 0; see Methods). T tests for different treatment conditions in sham rats: SAL vs. CLZ, p = 0.62, SAL vs. CNO, p = 0.60. Two-way ANOVA with the virus type and treatment as main factors in DREADD rats: unilateral DREADD rats: CLZ treatment, p interaction = 4.09 × 10 -4 ; CNO treatment, p interaction = 0.0094; bilateral DREADD rats: CLZ treatment, p interaction = 0.012; CNO treatment, p interaction = 0.037. Post hoc t tests within each rat group are shown in panel D: For unilateral DREADD rats, SAL vs. CLZ, p = 1.6 × 10 -9 ; SAL vs. CNO, p = 2.4 × 10 -8 . For bilateral DREADD rats, SAL vs. CLZ, p = 6.2 × 10 -6 ; SAL vs. CNO, p = 3.4 × 10 -5 ; n.s. = not significant; *p &lt; 0.05; **p &lt; 0.01; ***p &lt; 0.001.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="8,36.00,450.70,540.08,8.81;8,36.00,462.30,539.94,7.73;8,36.00,473.30,539.96,7.73;8,36.00,484.29,539.95,7.73;8,36.00,495.29,539.96,7.73;8,36.00,506.29,539.94,7.73;8,36.00,517.29,539.95,8.61;8,36.00,528.29,539.95,8.61;8,36.00,539.29,539.96,7.73;8,36.00,549.49,51.16,8.97;8,87.48,550.29,488.51,8.61;8,36.00,561.28,539.97,8.61;8,36.00,572.28,38.93,7.73;8,75.00,569.76,7.80,5.98;8,82.77,572.28,493.20,8.61;8,36.00,583.28,496.99,7.73;8,533.08,580.76,7.85,5.98;8,541.02,583.28,34.96,7.73;8,36.00,594.28,76.46,7.73;8,112.42,591.76,7.80,5.98;8,120.19,594.28,218.02,7.73;8,338.17,591.76,7.80,5.98;8,345.94,594.28,113.88,7.73;8,459.78,591.76,7.80,5.98;8,467.55,594.28,108.43,7.73;8,36.00,605.28,122.38,7.73;8,114.01,86.68,384.00,351.60"><figDesc>Figure 2. Validation of neuronal suppressing effect of hM4Di-DREADDs. (A) Representative electrophysiological signal in a bilaterally hM4Di-DREADD expressed rat. Upper: Raw electrophysiological data. Lower: Firing rate per minute. (B) Statistical analysis of the actuator effect on the spiking rate in sham (n = 4) and DREADD (n = 4) rats. The effect of actuator in sham rats was evaluated by multiple paired t tests (baseline vs. 0-10 min, p = 0.70; baseline vs. 10-20 min, p = 0.68; baseline vs. 20-30 min, p = 0.40; baseline vs. 30-40 min, p = 0.28).Actuator effect in DREADD rats was analyzed using multiple two-way mixed-effect ANOVAs with the rat group (DREADD vs. Sham) and time (baseline vs. postactuator window) as between and within factors, respectively. The spiking rate was averaged over the 20 minutes of baseline and averaged over each 10-min window following CLZ administration (0-10 min, p interaction = 0.077; 10-20 min, p interaction = 0.015; 20-30 min, p interaction = 0.0055; 30-40 min, p interaction = 0.0042). (C) Group-level raw fALFF maps across different injection conditions. Arrows indicate the location of the dHP. (D) Comparison of dHP fALFF between saline-and actuator-treated conditions using LME models (null hypothesis: β 1 = 0; see Methods). T tests for different treatment conditions in sham rats: SAL vs. CLZ, p = 0.62, SAL vs. CNO, p = 0.60. Two-way ANOVA with the virus type and treatment as main factors in DREADD rats: unilateral DREADD rats: CLZ treatment, p interaction = 4.09 × 10 -4 ; CNO treatment, p interaction = 0.0094; bilateral DREADD rats: CLZ treatment, p interaction = 0.012; CNO treatment, p interaction = 0.037. Post hoc t tests within each rat group are shown in panel D: For unilateral DREADD rats, SAL vs. CLZ, p = 1.6 × 10 -9 ; SAL vs. CNO, p = 2.4 × 10 -8 . For bilateral DREADD rats, SAL vs. CLZ, p = 6.2 × 10 -6 ; SAL vs. CNO, p = 3.4 × 10 -5 ; n.s. = not significant; *p &lt; 0.05; **p &lt; 0.01; ***p &lt; 0.001.</figDesc><graphic coords="8,114.01,86.68,384.00,351.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="10,36.00,566.86,539.99,8.81;10,36.00,578.46,539.94,7.73;10,36.00,589.46,539.99,7.73;10,36.00,600.46,540.00,7.73;10,36.00,611.46,539.98,7.73;10,36.00,622.45,539.96,7.73;10,36.00,633.45,539.95,7.73;10,36.00,644.45,539.98,7.73;10,36.00,655.45,539.98,7.73;10,36.00,666.45,539.96,7.73;10,36.00,677.44,539.97,7.73;10,36.00,688.44,275.28,7.73;10,311.24,685.92,15.22,5.98;10,326.44,688.45,231.91,7.73;10,558.37,685.92,15.22,5.98;10,573.56,688.45,2.42,7.73;10,36.00,699.44,242.29,7.73;10,278.25,696.92,15.22,5.98;10,293.50,699.44,2.42,7.73;10,114.01,86.68,384.00,467.76"><head>Figure 3 .</head><label>3</label><figDesc>Figure 3. dHP suppression-induced alteration in brain-wide RSFC. (A) RSFC differences between saline and actuator-treated conditions in sham rats. (B) RSFC differences between saline-and actuator-treated conditions in each DREADD group after controlling for off-target actuator effects. For panels A and B, lower triangles show nonthresholded t values without multiple comparison correction. Upper triangles show t values after FDR correction, p &lt; 0.05. Cross-animal consistency of DREADD-induced RSFC changes for each actuator is assessed by the entry-to-entry Pearson correlation between DREADD-induced RSFC difference matrix in each individual animal and the difference matrix averaged across all animals within the same group, shown on the right of the corresponding RSFC matrices (mean correlations cross animals: unilateral DREADD CLZ, r = 0.53; unilateral DREADD CNO, r = 0.54; bilateral DREADD CLZ, r = 0.51; bilateral DREADD CNO, r = 0.52). Brain system-level RSFC changes in different conditions are illustrated in the sagittal view of a glass brain slice beneath the corresponding RSFC difference matrices. The thickness of the edge between numerically labeled nodes denotes the number of statistically significant RSFC changes identified between them. The color of the lines represents the nature of the overall RSFC changes: red indicates net positive RSFC changes, while blue indicates net negative RSFC changes. Right scatter plots show entry-to-entry Pearson correlations of the t-value matrices between CLZ and CNO sessions. Sham rats: CLZ vs. CNO, r = 0.55, p = 1.9 × 10 -156 . Unilateral DREADD rats: CLZ vs. CNO, r = 0.58, 4.71 × 10 -175 . Bilateral DREADD rats: CLZ vs. CNO, r = 0.49, p = 2.08 × 10 -120 .</figDesc><graphic coords="10,114.01,86.68,384.00,467.76" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5" coords="12,198.03,526.61,377.92,8.81;12,198.03,538.21,377.94,7.73;12,198.03,549.21,377.96,7.73;12,198.03,559.41,329.99,8.97;12,528.32,558.21,3.71,5.15;12,532.06,560.21,43.91,7.73;12,198.03,570.41,164.17,8.97;12,362.44,569.21,3.71,5.15;12,366.18,571.20,209.78,7.73;12,198.03,581.40,4.57,8.97;12,202.85,580.21,3.71,5.15;12,206.59,582.20,118.75,7.73;12,325.30,579.68,7.80,5.98;12,333.13,582.20,242.83,7.73;12,198.03,593.20,377.94,7.73;12,198.03,603.40,177.32,8.97;12,375.65,602.21,3.71,5.15;12,379.33,603.40,167.91,8.97;12,547.54,602.21,3.71,5.15;12,551.23,604.20,24.81,7.73;12,198.03,614.40,248.81,8.97;12,447.14,613.21,3.71,5.15;12,450.82,615.20,125.15,7.73;12,198.03,625.40,43.35,8.97;12,241.63,624.21,3.71,5.15;12,245.37,625.40,277.27,8.97;12,522.94,624.21,3.71,5.15;12,526.68,626.20,49.30,7.73;12,198.03,636.40,126.58,8.97;12,324.91,635.20,3.71,5.15;12,328.65,637.20,247.32,7.73;12,198.03,648.19,377.98,7.73;12,198.03,659.19,377.94,7.73;12,198.03,670.19,377.95,7.73;12,198.03,681.25,377.95,7.73;12,198.03,692.24,377.94,7.73;12,198.03,703.24,377.93,7.73;12,198.03,714.24,373.78,7.73;12,213.00,86.68,348.00,428.52"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Effects of DREADD suppression on Y-maze tests. (A) Diagram illustration of the Y-maze test. (B) Analysis of first-arm entry in Y-maze test. The choice of first-arm entry is color coded (Novel Arm: colored; Other Arm: gray). For saline-treated conditions, the number of rats entered the Novel Arm first was compared with that of a random chance by chi-square test: sham rats: χ 2 (1, n = 8) = 4.5, p = 0.034; unilateral DREADD rats: χ 2 (1, n = 13) = 9.3, p = 0.0023; bilateral DREADD rats: χ 2 (1, n = 15) = 11.3, p = 7.9 × 10 -4 . For actuator-treated conditions, the relationship between treatment (saline vs. actuator) and the number of rats entered the Novel Arm first was examined by 2-by-2 chi-square test. For sham rats: SAL vs. CLZ, χ 2 (1, n = 16) = 1.07, p = 0.30; SAL vs. CNO, χ 2 (1, n = 16) = 1.07, p = 0.30. For unilateral DREADD rats: SAL vs. CLZ, χ 2 (1, n = 26) = 2.23, p = 0.14; SAL vs. CNO, χ 2 (1, n = 26) = 0.38, p = 0.54. For bilateral DREADD rats: SAL vs. CLZ, χ 2 (1, n = 30) = 6.14, p = 0.013; SAL vs. CNO, χ 2 (1, n = 30) = 6.14, p = 0.013. (C) Analysis of percentage of time spent in the Novel Arm. The red dashed line at 33.3% indicates the time spent in the Novel Arm by chance (three arms in total). For saline-treated conditions, data was compared with 33.3% by onesample t test. Sham rats, p = 0.036; unilateral DREADD rats, p = 0.078; bilateral DREADD rats, p = 0.0069. In each rat group, data of actuator-treated conditions were compared with data of salinetreated condition through paired t tests. Sham rats: SAL vs. CLZ, p = 0.41; SAL vs. CNO, p = 0.90. Unilateral DREADD rats: SAL vs. CLZ, p = 0.13; SAL vs. CNO, p = 0.16. Bilateral DREADD rats: SAL vs. CLZ, p = 0.0021; SAL vs. CNO, p = 0.0039; n.s. = not significant; *p &lt; 0.05; **p &lt; .01.</figDesc><graphic coords="12,213.00,86.68,348.00,428.52" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6" coords="13,36.00,508.64,539.95,8.81;13,36.00,520.24,539.95,7.73;13,36.00,531.24,540.03,7.73;13,36.00,541.44,416.04,8.97;13,452.07,539.71,7.74,5.98;13,459.84,542.23,116.14,7.73;13,36.00,553.23,246.09,7.73;13,282.10,550.71,15.22,5.98;13,297.30,553.23,2.42,7.73;13,114.01,86.68,384.00,409.56"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Behavior-RSFC correlations. Actuator-induced changes in percentage of time spent in the Novel Arm in Y-maze tests were correlated to the same actuator-induced RSFC changes for individual connections across animals within the same group. Matrices on the left show these correlations for all connections in the whole-brain network. Scatter plots on the right show the correlation of the z-transformed behavior-RSFC correlation matrices between CLZ-and CNO-treated conditions. Sham rats: r = -0.13, p = 6.19 × 10 -9 . Unilateral DREADD rats: r = 0.02, p = 0.46. Bilateral DREADD rats: r = 0.65, p = 1.38 × 10 -235 .</figDesc><graphic coords="13,114.01,86.68,384.00,409.56" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7" coords="14,36.00,551.10,539.97,8.81;14,36.00,562.70,540.00,7.73;14,36.00,573.70,539.95,7.73;14,36.00,584.70,539.92,7.73;14,36.00,595.75,539.92,7.73;14,36.00,606.75,539.93,7.73;14,36.00,617.75,539.93,7.73;14,36.00,628.75,539.93,7.73;14,36.00,639.74,539.97,7.73;14,36.00,650.74,539.98,7.73;14,36.00,661.74,539.97,7.73;14,36.00,672.74,539.96,7.73;14,36.00,683.74,539.95,7.73;14,36.00,694.74,539.97,7.73;14,36.00,705.73,539.98,7.73;14,36.00,716.73,134.42,7.73;14,114.01,251.83,384.00,286.92"><head>Figure 6 .</head><label>6</label><figDesc>Figure 6. A brain network model to interpret DREADD-induced memory performance change. (A) Memory-related RSFC organized by constituent brain regions. Connections showing significant behavior-RSFC correlations in both CLZ-and CNO-treated conditions ( p &lt; 0.05 for each condition, joint probability &lt; 0.0025) in the bilateral DREADD group are plotted in the circle graph. Circular dots and curved lines represent brain regions and the connections between them, respectively. The line thickness reflects the strength of behavior-RSFC correlation, which was calculated by pooling data from both actuator-treated conditions. Red and blue lines indicate positive and negative correlations, respectively. Abbreviations: dHPinj, dHP injection site; CA1d, CA1 dorsal; DGv, dentate gyrus ventral; PRE, presubiculum; PAR, parasubiculum; SUB, subiculum; AD, anterior dorsal thalamic nucleus; AV, anterior ventral thalamic nucleus; LAT, lateral thalamic area; MD, medial dorsal thalamus; MID, midline thalamic nuclei; RT, reticular thalamic nucleus; HAB, habenula; PH, posterior hypothalamic nucleus; MAM, mammillary complex; PIT, pituitary; LSC, lateral septum complex; FS, fundus of the striatum; GP, globus pallidus; BST, stria terminalis; ACA, anterior cingulate cortex; RSP, retrosplenium complex; TEV, ventral temporal association areas; OLF, olfactory bulb; TT, taenia tecta; ILA, infralimbic area; PIR, piriform area; MOP, primary motor cortex; MOS, secondary motor cortex; SSP, primary somatosensory cortex; VIS, visual cortex; SN, substantia nigra; PAG, periaqueductal gray; VTA, ventral tegmental area; SC, superior colliculus; MRN, mesencephalic reticular nucleus. (B) Memory-related RSFC organized by conglomerated brain systems. RSFC between brain regions shown in panel A were grouped and summed according to the brain systems they belong to. The line thickness indicates the number of connections between the two systems that are involved in memory loss, and positive (upper panel) and negative (lower panel) behavior-RSFC correlations are plotted separately in the sagittal view of the glass brain.</figDesc><graphic coords="14,114.01,251.83,384.00,286.92" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,36.00,754.51,100.18,10.00"><p>Network Neuroscience</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><head coords="18,198.03,397.38,116.80,8.46">FUNDING INFORMATION</head><p coords="18,198.03,417.35,377.96,8.16;18,198.03,430.33,193.31,8.16;18,198.03,417.35,298.20,8.16;18,272.17,430.33,119.17,8.16"><rs type="person">Nanyin Zhang</rs>, <rs type="funder">National Institute of Neurological Disorders and Stroke</rs> (<ref type="url" target="http://dx.doi.org/10.13039/100000065">https://dx.doi.org/10  .13039/100000065</ref>), Award ID: <rs type="grantNumber">R01NS085200</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_N29AyuB">
+					<idno type="grant-number">10 .13039/100000065</idno>
+				</org>
+				<org type="funding" xml:id="_FpcarB2">
+					<idno type="grant-number">R01NS085200</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,92.36,564.91,53.65,5.94;1,26.02,572.45,113.55,5.94;1,26.02,579.93,16.31,5.94">The authors have declared that no competing interests exist.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="18,198.03,312.40,123.52,8.46;18,198.03,331.52,377.96,9.47;18,198.03,344.51,377.94,9.47;18,198.03,357.49,377.97,9.47;18,198.03,370.47,354.20,9.47">AUTHOR CONTRIBUTIONS Xu Han: Formal analysis; Methodology; Visualization; Writingoriginal draft. Samuel R. Cramer: Investigation; Methodology; Resources; Writingreview &amp; editing. Dennis C. Y. Chan: Investigation; Resources; Writingreview &amp; editing. Nanyin Zhang: Conceptualization; Funding acquisition; Investigation; Supervision; Validation; Writingreview &amp; editing.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="18,198.03,266.36,134.95,8.46">SUPPORTING INFORMATION</head><p coords="18,198.03,286.33,370.55,8.16;18,198.03,286.33,212.52,8.16;18,564.40,286.33,4.18,8.16">Supporting information for this article is available at <ref type="url" target="https://doi.org/10.1162/netn_a_00401">https://doi.org/10.1162/netn_a_00401</ref>.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Time to retire the serial Papez circuit: Implications for space, memory, and attention</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Aggleton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J D</forename><surname>Nelson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>O'mara</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2022.104813</idno>
+		<ptr target="https://doi.org/10.1016/j.neubiorev.2022.104813" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">140</biblScope>
+			<biblScope unit="page">35940310</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Hippocampal-anterior thalamic pathways for memory: Uncovering a network of direct and indirect actions</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Aggleton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>O'mara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Vann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">F</forename><surname>Wright</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tsanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Erichsen</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1460-9568.2010.07251.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1460-9568.2010.07251.x" />
+	</analytic>
+	<monogr>
+		<title level="j">European Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">20550571</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Thalamic pathology and memory loss in early Alzheimer&apos;s disease: Moving the focus from the medial temporal lobe to Papez circuit</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Aggleton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pralus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J D</forename><surname>Nelson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hornberger</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/aww083</idno>
+		<ptr target="https://doi.org/10.1093/brain/aww083" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">139</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page">27190025</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The dentate gyrus: Fundamental neuroanatomical organization (dentate gyrus for dummies)</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">E</forename><surname>Scharfman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lavenex</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0079-6123(07)63001-5</idno>
+		<ptr target="https://doi.org/10.1016/S0079-6123(07)63001-5" />
+	</analytic>
+	<monogr>
+		<title level="s">Progress in Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">163</biblScope>
+			<biblScope unit="page" from="3" to="790" />
+			<date type="published" when="2007">2007</date>
+			<publisher>Elsevier</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Evolving the lock to fit the key to create a family of G protein-coupled receptors potently activated by an inert ligand</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">N</forename><surname>Armbruster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Pausch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Herlitze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Roth</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0700293104</idno>
+		<ptr target="https://doi.org/10.1073/pnas.0700293104" />
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">17360345</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Symmetric diffeomorphic image registration with cross-correlation: Evaluating automated labeling of elderly and neurodegenerative brain</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Avants</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Epstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Grossman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gee</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.media.2007.06.004</idno>
+		<ptr target="https://doi.org/10.1016/j.media.2007.06.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Medical Image Analysis</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">17659998</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Connecting the dots between cell populations, whole-brain activity, and behavior</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">N</forename><surname>Beloate</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1117/1.NPh.9.3.032208</idno>
+		<ptr target="https://doi.org/10.1117/1.NPh.9.3.032208" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurophotonics</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">35350137</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">fMRI Activation in a visual-perception task: Network of areas detected using the general linear model and independent components analysis</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">D</forename><surname>Calhoun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Adali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">B</forename><surname>Mcginty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Pekar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Watson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Pearlson</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nimg.2001.0921</idno>
+		<ptr target="https://doi.org/10.1006/nimg.2001.0921" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page">11697939</biblScope>
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Chronic stress impairs rat spatial memory on the Y maze, and this effect is blocked by tianeptine pretreatment</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Conrad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A M</forename><surname>Galea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Kuroda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Mcewen</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0735-7044.110.6.1321</idno>
+		<ptr target="https://doi.org/10.1037/0735-7044.110.6.1321" />
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page">8986335</biblScope>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Thalamic amnesia after infarct</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Danet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Barbeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Eustache</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Planton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Raposo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Sibon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-F</forename><surname>Albucher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bonneville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Peran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Pariente</surname></persName>
+		</author>
+		<idno type="DOI">10.1212/WNL.0000000000002226</idno>
+		<ptr target="https://doi.org/10.1212/WNL.0000000000002226" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurology</title>
+		<imprint>
+			<biblScope unit="volume">85</biblScope>
+			<biblScope unit="issue">24</biblScope>
+			<biblScope unit="page">26567269</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Distinct contribution of adult-born hippocampal granule cells to context encoding</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">B</forename><surname>Danielson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kaifosh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Zaremba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lovett-Barron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Tsai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Denny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Balough</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Goldberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Losonczy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Kheirbek</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2016.02.019</idno>
+		<ptr target="https://doi.org/10.1016/j.neuron.2016.02.019" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">26971949</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">LSD degrades hippocampal spatial representations and suppresses hippocampal-visual cortical interactions</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Domenico</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Haggerty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Mou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ji</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.celrep.2021.109714</idno>
+		<ptr target="https://doi.org/10.1016/j.celrep.2021.109714" />
+	</analytic>
+	<monogr>
+		<title level="j">Cell Reports</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page">34525364</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Mapping stress networks using functional magnetic resonance imaging in awake animals</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dopfel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ynstr.2018.06.002</idno>
+		<idno>06.002</idno>
+		<ptr target="https://doi.org/10.1016/j.ynstr" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiology of Stress</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">30450389</biblScope>
+			<date type="published" when="2018">2018. 2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">The role of medial prefrontal cortex in memory and decision making</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Euston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Gruber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2012.12.002</idno>
+		<ptr target="https://doi.org/10.1016/j.neuron.2012.12.002" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page">23259943</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Validation of DREADD agonists and administration route in a murine model of sleep enhancement</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Ferrari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">E</forename><surname>Ogbeide-Latario</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Gompf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Anaclet</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jneumeth.2022.109679</idno>
+		<ptr target="https://doi.org/10.1016/j.jneumeth.2022.109679" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience Methods</title>
+		<imprint>
+			<biblScope unit="volume">380</biblScope>
+			<biblScope unit="page">35914577</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">From hippocampus to whole-brain: The role of integrative processing in episodic memory retrieval</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Geib</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Stanley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Dennis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Woldorff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cabeza</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hbm.23518</idno>
+		<ptr target="https://doi.org/10.1002/hbm.23518" />
+	</analytic>
+	<monogr>
+		<title level="j">Human Brain Mapping</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">28112460</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Chemogenetics revealed: DREADD occupancy and activation via converted clozapine</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Gomez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bonaventura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Lesniak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Mathews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sysa-Shah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Rodriguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Ellis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Richie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">K</forename><surname>Harvey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">F</forename><surname>Dannals</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Pomper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bonci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Michaelides</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.aan2475</idno>
+		<ptr target="https://doi.org/10.1126/science.aan2475" />
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">357</biblScope>
+			<biblScope unit="issue">6350</biblScope>
+			<biblScope unit="page">28774929</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Parallel emergence of stable and dynamic memory engrams in the hippocampus</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hainmueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bartos</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41586-018-0191-2</idno>
+		<ptr target="https://doi.org/10.1038/s41586-018-0191-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">558</biblScope>
+			<biblScope unit="issue">7709</biblScope>
+			<biblScope unit="page">29875406</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Dentate gyrus circuits for encoding, retrieval and discrimination of episodic memories</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hainmueller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bartos</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41583-019-0260-z</idno>
+		<ptr target="https://doi.org/10.1038/s41583-019-0260-z" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Reviews Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">32042144</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Deriving causal relationships in resting-state functional connectivity using SSFO-based optogenetic fMRI</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Cramer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2552/ac9d66</idno>
+		<ptr target="https://doi.org/10.1088/1741-2552/ac9d66" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neural Engineering</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page">36301683</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Linking pattern completion in the hippocampus to predictive coding in visual cortex</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Hindy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">Y</forename><surname>Ng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">B</forename><surname>Turk-Browne</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.4284</idno>
+		<ptr target="https://doi.org/10.1038/nn.4284" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page">27065363</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Pharmacokinetic and pharmacodynamic actions of clozapine-N-oxide, clozapine, and compound 21 in DREADD-based chemogenetics in mice</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jendryka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Palchaudhuri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Ursu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Van Der Veen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Liss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kätzel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Nissen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Pekcec</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-019-41088-2</idno>
+		<ptr target="https://doi.org/10.1038/s41598-019-41088-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientific Reports</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">30872749</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Cingulate cortex projections to the parahippocampal region and hippocampal formation in the rat</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">F</forename><surname>Jones</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20330</idno>
+		<ptr target="https://doi.org/10.1002/hipo.20330" />
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page">17598159</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Ganglioside GQ1b improves spatial learning and memory of rats as measured by the Y-maze and the Morris water maze tests</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">R</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">G</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Kim</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neulet.2008.05.020</idno>
+		<ptr target="https://doi.org/10.1016/j.neulet.2008.05.020" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience Letters</title>
+		<imprint>
+			<biblScope unit="volume">439</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">18514410</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The ventral visual pathway: An expanded neural framework for the processing of object quality</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Kravitz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Saleem</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">I</forename><surname>Baker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Ungerleider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mishkin</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tics.2012.10.011</idno>
+		<ptr target="https://doi.org/10.1016/j.tics.2012.10.011" />
+	</analytic>
+	<monogr>
+		<title level="j">Trends in Cognitive Sciences</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">23265839</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Resting brain dynamics at different timescales capture distinct aspects of human behavior</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Liégeois</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Orban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Van De Ville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Sabuncu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">T</forename><surname>Yeo</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-019-10317-7</idno>
+		<ptr target="https://doi.org/10.1038/s41467-019-10317-7" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Communications</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">31127095</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Optogenetic stimulation of a hippocampal engram activates fear memory recall</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Puryear</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Govindarajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Deisseroth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature11028</idno>
+		<ptr target="https://doi.org/10.1038/nature11028" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">484</biblScope>
+			<biblScope unit="issue">7394</biblScope>
+			<biblScope unit="page">22441246</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">An open database of resting-state fMRI in awake rats</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Perez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dopfel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cramer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2020.117094</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2020.117094" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">220</biblScope>
+			<biblScope unit="page">32610063</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The intralaminar thalamic nuclei contribute to remote spatial memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Lopez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wolff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lecourtier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Cosquer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bontempi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dalrymple-Alford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-C</forename><surname>Cassel</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.5576-08.2009</idno>
+		<ptr target="https://doi.org/10.1523/JNEUROSCI.5576-08" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page">19279267</biblScope>
+			<date type="published" when="2009">2009. 2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<monogr>
+		<title level="m" type="main">Temporal transitions of spontaneous brain activity</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.7554/eLife.33562</idno>
+		<ptr target="https://doi.org/10.7554/eLife.33562" />
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page">29517975</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">The DREADD agonist clozapine N-oxide (CNO) is reverse-metabolized to clozapine and produces clozapine-like interoceptive stimulus effects in rats and mice</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Manvich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Webster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Foster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Farrell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Ritchie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Weinshenker</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-018-22116-z</idno>
+		<ptr target="https://doi.org/10.1038/s41598-018-22116-z" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientific Reports</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">29497149</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Off-target effects of clozapine-N-oxide on the chemosensory reflex are masked by high stress levels</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">K</forename><surname>Martinez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Saldana-Morales</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Costa-Mattioli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Ray</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fphys.2019.00521</idno>
+		<ptr target="https://doi.org/10.3389/fphys.2019.00521" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Physiology</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">31178741</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">The anterior thalamic nuclei and nucleus reuniens: So similar but so different</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Mathiasen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>O'mara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Aggleton</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2020.10.006</idno>
+		<ptr target="https://doi.org/10.1016/j.neubiorev.2020.10.006" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="page">33069688</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Afferent projections to nucleus reuniens of the thalamus</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Mckenna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">P</forename><surname>Vertes</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cne.20342</idno>
+		<ptr target="https://doi.org/10.1002/cne.20342" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Comparative Neurology</title>
+		<imprint>
+			<biblScope unit="volume">480</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">15514932</biblScope>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Visual perception and memory: A new view of medial temporal lobe function in primates and rodents</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Bussey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Saksida</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev.neuro.29.051605.113046</idno>
+		<ptr target="https://doi.org/10.1146/annurev.neuro.29.051605.113046" />
+	</analytic>
+	<monogr>
+		<title level="j">Annual Review of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">17417938</biblScope>
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Deschloroclozapine, a potent and selective chemogenetic actuator enables rapid neuronal and behavioral modulations in mice and monkeys</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nagai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Miyakawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Takuwa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Oyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Ji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X.-P</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Slocum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Diberto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xiong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Urushihata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Hirabayashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fujimoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>English</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Inoue</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kumata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Minamimoto</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41593-020-0661-3</idno>
+		<ptr target="https://doi.org/10.1038/s41593-020-0661-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">32632286</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Behavioral and slice electrophysiological assessment of DREADD ligand, deschloroclozapine (DCZ) in rats</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">B</forename><surname>Nentwig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Obray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Vaughan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Chandler</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-022-10668-0</idno>
+		<idno>41598-022 -10668-0</idno>
+		<ptr target="https://doi.org/10.1038/s" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientific Reports</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">35449195</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">The development of brain network hubs</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Oldham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Fornito</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.dcn.2018.12.005</idno>
+		<ptr target="https://doi.org/10.1016/j.dcn.2018.12.005" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Cognitive Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page">30579789</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Hippocampal efferents to retrosplenial cortex and lateral septum are required for memory acquisition</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Opalka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">V</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.051797.120</idno>
+		<ptr target="https://doi.org/10.1101/lm.051797.120" />
+	</analytic>
+	<monogr>
+		<title level="j">Learning &amp; Memory</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">32669386</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Neuronal allocation to a hippocampal engram</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Kramer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Mercaldo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Rashid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Insel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Josselyn</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/npp.2016.73</idno>
+		<ptr target="https://doi.org/10.1038/npp.2016.73" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page">27187069</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Considering the evidence for anterior and laterodorsal thalamic nuclei as higher order relays to cortex</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A L</forename><surname>Perry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Mitchell</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnmol.2019.00167</idno>
+		<ptr target="https://doi.org/10.3389/fnmol.2019.00167" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Molecular Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">31333412</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Methods to detect, characterize, and remove motion artifact in resting state fMRI</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Power</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mitra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">O</forename><surname>Laumann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">Z</forename><surname>Snyder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Schlaggar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Petersen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroimage.2013.08.048</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroimage.2013.08.048" />
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page">23994314</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Projections from neocortex mediate top-down control of memory retrieval</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Rajasethupathy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sankaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Marshel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ferenczi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Berndt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ramakrishnan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jaffe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Liston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Deisseroth</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature15389</idno>
+		<ptr target="https://doi.org/10.1038/nature15389" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">526</biblScope>
+			<biblScope unit="issue">7575</biblScope>
+			<biblScope unit="page">26436451</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Development of adult-generated cell connectivity with excitatory and inhibitory cell populations in the hippocampus</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Restivo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Niibori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Mercaldo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Josselyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.3238-14.2015</idno>
+		<ptr target="https://doi.org/10.1523/JNEUROSCI.3238-14.2015" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">29</biblScope>
+			<biblScope unit="page">26203153</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">A cortical-hippocampal-cortical loop of information processing during memory consolidation</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>R O T H S C H I L D</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Frank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1038/nn.4457</idno>
+		<ptr target="https://doi.org/10.1038/nn.4457" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">27941790</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Input and output stations of the entorhinal cortex: Superficial vs. deep layers or lateral vs. medial divisions?</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V</forename><surname>Sewards</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Sewards</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0165-0173(03)00175-9</idno>
+		<ptr target="https://doi.org/10.1016/S0165-0173(03)00175-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Research Reviews</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">12791442</biblScope>
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Deschloroclozapine exhibits an exquisite agonistic effect at lower concentration compared to clozapine-N-oxide in hM3Dq expressing chemogenetically modified rats</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shimizu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yoshimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Baba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ikeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nonaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Maruyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Onaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ueta</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnins.2023.1301515</idno>
+		<ptr target="https://doi.org/10.3389/fnins.2023.1301515" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page">38099201</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Representation of contralateral visual space in the human hippocampus</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Silson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zeidman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Knapen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">I</forename><surname>Baker</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1990-20.2020</idno>
+		<ptr target="https://doi.org/10.1523/JNEUROSCI.1990-20.2020" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page">33500275</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<monogr>
+		<title level="m" type="main">Brain maps: Structure of the rat brain</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Swanson</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<publisher>Gulf Professional Publishing</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">The role of the anterior nuclei of the thalamus in human memory processing</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Sweeney-Reed</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Buentjen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Voges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Schmitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zaehle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W Y</forename><surname>Kam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kaufmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H.-J</forename><surname>Heinze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hinrichs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Knight</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Rugg</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2021.02.046</idno>
+		<ptr target="https://doi.org/10.1016/j.neubiorev.2021.02.046" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">126</biblScope>
+			<biblScope unit="page">33737103</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Effects of heartbeat and respiration on macaque fMRI: Implications for functional connectivity</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Teichert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Grinband</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hirsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">P</forename><surname>Ferrera</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2009.11.026</idno>
+		<ptr target="https://doi.org/10.1016/j.neuropsychologia.2009.11.026" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="1886" to="1894" />
+			<date type="published" when="2010">2010. 19969009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Suppressing anterior cingulate cortex modulates default mode network and behavior in awake rats</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Tu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dopfel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/cercor/bhaa227</idno>
+		<ptr target="https://doi.org/10.1093/cercor/bhaa227" />
+	</analytic>
+	<monogr>
+		<title level="j">Cerebral Cortex</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">32820327</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Gudden&apos;s ventral tegmental nucleus is vital for memory: Re-evaluating diencephalic inputs for amnesia</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Vann</surname></persName>
+		</author>
+		<idno type="DOI">10.1093/brain/awp175</idno>
+		<ptr target="https://doi.org/10.1093/brain/awp175" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">19602577</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Olfactory perceptual learning: The critical role of memory in odor discrimination</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Stevenson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0149-7634(03)00050-2</idno>
+		<ptr target="https://doi.org/10.1016/S0149-7634(03)00050-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">12946684</biblScope>
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Architecture of the entorhinal cortex: A review of entorhinal anatomy in rodents with some comparative notes</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Witter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Doan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Jacobsen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Nilssen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ohara</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnsys.2017.00046</idno>
+		<ptr target="https://doi.org/10.3389/fnsys.2017.00046" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Systems Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">28701931</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Predicting learning plateau of working memory from whole-brain intrinsic network connectivity patterns</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yamashita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kawato</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Imamizu</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep07622</idno>
+		<ptr target="https://doi.org/10.1038/srep07622" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientific Reports</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">25557398</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Qiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ye</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">J</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Duan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Tong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Liang</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41467-023-37352-9</idno>
+		<ptr target="https://doi.org/10.1038/s41467-023-37352-9" />
+	</analytic>
+	<monogr>
+		<title level="m">Sleep fMRI with simultaneous electrophysiology at 9.4 T in male mice</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">36964161</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">An improved approach to detection of amplitude of low-frequency fluctuation (ALFF) for resting-state fMRI: Fractional ALFF</title>
+		<author>
+			<persName><forename type="first">Q.-H</forename><surname>Zou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C.-Z</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X.-N</forename><surname>Zuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X.-Y</forename><surname>Long</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q.-J</forename><surname>Cao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-F</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y.-F</forename><surname>Zang</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jneumeth.2008.04.012</idno>
+		<ptr target="https://doi.org/10.1016/j.jneumeth.2008.04.012" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Neuroscience Methods</title>
+		<imprint>
+			<biblScope unit="volume">172</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">18501969</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

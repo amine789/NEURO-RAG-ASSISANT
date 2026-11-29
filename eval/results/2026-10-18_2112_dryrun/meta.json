@@ -1,0 +1,9 @@
+{
+  "system": "baseline (retrieve -> generate)",
+  "system_model": "claude-haiku-5-5",
+  "judge_model": "claude-haiku-5-5",
+  "index": "hippocampus-v1",
+  "started": "2026-10-18T21:12:57",
+  "repeats": 1,
+  "workers": 4
+}

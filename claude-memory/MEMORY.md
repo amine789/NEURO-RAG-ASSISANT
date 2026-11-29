@@ -1,0 +1,13 @@
+- [User writes the code](feedback-user-writes-code.md) — review/explain by default; edit only on explicit "fix X"
+- [No TDD, no OpenSpec](project-openspec-workflow.md) — user rejected both; keep the process plain
+- [v3 restart, step by step](project-v2-restart.md) — v3 restarts specs + code (user writes code); v2 = finished second pass; docs layout ROADMAP + specs/<module>/{spec,validation}.md
+- [User runs code](feedback-user-runs-code.md) — write code + tests, give commands; never run builds/tests/evals myself
+- [Specs leave no interpolation room](feedback-spec-no-interpolation.md) — "How it is built" section with steps + worked examples; unspecified choices marked "to confirm"
+- [Short ADHD-style replies](feedback-adhd-replies.md) — answer first, ≤ ~8 short lines, no long walkthroughs; offer depth in one line
+- [Next project after Neuro-RAG](project-next-after-neuro-rag.md) — contract-review agent on self-hosted vLLM, with Docker + deployment; start after Neuro-RAG ships
+- [LLM: LangChain + Haiku 4.5](project-llm-langchain-haiku45.md) — every v3 LLM call via ChatAnthropic on claude-haiku-4-5; no effort setting
+- [Basic, not production](feedback-basic-not-production.md) — keep designs simple; no async/production machinery reshaping validated rows
+- [Document ops commands in the PDF](feedback-document-commands-pdf.md) — every deploy/CI/redeploy command goes into docs/deploy-commands-explained.pdf unasked
+- [Detailed docstrings](feedback-detailed-docstrings.md) — docstrings spell out calls, params, return shape with example, edge cases, errors; no one-liners
+- [Report everything](feedback-report-everything.md) — every result into validation.md, failures and slow latency included
+- [Update the decisions PDF unasked](feedback-update-decisions-pdf.md) — every decision/result also goes into docs/architecture-decisions.pdf in the same turn (local only)

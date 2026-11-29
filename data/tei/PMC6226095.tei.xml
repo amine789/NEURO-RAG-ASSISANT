@@ -1,0 +1,1410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">m 6 A facilitates hippocampus-dependent learning and memory through Ythdf1</title>
+				<funder ref="#_yhFcQ9c #_hxnHwUx #_4sSZquk #_6pBFvgs #_M7Z3kgZ">
+					<orgName type="full">National Institute of Health</orgName>
+				</funder>
+				<funder ref="#_PACMdws">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Startup Foundation of ShanghaiTech University</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Dr. Miriam and Sheldon G. Adelson Medical Research Foundation</orgName>
+					<orgName type="abbreviated">AMRF</orgName>
+				</funder>
+				<funder ref="#_ePdrUCc">
+					<orgName type="full">Zhejiang Public Welfare Technology Application Research Project</orgName>
+				</funder>
+				<funder ref="#_xwwENFr #_k5XGQK3 #_P9ewTx8">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+				<funder ref="#_AMmhwmR">
+					<orgName type="full">National Key R&amp;D Program of China</orgName>
+				</funder>
+				<funder>
+					<orgName type="full">Shanghai Rising-Star Program</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2019-04-30">2019 April 30</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Hailing</forename><surname>Shi</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Chemistry</orgName>
+								<orgName type="department" key="dep2">Department of Biochemistry and Molecular Biology</orgName>
+								<orgName type="department" key="dep3">Institute for Biophysical Dynamics</orgName>
+								<orgName type="institution">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>Illinois</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Howard Hughes Medical Institute</orgName>
+								<orgName type="institution" key="instit2">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>Illinois</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xuliang</forename><surname>Zhang #</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Laboratory Animal Center</orgName>
+								<orgName type="institution">Zhejiang University</orgName>
+								<address>
+									<postCode>310058</postCode>
+									<settlement>Hangzhou</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yi-Lan</forename><surname>Weng</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Neuroscience and Mahoney Institute for Neurosciences</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zongyang</forename><surname>Lu</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yajing</forename><surname>Liu</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhike</forename><surname>Lu</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Chemistry</orgName>
+								<orgName type="department" key="dep2">Department of Biochemistry and Molecular Biology</orgName>
+								<orgName type="department" key="dep3">Institute for Biophysical Dynamics</orgName>
+								<orgName type="institution">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>Illinois</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Howard Hughes Medical Institute</orgName>
+								<orgName type="institution" key="instit2">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>Illinois</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jianan</forename><surname>Li</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Piliang</forename><surname>Hao</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yu</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Feng</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Neuroscience and Mahoney Institute for Neurosciences</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">You</forename><surname>Wu</surname></persName>
+							<affiliation key="aff5">
+								<orgName type="department">School of Life Sciences and Technology</orgName>
+								<orgName type="institution">Tongji University</orgName>
+								<address>
+									<postCode>200092</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Jary</forename><forename type="middle">Y</forename><surname>Delgado</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Neurobiology</orgName>
+								<orgName type="institution">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>IL</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yijing</forename><surname>Su</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Neuroscience and Mahoney Institute for Neurosciences</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Meera</forename><forename type="middle">J</forename><surname>Patel</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Neurobiology</orgName>
+								<orgName type="institution">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>IL</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xiaohua</forename><surname>Cao</surname></persName>
+							<affiliation key="aff7">
+								<orgName type="department" key="dep1">Key Laboratory of Brain Functional Genomics</orgName>
+								<orgName type="department" key="dep2">Ministry of Education</orgName>
+								<orgName type="department" key="dep3">Shanghai Key Laboratory of Brain Functional Genomics</orgName>
+								<orgName type="department" key="dep4">School of Life Sciences</orgName>
+								<orgName type="institution">East China Normal University</orgName>
+								<address>
+									<postCode>200062</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Bin</forename><surname>Shen</surname></persName>
+							<affiliation key="aff8">
+								<orgName type="department">Department of Histology and Embryology</orgName>
+								<orgName type="laboratory">State Key Laboratory of Reproductive Medicine</orgName>
+								<orgName type="institution">Nanjing Medical University</orgName>
+								<address>
+									<postCode>211166</postCode>
+									<settlement>Nanjing</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xingxu</forename><surname>Huang</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Guo-Li</forename><surname>Ming</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Neuroscience and Mahoney Institute for Neurosciences</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff9">
+								<orgName type="department" key="dep1">Department of Psychiatry</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff10">
+								<orgName type="department" key="dep1">Department of Cell and Developmental Biology</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff11">
+								<orgName type="department" key="dep1">Institute for Regenerative Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xiaoxi</forename><surname>Zhuang</surname></persName>
+							<affiliation key="aff6">
+								<orgName type="department">Department of Neurobiology</orgName>
+								<orgName type="institution">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>IL</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hongjun</forename><surname>Song</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Neuroscience and Mahoney Institute for Neurosciences</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff10">
+								<orgName type="department" key="dep1">Department of Cell and Developmental Biology</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff11">
+								<orgName type="department" key="dep1">Institute for Regenerative Medicine</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff12">
+								<orgName type="department" key="dep1">The Epigenetics Institute</orgName>
+								<orgName type="department" key="dep2">Perelman School of Medicine</orgName>
+								<orgName type="institution">University of Pennsylvania</orgName>
+								<address>
+									<postCode>19104</postCode>
+									<settlement>Philadelphia</settlement>
+									<region>PA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Chuan</forename><surname>He</surname></persName>
+							<email>chuanhe@uchicago.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Chemistry</orgName>
+								<orgName type="department" key="dep2">Department of Biochemistry and Molecular Biology</orgName>
+								<orgName type="department" key="dep3">Institute for Biophysical Dynamics</orgName>
+								<orgName type="institution">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>Illinois</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Howard Hughes Medical Institute</orgName>
+								<orgName type="institution" key="instit2">The University of Chicago</orgName>
+								<address>
+									<postCode>60637</postCode>
+									<settlement>Chicago</settlement>
+									<region>Illinois</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Tao</forename><surname>Zhou</surname></persName>
+							<email>zhoutao@shanghaitech.edu.cn</email>
+							<affiliation key="aff2">
+								<orgName type="department">School of Life Science and Technology</orgName>
+								<orgName type="institution">ShanghaiTech University</orgName>
+								<address>
+									<postCode>201210</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">m 6 A facilitates hippocampus-dependent learning and memory through Ythdf1</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2019-04-30">2019 April 30</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">81E86556701F26FE3B0F6B5A23E508CE</idno>
+					<idno type="DOI">10.1038/s41586-018-0666-1</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:41+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,90.00,525.64,425.16,7.20;1,90.00,534.64,140.74,7.20">Users may view, print, copy, and download text and data-mine the content in such documents, for the purposes of academic research, subject always to the full Conditions of use:</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="10" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="11" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="12" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="13" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="14" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="15" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="16" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="17" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="18" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="19" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="20" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="21" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="22" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="23" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="24" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="25" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="26" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="27" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="28" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="29" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="30" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="31" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="32" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="33" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="34" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="35" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="36" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="37" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,90.00,504.29,55.82,11.10">Main text:</head><p coords="2,150.00,526.08,338.29,9.00;2,492.29,526.08,23.05,9.00;2,150.00,540.08,179.86,9.00;2,333.86,540.08,182.03,9.00;2,150.00,554.08,32.21,9.00;2,202.21,554.08,185.33,9.00;2,391.54,554.08,106.85,9.00;2,150.00,568.08,201.14,9.00;2,377.14,568.08,12.78,9.00;2,393.92,568.08,85.77,9.00;2,150.00,582.08,125.81,9.00;2,279.81,582.08,236.56,9.00;2,150.00,596.08,18.61,9.00;2,172.61,596.08,81.39,9.00;2,258.00,596.08,258.33,9.00;2,150.00,610.08,245.46,9.00;2,403.46,610.08,76.67,9.00;2,484.13,610.08,7.22,9.00;2,150.00,624.08,363.20,9.00;2,150.00,638.08,210.26,9.00">The discovery of reversible RNA methylation and transcriptome-wide mapping of m <ref type="bibr" target="#b5">6</ref> A has sparked extensive research on functions of m <ref type="bibr" target="#b5">6</ref> A methylation in diverse biological processes recently <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref> , and several studies have demonstrated that m <ref type="bibr" target="#b5">6</ref> A governs mRNA stability during cell fate transition and animal development <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b11">[12]</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref> . m <ref type="bibr" target="#b5">6</ref> A also affects mRNA translation. In HeLa cells, an m <ref type="bibr" target="#b5">6</ref> A binding protein YTHDF1 facilitates translation initiation of m <ref type="bibr" target="#b5">6</ref> A-modified mRNAs <ref type="bibr" target="#b2">3</ref> ; while in MCF7 cells, the function of YTHDF1 on translation is more complex, with negative effects observed using reporters <ref type="bibr" target="#b19">20</ref> . Therefore, how m <ref type="bibr" target="#b5">6</ref> A modulates mRNA translation and to what extent this function impacts physiological events in intact biological systems, remain to be elucidated.</p><p coords="2,150.00,662.08,155.78,9.00;2,309.78,662.08,170.82,9.00;2,150.00,676.08,186.20,9.00;2,340.20,676.08,93.96,9.00;2,438.16,676.08,53.61,9.00;3,150.00,63.57,52.21,9.00;3,206.21,63.57,122.32,9.00;3,332.53,63.57,78.73,9.00;3,415.26,63.57,103.16,9.00;3,150.00,77.57,66.38,9.00;3,224.38,77.57,92.67,9.00;3,325.05,77.57,97.21,9.00;3,430.26,77.57,54.72,9.00;3,150.00,91.57,89.42,9.00;3,243.42,91.57,243.77,9.00;3,150.00,105.57,352.88,9.00;3,150.00,119.57,134.74,9.00;3,292.74,119.57,226.36,9.00;3,150.00,133.57,183.06,9.00;3,337.06,133.57,133.33,9.00">Previous studies have suggested that m <ref type="bibr" target="#b5">6</ref> A modulates neuronal functions, including dopaminergic signaling in the mouse midbrain <ref type="bibr" target="#b5">6</ref> , flight behavior in flies <ref type="bibr" target="#b6">7</ref> , mouse adult neurogenesis <ref type="bibr" target="#b7">8</ref> , and mouse axon regeneration <ref type="bibr" target="#b8">9</ref> . Upregulation of m <ref type="bibr" target="#b5">6</ref> A has been observed with brain maturation <ref type="bibr" target="#b18">19</ref> , behavioral experience <ref type="bibr" target="#b9">10</ref> , and memory formation <ref type="bibr" target="#b10">11</ref> , suggesting a correlation between m <ref type="bibr" target="#b5">6</ref> A accumulation and brain activity. Learning and memory are fundamental functions of brains, and long-term memory formation is believed to require activity-induced protein synthesis <ref type="bibr" target="#b20">21</ref> . We speculated whether learning and memory processes could be affected by translational effects of m <ref type="bibr" target="#b5">6</ref> A and its binding protein Ythdf1.</p><p coords="3,150.00,157.22,327.23,9.46;3,485.23,157.57,26.13,9.00;3,150.00,171.22,361.98,9.46;3,150.00,185.57,197.34,9.00;3,366.72,185.57,4.22,9.00;3,378.94,185.57,138.32,9.00;3,150.00,199.57,307.69,9.00;3,468.34,199.57,44.34,9.00;3,150.00,213.57,37.22,9.00;3,204.34,213.22,309.34,9.46;3,150.00,227.57,318.89,9.00;3,150.00,241.57,113.06,9.00;3,273.48,241.57,222.60,9.00;3,153.61,255.57,191.36,9.00;3,363.20,255.57,147.43,9.00;3,150.00,269.57,306.35,9.00;3,476.44,269.57,8.79,9.00">In the mouse brain, Ythdf1 mRNA is preferentially expressed in the hippocampus <ref type="bibr" target="#b21">22</ref> , a key region participating in spatial learning and memory. We constructed Ythdf1 CRISPR/Cas9 knockout mice (Ythdf1-KO) (Extended Data Fig. <ref type="figure" target="#fig_1">1a-d</ref>) <ref type="bibr" target="#b22">23</ref> , of which complete elimination of Ythdf1 protein was verified in the hippocampus and other brain regions (Fig. <ref type="figure" target="#fig_1">1a</ref>; Extended Data Fig. <ref type="figure" target="#fig_1">1e-f</ref>). Compared to wild-type (WT) control littermates, Ythdf1-KO mice develop normally before sacrifice (up to four months) of age and appear normal in gross hippocampal histology (Fig. <ref type="figure" target="#fig_1">1b</ref>), adult hippocampal neurogenesis (Extended Data Fig. <ref type="figure" target="#fig_2">2ab</ref>), and cortical morphology (Extended Data Fig. <ref type="figure" target="#fig_2">2c-d</ref>). Moreover, loss of Ythdf1 does not alter mouse motor abilities and general emotional states (Extended Data Fig. <ref type="figure" target="#fig_2">2e-m</ref>).</p><p coords="3,150.00,293.57,349.62,9.00;3,150.00,307.57,215.41,9.00;3,376.06,307.57,78.78,9.00;3,462.84,307.57,42.50,9.00;3,150.00,321.22,348.05,9.46;3,508.19,321.57,7.64,9.00;3,150.00,335.57,338.29,9.00;3,150.00,349.22,362.80,9.46;3,150.00,363.57,128.60,9.00;3,289.02,363.57,227.33,9.00;3,150.00,377.22,356.53,9.46;3,150.00,391.57,251.12,9.00;3,411.77,391.57,84.06,9.00;3,514.06,391.57,7.87,9.00;3,150.00,405.57,150.17,9.00">We first examined hippocampus-dependent spatial learning and memory of the mice by Morris water maze (MWM) tests (Extended Data Fig. <ref type="figure" target="#fig_3">3a</ref>; also see Methods) <ref type="bibr" target="#b23">24</ref> . In visible platform training, Ythdf1-KO mice performed as proficiently as WT control mice (Fig. <ref type="figure" target="#fig_1">1c</ref>), indicating normal visual functions and competent acquisition of procedural learning. However, in hidden platform training, Ythdf1-KO mice spent longer time navigating to the platform than control mice (Fig. <ref type="figure" target="#fig_1">1d</ref>), suggesting impaired spatial learning. In the probe test, Ythdf1-KO mice failed to remember previous platform location, spending similar time in each quadrant despite being normal in swimming activity (Fig. <ref type="figure" target="#fig_1">1e</ref>; Extended Data Fig. <ref type="figure" target="#fig_3">3b-c</ref>), suggesting defects in spatial memory.</p><p coords="3,150.00,429.57,340.60,9.00;3,150.00,443.57,304.57,9.00;3,465.59,443.57,38.14,9.00;3,150.00,457.57,363.56,9.00;3,150.00,471.57,137.20,9.00;3,295.20,471.57,213.48,9.00;3,150.00,485.57,310.79,9.00;3,470.93,485.57,42.07,9.00;3,150.00,499.22,348.55,9.46;3,150.00,513.57,308.75,9.00;3,468.66,513.57,43.97,9.00;3,150.00,527.57,37.22,9.00;3,196.80,527.57,311.05,9.00;3,150.00,541.22,347.18,9.46;3,150.00,555.57,55.00,9.00;3,216.02,555.57,84.25,9.00;3,310.69,555.57,195.20,9.00;3,150.00,569.57,339.77,9.00;3,150.00,583.57,57.22,9.00;3,218.24,583.57,84.25,9.00;3,312.90,583.57,206.13,9.00;3,150.00,597.22,315.25,9.46">To further confirm the importance of Ythdf1 in hippocampus-dependent learning and memory, we performed classical fear conditioning tests (Extended Data Fig. <ref type="figure" target="#fig_3">3d</ref>; also see Methods). Contextual fear memory is sensitive to hippocampal defects, while auditory fear memory depends on the amygdala <ref type="bibr" target="#b24">25</ref> . Electric shock intensity was titrated to establish fear conditioning protocols that did not saturate fear response (Extended Data Fig. <ref type="figure" target="#fig_3">3e</ref>). Under a moderate training protocol (0.5 mA, 2 s, 1 pair), Ythdf1-KO mice showed less freezing response during inter-trial intervals (ITI) but not when the tone sounded (Fig. <ref type="figure" target="#fig_1">1f</ref>; Extended Data Fig. <ref type="figure" target="#fig_3">3f</ref>), suggesting that contextual but not auditory learning was impaired. 24 hours after conditioning, Ythdf1-KO mice showed deficits in contextual but not auditory fear memory (Fig. <ref type="figure" target="#fig_1">1g</ref>; Extended Data Fig. <ref type="figure" target="#fig_3">3g</ref>). Consistently, under a weaker training protocol (0.5 mA, 1s, 1 pair), 2-hour contextual but not auditory fear memory of the mice was impaired (Fig. <ref type="figure" target="#fig_1">1h</ref>; Extended Data Fig. <ref type="figure" target="#fig_3">3h</ref>). Together, these data support that genetic deletion of Ythdf1 disrupts learning and memory formation in the mouse hippocampus.</p><p coords="3,150.00,621.57,356.76,9.00;3,150.00,635.57,353.29,9.00;3,150.00,649.22,348.91,9.46;3,150.00,663.57,338.78,9.00;3,150.00,677.57,258.03,9.00;3,426.26,677.57,84.93,9.00;4,150.00,63.22,356.86,9.46;4,150.00,77.57,114.98,9.00;4,283.21,77.57,224.87,9.00;4,150.00,91.22,335.87,9.46;4,150.00,105.57,162.19,9.00;4,330.42,105.57,7.87,9.00">We next used electrophysiological characterization to study how Ythdf1 depletion affects hippocampal synaptic functions. Basal synaptic properties of hippocampal CA1 neurons were examined by whole-cell patch-clamp (see Methods). In Ythdf1-KO CA1 neurons, spontaneous miniature excitatory postsynaptic currents (mEPSCs) were significantly decreased in amplitude and frequency, compared to control (Fig. <ref type="figure" target="#fig_2">2a-b</ref>). Paired-pulse ratios (PPRs) analyses also indicate reduced presynaptic release probability in Ythdf1-KO CA1 neurons (Extended Data Fig. <ref type="figure" target="#fig_4">4a-b</ref>), confirming the defects in basal synaptic transmission. Morphologically, Ythdf1-KO CA1 neurons have reduced dendritic spine density yet unaltered spine size (Extended Data Fig. <ref type="figure" target="#fig_4">4c-d</ref>).</p><p coords="4,150.00,129.57,369.62,9.00;4,150.00,143.57,359.80,9.00;4,150.00,157.57,368.56,9.00;4,150.00,171.22,327.67,9.46;4,150.00,185.57,242.03,9.00;4,410.26,185.57,84.54,9.00;4,150.00,199.22,285.99,9.46;4,446.27,199.57,66.10,9.00;4,150.00,213.57,320.79,9.00;4,150.00,227.22,367.02,9.46;4,150.00,241.57,19.17,9.00;4,186.29,241.57,333.40,9.00;4,150.00,255.57,330.88,9.00;4,150.00,269.57,263.31,9.00;4,432.70,269.57,84.21,9.00;4,157.63,283.57,361.03,9.00;4,150.00,297.57,106.10,9.00;4,265.68,297.57,251.41,9.00;4,150.00,311.57,355.53,9.00;4,150.00,325.57,166.94,9.00">Long-term potentiation (LTP) is a major cellular model for explaining learning and memory. To test whether Ythdf1 modulates long-term synaptic plasticity, we recorded LTP induced by high frequency stimulation (HFS) in the CA1 region of hippocampal slices. Compared to WT controls, Ythdf1-KO slices failed to generate normal levels of field excitatory postsynaptic potential (fEPSP) after 2 × HFS induction (Fig. <ref type="figure" target="#fig_2">2c-d</ref>). Initial potentiation following HFS was similar between control and Ythdf1-KO slices (Fig. <ref type="figure" target="#fig_2">2c</ref>); therefore, it is less likely that the decreased LTP was due only to impairments in basal synaptic transmission. Ythdf1-KO slices were also defective in late phase LTP (induced by 4 × HFS) (Fig. <ref type="figure" target="#fig_2">2e-f</ref>), a process requiring activity-induced synaptic protein synthesis. Indeed, depletion of Ythdf1 noticeably reduced the abundance of key proteins involved in LTP in the postsynaptic density (PSD) fraction of hippocampal neurons (Fig. <ref type="figure" target="#fig_2">2g-h</ref>; Extended Data Fig. <ref type="figure" target="#fig_4">4e</ref>), although such decreases were not observed for those proteins in the whole hippocampal tissue (Extended Data Fig. <ref type="figure" target="#fig_4">4f</ref>). Together, these results suggest that Ythdf1 depletion in mice impairs basal synaptic transmission and LTP in hippocampal neurons, contributing to the observed defects in learning and memory.</p><p coords="4,150.00,349.57,369.56,9.00;4,150.00,363.57,356.14,9.00;4,150.00,377.57,359.25,9.00;4,150.00,391.57,337.18,9.00;4,150.00,405.57,358.22,9.00;4,150.00,419.57,19.17,9.00;4,187.40,419.57,246.86,9.00;4,444.91,419.57,65.72,9.00;4,150.00,433.57,15.84,9.00;4,183.70,433.57,328.84,9.00;4,150.00,447.57,224.41,9.00;4,393.35,447.57,84.10,9.00;4,488.84,447.57,21.38,9.00;4,150.00,461.57,216.63,9.00;4,376.21,461.57,111.39,9.00;4,150.00,475.57,274.75,9.00;4,435.77,475.57,84.25,9.00;4,165.92,489.22,296.78,9.46;4,479.83,489.57,7.31,9.00">To confirm that the observed defects were derived from the loss of Ythdf1 specifically in the hippocampus, we investigated whether re-expressing Ythdf1 in the hippocampus of adult KO mice would be sufficient to rescue the phenotypes. We delivered the adeno-associated virus (AAV) expressing either Ythdf1 (AAV-Ythdf1) or a control fluorescent protein mCherry (AAV-control) specifically to the hippocampus by bilateral stereotactic injection (Fig. <ref type="figure" target="#fig_3">3a-b</ref>), resulting in selective re-expression in injected regions (Fig. <ref type="figure" target="#fig_3">3c</ref>; Extended Data Fig. <ref type="figure">5a-c</ref>). Hippocampal Ythdf1 re-expression in the KO mice substantially enhanced their learning and memory performances in MWM tests (Fig. <ref type="figure" target="#fig_3">3d-e</ref>; Extended Data Fig. <ref type="figure">5d</ref>) and rescued contextual fear memory to normal levels (Fig. <ref type="figure" target="#fig_3">3f</ref>), with no obvious effect on auditory fear memory, anxiety-like behavior, nor motor activity (Fig. <ref type="figure" target="#fig_3">3g</ref>; Extended Data Fig. <ref type="figure">5e-h</ref>); it also reversed hippocampal LTP deficiency in Ythdf1-KO mouse (Fig. <ref type="figure" target="#fig_3">3h-j</ref>).</p><p coords="4,150.00,513.57,337.49,9.00;4,150.00,527.22,328.90,9.46;4,150.00,541.22,368.25,9.46;4,150.00,555.57,80.82,9.00;4,249.05,555.57,234.30,9.00;4,150.00,569.57,310.49,9.00;4,477.61,569.57,36.09,9.00;4,150.00,583.57,363.47,9.00;4,150.00,597.57,15.84,9.00;4,182.97,597.22,311.66,9.46;4,505.64,597.57,4.26,9.00;4,150.00,611.57,361.91,9.00;4,150.00,625.57,353.73,9.00;4,150.00,639.57,80.82,9.00;4,248.31,639.57,244.28,9.00;4,150.00,653.22,357.98,9.46;4,150.00,665.60,292.41,10.97">To test whether acute loss of Ythdf1 in the hippocampus was sufficient to induce the phenotypes of Ythdf1-KO mice, we injected AAV expressing a short hairpin RNA specifically targeting Ythdf1 transcripts (AAV-RNAi) to the hippocampus of adult WT mice (Extended Data Fig. <ref type="figure">6a-b</ref>). In mice injected with AAV-RNAi, learning and memory performances in MWM tests were dramatically impaired (Extended Data Fig. <ref type="figure">6c-f</ref>), as was contextual fear memory but not emotional states nor auditory fear memory (Extended Data Fig. <ref type="figure">6g-i</ref>). Moreover, hippocampal-specific knockdown of Mettl3 (Extended Data Fig. <ref type="figure">7a</ref>) also phenocopied the effects of Ythdf1 depletion, leading to defects in spatial memory and contextual fear memory without affecting auditory fear memory nor locomotor activities (Extended Data Fig. <ref type="figure">7b-f</ref>). These knockdown results further support that the observed phenotypes in Ythdf1-KO mice come from direct depletion of Ythdf1 instead of potential developmental defects caused by lack of Ythdf1 and are m 6 A-dependent.</p><p coords="5,150.00,63.57,355.08,9.00;5,150.00,77.57,78.06,9.00;5,232.06,77.57,225.75,9.00;5,150.00,91.57,332.21,9.00;5,488.32,91.57,7.22,9.00;5,150.00,105.57,329.77,9.00;5,150.00,119.57,152.26,9.00;5,313.27,119.57,192.64,9.00;5,150.00,133.57,121.22,9.00;5,277.33,133.57,234.41,9.00;5,150.00,147.57,37.22,9.00;5,197.64,147.57,312.00,9.00;5,150.00,161.57,84.37,9.00;5,245.38,161.57,208.11,9.00;5,463.91,161.57,53.19,9.00;5,150.00,175.57,364.10,9.00;5,150.00,189.57,55.47,9.00;5,216.12,189.57,91.59,9.00;5,313.82,189.57,170.26,9.00;5,150.00,203.22,118.97,9.46">We next proceeded to investigate underlying molecular mechanisms. We mapped Ythdf1 binding sites and m <ref type="bibr" target="#b5">6</ref> A sites on hippocampal mRNAs using crosslinking-andimmunoprecipitation-based sequencing methods (CLIP-seq) (Supplementary Table <ref type="table">1</ref>). Biological triplicates of Ythdf1-CLIP-seq identified 3,552 common peaks as highconfidence peaks (Extended Data Fig. <ref type="figure">8a</ref>) on 1,042 transcripts (defined as "Ythdf1-CLIP targets"; Supplementary Table <ref type="table">2</ref>), with validated pull-down efficiency of Ythdf1(Extended Data Fig. <ref type="figure">8b</ref>). About two-thirds of the high-confidence Ythdf1-CLIP peaks are mapped to mature mRNAs (Fig. <ref type="figure" target="#fig_4">4a</ref>) and enriched near the stop codon and 3'UTR (Fig. <ref type="figure" target="#fig_4">4b</ref>). Functional annotation of Ythdf1-CLIP targets reveals substantial enrichment for synaptic transmission and LTP (Fig. <ref type="figure" target="#fig_4">4c</ref>; Supplementary Table <ref type="table">2</ref>), consistent with the neuronal phenotypes observed in Ythdf1-KO mice.</p><p coords="5,150.00,227.57,104.72,9.00;5,258.72,227.57,261.17,9.00;5,150.00,241.57,363.57,9.00;5,150.00,255.57,111.65,9.00;5,280.58,255.57,146.94,9.00;5,431.52,255.57,46.46,9.00;5,150.00,269.57,111.93,9.00;5,306.12,269.57,192.95,9.00;5,150.00,283.57,139.65,9.00;5,293.65,283.57,173.94,9.00;5,477.50,283.57,3.70,9.00;5,150.00,297.57,85.02,9.00;5,241.13,297.57,277.06,9.00;5,150.00,311.57,55.55,9.00;5,209.55,311.57,273.86,9.00;5,487.41,311.57,10.55,9.00;5,150.00,325.57,348.35,9.00;5,150.00,337.60,297.37,10.97;5,457.93,339.57,53.88,9.00;5,150.00,353.57,229.63,9.00;5,383.63,353.57,122.47,9.00;5,150.00,367.57,15.84,9.00;5,176.86,365.60,329.86,10.97;5,150.00,381.57,118.90,9.00;5,278.90,381.57,195.25,9.00;5,150.00,395.57,109.41,9.00;5,263.41,395.57,255.70,9.00;5,150.00,409.22,337.99,9.46;5,150.00,423.57,105.82,9.00;5,259.82,423.57,140.81,9.00;5,411.05,423.57,108.21,9.00;5,150.00,437.22,359.99,9.46;5,150.00,451.57,109.53,9.00;5,263.53,451.57,230.66,9.00;5,150.00,465.57,125.88,9.00;5,285.42,465.57,66.57,9.00;5,399.79,465.57,106.81,9.00;5,150.00,479.57,115.53,9.00;5,275.07,479.57,91.04,9.00;5,372.78,479.22,118.57,9.46;5,150.00,493.57,83.04,9.00;5,150.00,517.57,350.46,9.00;5,150.00,531.57,321.68,9.00;5,482.18,531.57,7.78,9.00;5,150.00,545.22,344.07,9.46;5,150.00,559.57,369.42,9.00;5,150.00,573.22,231.15,9.46;5,398.75,573.57,83.77,9.00;5,500.38,573.57,7.68,9.00">Biological triplicates of m <ref type="bibr" target="#b5">6</ref> A-CLIP-seq, using purified hippocampal poly(A)+ RNA, yielded ~11,000 common peaks with the GGACU consensus sequence and enrichment at CDS and 3'UTR (Extended Data Fig. <ref type="figure">8c-e</ref>) on 3,460 transcripts (defined as "m <ref type="bibr" target="#b5">6</ref> A-modified transcripts"; Supplementary Table 1, 3). Similarly, genes mediating neuronal biological processes are overrepresented in m <ref type="bibr" target="#b5">6</ref> A-modified transcripts (Extended Data Fig. <ref type="figure">8f</ref>; Supplementary Table <ref type="table">3</ref>). At the transcript level, Ythdf1-CLIP targets on average bear higher numbers of m <ref type="bibr" target="#b5">6</ref> A-CLIP peaks and crosslinking-induced mutations detected in the m <ref type="bibr" target="#b5">6</ref> A-CLIP-seq, either compared to transcripts without Ythdf1-CLIP peaks (defined as "non-Ythdf1-CLIP transcripts"), or compared to m 6 A-modified transcripts (Fig. <ref type="figure" target="#fig_4">4d</ref>); at the peak level, 30% of Ythdf1-CLIP peaks overlap (&gt; 1 nt) with m <ref type="bibr" target="#b5">6</ref> A-CLIP peaks (Extended Data Fig. <ref type="figure">8g</ref>; in comparison, 0.65-0.72% of background peaks overlap with m 6 A-CLIP peaks; also see Supplementary Table <ref type="table">3</ref> and Methods). These results indicate that Ythdf1 preferentially recognizes m <ref type="bibr" target="#b5">6</ref> A sites in the adult mouse hippocampus. Key synaptic plasticity transcripts, including Gria1, Grin1, and Camk2a, contain one or multiple overlapped Ythdf1-CLIP peaks and m <ref type="bibr" target="#b5">6</ref> A-CLIP peaks (Extended Data Fig. <ref type="figure">8h</ref>). We then profiled mRNA and protein abundance in the hippocampus of Ythdf1-KO and WT control mice. Note that Ythdf1-CLIP targets and m <ref type="bibr" target="#b5">6</ref> A-modified transcripts exhibit a slight decrease in mRNA abundance (Extended Data Fig. <ref type="figure">8i</ref>; Supplementary Table 1, 4) and no global protein level changes (Extended Data Fig. <ref type="figure">8j</ref>; Supplementary Table <ref type="table">5</ref>) in Ythdf1-KO hippocampus compared to control. These mild changes prompted us to investigate whether Ythdf1 functions in a neuronalstimulus-dependent manner. To test this, we monitored nascent protein synthesis <ref type="bibr" target="#b25">26</ref> in cultured WT control and Ythdf1-KO hippocampal neurons before and after potassium chloride depolarization (KCl, 50 mM). KCl stimulation induced noticeable protein synthesis in control neurons but much less in Ythdf1-KO ones (Fig. <ref type="figure" target="#fig_4">4e-f</ref>; Extended Data Fig. <ref type="figure">9a-c</ref>).</p><p coords="5,150.00,587.57,350.95,9.00;5,150.00,601.57,114.98,9.00;5,283.21,601.57,227.02,9.00;5,150.00,615.57,361.00,9.00;5,150.00,627.60,366.27,11.08;5,150.00,643.57,209.84,9.00;5,371.23,643.57,4.44,9.00;5,379.67,643.57,137.50,9.00;5,150.00,657.57,193.20,9.00;5,354.03,657.57,164.16,9.00;5,150.00,671.57,80.82,9.00;5,240.13,671.57,258.50,9.00;5,150.00,685.57,309.98,9.00;5,470.40,685.57,7.91,9.00;6,150.00,63.22,363.60,9.46;6,150.00,77.57,333.79,9.00;6,150.00,91.22,359.66,9.46;6,150.00,105.57,114.42,9.00;6,279.08,105.57,230.03,9.00;6,150.00,119.57,306.48,9.00;6,479.41,119.57,28.45,9.00;6,150.00,133.57,370.92,9.00;6,150.00,147.57,295.24,9.00">The same observation occurred between AAV-mediated control and Ythdf1-knockdown neurons (Extended Data Fig. <ref type="figure">9d-e</ref>). We also constructed a reporter system in which the Nterminus of Ythdf1 (Ythdf1-N) was tethered to the 3'UTR of the firefly luciferase (F-Luc) coding sequence, mimicking direct binding of Ythdf1 on m 6 A-modified transcripts; Renilla luciferase was co-transfected for normalization (Fig. <ref type="figure" target="#fig_4">4g</ref>) <ref type="bibr" target="#b2">3</ref> . Ythdf1-N tethering did not affect F-Luc protein level before KCl stimulation (Fig. <ref type="figure" target="#fig_4">4h</ref>, left), consistent with proteomics results (Extended Data Fig. <ref type="figure">8j</ref>). However, increased F-Luc production was observed at 2 and 4 hours post KCl stimulus for Ythdf1-N tethering compared to the control (Fig. <ref type="figure" target="#fig_4">4h</ref>), supporting that Ythdf1 promotes protein synthesis upon neuronal stimulation. Indeed, Bsn, one of the top Ythdf1-CLIP targets, showed attenuated protein expression after fear conditioning (FC) in the Ythdf1-KO hippocampus, as did Camk2a in the Ythdf1-KO PSD fraction (Extended Data Fig. <ref type="figure" target="#fig_1">10a</ref>). After FC, Ythdf1 protein increased by 30% in the PSD fraction, although no change occurred at the tissue level (Extended Data Fig. <ref type="figure" target="#fig_1">10b-c</ref>). This suggests that Ythdf1 may undergo translocation to PSD in response to stimulus, which could contribute to localized translation in synapses and thus synaptic plasticity.</p><p coords="6,150.00,171.57,120.70,9.00;6,274.70,171.57,210.78,9.00;6,150.00,185.57,365.52,9.00;6,150.00,199.57,35.60,9.00;6,203.60,197.60,223.62,10.97;6,443.06,199.57,38.32,9.00;6,150.00,213.57,332.94,9.00;6,150.00,225.60,361.24,10.97;6,150.00,241.57,276.35,9.00;6,435.89,241.57,66.57,9.00;6,191.69,253.60,329.02,10.97;6,150.00,269.57,355.99,9.00;6,150.00,283.57,49.72,9.00">We also examined potential m <ref type="bibr" target="#b5">6</ref> A landscape changes in the dentate gyrus (DG) in an electroconvulsive treatment (ECT) model, in which dentate granule cells are synchronously activated <ref type="bibr" target="#b26">27,</ref><ref type="bibr" target="#b27">28</ref> . The m 6 A-RIP-seq of DG mRNAs (Extended Data Fig. <ref type="figure" target="#fig_1">10d</ref>; also see Methods) showed that while the level of Ythdf1-CLIP targets was not differentially regulated in response to ECT compared to other transcripts, the m 6 A-methylated copies of Ythdf1-CLIP targets were up-regulated in abundance after ECT (Fig. <ref type="figure" target="#fig_4">4i</ref>; Supplementary Table 1, 6), suggesting that more binding of Ythdf1 to its m 6 A-methylated targets may occur upon stimulation to facilitate translation as well as to help stabilize them (Supplementary Discussion).</p><p coords="6,150.00,307.57,146.24,9.00;6,300.24,307.57,186.77,9.00;6,150.00,321.57,371.74,9.00;6,150.00,335.57,355.82,9.00;6,150.00,349.57,369.86,9.00;6,150.00,363.57,358.71,9.00;6,150.00,377.22,361.05,9.46;6,150.00,391.57,365.09,9.00;6,150.00,405.57,319.39,9.00;6,484.05,405.57,26.16,9.00;6,150.00,417.60,344.54,10.97;6,150.00,433.57,325.94,9.00;6,150.00,447.57,40.40,9.00;6,194.40,447.57,2.50,9.00">In summary, we show that mRNA m <ref type="bibr" target="#b5">6</ref> A methylation facilitates learning and memory formation in the mouse hippocampus mainly by promoting translation from target transcripts upon neuronal stimuli, mediated through its binding protein Ythdf1. Depletion of Ythdf1 impairs basal transmission and LTP of hippocampal synapses. The presence of Ythdf1 could expedite new protein synthesis required for long-lasting changes of synapse plasticity and thus memory formation, whereas, in Ythdf1-KO mouse hippocampus, stimulus-dependent protein synthesis is attenuated, resulting in less efficient synaptic strengthening and a lower probability of reaching "thresholds" for memory formation (Extended Data Fig. <ref type="figure" target="#fig_1">10e</ref>). The m 6 A-dependent translation promotion could be stimulation-induced as shown here for Ythdf1, potentially a general theme for RNA methylation-dependent translational regulation <ref type="bibr" target="#b0">1</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,90.00,475.79,60.00,11.10">METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,90.00,497.49,71.32,9.25">Data reporting.</head><p coords="6,150.00,515.57,346.62,9.00;6,150.00,529.57,172.22,9.00;6,336.22,529.57,172.47,9.00;6,150.00,543.57,148.66,9.00">No statistical methods were used to predetermine sample size. The sample sizes in this manuscript were similar to previous papers <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b29">30</ref> . Experimenters were blind to the genotype and treatment for all behavioral tests.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,90.00,569.49,41.68,9.25">Animals.</head><p coords="6,150.00,587.57,367.87,9.00;6,150.00,601.22,364.58,9.46;6,150.00,615.57,369.89,9.00;6,150.00,629.57,362.12,9.00;6,150.00,643.57,366.62,9.00;6,150.00,657.57,331.89,9.00;6,150.00,671.57,370.50,9.00;7,150.00,63.57,351.47,9.00;7,150.00,77.57,365.74,9.00;7,150.00,91.57,370.32,9.00;7,150.00,105.57,81.38,9.00">All animals were maintained under a 12/12-hour light/dark cycle with lights on at 7:00 AM, and temperature and humidity were kept at 22 ± 1 °C, 55% ± 5%, with ad libitum access to food and water. Male adult (8-16 weeks of age) mice were used for behavioral tests. Animal experiments, except for electroconvulsive treatment (ECT), were carried out in accordance with protocols approved by the Institutional Animal Care and Use Committee of the School of Life Science and Technology of Shanghaitech University and with the Guidance Suggestions for the Care and Use of Laboratory Animals, formulated by Ministry of Science &amp; Technology of the People's Republic of China. Animal procedures used in ECT were performed in accordance with protocols approved by the Institutional Animal Care and Use Committee of Johns Hopkins University School of Medicine and University of Pennsylvania School of Medicine.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,90.00,131.49,46.69,9.25">Cell lines.</head><p coords="7,150.00,149.22,361.36,9.46;7,150.00,163.57,352.46,9.00;7,150.00,177.57,365.89,9.00;7,150.00,191.57,365.61,9.00">The N2A cell line used in in vitro transfection experiments was purchased from Cell Bank of Chinese Academy of Sciences and authenticated by the supplier. It is not in the list of commonly misidentified cell lines maintained by the International Cell Line Authentication Committee (ICLAC). Cells were tested negative for mycoplasma contamination before use.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,90.00,217.49,145.48,9.25">Generation of Ythdf1-KO mice.</head><p coords="7,150.00,235.57,356.36,9.00;7,150.00,249.57,368.64,9.00;7,150.00,263.22,332.21,9.46;7,150.00,277.57,72.76,9.00;7,150.00,301.57,265.56,9.00;7,150.00,325.57,260.83,9.00;7,150.00,349.57,267.11,9.00;7,150.00,373.57,270.40,9.00">The YTH domain family protein-1 knockout mice (Ythdf1-KO) were generated based on CRISPR/Cas9. sgRNA expression plasmids were generated by annealing and cloning oligos that were designed to target Exon 4 of Ythdf1 into the BsaI sites of pUC57-sgRNA (Addgene 51132). mYthdf1-E4-1 T7 gRNA up: TAGGATAGTAACTGGACAGGTA mYthdf1-E4-1 gRNA down: AAACTACCTGTCCAGTTACTAT mYthdf1-E4-2 T7 gRNA up: TAGGCACCATGGTCCACTGCAG mYthdf1-E4-2 gRNA down: AAACCTGCAGTGGACCATGGTG.</p><p coords="7,150.00,397.22,352.49,9.46;7,150.00,411.57,38.32,9.00;7,196.32,411.57,312.47,9.00;7,150.00,425.57,358.12,9.00;7,150.00,439.57,347.93,9.00;7,150.00,453.57,359.27,9.00;7,150.00,467.57,358.29,9.00;7,150.00,481.57,361.39,9.00;7,150.00,495.57,359.72,9.00;7,150.00,509.57,353.22,9.00;7,150.00,523.22,368.59,9.46;7,150.00,537.57,341.26,9.00;7,150.00,551.57,182.81,9.00;7,150.00,575.57,223.15,9.00;7,150.00,599.57,209.51,9.00;7,150.00,623.57,319.24,9.00">In vitro transcription and microinjection of CRISPR/Cas9 were performed as previously described <ref type="bibr" target="#b22">23</ref> . Briefly, Cas9 expression construct pST1374-Cas9-N-NLS-Flag-linker-D10A (Addgene 51130) was linearized with Age I and transcribed using the mMACHINE™ T7 Ultra Kit (Ambion, AM1345). Cas9 mRNA was purified by RNeasy Mini Kit (Qiagen, 74104). pUC57-sgRNA expression vectors were linearized by Dra I and transcribed using the MEGAshortscript Kit (Ambion, AM1354). sgRNAs were purified by MEGAclear Kit (Ambion, AM1908). A mixture of Cas9 mRNA (20 ng/μl) and two sgRNAs (5 ng/μl each) was injected into cytoplasm and male pronucleus of zygotes obtained by mating of CBF1. Injected zygotes were transferred into pseudo-pregnant CD1 female mice. Founder mice used for experiments were backcrossed to C57BL/6 for at least five generations. Ythdf1-KO mice used for the experiments were sacrificed at age of 8-16 weeks and did not show obvious development defects before sacrifice. mYthdf1-E4 C9 For: CACCTGAGTTCAGATCATTAC mYthdf1-E4 C9 Rev: GCTCCAGACTGTTCATCC. Amplicon length: 650 bp. Applicable to genotyping founders and targeted ESC.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,90.00,649.49,58.34,9.25">Genotyping.</head><p coords="7,150.00,667.22,355.19,9.46;7,150.00,681.57,261.90,9.00;8,150.00,63.57,224.52,9.00;8,150.00,77.57,367.05,9.00;8,150.00,91.57,174.38,9.00;8,334.80,91.57,7.91,9.00">Mice were weaned at third postnatal week and genotyped by PCR. Ythdf1-KO and wildtype alleles were detected by PCR assays in which primer F1 (5'-GTGTATGAGGTGGTCAGCAT-3') and primer R1 (5'-CTTGTTGAGGGAGTCACTGT-3') amplified a 465-bp fragment (wild-type) and a 286-bp fragment (Ythdf1-KO) (Extended Data Fig. <ref type="figure" target="#fig_1">1d</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="8,90.00,117.49,72.79,9.25">Open-field test.</head><p coords="8,150.00,135.57,366.96,9.00;8,150.00,149.57,364.91,9.00;8,150.00,163.57,368.31,9.00;8,150.00,177.57,220.12,9.00">Mice were exposed to a square open arena (40 cm × 40 cm) with opaque base and walls (40 cm high). Each mouse was allowed 30 min to explore the area and its activity was recorded and analyzed using the Tru Scan Activity System (Coulbourn Instruments). The surface was cleaned with 70% ethanol after each mouse was tested.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="8,90.00,203.49,95.54,9.25">Elevated-plus maze.</head><p coords="8,150.00,221.57,368.76,9.00;8,150.00,235.57,371.02,9.00;8,150.00,249.57,358.58,9.00;8,150.00,263.57,363.99,9.00;8,150.00,277.57,216.40,9.00">Elevated-plus maze apparatus consists of two open arms (50 cm × 9 cm), two enclosed arms (50 cm × 9 cm × 39 cm) and a central area (9 cm × 9 cm). The maze is elevated 70 cm above ground in a room with normal light. Mice were placed in the central area individually and allowed 5 min to explore the maze. The time each mouse spent in the open arms during the 5-min exploration was counted by Anymaze software.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="8,90.00,303.49,140.83,9.25">Light-dark box transition test.</head><p coords="8,150.00,321.57,359.30,9.00;8,150.00,335.57,362.73,9.00;8,150.00,349.57,360.28,9.00;8,150.00,363.57,357.24,9.00;8,150.00,377.57,350.72,9.00;8,150.00,391.57,345.95,9.00;8,150.00,405.57,319.65,9.00">The light and the dark compartments of the light-dark transition box (35 cm × 35 cm × 40 cm) were separated by an opaque plexiglass board with a hole. The light compartment was illuminated by strong light (400 lux). During the test, mice were individually placed at the center of the light compartment facing away from the hole and allowed 30 min to explore freely in the box. Activity of each mice was monitored. The time mice spent in the light compartment as well as the number of transitions between the two compartments were automatically calculated by Tru Scan Activity System (Coulbourn Instruments).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="8,90.00,431.49,98.67,9.25">Tail-suspension test.</head><p coords="8,150.00,449.57,335.13,9.00;8,150.00,463.57,331.98,9.00;8,150.00,477.57,368.86,9.00;8,150.00,491.57,304.03,9.00">Tail-suspension test was used to assess behavioral despair of mice. Each mouse was suspended by its tail with an adhesive tape for 6 min and was video recorded. Total immobility time during the test was scored by independent observers. Mice were considered immobile only when hung passively and motionlessly for at least 2 seconds.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="8,90.00,517.49,112.92,9.25">Morris water maze task.</head><p coords="8,150.00,535.57,345.95,9.00;8,150.00,549.57,114.99,9.00;8,276.00,549.57,4.26,9.00;8,288.26,549.57,200.49,9.00;8,150.00,563.57,345.75,9.00;8,150.00,577.57,371.05,9.00;8,150.00,591.57,359.95,9.00;8,150.00,605.57,368.71,9.00;8,150.00,619.57,368.09,9.00;8,150.00,633.57,353.01,9.00;8,150.00,647.57,360.76,9.00;8,150.00,661.57,365.78,9.00;8,150.00,675.57,363.09,9.00;9,150.00,63.57,338.28,9.00;9,150.00,77.57,356.85,9.00;9,150.00,91.57,339.54,9.00;9,150.00,105.57,347.99,9.00">Morris water maze test was specifically designed to evaluate spatial reference memory abilities (Extended Data Fig. <ref type="figure" target="#fig_3">3a</ref>) <ref type="bibr" target="#b23">24</ref> . The Morris water-tank consists of a circular pool (diameter 120 cm, height 50 cm) filled with water maintained at room temperature (23 ± 1ºC) and is made opaque with nontoxic white paint. The pool is located in an experimental room with many extra-maze visual cues and virtually divided into four equal quadrants. A circular platform, 10 cm in diameter, is placed in the middle of one fixed quadrant ("target") of the pool, just above water surface (visible platform) or 1 cm underneath the water surface (hidden platform). For visible platform training, mice were given a training of four trials with 30 min inter-trial intervals each day for two consecutive days, and they were released from each starting point in a random order. For hidden platform training, mice were given a training of four trials each day for five consecutive days. 24 hours after last trial of training (day 6), the platform was removed and all mice were given one probe trial for 60 sec searching (probe test). The escape latency to visible or hidden platform and the exploring time in each quadrant of the pool were automatically recorded by water maze system (Coulbourn, Inc.). Mice were trained at the same time of a day during their light phase.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,90.00,131.49,200.99,9.25">Contextual and auditory fear conditioning.</head><p coords="9,150.00,149.57,344.58,9.00;9,505.97,149.57,4.44,9.00;9,518.41,149.57,2.50,9.00;9,150.00,163.57,365.42,9.00;9,150.00,177.57,362.72,9.00;9,150.00,191.57,361.48,9.00;9,150.00,205.57,362.73,9.00;9,150.00,219.57,355.77,9.00;9,150.00,233.57,351.35,9.00;9,150.00,247.57,366.44,9.00;9,150.00,261.57,356.87,9.00;9,150.00,275.57,363.20,9.00;9,150.00,289.57,358.16,9.00;9,150.00,303.57,358.42,9.00;9,150.00,317.57,342.71,9.00;9,150.00,331.57,369.35,9.00;9,150.00,345.57,364.32,9.00;9,150.00,359.57,356.92,9.00;9,150.00,373.57,161.06,9.00">The fear conditioning test was performed as previously described (Extended Data Fig. <ref type="figure" target="#fig_3">3d</ref>) <ref type="bibr" target="#b30">31</ref> . Mice were first handled for 5 min each day for three consecutive days and habituated to the conditioning chamber for 5 min the day before training. On the day of training, after 3 min exploration in the conditioning chamber, each mouse received one pairing of a tone (2,800 Hz, 75 dB, 30 s) with a short co-terminating foot shock (0.5 mA, 1 s) for the weak training protocol, a long foot shock (0.5 mA, 2 s) for the moderate protocol, or three pairings of a tone (2,800 Hz, 75 dB, 30 s) with a long co-terminating foot shock (0.5 mA, 2 s) for the strong protocol, after which they were remained in the chamber for additional 30 s and then returned to home cages. 2 hours and 24 hours after the conditioning, mice were tested for freezing (behavioral immobility) in response to the training context (training chamber) and to the tone (in the training chamber with a new environment and odor). The percentage of freezing time was calculated as an index of fear learning and memory. For contextual fear memory tests, mice were returned to the conditioning chamber for 3 min and freezing behavior was counted using StartFear Combined system (Panlab). For auditory fear memory tests, mice were placed in a changed chamber and freezing responses were recorded during the last 3 min when the tone was delivered. Tests of contextual and auditory fear memory were done in a counterbalanced manner.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,90.00,399.49,256.15,9.25">Electrophysiological recording of hippocampal slices.</head><p coords="9,150.00,417.57,345.13,9.00;9,150.00,431.57,366.19,9.00;9,150.00,445.22,338.37,9.46">Extracellular field recordings and whole-cell miniature excitatory postsynaptic current (mEPSC) recordings in the hippocampal CA1 region were conducted in 380 μm thick acute brain slices from 6-9-week-old wild-type control and Ythdf1-KO mice of either sex.</p><p coords="9,150.00,459.57,342.71,9.00;9,150.00,473.57,115.29,9.00;9,273.29,473.57,242.92,9.00;9,150.00,487.57,371.98,9.00;9,150.00,501.57,364.01,9.00;9,150.00,515.57,330.52,10.57;9,150.00,529.57,368.46,10.57;9,150.00,543.57,364.87,10.57;9,150.00,557.57,361.75,10.57;9,150.00,571.57,369.16,10.57;9,150.00,585.57,357.24,9.00;9,150.00,599.57,366.95,9.00;9,150.00,613.57,355.28,9.00;9,150.00,627.57,349.81,9.00;9,150.00,641.57,267.69,9.00">Coronal sections that contain hippocampal formations were prepared according to the previously described method <ref type="bibr" target="#b31">32</ref> . Briefly, mice were anaesthetized with sodium pentobarbital and were sacrificed by decapitation. Transverse slices of the hippocampus (380 μm) were cut using the vibratome at 4 °C in a modified artificial cerebrospinal fluid (mACSF) consisting of 110 mM Choline chloride, 2.5 mM KCl, 0.5 mM CaCl 2 , 7 mM MgSO 4 , 25 mM NaHCO 3 , 1.25 mM NaH 2 PO 4 , 25 mM D-glucose, and 3.1 mM sodium pyruvate, which was saturated with 95% O 2 and 5% CO 2 . Slices were transferred to an incubating chamber with oxygenated (95% O 2 and 5% CO 2 ) normal ACSF containing 120 mM NaCl, 2.5 mM KCl, 2.5 mM CaCl 2 , 1.3 mM MgSO 4 , 26 mM NaHCO 3 , 1 mM NaH 2 PO 4 , 10 mM D-glucose (pH 7.3-7.4) and incubated at 30 °C for at least 2 hours before recording. Data were collected with a MultiClamp 700B (Molecular Devices), digitized using Digidata 1440A and pClamp 10.1 data acquisition system (Molecular Devices). Frequency, duration and magnitude of extracellular stimulus were controlled with a Master 8 pulse stimulator (A-M Systems). Evoked synaptic responses were triggered with a bipolar electrode.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,90.00,63.49,62.56,9.25">LTP and PPF.</head><p coords="10,150.00,81.57,362.53,9.00;10,150.00,95.57,365.90,9.00;10,150.00,109.57,363.88,9.00;10,150.00,123.57,346.05,9.00;10,150.00,137.57,331.27,9.00;10,150.00,151.57,359.57,9.00;10,150.00,165.57,365.11,9.00;10,150.00,179.57,369.46,9.00;10,150.00,193.57,365.65,9.00;10,150.00,207.57,358.14,9.00;10,150.00,221.57,142.83,9.00">To record the extracellular field excitatory postsynaptic potentials (fEPSPs), a glass microelectrode (4-8 MΩ, filled with 0.5 M sodium acetate) was placed in the stratum radiatum of the CA1 region, and a bipolar tungsten stimulating electrode was placed along the Schaffer collateral fibers and was 100-150 μm away from the recording pipette. Intensity of the stimulation was adjusted to produce an fEPSP with an amplitude of 30-40% of the maximum response. Test stimulation was delivered once per 30 seconds (0.033 Hz) or per minute (0.017 Hz). After recording a stable baseline for at least 30 min, early-phase LTP or later-phase LTP was induced by two (100 Hz for 1 s, 30 s interval) or four trains (100 Hz for 1 s, 5 min interval) high-frequency stimulation (HFS), respectively. Magnitudes of LTP and L-LTP were calculated based on the averaged fEPSP values during the last 10 min and 30 min of summary plots, respectively.</p><p coords="10,150.00,245.57,367.29,9.00;10,150.00,259.57,369.71,9.00;10,150.00,273.57,362.78,9.00;10,150.00,287.57,317.19,9.00">For paired-pulse facilitation (PPF) recording, a second stimulus was delivered following the first one with different time intervals. The two stimuli were separated by 20, 40, 60, 80, 100, 200, 400, 600, 800, and 1,000 ms interval. The amplitude of the population response to the second stimulus was compared with that to the first one to obtain the PPF ratio.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,90.00,313.49,82.80,9.25">Miniature EPSCs.</head><p coords="10,150.00,331.57,358.09,9.00;10,150.00,345.57,348.29,9.00;10,150.00,359.57,359.76,9.00;10,150.00,373.57,353.95,9.00;10,150.00,387.57,360.58,10.57;10,150.00,401.57,319.97,9.00;10,150.00,415.57,357.51,9.00;10,150.00,426.64,341.03,12.68;10,150.00,443.57,363.27,9.00;10,150.00,457.57,364.63,9.00;10,150.00,471.57,370.01,9.00;10,150.00,485.57,333.75,9.00;10,150.00,499.57,366.13,9.00;10,150.00,513.57,62.06,9.00">Voltage clamp recordings were obtained from neurons in hippocampus slices equilibrated for at least 1 hour in the recording chamber. Micropipettes (tip diameter: 1.5 to 2.0 μm; resistance: 4 to 6 MΩ) were pulled from borosilicate capillaries (P-97; Sutter Instruments) and filled with an internal solution (adjusted to pH 7.2) composed of 145 mM potassium gluconate, 5 mM NaCl, 1 mM MgCl 2 , 0.2 mM EGTA, 10 mM HEPES, 2 mM magnesium adenosine triphosphate, 0.1 mM sodium-guanosine-5'-triphosphate, and 10 mM phosphocreatine disodium. For mEPSC recordings, 0.5 μM tetrodotoxin was added to the perfusion solution. Picrotoxin (100 μM) was present in all of experiments to block γaminobutyric acid (GABA) type A receptor-mediated inhibitory synaptic currents. Neuron signals, which were amplified using an Axoclamp-700B amplifier (bandwidth filter set at 1 kHz for voltage clamp recordings) were digitized (Digidata 1440A, pClamp 10.1; Molecular Devices). The series resistance was 12 to 20 MΩ and was monitored throughout the experiment. Data were discarded when access resistance changed by more than 15% during the experiment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="10,90.00,539.49,153.39,9.25">Plasmid constructs and viruses.</head><p coords="10,150.00,557.57,365.98,9.00;10,150.00,571.57,351.14,9.00;10,150.00,585.57,365.58,9.00;10,150.00,599.57,356.09,9.00;10,150.00,613.57,352.39,9.00;10,150.00,627.57,355.10,9.00;10,150.00,641.57,348.33,9.00;10,150.00,665.57,225.74,9.00;11,150.00,63.57,226.66,9.00;11,150.00,87.57,241.82,9.00">For reporter assay, pPB-CAG-Flag-Ythdf1-N-λ and pPB-CAG-Flag-λ were constructed by inserting the Flag-Ythdf1-N-λ (Ythdf1-N: N-terminus of mouse Ythdf1, 1-389 aa) and Flag-λ fragments into pPB-CAG backbone vector between BglII and XhoI restriction sites, respectively. For AAV vectors, pAAV-CMV-mYthdf1-2a-mCherry-WPRE, pAAV-CMV-mCherry-WPRE, pAAV-CMV-RFP-U6-Ythdf1-shRNA, pAAV-CAG-eGFP-H1-Ythdf1-shRNA, and pAAV-CAG-eGFP-H1-Mettl3-shRNA were all designed and constructed by standard methods. The following oligonucleotide sequences were used for knockdown: Ythdf1-shRNA: 5'-GATCCTTACCTGTCCAGTTAC-3' Mettl3-shRNA: 5'-GCACACTGATGAATCTTTAGG-3' Scramble control: 5'-AACAGTCGCGTTTGCGACTGG-3'.</p><p coords="11,150.00,111.57,236.13,9.00">AAV viruses were prepared by Taitool Biotech (Shanghai).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,90.00,137.49,142.53,9.25">In vivo stereotactic injections.</head><p coords="11,150.00,155.57,343.38,9.00;11,150.00,169.57,337.95,9.00;11,150.00,183.57,363.10,9.00;11,150.00,197.57,360.17,9.00;11,150.00,211.57,367.95,9.00;11,150.00,225.57,318.09,9.00;11,150.00,239.57,364.12,9.00;11,150.00,253.57,361.29,9.00;11,150.00,267.57,349.81,9.00;11,150.00,281.57,361.10,9.00;11,150.00,295.57,305.57,9.00">For viral injection, male mice (8-10-weeks of age) were anesthetized with 5% chloral hydrate (100 μl/10 g body weight) by intra-peritoneal (i.p.) injection and placed on a stereotaxic apparatus. Small bilateral holes were drilled into the skull at -1.7 mm posterior and -1.5 mm lateral to bregma for injections into the hippocampal CA1 and dentate gyrus (DG) regions. Glass cannula filled with a virus solution was lowered to CA1 (-1.5 mm) and DG (-2.0 mm), and the virus solution (0.6 μl) were injected using a Nanoject II (Drummond) system at a rate of 0.1 μl per min sequentially into each side of hippocampus. Injection cannula was slowly withdrawn 5 min after the virus infusion. The scalp was then sealed and injected mice were monitored as they recovered from anesthesia. Behavioral experiments or electrophysiological recordings were performed at least 10 days after virus injection. Virus infection was examined at the end of all the behavioral tests.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,90.00,321.49,111.80,9.25">Immunohistochemistry.</head><p coords="11,150.00,339.22,335.74,9.46;11,150.00,353.57,350.58,9.00;11,150.00,367.57,359.66,9.00;11,150.00,381.57,364.49,9.00;11,150.00,395.57,342.87,9.00;11,150.00,409.57,359.58,9.00;11,150.00,423.57,348.08,9.00;11,150.00,437.57,330.96,9.00;11,150.00,451.57,367.31,9.00;11,150.00,465.57,368.40,9.00;11,150.00,479.57,328.01,9.00;11,150.00,493.57,162.83,9.00;11,331.06,493.57,104.10,9.00;11,445.99,493.57,55.82,9.00;11,150.00,507.57,353.84,9.00;11,150.00,521.57,332.46,9.00;11,150.00,535.57,371.95,9.00;11,150.00,549.57,340.51,9.00;11,150.00,563.57,217.36,9.00">Ythdf1-KO and wild-type male mice (from P28 to 16-week old) were perfused with phosphate-buffered saline (PBS) followed by 4% paraformaldehyde in PBS. After postfixation in 4% PFA for 12 hours at 4 °C and dehydration in 30% sucrose-PBS solution for another 24 hours, the brains were frozen-sectioned into coronal slices (35 μm) for next step use. For anti-Ythdf1 and anti-DCX staining, slices were incubated in diluted antibody solution at 4 °C overnight then detected by Alexa Fluor conjugated second antibodies. All slices were counterstained with Hoechst in the final step incubation. Fluorescent image acquisition was performed using Axioimager Z2 microscope or LSM 510 confocal microscope (Zeiss). Images were analyzed with Image-Pro Plus and ImageJ software. Brain slices from mice injected with AAV-CMV-mYthdf1-2a-mCherry-WPRE (AAV-Ythdf1) and AAV-CMV-mCherry-WPRE (AAV-control) were used for Ythdf1 over-expression quantification assay (Extended Data Fig. <ref type="figure">5a-b</ref>). For Extended Data Fig. <ref type="figure" target="#fig_2">2d</ref>, female mice (P60) were anesthetized and perfused with ice-cold 4% paraformaldehyde (PFA). Brains were collected from perfused animals, post-fixed overnight in 4% PFA in PBS, and cryoprotected in 30% sucrose (wt/vol) for 2-3 days. Samples were sectioned on a microtome at the thickness of 40 μm. Primary antibody was applied at 4°C overnight. Secondary antibody was applied for 2 hours at room temperature.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="11,90.00,589.49,62.89,9.25">Western blot.</head><p coords="11,150.00,607.57,368.84,9.00;11,150.00,621.57,347.55,9.00;11,150.00,635.57,362.66,9.00;11,150.00,649.57,360.32,9.00;11,150.00,663.57,324.96,9.00;11,150.00,677.57,339.04,9.00;12,150.00,63.57,335.89,9.00;12,150.00,77.57,339.36,9.00;12,150.00,91.57,341.62,9.00;12,150.00,105.57,362.16,9.00;12,150.00,119.57,70.27,9.00">Samples were homogenized in RIPA buffer (Beyotime) containing 1 mM PMSF, 1×protease inhibitor cocktail and 1×phosphatase inhibitor cocktail (Sigma). Lysates were boiled at 100 °C with 6×loading buffer (Beyotime) for 8 min and then stored at -80 °C for next step use. A total of 30 μg protein per sample was resolved on SDS-PAGE (10%) at 80 V for 20 min and then 110 V for 110 min. Proteins on the gel were transferred onto PVDF membranes (Millipore) and blocked in 5% milk blocking solution for 1 hour at room temperature, incubated in a diluted primary antibody solution at 4 °C overnight, and incubated in a dilution of secondary antibody conjugated to HRP for 2 hours at room temperature (dilution folds indicated in the section of antibodies). Protein bands were detected using ECL western blotting detection reagents (Millipore) and Amersham Imager 600 system (GE).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,90.00,145.49,222.96,9.25">Dissociated neuron culture and reporter assay.</head><p coords="12,150.00,163.57,352.84,9.00;12,150.00,177.57,368.82,9.00;12,150.00,191.57,347.74,9.00;12,150.00,205.57,353.72,9.00;12,150.00,219.57,219.97,9.00">Hippocampal neurons from E18 C57BL/6 mice embryos of either sex were cultured at a density of 200,000 cells per well on poly-D-lysine pre-coated 6-well plates. Neuron cultures were maintained in complete medium (Neurobasal medium supplemented with 0.5mM GlutaMAX-I and 2% B-27). Plasmid transfection was conducted using 4D-Nucleofector System (Lonza) immediately after neuron dissociation.</p><p coords="12,150.00,243.57,370.03,9.00;12,150.00,254.64,364.76,12.68;12,150.00,271.57,33.32,9.00;12,193.32,271.57,323.83,9.00;12,150.00,285.57,354.97,9.00;12,150.00,299.57,364.36,9.00;12,150.00,313.57,364.73,9.00;12,150.00,327.57,358.63,9.00">The reporter plasmid (pmirGlo-5BoxB) and the effecter plasmid (Flag-λ, or Flag-Ythdf1-Nλ in pPB-CAG vector) were used to transfect neuron cultures at a ratio of 1:9 as previously reported <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b2">3</ref> . After transfection, neurons were plated in plating medium (Neurobasal medium supplied with 0.5 mM GlutaMAX-I, 2% B-27 and 5% FBS) for 6 hours, then changed to complete medium for further culturing. 3 days after transfection, neurons were treated with KCl at the final concentration of 50 mM for 2, 4, and 8 hours. Then neurons were collected and assayed by Dual-Glo Luciferase Assay Systems (Promega) to test protein production.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,90.00,353.49,154.15,9.25">Quantitative mass spectrometry.</head><p coords="12,150.00,371.22,349.62,9.46;12,150.00,385.57,353.69,9.00;12,150.00,399.57,357.47,9.00;12,150.00,413.57,345.29,9.00;12,150.00,427.57,342.16,9.00;12,150.00,441.57,359.08,9.00;12,150.00,455.57,365.85,9.00;12,150.00,469.57,359.96,9.00;12,150.00,483.57,354.49,9.00;12,150.00,497.57,364.88,9.00;12,150.00,511.57,357.96,9.00;12,150.00,525.57,368.10,9.00;12,150.00,539.57,368.69,9.00;12,150.00,553.57,367.75,9.00;12,150.00,567.57,271.38,9.00">Hippocampal samples from WT control and Ythdf1-KO mice (8-12 weeks, male) were freshly isolated and snap frozen in liquid nitrogen. For each mouse, 100 mg tissues were used for further preparation. Tissues were ground into fine powder in liquid nitrogen then lysed with 500 μl freshly prepared lysis buffer (20 mM triethylammonium bicarbonate (TEAB, pH 8.5), 8 M urea, protease inhibitor cocktail (Roche), and 1 mM DTT). The yielded lysate was treated with ultrasonication at 4 °C for 30 s to shear DNA, followed by centrifuge at 16000×g for 10 min at 4 °C. The resultant supernatant was carefully separated and transferred into a new tube. Protein concentrations were measured using BCA Protein Assay Kit (Thermo Scientific). For each condition, a total of 100 μg protein was reduced with 5 mM tris(2-carboxyethyl)phosphine (TCEP) for 3 hours at 30 °C, then alkylated with 10 mM methyl methanethiosulfonate (MMTS) for 45 min at room temperature (protected from light). Samples were then diluted with 20 mM TEAB to obtain a final concentration of 1 M urea prior to digestion with 2.5 μg trypsin overnight at 37 °C. Resultant tryptic peptides were finally labeled with TMT10plex Mass Tag Labeling Kit (Thermo Scientific) according to manufacturer's protocol and followed with LC-MS/MS analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,90.00,593.49,81.13,9.25">PSD preparation.</head><p coords="12,150.00,611.22,370.18,9.46;12,150.00,625.57,351.70,9.00;12,150.00,639.57,131.10,9.00;12,289.10,639.57,174.42,9.00;12,150.00,653.57,358.21,9.00;12,150.00,667.57,358.75,9.00;12,150.00,681.57,368.95,9.00;13,150.00,63.57,371.75,9.00;13,150.00,77.57,370.61,9.00;13,150.00,91.57,356.49,9.00;13,150.00,105.57,354.68,9.00;13,150.00,119.57,367.60,9.00;13,150.00,133.57,366.94,9.00;13,150.00,147.57,355.59,9.00;13,150.00,161.57,277.73,9.00">Hippocampal tissues from WT and Ythdf1-KO mice (8-12 weeks, male) were isolated, snap frozen in liquid nitrogen, and stored at -80 °C before use. PSD fraction preparation was prepared as previously described <ref type="bibr" target="#b31">32</ref> , hippocampal tissues were homogenized in homogenization buffer (320 mM sucrose, 5 mM sodium pyrophosphate, 1 mM EDTA, 10 mM HEPES (pH 7.4), 1×protease inhibitor cocktail, and 1×phosphatase inhibitor cocktail (Sigma)). Resultant homogenate was centrifuged at 800 × g for 10 min at 4 °C to yield post-nuclear pelleted fraction 1 (P1) and supernatant fraction 1 (S1). S1 was further centrifuged at 15,000×g for 20 min at 4 °C. Then pellet P2 (which contains synaptosome) was resuspended in 4 mM HEPES (pH 7.4) and incubated with agitation at 4 °C for 30 min. Suspended P2 was centrifuged at 25,000 × g for 20 min at 4 °C. Resulting pellet was resuspended in 50 mM HEPES (pH 7.4), mixed with an equal volume of 1% Triton X-100, and incubated with agitation at 4 °C for 15 min. PSD fraction was generated by centrifugation at 32,000 × g for 20 min at 4 °C. Final PSD pellet was resuspended in 50 mM HEPES followed by protein quantification and then boiled with 6×loading buffer for western blot.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="13,90.00,187.49,230.50,9.25">Lucifer Yellow labelling by intracellular injection.</head><p coords="13,150.00,205.22,360.29,9.46;13,150.00,219.57,358.78,9.00;13,150.00,233.57,356.60,9.00;13,150.00,247.57,347.17,9.00;13,150.00,261.57,38.32,9.00;13,196.32,261.57,305.75,9.00;13,150.00,275.57,351.31,9.00;13,150.00,289.57,365.88,9.00;13,150.00,303.57,362.11,9.00;13,150.00,317.57,336.89,9.00;13,150.00,331.57,339.01,9.00;13,150.00,345.57,215.40,9.00">WT control and Ythdf1-KO mice (8-12 weeks, male) were perfused with 4% PFA in PBS and their brains were removed to perform the intracellular injection of the fluorescent dye Lucifer Yellow (LY). The brains were post-fixed for 24 h in 4% PFA in PBS, and coronal sections were obtained (200 μm). Intracellular injections were performed as previously described <ref type="bibr" target="#b32">33</ref> . In brief, sections were placed under differential interference contract (DIC) microscope to find health CA1 neurons and a continuous current (5-10 nA) was used to inject cells with LY. At least five CA1 pyramidal cells per mouse were injected individually with LY, with the current applied till the distal tips of each dendrite fluoresced brightly (5-10 min). Images (z-stacks) for spine density counting were acquired using LSM 510 confocal microscope with a 63X oil objective. Spine counting and spine morphology analyses were performed using Neurostudio software.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="13,90.00,371.49,115.52,9.25">Protein synthesis assay.</head><p coords="13,150.00,389.22,365.45,9.46;13,150.00,403.57,360.43,9.00;13,150.00,417.57,353.44,9.00;13,150.00,431.57,347.80,9.00;13,150.00,445.57,363.35,9.00;13,150.00,459.57,354.77,9.00;13,150.00,473.57,359.75,9.00;13,150.00,487.57,361.50,9.00;13,150.00,501.57,367.25,9.00;13,150.00,515.57,356.98,9.00;13,150.00,529.57,351.68,9.00;13,150.00,543.57,364.38,9.00;13,150.00,557.57,368.56,9.00;13,150.00,571.57,347.97,9.00;13,150.00,585.57,215.70,9.00;13,383.93,585.57,131.47,9.00;13,150.00,599.57,357.94,9.00;13,150.00,613.57,371.92,9.00;13,150.00,627.57,348.95,9.00;13,150.00,641.57,366.45,9.00;13,150.00,655.57,364.66,9.00;13,150.00,669.57,357.21,9.00;13,150.00,683.57,359.13,9.00;14,150.00,63.57,370.61,9.00;14,150.00,77.57,154.15,9.00">WT control and Ythdf1-KO mouse hippocampal neurons were cultured on pre-coated glass cover slides. Twelve days later, protein synthesis assay was conducted using Click-iT Plus OPP Alexa Fluor™ 488 Protein Synthesis Assay Kit (Invitrogen, C10456) following the manufacturer's protocol. Briefly, the neurons were treated with 50 mM KCl for 10 min before the complete culture medium was changed back. Click-iT OPP (Component A) was diluted 1:1000 in pre-warmed culture medium as a 20 μM working solution. 2 hours or 4 hours after the KCl treatment, the culture medium was replaced with the working solution for another 30-min incubation under culturing conditions. The medium was then removed, and the neurons were washed once with PBS before being fixed and permeabilized with 4% PFA and 0.5% Triton X-100 (in PBS) for 15 min at room temperature, respectively. After two more rounds of wash with PBS, the neurons were incubated with a freshly prepared Click reaction cocktail for 30 min at room temperature in the dark and rinsed once with the reaction rinse buffer. Finally, neurons were counter stained with NuclearMask Blue Staining working solution and washed twice with PBS prior to imaging and analysis. For assays using AAV-mediated knockdown (Extended Data Fig. <ref type="figure">9d-e</ref>), wild-type mouse hippocampal neurons were cultured on pre-coated glass cover slides, and in three days transfected with AAV-Ythdf1-RNAi-GFP (pAAV-CAG-eGFP-H1-Ythdf1-shRNA) or AAV-control-GFP. Four to five days after virus transfection, protein synthesis assay was conducted as described above using Click-iT Plus OPP Alexa Fluor™ 594 Protein Synthesis Assay Kit (Invitrogen, C10457). All the pictures were acquired using identical settings and analyzed using Image-Pro Plus. The Integrated Optical density (IOD) of fluorescent signals was divided by area value of Hoechst signals for each picture to derive the signal intensity of each neuron. For comparison, fluorescence intensities from experimental groups were normalized to that from control neurons under sham condition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="14,90.00,103.49,80.56,9.25">Ythdf1-CLIP-seq.</head><p coords="14,150.00,121.57,337.47,9.00;14,150.00,135.57,363.83,9.00;14,150.00,149.57,353.25,9.00;14,150.00,163.57,106.90,9.00">15 μg rabbit anti-Ythdf1 antibody (Proteintech, 17479-1-AP), 50 μl Protein A beads (ThermoFisher), 50 μl Protein G beads (ThermoFisher), and four pairs of hippocampi from C57BL/6 mice (9 weeks, male) were used for each biological replicate. Three biological replicates were performed.</p><p coords="14,150.00,187.57,370.26,9.00;14,150.00,201.57,356.09,9.00;14,150.00,215.57,328.90,9.00;14,150.00,229.57,361.23,9.00;14,150.00,241.60,363.88,10.97;14,150.00,257.57,362.39,9.00;14,150.00,271.57,369.47,9.00;14,150.00,285.57,329.50,9.00;14,150.00,299.57,368.73,9.00;14,150.00,313.57,371.32,9.00;14,150.00,327.57,358.55,9.00;14,150.00,341.57,353.97,9.00;14,150.00,355.57,352.11,9.00;14,150.00,369.57,339.51,9.00;14,150.00,383.57,369.95,9.00;14,150.00,397.57,370.28,9.00;14,150.00,411.57,368.75,9.00;14,150.00,425.57,368.16,9.00;14,150.00,439.57,362.50,9.00;14,150.00,453.57,369.56,9.00;14,150.00,467.57,361.40,10.57;14,150.00,481.57,313.55,9.00;14,150.00,495.57,354.58,9.00;14,150.00,509.57,361.71,9.00;14,150.00,523.57,359.76,9.00;14,150.00,537.57,349.75,9.00;14,150.00,551.57,318.10,9.00;14,478.51,551.57,39.58,9.00;14,150.00,565.57,354.43,9.00;14,150.00,579.57,351.70,9.00;14,150.00,593.57,362.48,9.00;14,150.00,607.57,356.24,9.00;14,150.00,621.57,365.39,9.00;14,150.00,635.57,340.41,9.00;14,150.00,649.57,367.37,9.00;14,150.00,663.57,67.77,9.00">For each replicate, Protein A/G beads were washed three times with PBST (PBS with 0.05% Tween-20) and resuspended with anti-Ythdf1 antibody in 250 μl PBST prior to overnight rotating at 4 °C. On the following day, mouse hippocampal tissues were dissected, homogenized in 500 μl HBSS buffer, and crosslinked in 6-well plates on ice for four times with 254 nm UV light, 0.15 J/cm 2 per time (UV stratalinker 2400, Stratagene). 1.5 ml lysis buffer (150 mM NaCl, 0.5% NP-40, 50 mM Tris-HCl (pH 7.5), 2 mM EDTA, 1% protease inhibitor cocktail (Roche), 0.5 mM DTT) was added to the crosslinked tissue pellet for a 40min rotating at 4 °C. After being cleared by maximum-speed centrifuge, the lysate underwent a first round of RNA digestion with 0.2 U/μl RNase T1 (ThermoFisher, EN0541) for 15 min at room temperature followed by a five-min quenching on ice. A 100 μl aliquot of the resultant lysate was saved as "Input", and the remaining lysate was incubated with the Protein A/G beads conjugated with anti-Ythdf1 antibody. After three hours of rotating at 4°C, the beads were washed three times with 1 ml IP wash buffer (50 mM Tris-HCl (pH 7.5), 300 mM KCl, 0.05% NP-40, 0.5 mM DTT, 1% protease inhibitor cocktail), and resuspend in 200 μl IP wash buffer supplemented with 10 U/μl RNase T1 for a second round of RNA digestion for 8 min at room temperature. The previously saved "Input" was digested in parallel, and immediately supplemented with 4× Laemmli sample buffer (Bio-Rad). After a 5-min quenching on ice, the beads were washed three times with high-salt wash buffer (50 mM Tris-HCl (pH 7.5), 500 mM NaCl, 0.05% NP-40, 0.5 mM DTT, 1% protease inhibitor cocktail, 1% SUPERase• In™) and another three washes with PNK buffer (50 mM Tris-HCl (pH 7.5), 50 mM NaCl, 10 mM MgCl 2 ). The RNA fragments co-immunoprecipitated with Protein A/G beads ("CLIP") were subject to end-repair by: (1) 1 U/μl T4 PNK (ThermoFisher, EK0031) in 100 μl 1× PNK buffer A (ThermoFisher) at 37°C for 20 min with vigorous shaking; and then (2) 1 mM ATP (final concentration) with another 0.5 U/μl T4 PNK at 37°C for another 20 min. The beads were washed with PNK buffer for another five times and then resuspended in 100 μl 2× Laemmli sample buffer. The Ythdf1-RNA complex was size-selected by SDS-PAGE (size indicated in Extended Data Fig. <ref type="figure">8b</ref>), and the gel slice at the same molecular weight was cut for "Input" samples in parallel. To extract RNA, the gel slices were mashed and digested with 2 mg/ml protease K (ThermoFisher, RNA-grade, 25530049) at 55°C for 1 hour. Then gel particles were filter out, and the RNA were purified by Acid-Phenol:Chloroform extraction and overnight ethanol precipitation. The "Input" RNA fragments were end-repaired using T4 PNK and further cleaned up using RNA Clean &amp; Concentrator-5 (Zymo Research). RNA libraries were generated using NEBNext multiplex small RNA library preparation kit (NEB, E7300S) for both "Input" and "CLIP" samples.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="15,90.00,61.59,70.01,11.15">m 6 A-CLIP-seq.</head><p coords="15,150.00,81.49,341.19,9.35;15,150.00,95.84,363.65,9.00;15,150.00,109.84,338.18,9.00;15,150.00,123.84,218.38,9.00">RNA extraction: Total RNA was extracted from hippocampal tissue dissected from C57BL/6 mice (8-16 weeks, male) using Trizol (Invitrogen) and isopropanol precipitation. Poly(A)+ RNA was purified using Dynabeads™ mRNA DIRECT™ Purification Kit (Invitrogen) following the manufacturer's instructions.</p><p coords="15,150.00,145.87,232.45,10.97;15,392.95,147.84,99.99,9.00;15,150.00,159.87,363.51,10.97;15,150.00,175.84,366.60,9.00;15,150.00,189.84,301.31,9.00">For the m 6 A-CLIP-seq, we followed the protocol reported <ref type="bibr" target="#b11">12</ref> with a smaller amount of starting material: 300 ng purified poly(A)+ RNA, with 2.5 μg anti-m 6 A antibody (Synaptic System, 202 003) and 25 μl Protein A/G beads. Three biological replicates were performed, and the pair of hippocampi from one mouse were pooled for each replicate.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="15,90.00,215.76,45.00,9.25">RNA-seq.</head><p coords="15,150.00,233.49,330.16,9.46;15,150.00,247.84,364.71,9.00;15,150.00,261.84,348.87,9.00;15,150.00,275.84,353.71,9.00;15,150.00,289.84,353.37,9.00;15,150.00,303.84,355.36,9.00;15,150.00,317.84,169.11,9.00">Total RNA from WT littermate control and Ythdf1-KO mouse (8-16 weeks, male) hippocampus was extracted using Trizol (Invitrogen) and isopropanol precipitation. mRNA extraction was performed by poly(A)+ RNA selection once using Dynabeads™ mRNA DIRECT™ Purification Kit (Invitrogen). The RNA libraries were prepared using Truseq stranded mRNA sample preparation kit (Illumina) according to manufacturer's protocol. Three biological replicates were performed for each genotype, and two hippocampi from one mouse were pooled for each replicate.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="15,90.00,341.86,355.02,11.15">Electroconvulsive treatment (ECT) and m 6 A-RIP-seq of dentate gyrus (DG).</head><p coords="15,150.00,361.84,338.29,9.00;15,150.00,375.84,362.61,9.00;15,150.00,389.84,341.82,9.00;15,150.00,403.84,156.39,9.00;15,314.39,403.84,196.91,9.00;15,150.00,417.84,104.19,9.00;15,150.00,441.86,360.67,11.25;15,150.00,458.11,371.55,9.00;15,150.00,472.11,370.80,9.00;15,150.00,484.14,305.90,10.97;15,459.90,486.11,33.05,9.00;15,150.00,500.11,290.84,9.00;15,444.84,500.11,66.01,9.00;15,150.00,512.14,349.92,10.97;15,150.00,526.14,371.96,10.97;15,150.00,540.14,362.08,11.08;15,150.00,556.11,340.28,9.00;15,150.00,570.11,363.75,9.00;15,150.00,584.11,49.15,9.00;15,207.15,584.11,313.54,9.00;15,150.00,598.11,177.32,9.00">Adult male, 6~8-week old C57BL/6 mice were used (Charles River) and housed in a standard facility. Electroconvulsive treatment (ECT) was achieved with pulses consisted of 1.0 s, 100 Hz, 16-18 mA stimulus of 0.3 ms delivered using the Ugo Basile ECT unit (Model 57800) as previously described <ref type="bibr" target="#b33">34</ref> . Mock mice were handled in parallel without the electrical current delivery. m 6 A-RIP-seq.-Total RNA from adult mouse DG was isolated using the TRIzol reagent according to the manufacturer's instructions (Invitrogen). mRNA purification was performed with poly(A)+ RNA selection twice using Dynabeads Oligo (dT)25 (Thermo Fisher; 61006). A total of 150 ng of mRNA was subjected to m 6 A-SMART-seq using anti-m <ref type="bibr" target="#b5">6</ref> A rabbit polyclonal antibody (Synaptic Systems, 202003) as previously described <ref type="bibr" target="#b8">9</ref> . Briefly, 5 μg of anti-m 6 A polyclonal antibody was conjugated to Dynabeads Protein A (Thermo Fisher; 10001D) and used for each affinity pull-down. The m 6 A RNA was eluted twice with 6.7 mM N 6 -Methyladenosine (Sigma-Aldrich; M2780) in 1 × IP buffer (10 mM Tris-HCl (pH 7.5), 150 mM NaCl, and 0.1% (vol/vol) Igepal CA-630) and recovered by RNA Clean and Concentrator-5 (Zymo Research). Libraries were generated using the SMART-seq protocol as described <ref type="bibr" target="#b34">35</ref> . Three biological replicates for each condition were sequenced using Illumina NextSeq 550 from a single end for 75 bases.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="15,90.00,624.03,240.80,9.25">Data analysis of high-throughput sequencing data.</head><p coords="15,150.00,642.03,370.82,9.25;15,150.00,656.38,371.22,9.00;15,150.00,670.38,370.38,9.00;15,150.00,684.38,279.90,9.00;15,437.90,684.38,58.66,9.00;16,150.00,63.57,184.72,9.00;16,342.72,63.57,174.80,9.00;16,150.00,77.57,95.26,9.00;16,253.26,77.57,260.82,9.00;16,150.00,91.57,5.00,9.00;16,163.00,91.57,236.67,9.00;16,405.92,91.57,3.75,9.00">General processing (for all sequencing samples unless specified).-Sequencing was carried out on NextSeq500 with single end 80-bp read length or NextSeq550 with single end 75-bp according to manufacturer's instructions. Sequencing data were mapped to mouse genome version mm10 downloaded from UCSC using Tophat v2.0.14 <ref type="bibr" target="#b35">36</ref> . For RNA-seq analysis, RPKM were calculated by Cuffnorm <ref type="bibr" target="#b36">37</ref> . For CLIP-seq experiments, after removing the adapter by Cutadapt <ref type="bibr" target="#b37">38</ref> , the reads were aligned to the mouse genome (mm10) by Bowtie 2 <ref type="bibr" target="#b38">39</ref> . More information could be found in Supplementary Table <ref type="table">1</ref>.</p><p coords="16,150.00,117.49,362.18,9.35;16,150.00,131.84,245.42,9.00;16,405.92,131.84,106.82,9.00;16,150.00,145.84,364.78,9.00;16,150.00,159.84,330.73,9.00;16,150.00,173.84,369.28,9.00;16,150.00,187.84,295.34,9.00">Peak calling in Ythdf1-CLIP-seq.-All mapped reads were treated as background and mutations were treated as signals for peak calling. PARalyzer <ref type="bibr" target="#b39">40</ref> was use for peak calling in CLIP-seq sample with a few modifications: (1) mutations in both "CLIP" and "Input" were removed from "CLIP"; (2) sites with 100% mutations rate were also removed. The remaining mutations were used for peak calling. At least two mutation sites are need in each peak (MINIMUM_CONVERSION_LOCATIONS_FOR_CLUSTER =2).</p><p coords="16,150.00,211.86,370.87,11.25;16,150.00,228.11,234.05,9.00;16,394.55,226.14,98.15,10.97;16,150.00,242.11,108.66,9.00;16,150.00,266.13,360.97,11.25;16,150.00,282.38,137.94,9.00;16,295.94,282.38,216.62,9.00;16,150.00,294.41,357.28,10.97;16,150.00,308.41,319.38,10.97">Peak calling in m 6 A-CLIP-seq.-We followed the same peak calling method as reported in ref 12. Consensus motif was determined using HOMER <ref type="bibr" target="#b40">41</ref> for the m 6 A-CLIP peaks identified in each replicate. m 6 A-RIP-seq analysis.-Low-quality bases and adaptor sequences from original reads were removed using Trimmomatic <ref type="bibr" target="#b41">42</ref> . The remaining reads were then mapped to the mouse genome (mm10) using STAR aligner 43 . Mapped reads between samples were normalized using DESeq2 44 . The "Input" and "RIP" libraries were normalized respectively.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="16,150.00,336.30,117.11,9.25">Integrative analysis.-(1)</head><p coords="16,269.61,336.65,239.21,9.00;16,150.00,350.65,367.78,9.00;16,150.00,364.65,359.73,9.00;16,150.00,378.65,297.96,9.00;16,477.68,378.65,43.05,9.00;16,150.00,392.65,37.22,9.00;16,202.86,392.65,294.64,9.00;16,150.00,406.65,348.54,9.00;16,150.00,420.65,314.78,9.00;16,485.06,420.65,2.78,9.00;16,150.00,434.65,77.49,9.00;16,243.13,434.65,168.24,9.00;16,415.38,434.65,104.49,9.00;16,150.00,448.65,23.05,9.00;16,177.05,448.65,116.73,9.00;16,314.06,448.65,82.77,9.00;16,431.49,448.65,87.47,9.00;16,150.00,462.65,287.01,9.00;16,441.01,462.65,76.46,9.00;16,150.00,474.68,320.50,10.97;16,480.04,476.65,3.52,9.00;16,150.00,490.65,77.49,9.00;16,243.13,490.65,255.13,9.00;16,150.00,504.65,30.46,9.00;16,198.46,504.65,123.14,9.00;16,332.61,502.68,176.38,10.97;16,150.00,518.65,97.18,9.00;16,251.18,518.65,132.20,9.00;16,392.96,518.65,89.29,9.00;16,150.00,532.65,308.63,9.00;16,462.63,532.65,42.77,9.00;16,150.00,546.65,356.65,9.00;16,150.00,560.65,298.50,9.00">Definitions for groups of transcripts: (i) The common peaks (peaks from replicate 1 with &gt; 1 nt overlap in peak location with those from both replicate 2 and 3) of CLIP-seq are defined as high-confidence CLIP peaks. (ii) Transcripts with highconfidence Ythdf1-CLIP peaks are defined as "Ythdf1-CLIP targets" (Fig. <ref type="figure" target="#fig_4">4c</ref>, <ref type="figure">d</ref>, <ref type="figure">i</ref>; Extended Data Fig. <ref type="figure">8i-j</ref>). (iii) Transcripts without Ythdf1-CLIP peaks in any of the three Ythdf1-CLIP-seq replicates are defined as "non-Ythdf1-CLIP targets", and they were used as a control group for analyzing gene expression change in absence of Ythdf1 (Fig. <ref type="figure" target="#fig_4">4d</ref>, <ref type="figure">i</ref>; Extended Data Fig. <ref type="figure">8i-j</ref>). (iv) Transcripts with high-confidence m <ref type="bibr" target="#b5">6</ref> A-CLIP peaks are defined as "m <ref type="bibr" target="#b5">6</ref> A-modified transcripts" (Fig. <ref type="figure" target="#fig_4">4d</ref>, <ref type="figure">i</ref>; Extended Data Fig. <ref type="figure">8f</ref>, <ref type="figure">h</ref>, <ref type="figure">i-j</ref>). (v) Transcripts with overlapped high-confidence Ythdf1-CLIP peaks and high-confidence m <ref type="bibr" target="#b5">6</ref> A-CLIP peaks (&gt; 1 nt in peak location) are defined as "Ythdf1-CLIP + m 6 A-CLIP" transcripts (Fig. <ref type="figure" target="#fig_4">4i</ref>; Extended Data Fig. <ref type="figure">8i-j</ref>). (2) Functional annotation of a list of genes were generated by DAVID <ref type="bibr">45,</ref><ref type="bibr">46</ref> , for Ythdf1-CLIP targets (Fig. <ref type="figure" target="#fig_4">4c</ref>) and m 6 A-modified transcripts with no less than five mutations in m <ref type="bibr" target="#b5">6</ref> A-CLIP-seq (Extended Data Fig. <ref type="figure">8f</ref>). (3) Only genes with sufficient expression (rpkm &gt; 1 in RNA-seq of WT triplicates; rpkm &gt; 1 in m <ref type="bibr" target="#b5">6</ref> A-RIP-seq input or RIP libraries respectively) were kept and subject to further analyses. The median rpkm value of the sequencing triplicates was used for differential analyses.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="16,90.00,586.57,54.45,9.25">Antibodies.</head><p coords="16,150.00,604.65,339.16,9.00;16,150.00,618.65,368.87,9.00;16,150.00,632.65,346.40,9.00;16,150.00,646.65,341.64,9.00;16,150.00,660.65,365.24,9.00;16,150.00,674.65,356.07,9.00;17,150.00,63.57,346.39,9.00;17,150.00,77.57,365.80,9.00;17,150.00,91.57,353.32,9.00;17,150.00,105.57,360.82,9.00;17,150.00,119.57,341.93,9.00;17,150.00,133.57,367.68,9.00;17,150.00,147.57,369.37,9.00;17,150.00,161.57,364.87,9.00;17,150.00,175.57,362.58,9.00;17,150.00,189.57,341.64,9.00;17,150.00,203.57,367.04,9.00;17,150.00,217.57,356.33,9.00;17,150.00,231.57,330.30,9.00">The antibodies used in this study are listed below in the format of name (application; catalog; supplier; dilution fold): Rabbit anti-Ythdf1 (western blot, 17479-1-AP, Proteintech, 500-1,000; IF, 200). Rabbit anti-Ythdf2 (western blot, 24744-1-AP, Proteintech, 500). Rabbit anti-Ythdf3 (western blot, 25537-1-AP, Proteintech, 500). Rabbit anti-Ythdc1 (western blot, 14392-1-AP, Proteintech, 500). Rabbit anti-Ythdc2 (western blot, ab176846, Abcam, 1,000). Rabbit anti-Mettl3 (western blot, ab195352, Abcam, 1,000). Mouse anti-GAPDH (western blot, G8795, Sigma, 3,000). Rabbit anti-DCX (IF, ab18723, Abcam, 1,000). Mouse anti-Actin (western blot, A4700, Sigma, 1,000). Rabbit anti-GluR1 (western blot, AB1504, Merck, 1,000). Rabbit anti-CaMKII (western blot, 4436S, Cell Signaling, 1,000). Rabbit anti-Grin1 (western blot, 5704S, Cell Signaling, 1,000). Rabbit anti-Grin2a (western blot, 4205S, Cell Signaling, 1,000). Mouse anti-Bsn (western blot, ab82958, Abcam, 500). Goat anti-Mouse IgG HRP conjugated (western blot, AP308P, Merck, 5,000). Goat anti-Rabbit IgG HRP conjugated (western blot, AP307P, Merck, 5,000). Rat anti-Ctip2 (IF, ab18465, Abcam, 300). Mouse anti-Satb2 (IF, ab51502, Abcam, 300). Alexa Fluor 488 Goat anti-Mouse IgG (IF, A11029, ThermoFisher, 1,000). Cy™3 AffiniPure Donkey Anti-Rat IgG (H+L) (IF, 712-165-153, Jackson ImmunoResearch, 500). Cy™5 AffiniPure Donkey Anti-Mouse IgG (H+L) (IF, 715-175-150, Jackson ImmunoResearch, 500). Biotin-SP-conjugated Goat Anti-Rabbit IgG (IF, 111-065-003, Jackson ImmunoResearch, 500). Cy2-conjugated Streptavidin (IF, 016-220-084, Jackson ImmunoResearch, 1,000).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="17,90.00,259.79,135.49,11.10">Supplementary Material</head><p coords="17,150.00,282.26,251.10,8.10">Refer to Web version on PubMed Central for supplementary material.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="18,90.00,65.79,83.35,11.10">Extended Data</head><p coords="18,150.00,604.26,84.83,8.10">Extended Data Figure <ref type="figure" target="#fig_1">1</ref>      </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="18,243.84,604.26,184.99,8.10;18,150.00,615.41,337.64,9.46;18,150.00,627.79,370.90,11.08;18,150.00,643.94,362.75,9.00;18,150.00,657.94,366.24,9.00;18,150.00,672.13,352.83,9.00;19,150.00,63.76,355.14,9.00;19,150.00,77.94,351.83,9.00;19,150.00,91.59,356.12,9.46;19,150.00,106.13,307.04,9.00;19,150.00,120.13,301.20,9.00;19,150.00,662.81,354.21,8.10;19,150.00,672.81,308.52,8.10;20,150.00,63.76,312.49,9.00;20,150.00,75.97,368.16,10.97;20,150.00,91.59,357.44,9.46;20,150.00,106.13,358.60,9.00;20,150.00,119.96,371.89,9.46;20,150.00,134.31,366.94,9.00;20,150.00,147.96,362.95,9.46;20,150.00,162.50,370.64,9.00;20,150.00,176.68,337.71,9.00;20,150.00,190.87,367.07,9.00;20,150.00,204.51,349.96,9.46;21,150.00,580.25,371.27,8.10;21,150.00,590.25,36.23,8.10;21,150.00,601.76,347.72,9.00;21,150.00,615.94,348.70,9.00;21,150.00,629.77,357.42,9.46;21,150.00,644.31,358.87,9.00;21,150.00,658.31,370.40,9.00;21,150.00,672.31,363.40,9.00;22,150.00,63.76,351.73,9.00;22,150.00,77.76,345.96,9.00;22,150.00,91.59,363.79,9.46;22,150.00,105.77,339.49,9.46;22,150.00,119.96,369.36,9.46;22,150.00,134.31,125.61,9.00;22,150.00,676.99,363.09,8.10;22,150.00,686.99,322.07,8.10;23,150.00,63.76,366.23,9.00;23,150.00,77.59,361.04,9.46;23,150.00,92.13,371.07,9.00;23,150.00,105.96,362.05,9.46;23,150.00,119.96,367.73,9.46;23,150.00,133.96,364.02,9.46;23,150.00,148.14,355.31,9.46;23,150.00,162.68,326.69,9.00;24,150.00,62.25,351.17,8.10;24,150.00,72.25,277.82,8.10;24,150.00,83.76,338.98,9.00;24,150.00,97.76,333.43,9.00;24,150.00,111.94,360.43,9.00;24,150.00,125.94,363.85,9.00;24,150.00,140.13,335.76,9.00;24,150.00,154.31,352.05,9.00;24,150.00,167.96,368.82,9.46;24,150.00,182.50,349.36,9.00;24,150.00,196.68,334.47,9.00;24,150.00,210.87,358.28,9.00;24,150.00,224.70,353.56,9.46;24,150.00,239.05,55.91,9.00;25,150.00,574.49,360.23,8.10;25,150.00,584.49,154.26,8.10;25,150.00,596.00,334.25,9.00;25,150.00,610.00,369.95,9.00;25,150.00,624.00,364.28,9.00;25,150.00,638.18,364.17,9.00;25,150.00,652.37,365.47,9.00;25,150.00,666.55,366.55,9.00;25,150.00,680.74,337.29,9.00;26,150.00,63.76,371.14,9.00;26,150.00,77.40,370.35,9.46;26,150.00,91.59,331.96,9.46;26,150.00,105.77,353.57,9.46;26,150.00,120.31,357.80,9.00;26,150.00,134.31,23.61,9.00;26,150.00,616.51,348.92,8.10;26,150.00,626.51,152.75,8.10;26,150.00,638.02,370.61,9.00;26,150.00,652.02,357.27,9.00;26,150.00,666.20,350.09,9.00;26,150.00,680.39,364.09,9.00;27,150.00,63.76,370.44,9.00;27,150.00,77.94,367.42,9.00;27,150.00,92.13,359.63,9.00;27,150.00,105.77,367.14,9.46;27,150.00,119.96,368.80,9.46;27,150.00,134.14,348.30,9.46;27,150.00,148.68,263.07,9.00;28,150.00,59.60,365.84,10.75;28,150.00,69.60,317.31,10.75;28,150.00,83.76,347.98,9.00;28,150.00,97.76,343.52,9.00;28,150.00,111.76,362.67,9.00;28,150.00,123.97,368.26,11.08;28,150.00,138.16,349.00,10.97;28,150.00,154.31,365.92,9.00;28,150.00,166.34,369.45,10.97;28,150.00,182.14,356.91,9.46;28,150.00,194.53,367.58,10.97;28,150.00,210.68,342.71,9.00;28,150.00,222.71,366.26,10.97;28,150.00,238.68,366.14,9.00;28,150.00,252.87,347.63,10.57;28,150.00,266.51,353.08,9.46;28,150.00,280.87,365.56,9.00;28,150.00,292.90,369.97,10.97;28,150.00,308.87,364.06,9.00;28,150.00,322.51,355.35,9.46;28,150.00,337.05,150.78,9.00;29,150.00,509.69,319.99,8.10;29,150.00,519.69,193.46,8.10;29,150.00,531.20,350.93,9.00;29,150.00,544.84,370.18,9.46;29,150.00,559.38,365.44,9.00;29,150.00,573.03,359.35,9.46;29,150.00,587.57,350.72,9.00;29,150.00,601.57,348.20,9.00;29,150.00,615.57,336.32,9.00;29,150.00,629.75,344.52,9.00;29,150.00,643.58,369.89,9.46;29,150.00,657.94,189.77,9.00;33,150.00,62.75,347.87,8.10;33,165.00,73.75,77.25,8.10;33,150.00,86.75,365.85,8.10;33,165.00,97.75,162.49,8.10;33,150.00,110.75,367.04,8.10;33,165.00,121.75,327.38,8.10;33,150.00,134.75,347.68,8.10;33,165.00,145.75,325.93,8.10;33,165.00,156.75,77.25,8.10"><figDesc>|. Generation and evaluation of Ythdf1-KO mice. a, Schematic diagram of the targeting strategy for generating Ythdf1-KO mice using CRISPR/Cas9. Two sgRNAs (red) were designed to target the 4 th exon (E4) of Ythdf1. PAM sequence, underlined, green; F1 and R1, genotyping primers. b, Genotyping PCR products of the seven founders co-injected with 20 ng Cas9 mRNA and the two sgRNAs (5 ng each). c, Genotypes of sequenced mice. PCR products were cloned and sequenced. Founder #4 with a 179-bp deletion was crossed with C57BL/6 wild-type mice for further analysis. d, Representative genotyping PCR products of off-spring mice with different genotypes. e, Validation of Ythdf1 knockout by western blot using mouse hippocampal tissues. For gel source data, see Supplementary Figure 1. f, Representative images of Ythdf1 immunostaining in the mouse basal lateral amygdala (BLA) and the cortex. Extended Data Figure 2 |. Ythdf1-KO mice are normal in hippocampal neurogenesis, cortical morphology, motor activities, anxiety-like behavior, and depressive-like behavior a, b, Representative images of Doublecortin (DCX, a marker of neurogenesis) immunostaining (a) and quantification of the number of DCX + cells (b) in the dentate gyrus (DG) region of Ythdf1-KO and wild-type control mice at different postnatal development stages. Scale bar, 100 μm. c, Representative images of cortical morphology staining using Hoechst in adult control and Ythdf1-KO mice. Scale bar, 200 μm. d, Representative confocal immunostaining of Ctip2 (a marker for deep layer cortical neurons) and Satb2 (a marker for upper layer cortical neurons) in the cortex of adult control and Ythdf1-KO mice. Scale bar, 200 μm. e-h, Motor activities measured by various parameters as listed in the open-field test. i-l, Anxiety-like behavior measured by the light-dark box transition test (i, j) and the elevated-plus maze test (k, l). m, Depressive-like behavior measured by tail suspension test. P values, two tailed t-test. Numbers in bars, numbers of mice. Error bars, mean ± s.e.m. Extended Data Figure 3 |. Morris water maze (MWM) tests and fear conditioning tests in Ythdf1-KO mice. a, Schematics of procedure of MWM trainings and MWM probe tests. b, c, Number of crossings over previous platform location (b) and swimming velocity (c) of control and Ythdf1-KO mice in MWM probe tests. d, Schematics of the fear conditioning procedures (left) and freezing responses measured at different stages (right). e, Titration curves of the freezing level of wild-type mice 24 hours after trainings with different foot shock intensities. The conditioning protocols used in later experiments (moderate protocols) are indicated by arrows. f, Learning curves for auditory fear conditioning under moderate (left) or strong (right) training protocols. The training sessions were separated into two parts: baseline (base) and tone periods (tone). g, h, Auditory fear memory of control and Ythdf1-KO mice assessed 24 hours (g) and 2 hours (h) after the indicated trainings. P values, two-way repeated measures ANOVA (d) and two tailed t-test (b, c, f-h). Numbers in bars, numbers of mice. Error bars, mean ± s.e.m. Extended Data Figure 4 |. Paired-pulse ratios (PPR), spine morphology, and total protein levels of various LTP-related genes in Ythdf1-KO mouse hippocampus, related to Figure 2. a, b, PPR with different inter-stimulus intervals in CA1 neurons from wild-type control and Ythdf1-KO mice. c, d, Representative images of Lucifer Yellow staining (c) and statistical analyses of spine density (d, left) and spine size (d, right) in CA1 neurons from adult control and Ythdf1-KO brain. e, Uncropped western blot images for Fig. 2g. f, Total protein levels of a set of LTP-related genes in control and Ythdf1-KO mouse hippocampus. For gel source data, see Supplementary Figure 1. P values, two-way repeated measures ANOVA with post hoc two-tailed t-test (a) and two tailed t-test (b, d, f). Numbers in bars, numbers of slices (b), neurons/mice (d, left), spines (d, right), or mice (f). Error bars, mean ± s.e.m. Extended Data Figure 5 |. Viral targeting in Ythdf1-KO mouse hippocampus and behavioral analyses of Ythdf1-KO mice injected with AAV virus, related to Figure 3. a, Representative fluorescence images of brain slices from rostral to caudal positions dissected from a mouse injected with AAV-Ythdf1 virus. Hoechst, blue; Ythdf1 coexpressed with mCherry, red. b, Representative images of virus expression (mCherry, red) and Ythdf1 immunostaining (green) in the mouse hippocampus after AAV-control or AAV-Ythdf1 infection. Hoechst, blue. c, Ythdf1 protein overexpression level indicated by immunofluorescent signal intensity in the CA1 and DG regions. d, Number of crossings over the previous platform location for Ythdf1-KO mice injected with AAV-Ythdf1 or AAVcontrol in MWM probe tests. e, Anxiety-like behavior of the injected mice measured as open-arm durations in elevated-plus maze. f-h, Motor activities of the injected mice measured as total distance (f), number of moves (g), and average velocity (h) in the openfield test. P values, two tailed t-test (c-h). Numbers in bars, numbers of mice. Error bars, mean ± s.e.m. Extended Data Figure 6 |. Impaired spatial learning and memory after selective knockdown of Ythdf1 in the hippocampus of WT mice. a, Schematics of the AAV construct expressing Ythdf1 shRNA. b, Western blot and quantification of protein expression level of YTH proteins in N2A cells after Ythdf1-shRNA (RNAi) or control vector (Ctrl) transfection. For gel source data, see Supplementary Figure 1. c, Spatial learning curves in the hidden-platform MWM training sessions for RNAi (red) and control (gray) mice. d-f, Spatial memory performances measured by quadrant time (%) (d) and number of platform crossings (e), and motor activities (f) of RNAi (red) and control (gray) mice in MWM probe tests. g, i, Contextual (g) and auditory (i) fear memories assessed 24 hours after fear conditioning in RNAi and control mice. h, Anxiety level of mice assessed by open-arm durations in elevated-plus maze. P values, two-way repeated measures ANOVA with post hoc two-tailed t-test (c), two-way ANOVA with two-tailed t-test (comparison between group or to "Target") (d), and two tailed t-test (b, e-i). Numbers in bars, numbers of biologically independent samples (b) and mice (d-i). Error bars, mean ± s.e.m. Extended Data Figure 7 |. Impaired spatial learning and memory after acute knockdown of Mettl3 in the hippocampus of WT mice. a, Representative western blot (left) and quantification (right) of Mettl3 protein level in N2A cells transfected with Mettl3-shRNA (RNAi) or control vector (Ctrl). For gel source data, see Supplementary Figure 1. b-d, Spatial learning curves in the hidden-platform MWM training sessions (b), and spatial memory performances measured by quadrant time (%) (c) and the number of platform crossings (d) in MWM probe tests, for Mettl3-RNAi and control mice. e, Contextual (left) and auditory (right) fear memories measured by freezing levels 24 hours after fear conditioning in Mettl3-RNAi and control mice. f, Motor activities of mice accessed in the open-field test. P values, two-way repeated measures ANOVA with post hoc two-tailed t-test (b), two-way ANOVA with two-tailed t-test (comparison between groups or to "Target") (c), and two tailed t-test (a, d-f), Numbers in bars, numbers of biologically independent samples (a) and mice (c-f). Error bars, mean ± s.e.m. Extended Data Figure 8 |. Ythdf1 binding sites and m 6 A sites in the hippocampus of adult mice, and Ythdf1-mediated effects of m 6 A on hippocampal transcriptome and proteome. a, Peak overlap among three biological replicates of Ythdf1-CLIP-seq. b, Validation of immunoprecipitation efficiency for Ythdf1-CLIP-seq. The position of the gel slice cut during the step of protein-RNA complex size selection was indicated in red (see Methods). c, Consensus motif and its P value generated by HOMER 40 of the three sets of hippocampal m 6 A sites from biological replicates of m 6 A-CLIP-seq. d, e, Distribution of m 6 A-CLIP peaks along the different regions of transcripts (d) and genome (e). f, Functional annotation of m 6 A-modified transcripts in the adult mouse hippocampus (number of mutations in m 6 A-CLIP-seq &gt;= 5, n = 2,922). g, Peak overlap between high-confidence Ythdf1-CLIP peaks and high-confidence m 6 A-CLIP peaks. The percentage of Ythdf1-CLIP peaks overlapped is indicated. h, IGV screenshots of the piled mutated reads for the each of the biological triplicates of Ythdf1-CLIP-seq (red) and m 6 A-CLIP-seq (blue). Three examples of synaptic plasticity transcripts were presented; the overlapped peak regions are highlighted in orange. i, j, Box-plots of mRNA abundance (i) and protein abundance (j) log 2 fold changes (Δ) between Ythdf1-KO hippocampus and wild-type control for all expressed genes (black), non-Ythdf1-CLIP transcripts (gray), Ythdf1-CLIP targets (red), transcripts with overlapped Ythdf1-CLIP peaks and m 6 A-CLIP peaks (pink), and m 6 A-modified transcripts (blue). Boxplot elements: center line, median; box limits, upper and lower quartiles, whiskers, 1-99%; P values, two-sided unpaired Kolmogorov-Smirnov test; number of genes and 95% CI of mean are indicated for each box (i, j). Extended Data Figure 9 |. Effects of Ythdf1 on nascent protein synthesis in cultured hippocampal neurons in response to KCl stimulus. a, Additional representative images of nascent protein (Nascent-P) synthesis in cultured wild-type control and Ythdf1-KO hippocampal neurons before (sham) and 2 hours after KCl depolarization, related to Fig. 4e-f. b, c, Representative images (b) and quantification (c) of Nascent-P in wild-type control and Ythdf1-KO hippocampal neurons before (sham) and 4 hours after KCl depolarization. d, e, Representative images (d) and quantification (e) of Nascent-P in AAV-control and AAV-Ythdf1-RNAi treated hippocampal neurons before (sham), 2 hours, and 4 hours after KCl depolarization. Intensities of Nascent-P were normalized to that of wild-type control (c) or AAV-control (e) neurons under the sham condition. P values, two-tailed t-test (c, e). Numbers in bars, numbers of images/biologically independent samples. Error bars, mean ± s.e.m. 43. Dobin A et al. STAR: Ultrafast universal RNA-seq aligner. Bioinformatics 29, 15-21 (2013). [PubMed: 23104886] 44. Love MI, Huber W &amp; Anders S Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biol. 15, (2014). 45. Huang DW, Lempicki R a &amp; Sherman, B. T. Systematic and integrative analysis of large gene lists using DAVID bioinformatics resources. Nat. Protoc 4, 44-57 (2009). [PubMed: 19131956] 46. Huang DW, Sherman BT &amp; Lempicki RA Bioinformatics enrichment tools: Paths toward the comprehensive functional analysis of large gene lists. Nucleic Acids Res. 37, 1-13 (2009). [PubMed: 19033363]</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="34,150.00,327.53,265.75,8.10;34,150.00,339.04,356.51,9.00;34,150.00,352.87,351.62,9.46;34,150.00,366.87,366.30,9.46;34,150.00,381.41,331.61,9.00;34,150.00,395.05,360.92,9.46;34,150.01,409.59,371.01,9.00;34,150.01,423.24,368.08,9.46;34,150.00,437.78,337.42,9.00;34,150.00,451.61,346.45,9.46;34,150.00,465.79,347.77,9.46;34,150.00,479.98,366.87,9.46;34,150.00,494.33,205.32,9.00;34,88.31,62.00,495.37,251.28"><head>Figure 1 |</head><label>1</label><figDesc>Figure 1 |. Impaired spatial learning and memory in Ythdf1-KO mice. a, b, Representative images of Ythdf1 immunostaining (a) and Hoechst (b) in the control and Ythdf1-KO hippocampus. DG, dentate gyrus; P30/P120, postnatal day 30/120. c, d, Learning curves of control (blue) and Ythdf1-KO (red) mice in Morris water maze (MWM) tests in visible (c) and hidden (d) platform training. e, Quadrant time (%) (left) and representative swimming paths (right) of control and Ythdf1-KO mice in the MWM probe test. The red dash line represents the chance level (25%). f, Learning curves of control (blue) and Ythdf1-KO mice (red) for contextual fear conditioning (FC) in moderate (left) or strong (right) training sessions. Base, baseline; ITI, inter-trial interval. g, h, Contextual fear memory assessed 24 hours (g) or 2 hours (h) after the indicated FC. P values, two-way ANOVA with two tailed t-test (relative to "Target" or between genotypes) (e), two-way repeated measures ANOVA with post hoc test (c, d, f), and two-tailed t-test (g, h). Numbers in bars, numbers of mice. Error bars, mean ± s.e.m.</figDesc><graphic coords="34,88.31,62.00,495.37,251.28" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="35,150.00,375.77,346.61,8.10;35,150.00,387.28,353.90,9.00;35,150.00,401.28,358.15,9.00;35,150.00,415.11,362.35,9.46;35,150.00,429.46,351.49,9.00;35,150.00,443.11,349.99,9.46;35,150.00,457.65,363.94,9.00;35,150.00,471.65,366.62,9.00;35,150.00,485.83,338.83,9.00;35,150.00,500.02,358.82,9.00;35,150.00,513.66,359.19,9.46;35,150.00,527.66,362.17,9.46;35,150.00,541.85,367.08,9.46;35,150.00,556.39,204.76,9.00;35,192.06,62.00,287.88,299.52"><head>Figure 2 |</head><label>2</label><figDesc>Figure 2 |. Deficient basal transmission and plasticity in Ythdf1-KO hippocampal synapses. a, b, Representative traces (a) and quantification of amplitude (b, left) and frequency (b, right) of spontaneous miniature excitatory postsynaptic currents (mEPSCs) in control and Ythdf1-KO hippocampal CA1 neurons. c, d, Summary plots (c) and average amplitude (d) of long-term potentiation (LTP) induced by 2 × high frequency stimulation (HFS) in the CA1 region of control and Ythdf1-KO acute slices. fEPSP, field excitatory postsynaptic potential. e, f, Summary plots (e) and average amplitude (f) of late phase LTP induced by 4 × HFS. Top panels, sample traces taken at time points 1 and 2 indicated above the summary plots; scale bars, 10 ms (horizontal) and 0.2 mV (vertical) (c, e). g, h, Representative western blots (g) and quantification (h) of a number of LTP-related proteins in the control and Ythdf1-KO hippocampal postsynaptic density (PSD) fraction. P values, Kolmogorov-Smirnov test for cumulative distributions followed by comparisons with Mann-Whitney U test (b) and two-tailed t-test (d, f, h). Numbers in bars, numbers of neurons/mice (b), slices/ mice (d, f), and mice (h). Error bars, mean ± s.e.m.</figDesc><graphic coords="35,192.06,62.00,287.88,299.52" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="36,150.00,339.65,354.12,8.10;36,150.00,349.65,70.88,8.10;36,150.00,361.16,355.92,9.00;36,150.00,375.16,329.29,9.00;36,150.00,389.34,340.65,9.00;36,150.00,403.34,353.66,9.00;36,150.00,415.56,338.08,10.97;36,150.00,431.53,337.06,9.00;36,150.00,445.71,347.04,9.00;36,150.00,459.90,370.06,9.00;36,150.00,473.73,351.56,9.46;36,150.00,488.08,362.44,9.00;36,150.00,502.27,361.48,9.00;36,150.00,516.10,353.68,9.46;36,150.00,530.64,371.65,9.00;36,150.00,544.47,370.04,9.46;36,150.00,558.47,321.42,9.46;36,150.00,572.65,331.25,9.46;36,150.00,587.19,364.78,9.00;36,150.00,601.02,361.48,9.46;36,150.00,615.38,101.17,9.00;36,192.00,62.00,288.00,263.40"><head>Figure 3 |</head><label>3</label><figDesc>Figure 3 |. Selective Ythdf1 re-expression in the hippocampus rescues defects in memory and synaptic plasticity. a, Schematics of AAV constructs overexpressing Ythdf1 (AAV-Ythdf1) or control (AAVcontrol). ITR, inverted terminal repeats; CMV, cytomegalovirus promoter; WPRE, Woodchuck Hepatitis Virus Posttranscriptional Regulatory Element. b, Illustration of bilateral viral injections into the mouse hippocampus. The mouse brain in this figure has been reproduced with permission from the atlas of Paxinos and Franklin 2004.e 29 . c, Representative fluorescence images of the mouse hippocampus after AAV infection, Hoechst, blue; Ythdf1 co-expressed with mCherry, red. d-g, Learning curves in MWM hidden-platform trainings (d), quadrant time (%) in MWM probe tests (e), and contextual (f) and auditory (g) fear memories assessed 24 hours after fear conditioning, of Ythdf1-KO mice injected with AAV-control (red) or AAV-Ythdf1 (blue), compared to uninjected wildtype (WT, green). h-j, Representative traces (h), summary plots (i), and average amplitude (j) of LTP induced by 2 × HFS in acute slices from Ythdf1-KO mice injected with AAV-Ythdf1 or AAV-control. Sample traces (h) were taken at the time points 1 and 2 indicated the summary plots (i). P values, two-way repeated measures ANOVA with post hoc two-tailed ttest (horizontal P values, AAV-Ythdf1 relative to AAV-control; vertical P values, comparisons between curves) (d), two-way ANOVA with post hoc two-tailed t-test (comparison within group or with "Target") (e), one-way ANOVA with post hoc Fisher test (f, g), and two-tailed t-test (j). Numbers in bars, numbers of mice (e-g) and slices/mice (j).Error bars, mean ± s.e.m.</figDesc><graphic coords="36,192.00,62.00,288.00,263.40" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="37,150.00,324.70,369.41,10.75;37,150.00,338.86,369.70,9.00;37,150.00,353.04,365.70,9.00;37,150.00,365.26,351.58,12.53;37,150.00,379.26,368.60,10.97;37,150.00,395.41,370.25,9.00;37,150.00,409.06,346.03,9.46;37,150.00,423.41,337.14,9.00;37,150.00,437.60,341.34,9.00;37,150.00,449.63,351.28,10.97;37,150.00,465.60,369.73,9.00;37,150.00,479.43,338.95,9.46;37,150.00,493.97,357.42,9.00;37,150.00,507.97,370.14,10.57;37,150.00,520.00,348.37,10.97;37,150.00,534.00,347.27,10.97;37,150.00,548.00,346.35,10.97;37,150.00,563.97,361.81,10.57;37,150.00,577.97,369.87,9.00;37,150.00,591.80,354.59,9.46;37,150.00,605.98,353.94,9.46;37,150.00,620.52,360.30,9.00;37,84.36,62.00,503.28,251.10"><head>Figure 4 |</head><label>4</label><figDesc>Figure 4 |. Ythdf1 facilitates translation of m 6 A-modified targets in response to neuronal stimuli. a, b, Distributions of high-confidence Ythdf1-CLIP peaks in different regions of genome (a) and transcripts (b). c, Functional annotation of Ythdf1-CLIP targets (n = 1,032) in the adult mouse hippocampus. d, Box-plots of the number of m 6 A-CLIP peaks (left) and the log 2 number of m 6 A-CLIP-seq mutations (right) on m 6 A-modified transcripts, non-Ythdf1-CLIP transcripts, and Ythdf1-CLIP targets. e, f, Representative images (e) and quantification (f) of nascent protein (Nascent-P) synthesis in cultured control and Ythdf1-KO hippocampal neurons before (sham) and 2 hours after KCl depolarization. Nascent-P signals were normalized to that of control neurons under sham condition. g, Schematics of a tether reporter system that mimics the binding between Ythdf1 and 3'UTR m 6 A sites of target transcripts. Ythdf1-N, truncated N-terminal mouse Ythdf1 (1-389 aa); F-Luc/R-Luc, firefly/ Renilla luciferase. h, Normalized F-Luc reporter expression in cultured hippocampal neurons tethered with Ythdf1-N or control, before (sham) and after KCl depolarization. i, Box-plots of transcript abundance log 2 fold change between electroconvulsive treated (ECT) and untreated (Mock) dentate gyrus, for m 6 A-modified transcripts, m 6 A-modified non-Ythdf1-CLIP transcripts, and transcripts with overlapped Ythdf1-CLIP and m 6 A-CLIP peaks, in "Input" (left) and m 6 A-enriched "RIP" (right) RNA-seq libraries. Dash lines, median log 2 fold change of all reliably detected transcripts (rpkm &gt; 1). Box-plot elements: center line, median; box limits, upper and lower quartiles; whiskers, 1-99%; error bars, 95% CI of mean; number in parentheses, number of genes (d, i). P values, two-sided unpaired Kolmogorov-Smirnov test (d, i) and two-tailed t-test (f, h). Numbers in bars, numbers of images/mice (f) and biologically independent samples (h). Error bars, mean ± s.e.m (f, h).</figDesc><graphic coords="37,84.36,62.00,503.28,251.10" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,181.63,715.65,194.74,7.57"><p>Nature. Author manuscript; available in PMC 2019 April 30.</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="31,90.00,66.79,112.39,11.10">Acknowledgements</head><p coords="31,150.00,88.01,348.31,7.20;31,150.00,97.51,339.32,7.20;31,150.00,107.01,351.44,7.20;31,150.00,116.51,345.49,7.20;31,150.00,126.01,362.41,7.20;31,150.00,135.51,353.94,7.20;31,150.00,145.01,356.82,7.20;31,150.00,154.51,347.58,7.20;31,150.00,164.01,360.12,7.20;31,150.00,173.51,365.70,7.20">This study was supported by the <rs type="funder">National Key R&amp;D Program of China</rs> (<rs type="grantNumber">2016YFA0500903</rs> to <rs type="person">X. Huang</rs>), the <rs type="funder">National Institute of Health</rs> (<rs type="grantNumber">GM113194</rs> and <rs type="grantNumber">HG008935</rs> to C.H.; <rs type="grantNumber">NS097206</rs> to <rs type="person">H. Song</rs>, G-l.M. and C.H.; <rs type="grantNumber">NS047344</rs> to <rs type="person">H. Song</rs>; <rs type="grantNumber">NS097370</rs> and <rs type="grantNumber">MH 105128</rs> to G-l.M.; <rs type="grantNumber">DA043361</rs> to X. Zhuang), the <rs type="funder">National Natural Science Foundation of China</rs> (<rs type="grantNumber">31500866</rs> to T.Z. and <rs type="grantNumber">31471077</rs> to X.C.), and the <rs type="funder">Dr. Miriam and Sheldon G. Adelson Medical Research Foundation (AMRF)</rs> to G-l.M. C.H. is an investigator of the <rs type="institution">Howard Hughes Medical Institute</rs>. T.Z. is sponsored by <rs type="funder">Shanghai Rising-Star Program</rs>. X. Huang is sponsored by <rs type="funder">Startup Foundation of ShanghaiTech University</rs>. X. Zhang is sponsored by <rs type="funder">Zhejiang Public Welfare Technology Application Research Project</rs> (<rs type="grantNumber">2018C37118</rs>). We thank <rs type="person">Prof. X. Huang</rs>, <rs type="person">Prof. B. Shen</rs>, <rs type="person">Prof. P. Cao</rs>, and <rs type="person">Dr. X. Wang</rs> for insightful discussion. We thank <rs type="person">Prof. Z. Qiu</rs> and <rs type="person">Dr. T. Cheng</rs> for help in primary neuron culture. We thank <rs type="person">Ms. M. Wu</rs> for suggestions on proteomics data analyses. We thank <rs type="person">Dr. J. Tauler</rs>, <rs type="person">Mr. P. J. Hsu</rs>, and <rs type="person">Mr. A. C. Zhu</rs> for editing help.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_AMmhwmR">
+					<idno type="grant-number">2016YFA0500903</idno>
+				</org>
+				<org type="funding" xml:id="_yhFcQ9c">
+					<idno type="grant-number">GM113194</idno>
+				</org>
+				<org type="funding" xml:id="_hxnHwUx">
+					<idno type="grant-number">HG008935</idno>
+				</org>
+				<org type="funding" xml:id="_4sSZquk">
+					<idno type="grant-number">NS097206</idno>
+				</org>
+				<org type="funding" xml:id="_6pBFvgs">
+					<idno type="grant-number">NS047344</idno>
+				</org>
+				<org type="funding" xml:id="_M7Z3kgZ">
+					<idno type="grant-number">NS097370</idno>
+				</org>
+				<org type="funding" xml:id="_PACMdws">
+					<idno type="grant-number">MH 105128</idno>
+				</org>
+				<org type="funding" xml:id="_xwwENFr">
+					<idno type="grant-number">DA043361</idno>
+				</org>
+				<org type="funding" xml:id="_k5XGQK3">
+					<idno type="grant-number">31500866</idno>
+				</org>
+				<org type="funding" xml:id="_P9ewTx8">
+					<idno type="grant-number">31471077</idno>
+				</org>
+				<org type="funding" xml:id="_ePdrUCc">
+					<idno type="grant-number">2018C37118</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,446.17,680.96,17.48,7.20">.cn).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,90.00,693.26,54.54,7.20">Data Availability</head><p coords="1,90.00,702.86,425.79,7.20;1,90.00,712.46,148.29,7.20">High-throughput sequencing data can be accessed under GSE106607. Source data for bar graphs and box-plots in main and extended data figures is provided as separate excel files.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,225.65,555.64,3.71,7.20;1,90.00,563.96,68.51,7.20;1,90.00,572.96,416.92,7.20;1,90.00,581.96,421.03,7.20;1,90.00,590.96,426.52,7.20;1,90.00,599.96,395.62,7.20;1,90.00,608.67,426.10,7.57;1,90.00,617.96,413.10,7.20;1,90.00,626.96,45.11,7.20">. Author Contributions C.H. and T.Z. conceived the study. H. Shi, X. Zhang., Y-L. W., C.H., H. Song., and T.Z. designed experiments. X. Zhang, and T.Z. performed animal and cell biology experiments. H. Shi, X. Zhang, and T.Z. performed biochemistry experiments. H. Shi, Zhike Lu, and Y-L. W. analyzed sequencing data. Zongyang Lu helped with primary neuron culture and virus packaging. J.L. helped in plasmid construction. P.H. performed mass spec experiment and data analysis. X.C. helped behavioral tests and electrophysiological recordings. Y-L.W., F.Z., Y.S., G-l.M., and H. Song. performed in vivo electroconvulsive treatment stimulation. X.H. and B.S. helped with KO mice generation. Y.L. and Y.Z. helped with cell culture and RNAi testing. Y.W. helped in CLIP-seq experiments. J.Y.D., M.J.P., and X.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0" /><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5" coords="30,150.00,425.45,346.66,8.10;30,150.00,435.45,200.29,8.10;30,150.00,446.96,356.72,9.00;30,150.00,460.96,360.85,9.00;30,150.00,474.96,347.68,9.00;30,150.00,488.96,351.62,9.00;30,150.00,503.14,363.52,9.00;30,150.00,517.33,364.55,9.00;30,150.00,531.51,335.05,9.00;30,150.00,545.70,358.42,9.00;30,150.00,557.73,351.63,10.97;30,150.00,573.88,353.04,9.00;30,150.00,585.91,347.00,10.97;30,150.00,601.88,356.82,9.00;30,150.00,615.53,368.96,9.46;30,150.00,629.71,352.17,9.46;30,150.00,644.07,77.57,9.00"><head>Extended Data Figure 10</head><label>10</label><figDesc>|. Neuronal-stimulus-dependent functions of Ythdf1 in the mouse hippocampus and potential underlying mechanisms. a, Representative western blot (left) and quantification (right) of the protein levels of Bsn (top) and Camk2a (bottom), in the whole hippocampus and the PSD fraction, respectively, before (Mock) and 2 hours after fear conditioning (FC). The protein quantification was normalized to the Mock condition for each genotype separately. For gel source data, see Supplementary Figure 1. b, c, Representative western blot (b) and quantification of Ythdf1 protein level in the hippocampal postsynaptic density (PSD) fraction (c, left) and the whole hippocampus (c, right) before (Mock) and 2 hours after FC. For gel source data, see Supplementary Figure 1. d, Schemes of the experimental design to quantify the change in the extent of m 6 A methylation for each transcript in the DG region before (Mock) and 1 hour after electroconvulsive treatment (ECT). e, A proposed mechanism for how Ythdf1 contributes to memory formation: Ythdf1 promotes translation of m 6 A-modified target transcripts, including synaptic transmission and LTP-related ones, in response to learning stimulus, thus facilitating synapse strength adequately for a memory to occur. P values, twotailed t-test (a, c). Numbers in bars, numbers of biologically independent samples. Error bars, mean ± s.e.m.</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Pan T &amp; He C Dynamic RNA modifications in gene expression regulation</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Roundtree</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Evans</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page" from="1187" to="1200" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28622506</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">N 6 -methyladenosine-dependent regulation of messenger RNA stability</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">505</biblScope>
+			<biblScope unit="page" from="117" to="120" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 24284625</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">N 6 -methyladenosine modulates messenger RNA translation efficiency</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">161</biblScope>
+			<biblScope unit="page" from="1388" to="1399" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26046440</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Nuclear m 6 A reader YTHDC1 regulates mRNA splicing</title>
+		<author>
+			<persName><forename type="first">Xiao</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cell</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="507" to="519" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 26876937</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">YTHDC1 mediates nuclear export of N 6 -methyladenosine methylated mRNAs</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">A</forename><surname>Roundtree</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">31311</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28984244</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The fat mass and obesity associated gene (Fto) regulates activity of the dopaminergic midbrain circuitry</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hess</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="1042" to="1048" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23817550</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">m 6 A modulates neuronal functions and sex determination in Drosophila</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lence</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">540</biblScope>
+			<biblScope unit="page" from="242" to="247" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27919077</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Fat mass and obesity-associated (FTO) protein regulates adult neurogenesis</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hum. Mol. Genet</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="2398" to="2411" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28398475</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Epitranscriptomic m 6 A regulation of axon regeneration in the adult mammalian nervous system</title>
+		<author>
+			<persName><forename type="first">Y-L</forename><surname>Weng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="313" to="325" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 29346752</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Experience-dependent accumulation of N 6 -methyladenosine in the prefrontal cortex is associated with memory processes in mice</title>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">J</forename><surname>Widagdo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="6771" to="6777" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 27335407</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">The role of the RNA demethylase FTO (Fat Mass and Obesity-Associated) and mRNA methylation in hippocampal memory formation</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Walters</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page" from="1502" to="1510" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28205605</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">m 6 A-dependent maternal mRNA clearance facilitates zebrafish maternal-to-zygotic transition</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Zhao</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">542</biblScope>
+			<biblScope unit="page" from="475" to="478" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28192787</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The RNA m 6 A reader YTHDF2 is essential for the post-transcriptional regulation of the maternal transcriptome and oocyte competence</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Ivanova</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cell</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="1059" to="1067" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28867294</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">m 6 A mRNA methylation controls T cell homeostasis by targeting the IL-7/STAT5/ SOCS pathways</title>
+		<author>
+			<persName><forename type="first">H-B</forename><surname>Li</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">548</biblScope>
+			<biblScope unit="page" from="338" to="342" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28792938</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Temporal control of mammalian cortical neurogenesis by m 6 A methylation</title>
+		<author>
+			<persName><forename type="first">Ki-Jun</forename><surname>Yoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">171</biblScope>
+			<biblScope unit="page">17</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">N 6 -methyladenosine in nuclear RNA is a major substrate of the obesity-associated FTO</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Jia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Chem. Biol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="885" to="887" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 22002720</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">ALKBH5 is a mammalian RNA demethylase that impacts RNA metabolism and mouse fertility</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Zheng</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cell</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="18" to="29" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23177736</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Topology of the human and mouse m 6 A RNA methylomes revealed by m 6 Aseq</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dominissini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">485</biblScope>
+			<biblScope unit="page" from="201" to="206" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 22575960</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Comprehensive analysis of mRNA methylation reveals enrichment in 3′ UTRs and near stop codons</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Meyer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">149</biblScope>
+			<biblScope unit="page" from="1635" to="1646" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 22608085</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Transcription impacts the efficiency of mRNA translation via co-transcriptional N 6 -adenosine methylation</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Slobodin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page">12</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28388414</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Schuman EM Dendritic protein synthesis, synaptic plasticity, and memory</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Sutton</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">127</biblScope>
+			<biblScope unit="page" from="49" to="58" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 17018276</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Genome-wide atlas of gene expression in the adult mouse brain</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Lein</surname></persName>
+		</author>
+		<ptr target="http://mouse.brain-map.org/" />
+	</analytic>
+	<monogr>
+		<title level="m">© 2004 Allen Insitute for Brain Science. Allen Mouse Brain Atlas</title>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="volume">445</biblScope>
+			<biblScope unit="page" from="168" to="176" />
+		</imprint>
+	</monogr>
+	<note>PubMed: 17151600</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Efficient genome modification by CRISPR-Cas9 nickase with minimal off-target effects</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="399" to="402" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 24584192</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Place navigation impaired in rats with hippocampal lesions</title>
+		<author>
+			<persName><forename type="first">Rgm</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Garrud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jnp</forename><surname>Rawlins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Keefe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">297</biblScope>
+			<biblScope unit="page" from="681" to="683" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 7088155</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Emotion circuits in the brain</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Ledoux</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="155" to="184" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 10845062</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Imaging protein synthesis in cells and tissues with an alkyne analog of puromycin</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stoleru</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Salic</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="413" to="418" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 22160674</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Neuronal activity-induced Gadd45b promotes epigenetic DNA demethylation and adult neurogenesis</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Ma</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">323</biblScope>
+			<biblScope unit="page" from="1074" to="1077" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 19119186</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Ming GL &amp; Song H Hydroxylation of 5-methylcytosine by TET1 promotes active DNA demethylation in the adult brain</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">U</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">145</biblScope>
+			<biblScope unit="page" from="423" to="434" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 21496894</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<monogr>
+		<author>
+			<persName><forename type="first">K</forename><surname>Franklin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Paxinos</surname></persName>
+		</author>
+		<title level="m">The Mouse Brain in Stereotaxic Coordinates 2nd ed</title>
+		<meeting><address><addrLine>San Diego</addrLine></address></meeting>
+		<imprint>
+			<publisher>Academic Press</publisher>
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">βCaMKII in lateral habenula mediates core symptoms of depression</title>
+		<author>
+			<persName><forename type="first">Li</forename><surname>Kun</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">341</biblScope>
+			<biblScope unit="page" from="1016" to="1020" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23990563</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">mTORC2 controls actin polymerization required for consolidation of long-term memory</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="441" to="448" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23455608</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">GRASP1 regulates synaptic plasticity and learning through endosomal recycling of AMPA receptors</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Chiu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="1405" to="1419" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28285821</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Aberrant calcium/calmodulin-dependent protein kinase II (CaMKII) activity is associated with abnormal dendritic spine morphology in the ATRX mutant mouse brain</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Shioda</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="346" to="358" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 21209221</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Neuronal activity modifies the chromatin accessibility landscape in the adult brain</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Su</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="476" to="483" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 28166220</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Full-length RNA-seq from single cells using Smart-seq2</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Picelli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Protoc</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="171" to="181" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 24385147</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">TopHat2: accurate alignment of transcriptomes in the presence of insertions, deletions and gene fusions</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kim</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genome Biol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">36</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 23618408</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Transcript assembly and quantification by RNA-Seq reveals unannotated transcripts and isoform switching during cell differentiation</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Trapnell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature Biotechnol</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="511" to="515" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 20436464</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Cutadapt removes adapter sequences from high-throughput sequencing reads</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Martin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">EMBnet.journal</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="10" to="12" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Salzberg SL Fast gapped-read alignment with Bowtie 2</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Langmead</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page" from="357" to="359" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 22388286</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">PARalyzer: definition of RNA binding sites from PAR-CLIP short-read sequence data</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Corcoran</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genome Biol</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">79</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 21851591</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Simple combinations of lineage-determining transcription factors prime cisregulatory elements required for macrophage and B cell identities</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Heinz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cell</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="576" to="589" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 20513432</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">A flexible trimmer for Illumina sequence data</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Bolger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lohse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Usadel</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Trimmomatic</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Bioinformatics</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="2114" to="2120" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note>PubMed: 24695404</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

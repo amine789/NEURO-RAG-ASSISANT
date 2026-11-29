@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Mannotriose regulates learning and memory signal transduction in the hippocampus****</title>
+				<funder ref="#_NfSfezg">
+					<orgName type="full">National Natural Science Foundation of China</orgName>
+				</funder>
+				<funder ref="#_MTXzsxJ #_D4DJByP #_dn8WHZ8">
+					<orgName type="full">unknown</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><roleName>M.D.</roleName><forename type="first">Lina</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Institute of Basic Medicine</orgName>
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine</orgName>
+								<address>
+									<postCode>201203</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><roleName>Master,</roleName><forename type="first">Guoqin</forename><surname>Jin</surname></persName>
+							<email>jinguoqin2013@qq.com</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Institute of Basic Medicine</orgName>
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine</orgName>
+								<address>
+									<postCode>201203</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Institute of Basic Medicine</orgName>
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine</orgName>
+								<address>
+									<postCode>201203</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine for data analysis</orgName>
+								<address>
+									<region>Ms</region>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution">Gu of Shanghai University of Traditional Chinese Medicine for technical support</orgName>
+								<address>
+									<addrLine>and Dr. Xu</addrLine>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Weiwei</forename><surname>Dai</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Institute of Basic Medicine</orgName>
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine</orgName>
+								<address>
+									<postCode>201203</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Xueli</forename><surname>Zhang</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Institute of Basic Medicine</orgName>
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine</orgName>
+								<address>
+									<postCode>201203</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zhangbin</forename><surname>Gong</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Department of Biochemistry</orgName>
+								<orgName type="department" key="dep2">Institute of Basic Medicine</orgName>
+								<orgName type="institution">Shanghai University of Traditional Chinese Medicine</orgName>
+								<address>
+									<postCode>201203</postCode>
+									<settlement>Shanghai</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Mannotriose regulates learning and memory signal transduction in the hippocampus****</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">B648EE98D524EE63E7A269D3662E5D42</idno>
+					<idno type="DOI">10.3969/j.issn.1673-5374.2013.32.005</idno>
+					<note type="submission">Received: 2013-03-06 Accepted: 2013-06-08</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:29+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>neural regeneration</term>
+					<term>traditional Chinese medicine</term>
+					<term>Rehmannia</term>
+					<term>mannotriose</term>
+					<term>corticosterone</term>
+					<term>hippocampus</term>
+					<term>neurons</term>
+					<term>learning and memory</term>
+					<term>grants-supported paper</term>
+					<term>neuroregeneration</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Research Highlights</head><p>(1) The main component of the Chinese herb Rehmannia, mannotriose, was investigated here in a broader attempt to analyze the expression of serum/glucocorticoid-regulated protein kinase in models of hippocampal neuron damage. The influence of mannotriose on these models was determined, providing new signal transduction molecular mechanisms of mannotriose in learning and memory.</p><p>(2) In vitro cytological experiments showed that mannotriose had a neuroprotective effect in models of hippocampal neuron damage, and positively regulated intracellular protein gene expression associated with learning and memory signal transduction.</p><p>(3) Similar to donepezil and RU38486, mannotriose could protect hippocampal neurons from highconcentration corticosterone injury.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>The hypothalamus-pituitary-adrenal axis in elderly rats is hyperactive, leading to high corticosterone hyperlipidemia and long-term potentiation in the hippocampus <ref type="bibr" target="#b0">[1]</ref> . The hippocampus is part of the limbic system and is vulnerable to high concentrations of corti-costerone given the high glucocorticoid receptor expression at this site. The hippocampus is highly involved in learning and memory <ref type="bibr" target="#b1">[2]</ref> . Therefore, hippocampal toxic damage by high concentrations of glucocorticoid might be a fundamental reason for learning and memory degradation.</p><p>Serum and glucocorticoid-regulated protein kinase has an apparent, positive impact on the cognition of animals <ref type="bibr" target="#b2">[3]</ref> . Brain-derived neurotrophic factor is regarded as a key protein in the formation of memories, and allows signal transmission from cytoplasm to nuclei, leading to an altered pattern of gene expression, influencing learning and memory.</p><p>Rehmannia is a commonly used Chinese herb, which supplies blood and tonifies the kidney. It also has anti-aging functions and improves memory <ref type="bibr" target="#b3">[4]</ref> . For instance, Rehmannia improved learning and memory abilities in dementia model mice or rats induced by AlCl 3 [5]   . Mannotriose is the active component of Rehmannia <ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> . In this study, cultured hippocampal neurons were treated with high concentrations of corticosterone to mimic corticosterone injury in vivo, in a broader attempt to observe whether mannotriose can affect the protein expression of learning and memory-related signaling molecules, such as the glucocorticoid receptor, serum and glucocorticoid-regulated protein kinase, and brain-derived neurotrophic factor. Furthermore donepezil (Aricept) and the glucocorticoid receptor antagonist RU38486 <ref type="bibr" target="#b7">[8]</ref><ref type="bibr" target="#b8">[9]</ref> were selected as positive controls for this study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Identification of neurons</head><p>After hippocampal neurons were cultured for 24 hours, cells grew vigorously with many protrusions. At 2 days, cell bodies enlarged and extended, with dipolar or multipolar protrusions and halation, and some cells connected into networks. Subsequently cell protrusions increased and became thicker, and the majority of cells connected into the network through dendrites and axons. At 8 days, hippocampal neurons grew well and a neural network was visible. Immunocytochemical staining showed that the cultured hippocampal cells were positive for neuronal specific enolase (Figure <ref type="figure" target="#fig_0">1</ref>).</p><p>Nissl staining showed that hippocampal neurons cultured for 8 days displayed a definite structure, with cell bodies, dendrites and axons being clearly visible (Figure <ref type="figure">2</ref>).</p><p>Mannotriose increased the survival rate of injured hippocampal neurons SYTO13-propidium iodide double fluorescence staining showed that the survival rate of hippocampal neurons in the model group significantly decreased compared with the control group. The cell survival rate in the mannotriose, RU38486 and donepezil groups was significantly increased compared with the model group. RU38486 can reverse the glucocorticoid effect, indicating that high-concentration corticosterone injury in hippocampal neurons is mediated by the glucocorticoid receptor (Figure <ref type="figure">3</ref>).</p><p>Thiazolyl blue tetrazolium bromide (MTT) assay results showed that cell viability in the model group decreased compared with control (P &lt; 0.05). Cell viability in the mannotriose, RU38486 and donepezil groups was higher than that in the model group (P &lt; 0.05). These findings suggest that 1 × 10 -4 mol/L corticosterone had injured the hippocampal neurons. RU38486 increased hippocampal cell viability. This evidence indicates that the injury induced by corticosterone was mediated by the glucocorticoid receptor. Mannotriose and donepezil significantly increased cell viability (Figure <ref type="figure" target="#fig_2">4</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Mannotriose increased learning and memory-related signal transduction protein expression in injured hippocampal neurons</head><p>Western blot analysis showed that expression levels of glucocorticoid receptor, brainderived neurotrophic factor, and serum and glucocorticoid-regulated protein kinase were significantly lower in the model group than in the control group (P &lt; 0.05). In the mannotriose, RU38486 and donepezil groups, the expression of the above markers were significantly increased compared with the model group (P &lt; 0.05; Figure <ref type="figure" target="#fig_3">5</ref>, Table <ref type="table">1</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head><p>The glucocorticoid receptor is a nuclear receptor, and is abundant in hippocampal neurons <ref type="bibr" target="#b9">[10]</ref> . Growing evidence <ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref> has shown that glucocorticoids negatively regul-ate glucocorticoid receptor mRNA levels. Our findings also showed that high concentration of corticosterone led to a decrease in glucocorticoid receptor protein expression. The decrease in glucocorticoid receptor in hippocampus could destroy the structure and functions of hippocampal neurons, thereby causing abnormal hypothalamus-pituitary-adrenal axis hyperactivity, resulting in the dysfunction of learning and memory <ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref> . This response may be self-defense as neurons attempt to reduce target cell response to hormone and prevent cell damage caused by continuous hormonal stimulation.</p><p>Brain-derived neurotrophic factor is considered to be one of the key proteins in the memory formation process <ref type="bibr" target="#b14">[15]</ref> . It can transduce signals from the cytoplasm to the nucleus, leading to changes in related molecular gene expression <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> . Learning and memory in rats have been positively correlated with brain-derived neurotrophic factor expression <ref type="bibr" target="#b18">[19]</ref><ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref> . Glucocorticoid and glucocorticoid receptor can change brain-derived neurotrophic factor gene expression. In this study, the protein expression of brainderived neurotrophic factor in the corticosterone group decreased, which was consistent with previous reports.</p><p>Serum and glucocorticoid-regulated kinase was also found in rat hippocampal neurons. There is a glucocorticoid response element in the promoter of serum and glucocorticoid-regulated protein kinase. Glucocorticoids can act on this element to regulate serum and glucocorticoid-regulated protein kinase gene expression <ref type="bibr" target="#b21">[22]</ref> . In 2002, the observation that serum and glucocorticoidregulated protein kinase could promote cognitive behavior in animals was first published <ref type="bibr" target="#b22">[23]</ref> .  A B A B Figure 3 Effect of mannotriose on the survival of injured hippocampal neurons (SYTO13-propidium iodide double fluorescence staining, × 200). SYTO13 stain dyes living cells blue, propidium iodide stain dyes dead cells red. The survival rate of hippocampal neurons was lower compared with the control group (A) and model group (B). A decreased number of propidium iodide stained cells are visible in the RU38486, mannotriose and donepezil treatment groups (C, D, and E, respectively), indicating increased survival of neurons. Cell viability (A570nm) A B C D E Control Model RU38486 Mannotriose Donepezil a b b b 1.6 1.4 1.2 1.0 0.8 0.6 0.4 0.2 0</p><p>Our study showed that serum and glucocorticoid-regulated protein kinase and brain-derived neurotrophic factor protein expression, and cell viability of hippocampal neurons stimulated by high concentrations of corticosterone decreased significantly compared with the control group. This evidence suggests that high concentrations of corticosterone injures hippocampal cells and may negatively impact on learning and memory abilities through reducing serum and glucocorticoid-regulated protein kinase and brain-derived neurotrophic factor protein expression. Western blot results revealed that the decrease in serum and glucocorticoid-regulated protein kinase and brain-derived neurotrophic factor was reversed in the glucocorticoid receptor antagonist group. This finding shows that high concentrations of corticosterone exert an influence on serum and glucocorticoid-regulated protein kinase and brain-derived neurotrophic factor protein expression via the glucocorticoid receptor. Maiyar et al <ref type="bibr" target="#b23">[24]</ref> also suggested that dexamethasone acted on the glucocorticoid responsive element in the promoter region of serum and glucocorticoid-regulated protein kinase after binding to glucocorti-coid receptor in the cytoplasm to regulate the expression of serum and glucocorticoid-regulated protein kinase.</p><p>Rehmannia is a commonly used Chinese herbal medicine, functioning to improve memory <ref type="bibr" target="#b4">[5]</ref> . The two main active components of Rehmannia are mannotriose and 5-hydroxymethyl furfural <ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> . Mannotriose and positive control donepezil could significantly enhance cell viability and correct the reduction in glucocorticoid receptor, brain-derived neurotrophic factor and serum and glucocorticoid-regulated protein kinase expression in the model group to varying degrees. The regulatory mechanism associated with the signal transduction pathway mediated by the glucocorticoid receptor and mannotriose interaction prevents the damage caused by corticosterone in hippocampal neurons. This action resulted in increased learning and memory-related signaling molecules, such as brain-derived neurotrophic factor and serum and glucocorticoid-regulated protein kinase protein expression. These observations may reveal a role for mannotriose in the prevention and treatment of learning and memory impairment. Further studies are still needed to elucidate the underlying mechanism by which the active ingredients in Rehmannia exert these effects and to explore the responses of associated signaling pathways.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MATERIALS AND METHODS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Design</head><p>A randomized, controlled, neurobiochemical study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Time and setting</head><p>Experiments were performed at the Scientific Experimental Center of Shanghai University of Traditional Chinese Medicine, China from July 2009 to November 2010.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Animals</head><p>Newborn (24 hours after birth) Sprague-Dawley rats, of specific pathogen free grade, irrespective of gender, were purchased from the Animal Laboratories in Shanghai University of Traditional Chinese Medicine, China (license No. SCXK 2008-0016). Rats were handled in accordance with the Guidance Suggestions for the Care and Use of Laboratory Animals, formulated by the Ministry of Science and Technology of China <ref type="bibr" target="#b24">[25]</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Drugs</head><p>Corticosterone (U.S. Biological Co., Massachusetts, MA, Control Model RU38486 Mannotriose Donepezil</p><p>Table 1 Effect of mannotriose on glucocorticoid receptor (GCR), brain-derived neurotrophic factor (BDNF), and serum and glucocorticoid-regulated protein kinase (SGK) expression (absorbance ratio of target protein to β-actin) in hippocampal neurons (western blot analysis) Group SGK BDNF GCR Control 0.200±0.028 0.107±0.021 0.224±0.035 Model 0.117±0.027 a 0.041±0.014 a 0.049±0.011 a RU38486 0.155±0.022 b 0.055±0.009 b 0.193±0.027 b Mannotriose 0.194±0.033 b 0.047±0.014 b 0.288±0.022 b Donepezil 0.122±0.032 b 0.058±0.018 b 0.204±0.033 b Data are expressed as mean ± SD. There were ten wells used in each group. Independent t-test was applied to compare two groups of data, and one-way analysis of variance for comparison of several groups. a P &lt; 0.05, vs. control group; b P &lt; 0.05, vs. model group. GCR BDNF SGK 97 kDa 14 kDa</p><p>USA; purity &gt; 99%) was used in this study.</p><p>Mannotriose (purity &gt; 98%) was provided by Megazyme International Ireland Ltd. (Bray, Ireland); its structural formula is shown as follows:</p><p>RU38486 (purity &gt; 98%) was provided by Sigma-Aldrich Co., St. Louis, MO, USA; its structural formula is shown as follows:</p><p>Donepezil (purity &gt; 99%) was provided by Shandong Hongfuda Company (Jinan, Shandong Province, China).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Culture of hippocampal neurons</head><p>Newborn rats were decapitated and hippocampi were removed from cerebral hemispheres. The meninges were then removed and the hippocampi were placed into a tube with Dulbecco's modified Eagle medium (DMEM; Hyclone Co., Logan, UT, USA). The tissue was then cut into small pieces, treated with 0.25% trypsin (Invitrogen, Carlsbad, CA, USA) for 30 minutes at 37°C, and gently shaken every 10 minutes. The reaction was terminated by the addition of 20% fetal bovine serum (Hyclone) added into DMEM. The tube was left standing for 3 minutes, whereupon the supernatant was removed. Cells were resuspended in DMEM containing 20% fetal bovine serum, 100 U/mL penicillin and 100 μg/mL streptomycin. This step was then repeated. Medium was then entirely replaced with the same volume of Neurobasal medium containing 2% B27 (Invitrogen) after 24 hours of incubation in a humidified 37°C incubator with a 5% CO 2 atmosphere. Half the volume of medium was replaced every 2 or 3 days in the next 7 days. On the eighth day, neuron specific enolase immunocytochemical staining assay, Nissl staining and grouping was performed. The cultures were performed 21 times for the study.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Identification of hippocampal neurons using immunohistochemical staining</head><p>Neuron specific enolase immunocytochemical staining assay is a classic method to identify neurons <ref type="bibr" target="#b25">[26]</ref> . For this assay, Nissl staining and double-fluorescence staining, 2.0 × 10 5 cells were plated onto 6-well plates. After being fixed with 70% ethyl alcohol, cultures were preincubated in PBS supplemented with 0.01% Triton X-100 for 20 minutes at room temperature, followed by incubation in rabbit anti-rat neuron specific enolase monoclonal antibody (1:100; Santa Cruz Biotechnology, Santa Cruz, CA, USA) for 1 hour at room temperature. Cultures were then incubated with a horseradish peroxide-conjugated goat anti-rabbit IgG (1:2 000; Santa Cruz Biotechnology) for 10 minutes at room temperature according to the manufacturer instructions on the SP immunohistochemical kit. 3,3-Diaminobenzidine tetrahydrochloride was used as the substrate. The neuron specific enolase immunostained cultures were then visualized and analyzed microscopically (XDS-1B inverted phase contrast microscope, Olympus, Tokyo, Japan).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Morphology of hippocampal neurons using Nissl staining</head><p>Tigroid bodies are characteristic neuronal structures, being present in cell bodies or dendrites, and can be dyed purple by Nissl dye <ref type="bibr" target="#b26">[27]</ref> . Cells were plated onto 6well culture plates. After being fixed with 4% paraformaldehyde, cultures were washed, stained with 1% cresyl violet (Sigma-Aldrich, St. Louis, MO, USA) for 30 minutes at 37°C, dehydrated and then analyzed microscopically.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cell intervention</head><p>Hippocampal neurons were prepared from newborn (24 hours after birth) rats. After 8 days of incubation, the cultured neurons were divided into five groups according to drug administration: blank group; model group (1 × 10 -4 mol/L corticosterone); RU38486 group (1 × 10 -4 mol/L corticosterone + 3 nmol/L RU38486; Sigma-Aldrich); mannotriose group (1 × 10 -4 mol/L corticosterone + 0.1 g/L mannotriose); positive control group (1 × 10 -4 mol/L corticosterone + 40 μmol/L Donepezil; Shandong Hongfuda, China). All drugs were given simultaneously.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cell survival as detected by SYTO13-propidium iodide double-label fluorescent immunohistochemistry</head><p>At 24 hours after intervention, cells were plated onto a 6-well plate, with four wells in each group. SYTO-13 in HEPES buffer (2 μL of 2.5 μmol/L; Invitrogen) was added to each well. The plate was then covered with aluminum foil. Fifteen minutes later, propidium iodide dye (2 μL; Amresco Inc, Solon, OH, USA) was added to each well, and covered with aluminum foil. After the supernatant was carefully removed, cells were gently washed twice with HEPES buffer. Cells were then examined using microscopy and imaged (XDS-1B Fluorescence microscope, Olympus).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Cell viability as detected with MTT assay</head><p>At 24 hours after intervention, 2 × 10 5 cells were plated onto 96-well plates, with ten wells in each group. Cell viability was measured by MTT assay. An aliquot (20 μL) of MTT solution (5 mg/mL; Sigma-Aldrich) in PBS was directly added to each well with hippocampal neurons. Cultures were then incubated for 4 hours allowing deoxidize MTT to form formazan. The supernatant was discarded. Dimethyl sulfoxide (150 μL) was added to dissolve the formazan and the culture plate was shaken for 10 minutes. Absorbance values were measured with an automated spectrophotometric plate reader (Bio-Tech Co, Washington, DC, USA) at 570 nm. Cell viability was expressed as relative percentages in comparison with untreated controls.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Protein expression as detected with western blot analysis</head><p>At 24 hours after intervention, 2.0 × 10 6 cells were plated onto 6-well plates, with six wells in each group. Hippocampal neurons were lysed with cell lysis buffer in the presence of protease and phosphatase inhibitors, and the protein content was quantified using the BCA method (Nanjing Jiancheng Bioengineering Institute, Nanjing, Jiangsu Province, China). Protein sample (30 × g per well) was separated onto a 10% gradient sodium dodecyl sulfate polyacrylamide gel using electrophoresis and transferred to a nitrocellulose membrane (Millipore Corporation, Billerica, MA, USA). Membranes were then blocked with PBS containing 5% skim milk for 1 hour. After three washes, membranes were immunolabeled with mouse anti-rat glucocorticoid receptor monoclonal antibody (1:150; Cell Signaling Technology Inc., Beverly, MA, USA), rabbit anti-brain-derived neurotrophic factor polyclonal antibody (1:150; Cell Signaling Technology), and rabbit anti-serum and glucocorticoid-regulated protein kinase polyclonal antibody (1:100; Cell Signaling Technology) in PBS containing 5% skim milk overnight at 4°C. Subsequently, membranes were incubated in peroxidase conjugated goat anti-mouse/rabbit IgG (1:2 000; Santa Cruz Biotechnology) for 1.5 hours at 37°C. Membranes were stripped and reprobed with rabbit anti-β-actin antibody (1:2 500; Cell Signaling Technology) as a positive control. Immunoreactivity was detected using enhanced chemiluminescence detection reagent (Pierce, Rockford, IL, USA). Bands were quantified by absorbance ratio of target protein and β-actin (FR-200 ultraviolet and visible analysis instrument, Shanghai FURI Science and Technology Co., Ltd., Shanghai, China) and normalized to controls.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical analysis</head><p>Data were analyzed using SPSS 11.0 software (SPSS, Chicago, IL, USA) and were expressed as mean ± SD. The independent t-test was applied to compare two groups of data, and one-way analysis of variance for the data comparison of several groups. For all statistical comparisons, a value of P &lt; 0.05 was considered statistically significant.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1</head><label>1</label><figDesc>Figure 1 Morphology of hippocampal neurons cultured for 8 days (immunofluorescence staining, immunofluorescence microscope). Arrows indicate neuronal specific enolase positive expression. Positive cells were stained brown. (A) Cultured hippocampal neurons connected into a network (× 200). (B) Cultured hippocampal neurons extended axons and dendrites (× 400).</figDesc><graphic coords="3,64.75,255.55,102.25,76.75" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 Figure 3</head><label>23</label><figDesc>Figure 2 Morphology of hippocampal neurons cultured for 8 days (Nissl staining, inverted phase contrast microscope).The cultured hippocampal neurons showed a definite structure. Scale bars: A: × 200; B: × 400.</figDesc><graphic coords="3,66.20,475.10,103.00,77.30" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 4</head><label>4</label><figDesc>Figure 4 MTT assay results demonstrating the effect of treatment group on the survival rate of injured hippocampal neurons. Data are expressed as mean ± SD. Ten wells were used per group. An independent t-test was applied to compare two groups of data, and one-way analysis of variance for the comparison of several groups. a P &lt; 0.05, vs. control group; b P &lt; 0.05, vs. model group.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 5</head><label>5</label><figDesc>Figure 5 Western blot analysis revealing the effect of treatments on glucocorticoid receptor (GCR), brainderived neurotrophic factor (BDNF), and serum and glucocorticoid-regulated protein kinase (SGK) expression in hippocampal neurons.The expressions of GCR, BDNF and SGK were significantly increased in the mannotriose, RU38486 and donepezil groups compared with the model group.</figDesc><graphic coords="4,89.85,112.35,159.38,82.95" type="bitmap" /></figure>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p>This study was financially supported by the <rs type="funder">National Natural Science Foundation of China</rs>, No. <rs type="grantNumber">30873317</rs>; the <rs type="projectName">Leading Academic Discipline Project of Shanghai Municipal Education Commission</rs>, No. <rs type="grantNumber">J50301</rs>; "<rs type="programName">085 Class Disciplines Building" Scientific and Technology Innovation Fundation</rs>, No. <rs type="grantNumber">085ZY1204</rs>; and <rs type="institution">Shanghai Health Bureau of Scientific Research Projects</rs>, No. <rs type="grantNumber">20124Y025</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funded-project" xml:id="_NfSfezg">
+					<idno type="grant-number">30873317</idno>
+					<orgName type="project" subtype="full">Leading Academic Discipline Project of Shanghai Municipal Education Commission</orgName>
+				</org>
+				<org type="funding" xml:id="_MTXzsxJ">
+					<idno type="grant-number">J50301</idno>
+					<orgName type="program" subtype="full">085 Class Disciplines Building&quot; Scientific and Technology Innovation Fundation</orgName>
+				</org>
+				<org type="funding" xml:id="_D4DJByP">
+					<idno type="grant-number">085ZY1204</idno>
+				</org>
+				<org type="funding" xml:id="_dn8WHZ8">
+					<idno type="grant-number">20124Y025</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of interest: None declared.</head></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Ethical approval: This study was approved by the Ethical Committee on Animal Research of Shanghai University of Traditional Chinese Medicine in China (Protocol 12008). Author statements: The manuscript is original, has not been submitted to or is not under consideration by another publication, has not been previously published in any language or any form, including electronic, and contains no disclosure of confidential information or authorship/patent application/funding source disputations.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Hippocampal long-and short-term potentiation is modulated by adrenalectomy and corticosterone</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Smriga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Saito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Nishiyama</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroendocrinology</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="35" to="41" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<title level="m" type="main">Stress, corticosteroid hormones and hippocampal synaptic function. CNS Neurol Disord Drug Targets</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">N</forename><surname>Alfarez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Wiegert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Krugers</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2006">2006</date>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="521" to="529" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Intracranial self-stimulation to the lateral hypothalamus, a memory improving treatment, results in hippocampal changes in gene expression</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Huguet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Aldavert-</forename><surname>Vera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kádár</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">162</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="359" to="374" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Progress of herbs of nourishing kidney on the nervous system</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Lin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hunan Zhongyi Zazhi</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="66" to="68" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Effect of shu di-huang on the transmitter and receptor of amino acid in brain and learning and memory of dementia model</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Cui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">H</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Hou</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Zhongguo Zhong Yao Za Zhi</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="862" to="866" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Studies on Rehmanniae radix. III. The relation between changes of constituents and improvable effects on hemorheology with the processing of roots of Rehmannia glutinosa</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kubo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Asano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Matsuda</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Yakugaku Zasshi</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="158" to="168" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Effect of concentration of catalpol and 5-hydroxymethyl-2-furaldehyde from processing of Rehmanniae Radix</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Zhu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">Q</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Juhee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Zhongguo Zhong Yao Za Zhi</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1155" to="1157" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">Z</forename><surname>Lv</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Receptor</forename><surname>Tian</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Generality</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1991">1991</date>
+			<publisher>Science Press</publisher>
+			<pubPlace>Beijing</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Effect of glucocorticoid on the expression of Huntingtin-associated protein 1 in the rat hypothalamus</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Liao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">Y</forename><surname>Xu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">N</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Jiepou Xuebao</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="358" to="362" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">New aspects of the mechanisms of glucocorticoid actions on the brain</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Wan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Qiu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Zhongguo Shenjing Kexue Zazhi</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="149" to="152" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Effects of retinoic acid and dexamethasone on proliferation, differentiation, and glucocorticoid receptor expression in cultured human osteosarcoma cells</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">N</forename><surname>Song</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Oncol Res</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="111" to="118" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Human glucocorticoid receptor cDNA contains sequences sufficient for receptor down-regulation</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Burnstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Jewell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Cidlowski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J Biol Chem</title>
+		<imprint>
+			<biblScope unit="volume">265</biblScope>
+			<biblScope unit="issue">13</biblScope>
+			<biblScope unit="page" from="7284" to="7291" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Do anxiety and depression have a common pathophysiological mechanism?</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Boyer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Psychiatr Scand Suppl</title>
+		<imprint>
+			<biblScope unit="issue">406</biblScope>
+			<biblScope unit="page" from="24" to="29" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Age-related impairment in long-term potentiation in hippocampus: a role for the cytokine, interleukin-1 beta?</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Lynch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Prog Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="571" to="589" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Brain-derived neurotrophic factor in the control human brain, and in Alzheimer&apos;s disease and Parkinson&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Murer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Yan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Raisman</forename><forename type="middle">-</forename><surname>Vozari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Prog Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="71" to="124" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Regulation of late-phase LTP and long-term memory in normal and aging hippocampus: role of secreted proteins tPA and BDNF</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Pang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ageing Res Rev</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="407" to="430" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">The trk proto-oncogene product: a signal transducing receptor for nerve growth factor</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Kaplan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Hempstead</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Martin-Zanca</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">252</biblScope>
+			<biblScope unit="issue">5005</biblScope>
+			<biblScope unit="page" from="554" to="558" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Signal transduction pathways through TRK-A and TRK-B receptors in human neuroblastoma cells</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sugimoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kuroda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Horii</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Jpn J Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="152" to="160" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Blockade of NMDA receptor enhances corticosterone-induced downregulation of brain-derived neurotrophic factor gene expression in the rat hippocampus through cAMP response element binding protein pathway</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Feng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sheng Li Xue Bao</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="537" to="544" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Downregulation of BDNF mRNA and protein in the rat hippocampus by corticosterone</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Schaaf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>De Jong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>De Kloet</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">813</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="112" to="120" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Gluco-and mineralocorticoid receptor-mediated regulation of neurotrophic factor gene expression in the dorsal hippocampus and the neocortex of the rat</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Hansson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cintra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Belluardo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="2918" to="2934" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<monogr>
+		<title level="m" type="main">The roles of SGK and GR in the spatial learning and memory enhancement. Keji Tongbao</title>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">P</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">Q</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Z</forename><surname>Du</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="346" to="350" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">SGK, a primary glucocorticoid-induced gene, facilitates memory consolidation of spatial learning in rats</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">J</forename><surname>Tsai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">L</forename><surname>Ma</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="3990" to="3995" />
+			<date type="published" when="2002">2002</date>
+			<pubPlace>U S A.</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Repression of glucocorticoid receptor transactivation and DNA binding of a glucocorticoid response element within the serum/glucocorticoid-inducible protein kinase (sgk) gene promoter by the p53 tumor suppressor protein</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Maiyar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Phu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Huang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol Endocrinol</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="312" to="329" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<monogr>
+		<title level="m" type="main">The Ministry of Science and Technology of the People&apos;s Republic of China. Guidance Suggestions for the Care and Use of Laboratory Animals</title>
+		<idno>2006-09-30</idno>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Shi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Clinical Laboratory Manual. Beijing: People&apos;s Military Medical Press</title>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<monogr>
+		<title level="m" type="main">People&apos;s Medical Publishing House</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ju</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Methods</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Beijing ; Aprico</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Norman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jg ;</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Yang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">P</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Zhao</surname></persName>
+		</author>
+		<editor>Yu J,</editor>
+		<imprint>
+			<date type="published" when="1985">1985</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

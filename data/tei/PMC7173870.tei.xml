@@ -1,0 +1,2004 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Spatial memory deficits after vincristineinduced lesions to the dorsal hippocampus</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2020-04-21">April 21, 2020</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Daniela</forename><forename type="middle">M</forename><surname>Mele ´ndez 1¤</surname></persName>
+							<idno type="ORCID">0000-0002-0153-9708</idno>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Population Health Sciences</orgName>
+								<orgName type="department" key="dep2">Animals in Science and Society</orgName>
+								<orgName type="department" key="dep3">Faculty of Veterinary Medicine</orgName>
+								<orgName type="institution">Utrecht University</orgName>
+								<address>
+									<settlement>Utrecht</settlement>
+									<country key="NL">The Netherlands</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution">University of Lethbridge</orgName>
+								<address>
+									<country key="CA">CANADA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Rebecca</forename><forename type="middle">E</forename><surname>Nordquist</surname></persName>
+							<email>r.e.nordquist1@uu.nl</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Division of Farm Animal Health</orgName>
+								<orgName type="department" key="dep2">Department of Population Health Sciences, Behaviour and Welfare Group</orgName>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Faculty of Veterinary Medicine</orgName>
+								<orgName type="institution">Utrecht University</orgName>
+								<address>
+									<settlement>Utrecht</settlement>
+									<country key="NL">The Netherlands</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution">Lethbridge Research and Development Centre, Agriculture and Agri-Food Canada</orgName>
+								<address>
+									<settlement>Lethbridge</settlement>
+									<region>Alberta</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">J</forename><forename type="middle">M J</forename><surname>Louk</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Department of Population Health Sciences</orgName>
+								<orgName type="department" key="dep2">Animals in Science and Society</orgName>
+								<orgName type="department" key="dep3">Faculty of Veterinary Medicine</orgName>
+								<orgName type="institution">Utrecht University</orgName>
+								<address>
+									<settlement>Utrecht</settlement>
+									<country key="NL">The Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><surname>Vanderschuren</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Faculty of Veterinary Medicine</orgName>
+								<orgName type="institution">Utrecht University</orgName>
+								<address>
+									<settlement>Utrecht</settlement>
+									<country key="NL">The Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Franz- Josef</forename><surname>Van Der Staay</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Division of Farm Animal Health</orgName>
+								<orgName type="department" key="dep2">Department of Population Health Sciences, Behaviour and Welfare Group</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Spatial memory deficits after vincristineinduced lesions to the dorsal hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2020-04-21">April 21, 2020</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">D4193FACA701F7C43119444F15018903</idno>
+					<idno type="DOI">10.1371/journal.pone.0231941</idno>
+					<note type="submission">Received: June 18, 2019 Accepted: April 4, 2020</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:42+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,200.01,325.74,375.44,8.79;1,200.01,339.74,372.29,8.79;1,200.01,353.75,355.87,8.79;1,200.01,367.75,372.62,8.79;1,200.01,381.75,374.72,8.79;1,200.01,395.76,373.30,8.79;1,200.01,409.76,374.93,8.79;1,200.01,423.76,360.87,8.79;1,200.01,437.76,372.57,8.79;1,200.01,451.77,363.87,8.79;1,200.01,465.71,357.53,8.79;1,200.01,479.72,70.88,8.79">Vincristine is a commonly used cytostatic drug for the treatment of leukemia, neuroblastoma and lung cancer, which is known to have neurotoxic properties. The aim of this study was to assess the effects of vincristine, injected directly into the dorsal hippocampus, in spatial memory using the spatial cone field discrimination task. Long Evans rats were trained in the cone field, and after reaching training criterion received bilateral vincristine infusions into the dorsal hippocampus. Vincristine-treated animals presented unilateral or bilateral hippocampal lesions. Animals with bilateral lesions showed lower spatial working and reference memory performance than control animals, but task motivation was unaffected by the lesions. Working and reference memory of animals with unilateral lesions did not differ from animals with bilateral lesions and control animals. In sum, intrahippocampal injection of vincristine caused profound tissue damage in the dorsal hippocampus, associated with substantial cognitive deficits.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="10" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="11" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="12" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="13" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="14" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="15" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+		<surface n="16" ulx="0.0" uly="0.0" lrx="612.0" lry="792.0"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,200.01,553.38,69.75,11.10">Introduction</head><p coords="1,200.01,572.31,373.13,9.43;1,200.01,585.29,363.98,8.50;1,200.01,598.33,370.47,8.50;1,200.01,611.31,46.32,8.50;1,268.08,611.31,298.52,8.50;1,200.01,624.29,260.71,8.50;1,473.37,624.29,96.02,8.50;1,200.01,637.27,364.92,8.50;1,200.01,650.31,79.71,8.50;1,301.76,650.31,262.23,8.50;1,200.01,663.30,211.53,8.50;1,424.11,663.30,149.99,8.50;1,200.01,676.28,362.91,8.50;1,200.01,689.32,365.59,8.50;1,200.01,702.30,309.02,8.50;1,521.68,702.30,3.46,8.50">Vincristine is a vinca alkaloid obtained from the plant Catharanthus roseus commonly used as a chemotherapeutic agent in veterinary and human practice, for the treatment of acute lymphocytic leukemia, acute myeloid leukemia, Hodgkin's disease, neuroblastoma, and small cell lung cancer <ref type="bibr" target="#b0">[1,</ref><ref type="bibr" target="#b1">2]</ref>, among others. Vincristine is a neurotoxic chemotherapeutic agent known to produce sensory and motor, as well as autonomic neuropathies <ref type="bibr" target="#b2">[3]</ref>. The toxicity of vincristine is a result of the interruption of the microtubule dynamics, and the induction of mitotic arrest and apoptosis <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref>. Disturbance of the microtubule formation stops mitosis, directly affecting all rapidly dividing cells, such as cancer cells <ref type="bibr" target="#b6">[7]</ref>. A recent study assessing the effect of vincristine on neural tissue concluded that vincristine causes dose-dependent neurotoxicity through the inhibition of the expression of microtubule-related proteins such as tubulin and fribronectin, and the downregulation of the gene matrix metalloproteinase-10 <ref type="bibr" target="#b7">[8]</ref>.</p><p coords="2,211.98,77.89,303.36,8.50;2,527.86,77.89,40.30,8.50;2,200.01,90.93,374.43,8.50;2,200.01,103.91,367.34,8.50;2,200.01,116.89,338.03,8.50;2,555.08,116.89,3.71,8.50;2,200.01,129.87,351.99,8.50;2,200.01,142.91,258.04,8.50;2,475.09,142.91,51.80,8.50;2,547.59,142.91,15.12,8.50;2,200.01,155.89,77.99,8.50;2,295.09,155.89,257.37,8.50;2,200.01,168.88,105.67,8.50;2,322.81,168.88,3.71,8.50">The present study is a follow-up to a study by Eijkenboom and van der Staay <ref type="bibr" target="#b8">[9]</ref>, in which cognition deficits were tested using the Morris water maze (MWM) after bilateral injections of vincristine into the dorsal hippocampus in rats. In the present study, injections of vincristine were limited to the dorsal hippocampus because of its involvement in spatial learning <ref type="bibr" target="#b9">[10]</ref>. Indeed, there is a wealth of evidence to show that animals with hippocampal lesions have lower performance in spatial tasks such as the cross-shaped maze <ref type="bibr" target="#b10">[11]</ref>, radial maze <ref type="bibr" target="#b11">[12]</ref> and the water maze task <ref type="bibr" target="#b12">[13]</ref>. Some of the spatial deficits after hippocampal lesions have been reported to be long-lasting <ref type="bibr" target="#b13">[14]</ref>.</p><p coords="2,211.98,181.92,363.97,8.50;2,200.01,194.90,263.15,8.50;2,494.47,194.90,75.82,8.50;2,200.01,207.88,372.47,8.50;2,200.01,220.92,87.40,8.50;2,318.72,220.92,255.53,8.50;2,200.01,233.90,161.46,8.50;2,392.76,233.90,183.20,8.50;2,200.01,246.89,196.27,8.50;2,427.57,246.89,145.45,8.50;2,200.01,259.93,360.31,8.50;2,200.01,272.91,252.77,8.50;2,488.12,272.91,87.83,8.50;2,200.01,285.89,335.70,8.50;2,200.01,298.87,194.10,8.50;2,411.20,298.87,150.20,8.50;2,200.01,311.91,371.56,8.50;2,200.01,324.90,109.51,8.50;2,326.61,324.90,243.34,8.50;2,200.01,337.88,73.11,8.50;2,301.83,337.88,262.06,8.50;2,200.01,350.92,365.22,8.50;2,200.01,363.90,54.29,8.50;2,271.39,363.90,292.00,8.50;2,200.01,376.88,350.31,8.50;2,200.01,389.92,207.71,8.50;2,424.80,389.92,137.34,8.50;2,200.01,402.90,288.48,8.50;2,505.59,402.90,61.69,8.50;2,200.01,415.89,365.08,8.50;2,200.01,428.87,183.50,8.50;2,400.59,428.87,3.71,8.50">In the present study, cognition was assessed using the cone field, a complex spatial discrimination task, which can assess both working and reference memory <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref>. Importantly, hippocampal lesions in laboratory animals have been shown to affect both working and reference memory performance <ref type="bibr" target="#b19">[20]</ref><ref type="bibr" target="#b20">[21]</ref><ref type="bibr" target="#b21">[22]</ref><ref type="bibr" target="#b22">[23]</ref><ref type="bibr" target="#b23">[24]</ref>. Working memory refers to the process whereby information is temporarily held available for processing <ref type="bibr" target="#b24">[25]</ref><ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref>, while reference memory refers to the storage and use of information over a long period of time <ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref><ref type="bibr" target="#b30">[31]</ref>. The sensitivity of the cone field has been well established by testing the effect of compounds such as alcohol, biperiden, scopolamine, haloperidol, d-amphetamine, donepezil and metrifonate <ref type="bibr" target="#b14">[15]</ref><ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref><ref type="bibr" target="#b18">[19]</ref> on working and reference memory. Drugs such as haloperidol impaired reference memory, contrary to damphetamine, which impaired working memory <ref type="bibr" target="#b15">[16]</ref>. Cognitive disruptors such as scopolamine and MK-801 had a dose dependent effect on working memory and a dose independent effect on reference memory <ref type="bibr" target="#b31">[32]</ref>, while alcohol and biperiden did not affect either working or reference memory <ref type="bibr" target="#b14">[15,</ref><ref type="bibr" target="#b18">19]</ref>. Cognitive enhancers such as the long-acting acetylcholinesterase inhibitor metrifonate improved working memory in healthy rats but had not effect on reference memory <ref type="bibr" target="#b16">[17]</ref>, while metrifonate was able to antagonize scopolamine working memory deficits. No differences were observed in working and reference memory in animals that received the acetylcholinesterase inhibitor donepezil <ref type="bibr" target="#b17">[18]</ref>. The cone field task has the added advantage of providing a test for positively motivated learning behaviour <ref type="bibr" target="#b32">[33]</ref>, as animals are eager to find food rewards, contrary to the MWM where learning is negatively motivated, as animals attempt to escape from the water tank <ref type="bibr" target="#b33">[34]</ref>.</p><p coords="2,211.98,441.91,348.24,8.50;2,200.01,454.89,367.29,8.50;2,200.01,467.87,371.93,8.50;2,200.01,480.91,366.95,8.50;2,200.01,493.90,267.38,8.50">The aim of this study was therefore to assess the effects of intrahippocampal injection of vincristine into the dorsal hippocampus, a brain structure implicated in spatial memory, and to assess the sensitivity of the spatial cone field discrimination task in detecting cognitive deficits caused by hippocampal lesions. We predicted that bilateral intra-hippocampal injections of vincristine into the dorsal hippocampus impairs spatial memory.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,200.01,527.19,127.68,11.10">Materials and methods</head><p coords="2,200.01,546.11,369.76,8.50;2,200.01,559.10,357.01,8.50;2,200.01,572.08,214.16,8.50">The study was approved by the Animal Ethics Committee of Utrecht University, The Netherlands (DEC 2013.I.04.042), and was conducted in accordance with Dutch laws (Wet op de Dierproeven, 1996) and the EU directive 86/609/EEC.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,200.01,605.94,106.30,10.20">Animals and housing</head><p coords="2,200.01,624.29,373.30,8.50;2,200.01,637.27,374.11,8.50;2,200.01,650.31,369.04,8.50;2,200.01,663.30,364.90,8.50;2,200.01,676.28,359.80,9.43;2,200.01,689.32,365.13,8.50;2,200.01,702.30,371.94,8.50;3,200.01,77.89,375.55,9.43;3,200.01,90.93,289.22,8.50">Twenty-four male six-week-old Long Evans rats (RjOrl:LE) were purchased from Janvier Labs (Saint Berthevin, France) and used in an experiment that lasted 6 weeks. Animals were housed in pairs in standard Makrolon type IV cages with sawdust bedding (Abedd, Vienna, Austria), tissue paper and a shelter as enrichment. The animals were housed under controlled climate conditions (21˚C ± 1˚C, 50-65% humidity), with a radio playing constantly as background noise. The night/day cycle was reversed (lights off from 7:00-19:00) with red light on during the dark phase. Food (CRM, Expanded, Special Diet Services, Witham, United Kingdom) and fresh tap water were available ad libitum until and during the first week of habituation. All animals were handled and tested in the same room where they were housed.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,200.01,118.27,52.89,10.20">Apparatus</head><p coords="3,200.01,136.62,356.29,8.50;3,200.01,149.60,210.91,8.50;3,416.60,149.60,141.63,8.50;3,200.01,162.59,361.79,8.50;3,200.01,175.62,365.86,8.50;3,200.01,188.61,373.98,8.50;3,200.01,201.59,222.49,8.50">The cone field is a dodecagonal open field with a stainless steel floor surrounded by 45 cm high poly vinyl chloride (PVC) transparent walls (Fig <ref type="figure" target="#fig_0">1</ref>). The testing arena can be accessed through 4 different starting boxes, which have pneumatic hydraulic doors that are operated through a computer. The arena contains 16 cones, each of 13.5 cm height arranged in a 4 x 4 square, with a food cup inside the top of each cone. A visit to a cone is operationally defined as a leaning response against the collar at the top of a cone.</p><p coords="3,211.97,214.57,363.48,8.50;3,200.01,227.61,373.26,8.50;3,200.01,240.59,374.96,8.50;3,200.01,253.58,365.40,8.50;3,200.01,266.62,250.54,8.50;3,456.18,266.62,110.29,8.50;3,200.01,279.60,350.77,8.50;3,567.59,279.60,3.67,8.50;3,200.01,292.58,375.93,8.50;3,200.01,305.62,360.21,8.50;3,200.01,318.60,352.95,8.50;3,200.01,331.59,371.58,8.50;3,200.01,344.62,266.92,8.50">The food cups of cones were baited with a 45 mg precision sugar pellet (BioServ dustless precision pellets, Frenchtown, NJ). Leaning against the top of a cone was registered as cone visit by activating a capacitive touch sensor; infrared photocells in the food cups detected reward collection. Cones number 4, 7, 9 and 14 were baited (pattern A), or their 90˚, 180˚, or 270˚rotation patterns (B, C, and D) were used during the experiment (see Fig <ref type="figure" target="#fig_0">1</ref>. for details). Data were sent to the connected computer and the software randomly selected the start-box for each trial <ref type="bibr" target="#b18">[19]</ref>. To mask odor cues all the cones were baited with two additional-45 mg sugar pellets underneath the food cup that were inaccessible for the rat. Extra maze cues consisted of: shelves with the cages housing the rats, a door and a desk with a laptop where the experimenter was always located during a trial. Data of cone visits, food cup visits, as well as trial duration were collected via a computer running the operating system Microsoft Windows 7.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="3,200.01,371.97,126.16,10.20">Habituation and training</head><p coords="3,200.01,390.32,368.92,8.50;3,200.01,403.30,375.64,9.43;3,200.01,416.29,341.68,8.50;3,200.01,429.33,212.20,8.50">After arrival, the animals were habituated during a period of 1 week, in which they were handled by the experimenter once per day. Ad-libitum food as well as fresh tap water was provided during this period. The weight of the animals and the weight of the food per cage were recorded daily, in order to calculate daily food intake.</p><p coords="3,211.97,442.31,363.57,8.50;3,200.01,455.29,374.15,8.50;3,200.01,468.27,371.38,8.50;3,200.01,481.31,373.25,9.43;3,200.01,494.30,375.96,8.50;3,200.01,507.28,361.56,8.50;3,200.01,520.32,367.59,8.50;3,200.01,533.30,359.75,8.50;3,200.01,546.28,360.10,8.50;3,200.01,559.32,359.75,8.50;3,200.01,572.30,374.68,8.50">During the second week, the animals were food deprived to approximately 85% of their free feeding weight by feeding 5 g food/100 g of body weight. This was done to increase motivation to search for the food rewards. The feeding schedule resulted in stable weights throughout the experiment. Animals were trained from Monday to Friday and were fed ad-libitum during the weekend. On Sunday afternoon, all food was removed again from the food trays. During habituation trials, all cones were baited and some 45 mg sugar pellets (BioServ dustless precision pellets, Frenchtown, NJ) were scattered on the floor of the apparatus. The trial ended after all the sugar pellets from the cones were found, or after 10 minutes, whichever event occurred first. Animals were habituated to the cone field during 7 sessions on 6 consecutive working days. On the last day of habituation, the rats received two sessions, one in the morning and one in the afternoon to ensure that all animals searched for the food reward in all the 16 cones.</p><p coords="3,211.97,585.29,359.63,8.50;3,200.01,598.33,58.53,8.50;3,264.82,598.33,128.19,8.50;3,410.06,598.33,3.71,8.50">After habituation each rat was allocated to a fixed pattern out of the 4 configurations (A, B, C or D, see Fig <ref type="figure" target="#fig_0">1</ref>) each containing 4 baited cones <ref type="bibr" target="#b31">[32]</ref>.</p><p coords="3,211.97,611.31,352.56,8.50;3,200.01,624.29,372.09,8.50;3,200.01,637.27,366.68,8.50;3,200.01,650.31,363.99,8.50;3,200.01,663.30,360.59,8.50;3,200.01,676.28,363.83,8.50;3,200.01,689.32,329.50,8.50;3,200.01,702.30,50.60,8.50">During acquisition, the rats were trained for 60 trials (days 1 and 2: 2 successive trials per day; day 3 and 4: 3 successive trials per day; day 5 to 7: 5 successive trials per day; day 8: 10 trials (5 successive trials in the morning and 5 in the afternoon); days 9 to 13: 5 successive trials per day). After surgery, the rats were tested for 8 days with 5 successive trials per day. A trial started once the animal was placed in the starting box and the door was opened, and ended once the animal found the 4 sugar pellets or after a period of 3 minutes, whichever occurred first. The starting position as well as the order in which the animals were tested was randomized.</p><p coords="4,211.98,328.81,82.17,8.50;4,314.87,328.81,37.16,8.50">Outcomes measured <ref type="bibr" target="#b34">[35]</ref> included:</p><p coords="4,200.01,347.80,357.44,8.50;4,212.03,360.78,356.91,8.50;4,212.03,373.82,257.05,8.50">1. Working memory (WM) ratio, defined as the number of rewarded visits divided by the number of visits to the baited set of cones. This ratio measure reflects the ability of the rats to avoid re-visits to cones of the baited set of cones during a trial.</p><p coords="4,200.01,392.81,358.72,8.50;4,212.03,405.80,361.12,8.50;4,212.03,418.84,286.81,8.50">2. Reference Memory (RM) ratio, defined as the number of visits and revisits to the baited cones divided by the number of visits to all the cones. This ratio measure provides an index for the ability of rats to discriminate between baited and unbaited cones.</p><p coords="4,200.01,437.83,369.27,8.50;4,212.03,450.81,352.42,8.50;4,212.03,463.79,83.13,8.50">3. Trial duration, defined as the time (s) elapsed between the beginning (opening the door of the start box) and the end of a trial (finding the last of four baits, or 3 minutes, whichever event occurred first).</p><p coords="4,200.01,482.79,366.28,8.50;4,212.03,495.83,39.93,8.50">4. First visit latency, defined as the time (s) elapsed between the start of the trial and the first cone visit.</p><p coords="4,200.01,514.82,289.98,8.50">5. Inter-visit interval, defined as the average time (s) between cone visits.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,200.01,553.96,38.86,10.20">Surgery</head><p coords="4,200.01,572.31,105.01,8.50;4,305.01,570.12,6.21,5.67;4,313.34,572.31,244.20,8.50;4,200.01,585.29,372.27,8.50;4,200.01,598.33,369.92,8.50;4,200.01,611.31,304.43,8.50;4,516.97,611.31,54.20,8.50;4,200.01,624.29,360.27,9.43;4,200.01,637.27,375.12,9.43;4,200.01,650.31,375.75,9.43;4,200.01,663.30,368.06,8.50;4,200.01,676.28,373.48,8.50;4,200.01,689.32,362.03,8.50;4,200.01,702.30,22.49,8.50;5,211.98,77.89,356.28,8.50;5,200.01,90.93,370.12,8.50;5,200.01,103.91,370.07,8.50;5,200.01,116.89,373.18,8.50;5,200.01,129.87,361.85,8.50;5,200.01,142.91,375.92,8.50;5,200.01,155.89,363.25,8.50;5,200.01,168.88,366.81,8.50;5,200.01,181.92,375.94,8.50;5,200.01,194.90,358.66,8.50">After completion of the 60 th training trial, animals were randomly allocated to a treatment condition: a group receiving bilateral injections of vincristine into the dorsal hippocampus, or the control group in which a physiological saline solution (0.90% w/v of NaCl) instead of vincristine was injected. In the previous study by Eijkenboom and van der Staay <ref type="bibr" target="#b8">[9]</ref>, rats injected with a volume of 1.0 or 2.0 μl at a concentration of 0.55 mg/ml of vincristine presented disrupted acquisition in the MWM, however, lesions caused by 2.0 μl extended to the cortical and subcortical regions. This led to a second experiment using 1 μl of vincristine at a concentration of 0.55, 0.18 and 0.06 mg/ml. Although a dose of 0.18 mg/ml did not affect spatial learning in the MWM, this was selected as the dose of choice because lesions were mainly restricted to the hippocampus, contrary to the lesions observed with 0.55 mg/ml which also affected cortical areas. Due to problems with the initial anesthesia protocol using i.p. fentanyl (0.25 mg/kg; intraperitoneally, i.p.) and dexmedetomidine (0.15 mg/kg, i.p.), the following anaesthesia protocol was used instead: ketamine (75mg/kg; intramuscularly, i.m.) and dexmedetomidine (0.07mg/ kg; subcutaneously, s.c.). After loss of the pedal reflex, animals were transported to the surgery room where the head was shaved, eye ointment was applied to prevent drying of the cornea and 8 ml of saline solution was injected s.c. (4 ml on each side of the body) to prevent dehydration. Subsequently, animals were intubated to maintain anaesthesia with isoflurane in 100% oxygen. Capnography was used to monitor the animals throughout anaesthesia (LifeSense1 VET Portable Capnography and Pulse Oximetry Monitor) measuring end-tidal carbon dioxide (EtCO2), fractional inspired CO2 (FiCO2), oxygen saturation (SpO2) and respiration rate.</p><p coords="5,211.98,207.88,363.50,8.50;5,200.01,220.92,374.88,8.50;5,200.01,233.90,367.37,8.50;5,200.01,246.89,374.52,8.50;5,200.01,259.93,360.03,8.50;5,200.01,272.91,361.81,8.50;5,200.01,285.89,368.81,8.50;5,200.01,298.87,363.26,9.43;5,200.01,311.91,365.77,9.43;5,200.01,324.90,353.75,9.43;5,200.01,337.88,358.28,9.43;5,200.01,350.92,355.66,8.50;5,200.01,363.90,367.20,8.50;5,200.01,376.88,86.37,8.50">The head area was sterilised done with Betadine 100 mg/ml. A rectal thermometer was used to monitor body temperature while animals were positioned in a stereotactic apparatus (David Kopf Instruments, Tujunga, CA, USA). The scalp was incised, retracted with Backhaus towel clamps and the head position was adjusted to place bregma and lambda in the same horizontal plane. Prior to removal of connective tissue from the periosteum 3 mg/kg of the local anesthetic lidocaine was applied to the area. Small holes were drilled bilaterally into the skull for the entry of the needles (30G, 12mm) into the dorsal hippocampus: AP: -3.1mm, ML: 2.0mm and DV: 3.8mm from bregma. Bilateral injections of 1 μl of vincristine at a concentration of 0.18 mg/ml (i.e., 0.18 μg/hemisphere) were applied to the treatment group, while the control group received 1 μl of saline solution. Injections were done with a 10 μl Hamilton syringe (Hamilton, Reno, NV) driven by a Harvard peristaltic pump at an infusion speed of 0.5 μl/ min. Movement of a bubble in the tubing was used to confirm the injection volume. After infusion, the animals were kept in the stereotactic apparatus for 2 minutes before the needles were slowly retracted.</p><p coords="5,211.98,389.92,358.00,8.50;5,200.01,402.90,370.93,8.50;5,200.01,415.89,366.88,8.50;5,200.01,428.87,283.67,9.43;5,483.65,426.68,3.59,5.67;5,487.22,428.87,76.36,8.50;5,200.02,441.91,364.58,8.50;5,200.02,454.89,375.40,8.50;5,200.02,467.88,93.10,8.50">Following surgery, the incision was closed with a vicryl suture in a continuous pattern and anaesthesia was antagonized with atipamezol (0.6 mg/kg) administered i.p.. After surgery, the animals were transported back to the housing room and were placed in individual Eurostandard Type IV S filter top cages (480 × 375 × 210 mm, floor area1500 cm 2 ; Tecniplast, Milan, Italy) on top of a heating pad. Postoperative analgesia consisted of buprenorphine (0.05 mg/ kg) at 12-hour intervals for 3 days after surgery and meloxicam (0.2 mg/kg) at 24-hour interval for 2 days after surgery.</p><p coords="5,211.98,480.92,358.66,8.50;5,200.02,493.90,263.09,9.43;5,463.07,491.71,3.59,5.67;5,466.64,493.90,104.24,8.50;5,200.01,506.88,375.28,8.50;5,200.01,519.92,373.81,8.50;5,200.01,532.90,369.99,8.50;5,200.01,545.89,369.90,8.50;5,200.01,558.93,375.94,8.50;5,200.01,571.91,96.15,8.50">To ensure adequate healing of the wound, rats stayed housed individually in Eurostandard Type III H filter top cages (425 × 266 × 185 mm, floor area 800 cm 2 ) (Tecniplast, Milan. Italy) after surgery for a period of one week. Then, animals were reunited with their original partner. Due to the loss of animals during anaesthesia, two pairs had to be rehoused with an unfamiliar rat from their same treatment group. One week after surgery, a rat from the vincristine group presented a convulsion and was hyper-reactive when handled. Two days after the convulsion, this animal was euthanized, because a humane endpoint, as defined in the approved study protocol, had been reached.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="5,200.01,605.94,48.62,10.20">Histology</head><p coords="5,200.01,624.29,373.48,8.50;5,200.01,637.27,372.74,8.50;5,200.01,650.31,370.73,8.50;5,200.01,663.30,373.72,9.43;5,200.01,676.28,371.10,8.50;5,200.01,689.32,350.57,8.50;5,200.01,702.30,52.60,8.50">Histological verification of the injection site was performed after the completion of the experiment. The animals were decapitated and the brains were rapidly removed and frozen in -80˚C 2-methylbutane and subsequently stored at -80˚C before further processing. Coronal sections (8 μm) were cut and mounted on Menzel SuperFrost Plus slides (Menzel GmbH &amp; Co, Braunschweig, Germany). Tissue was stained with Cresyl Violet, washed with alcohol 100% and fixated with Xylol. Sections were embedded with Entellan1 new (© Merck, Germany) and coverslipped.</p><p coords="6,211.98,417.19,348.07,8.50;6,200.01,430.18,371.11,8.50;6,200.01,443.16,357.52,8.50;6,200.01,456.20,367.80,8.50;6,200.01,469.18,368.42,8.50;6,200.01,482.16,374.12,8.50;6,200.01,495.15,220.65,8.50;6,426.25,495.15,132.51,8.50;6,200.01,508.18,366.64,8.50">Control animals (n = 9) presented a normal hippocampal structure (CA1, CA2, CA3 and dentate gyrus), while the treatment group presented substantial loss of the dorsal hippocampus tissue with minimal damage to the adjacent areas. Animals within the treatment group presented unilateral (n = 4) or bilateral lesions (n = 5) with one animal presenting partial bilateral lesions. Based on histology, the treatment group was divided into 2 subgroups, one containing all vincristine-injected rats with unilateral hippocampal lesions, the other containing all vincristine-injected rats with bilateral hippocampal lesions (Fig <ref type="figure" target="#fig_1">2</ref>). One animal from the treatment group was left out of the statistical analysis due to problems with collection of the brain tissue.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,200.01,540.97,91.29,10.20">Statistical analysis</head><p coords="6,200.01,559.32,368.44,8.50;6,200.01,572.30,353.11,8.50;6,200.01,585.29,353.19,8.50;6,200.01,598.33,375.94,8.50;6,200.01,611.31,367.79,8.50;6,200.01,624.29,353.58,8.50;6,200.01,637.27,361.06,8.50;6,200.01,650.31,373.18,8.50;6,200.01,663.30,372.68,8.50;6,200.01,676.28,368.09,8.50;6,200.01,689.32,370.47,9.54;6,200.01,702.30,366.74,8.50;7,200.01,77.89,361.35,8.50;7,200.01,90.93,367.88,8.50;7,200.01,103.91,371.84,8.50;7,200.01,116.89,323.91,9.43">Working and reference memory, trial duration, first visit latency and inter-visit interval were averaged every 5 consecutive trials to obtain the mean of each trial block. The majority of acquisition and testing days consisted of 5 trials per day, therefore this was selected as the number of trials of choice to average for each block. Data were analyzed using the MIXED procedure in SAS (SAS, version 9.4, SAS Inst. Inc., Cary, NC) with treatment (control, unilateral and bilateral) and trial block and their interactions as fixed effects. All data were analyzed using a mixed model for repeated measures for trial blocks. Covariance structures included unstructured, compound symmetry and autoregressive order one. The structure with the lowest Schwarz's Bayesian criterion was selected as the analysis of choice. Trial duration, first visit latency and inter-visit interval did not follow a normal distribution; therefore, these variables were log 10 -transformed. Working and reference memory were analysed untransformed. Data prior to (trial block 1-12) and after (trial block 13-20) surgery were analyzed separately. The acute effect of treatment (Vincristine lesion vs. sham lesion) was evaluated by analyzing the data from block 12 and 13 separately. The PDIFF option in SAS was used as the post-hoc test to separate the Least Square means. Post hoc tests with Bonferroni correction were performed where appropriate. Effects were considered statistically significant when P � 0.05.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,200.01,144.12,42.99,11.10">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,200.01,162.72,89.46,10.20">Working memory</head><p coords="7,200.01,181.01,370.39,8.50;7,200.01,194.05,368.81,9.54;7,200.02,207.03,242.67,9.54;7,453.50,207.03,121.79,8.50;7,200.01,220.01,373.81,8.50;7,200.01,233.05,375.54,9.55;7,200.01,246.04,365.35,8.50;7,200.01,259.02,373.00,9.60;7,200.02,272.06,369.23,9.54;7,200.01,285.04,213.89,8.50">Prior to surgery, the rats improved working memory performance during the course of training (F 11,165 = 6.22, p &lt; 0.0001) similarly in all groups (treatment effect, F 2,165 = 0.46, p = 0.63; treatment ×trial block interaction, F 22,165 = 0.36, p = 1.00; Fig <ref type="figure" target="#fig_2">3A</ref>), i.e. the three groups showed similar spatial memory performance before surgery. Surgery affected overall working memory performance (F 2,105 = 5.90, p = 0.0037): the bilateral lesion group showed a lasting lower working memory performance than the control group, but no differences were observed between both groups and the unilateral lesion group. No effects of trial block (F 7,105 = 0.56, p = 0.79) or treatment × trial block interactions (F 14,105 = 0.76, p = 0.71) were observed after surgery indicating that performance curves were similarly shaped.</p><p coords="7,211.98,298.02,350.79,8.50;7,200.01,311.01,364.61,9.60;7,200.01,324.05,334.79,9.54;7,200.02,337.03,47.04,8.50">Comparison of the last block prior to surgery and the first block after surgery showed no difference between treatments (F 2,15 = 1.42, p = 0.2723), and trends towards an effect of trial block (F 1,15 = 3.46, p = 0.0827) and a treatment × trial block interaction (F 2,15 = 3.08, p = 0.0758).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,200.01,364.83,93.88,10.20">Reference memory</head><p coords="7,200.01,383.18,373.97,8.50;7,200.01,396.16,373.57,9.60;7,200.02,409.14,242.67,9.60;7,452.98,409.14,8.11,8.50">Prior to surgery, the rats improved reference memory performance during the course of training (F 11,165 = 14.34, p &lt; 0.0001) similarly in all groups (treatment effect, F 2,165 = 0.21, p = 0.81; treatment ×trial block interaction, F 22,165 = 0.71, p = 0.82; Fig <ref type="figure" target="#fig_2">3B</ref>).</p><p coords="7,211.98,422.18,349.84,9.54;7,200.01,435.16,369.10,8.50;7,200.01,448.15,364.80,8.50;7,200.01,461.19,360.73,8.50;7,200.01,474.17,373.77,9.54;7,200.01,487.15,361.12,8.50;7,200.01,500.19,332.55,9.55">After surgery, reference memory performance was altered (F 2,105 = 5.37, p = 0.0060): the bilateral lesion group had a lasting lower reference memory score than the control group, but no differences were observed between both groups and the unilateral lesion group, probably because the performance of the unilateral lesion group lay intermediate between that of the other two groups. A trial block effect (F 7,105 = 2.49, p = 0.0210) was also observed for reference memory, indicating that post-surgery reference memory performance improved over time, similarly in all groups (treatment ×trial block interaction, F 14,105 = 0.97, p = 0.4858).</p><p coords="7,211.98,513.17,362.40,9.54;7,200.02,526.16,360.40,8.50;7,200.02,539.14,372.49,9.60;7,200.01,552.18,76.01,8.50">Reference memory performance was lower (F 1,15 = 17.38, p = 0.0008) in the trial block after surgery compared to the trial block prior to surgery. No difference between treatments was found (F 2,15 = 1.40, p = 0.2780) and a trend towards a treatment × trial block interaction (F 2,15 = 3.08, p = 0.0758).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="7,200.01,579.98,71.60,10.20">Trial duration</head><p coords="7,200.01,598.33,361.03,9.54;7,200.02,611.31,358.79,9.54;7,200.01,624.29,213.80,9.60;7,424.54,624.29,143.00,8.50;7,200.01,637.27,369.76,9.60;7,200.02,650.31,258.73,9.54">Prior to surgery, all groups decreased their trial duration across trial blocks (F 11,165 = 17.70, p &lt; 0.0001), however no treatment effect (F 2,165 = 0.37, p = 0.69) or treatment × trial block interaction (F 22,165 = 0.72, p = 0.82) was observed (Fig <ref type="figure" target="#fig_2">3C</ref>). After surgery no differences were observed between treatments (F 2,105 = 1.97, p = 0.1450), trial blocks (F 7,105 = 1.34, p = 0.2399) or treatment × trial block interactions (F 14,105 = 0.66, p = 0.8106).</p><p coords="7,211.98,663.30,355.56,8.50;7,200.01,676.28,367.53,9.60;7,200.01,689.32,358.61,9.54;7,208.54,702.30,155.31,9.43">Trial duration was longer on the trial block after surgery compared to the trial block prior to surgery (F 1,15 = 6.38, p = 0.0233), however no difference was observed between treatments (F 2,15 = 2.13, p = 0.1538) or treatment × trial block interaction (F 1,15 = 1.66, p = 0.2235; Fig <ref type="figure" target="#fig_2">3C</ref>), indicating an effect of surgery per se. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,200.01,77.91,91.92,10.20">Inter-visit interval</head><p coords="9,200.01,96.20,359.38,8.50;9,200.01,109.24,345.09,9.54;9,200.02,122.22,315.00,9.54;9,526.10,122.22,43.93,8.50;9,200.01,135.20,357.90,9.60;9,200.02,148.24,360.25,9.54;9,200.02,161.22,58.47,8.50;9,269.57,161.22,8.89,8.50">Prior to surgery, all groups decreased their inter-visit interval during the course of training (F 11,165 = 8.60, p &lt; 0.0001) similarly. No treatment effect (F 2,165 = 0.73, p = 0.4813) or a treatment × trial block interaction (F 22,165 = 0.97, p = 0.5055) was observed (Fig <ref type="figure" target="#fig_2">3D</ref>). Vincristine injections did not affect inter-visit intervals (treatment effect, F 2,105 = 0.13, p = 0.8798; trial block effect, F 7,105 = 1.71, p = 0.1133; treatment × trial block interaction, F 14,105 = 1.10, p = 0.3706; Fig <ref type="figure" target="#fig_2">3D</ref>).</p><p coords="9,211.98,174.21,351.84,9.60;9,200.02,187.25,375.20,9.54;9,200.01,200.23,40.82,8.50">No effects of treatment (F 2,15 = 1.64, p = 0.2267), trial block (F 1,15 = 1.02, p = 0.3283) or a treatment × trial block interaction (F 2,15 = 0.07, p = 0.9330) were observed between trial blocks 12 and 13.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,200.01,224.91,85.54,10.20">First visit latency</head><p coords="9,200.01,243.26,372.78,8.50;9,200.01,256.24,363.57,9.60;9,200.01,269.28,352.60,9.54;9,562.85,269.28,8.06,8.50;9,200.01,282.26,363.37,8.50;9,200.01,295.25,373.93,8.50;9,200.01,308.29,374.87,9.54;9,200.01,321.27,117.77,9.54;9,329.21,321.27,144.85,8.50">Prior to surgery, overall there was a decrease in the latency of visiting the first cone across trial blocks (F 11,165 = 13.25, p &lt; 0.0001). The decrease was similar in all groups (treatment effect, F 2,165 = 0.02, p = 0.9838; treatment × trial block interaction, F 22,165 = 1.05, p = 0.4111; Fig <ref type="figure" target="#fig_2">3E</ref>), i.e. the rats increased their speed of starting searching for and collecting food rewards. After surgery, overall the first visit latency fluctuated across blocks, with blocks 13 and 16 having the highest latencies. No treatment (F 2,105 = 0.17, p = 0.8479) or treatment × trail block interaction (F 14,105 = 0.74, p = 0.7310; Fig <ref type="figure" target="#fig_2">3E</ref>) was observed after surgery though.</p><p coords="9,211.98,334.25,346.37,8.50;9,200.01,347.23,357.65,9.60;9,200.01,360.27,371.58,9.54;9,200.01,373.26,76.01,8.50">First visit latency was greater on the trial block after surgery compared to the trial block prior to surgery (F 1,15 = 9.83, p = 0.0068). However, no differences were observed between treatments (treatment effects, F 2,15 = 0.07, p = 0.9321; treatment × trial block interaction, F 2,15 = 0.59, p = 0.5643).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,200.01,397.36,63.60,11.10">Discussion</head><p coords="9,200.01,416.29,375.89,8.50;9,200.01,429.33,373.91,8.50;9,200.01,442.31,371.17,8.50;9,200.01,455.29,361.72,8.50;9,200.01,468.27,372.81,8.50;9,200.01,481.31,178.66,8.50">In the present study, bilateral hippocampal lesions induced by injection of vincristine impaired reference and working memory performance, while reference and working memory from animals with unilateral lesions did not differ from bilaterally lesioned and control rats. Reference memory, but not working memory improved with training after surgery. Thus, vincristineinduced hippocampus lesions caused cognitive deficits, but the pattern of effects observed was different for working and reference memory.</p><p coords="9,211.97,494.29,359.15,8.50;9,200.01,507.28,363.05,8.50;9,200.01,520.32,374.21,8.50;9,200.01,533.30,91.65,8.50;9,312.38,533.30,80.09,8.50;9,413.18,533.30,145.58,8.50;9,200.01,546.28,365.89,8.50;9,200.01,559.32,106.56,8.50;9,323.60,559.32,252.32,8.50;9,200.01,572.30,358.94,8.50;9,200.01,585.29,220.91,8.50;9,438.01,585.29,132.19,8.50;9,200.01,598.33,347.70,8.50;9,200.01,611.31,350.16,8.50;9,211.40,624.29,354.10,8.50;9,200.01,637.27,361.37,8.50;9,200.01,650.31,312.92,8.50;9,528.89,650.31,46.86,8.50;9,200.01,663.30,349.07,8.50">The results observed in the present study are similar to studies using other methods to create hippocampal lesions. For example, studies assessing ibotenic acid-induced lesions in the hippocampus prior to training demonstrated that animals with lesions had lower performance in a cross-shaped maze <ref type="bibr" target="#b35">[36]</ref> and in a radial maze <ref type="bibr" target="#b36">[37]</ref> compared to control animals. Kainic acid-induced lesions of hippocampal regions CA1 and CA3 produced deficits in the acquisition of the water maze task <ref type="bibr" target="#b37">[38]</ref>. Similar studies have reported impaired reference and working memory in animals with hippocampal lesions caused by electrolysis 1 month post-surgery, and impaired reference memory 6 months post-surgery <ref type="bibr" target="#b38">[39]</ref>. As such, using vincristine offers the opportunity to extend the repertoire of compounds for lesioning hippocampal areas beyond the use of excitotoxins (e.g. ibotenic acid or kainic acid), or electrolytic lesioning <ref type="bibr" target="#b35">[36]</ref><ref type="bibr" target="#b36">[37]</ref><ref type="bibr" target="#b37">[38]</ref><ref type="bibr" target="#b38">[39]</ref>. Pending further validation, rodents with vincristine induced lesions of (subfields) of the hippocampal formation may be considered as an alternative for animal models of cognitive deficits. The present study and earlier studies using the Morris water maze task <ref type="bibr" target="#b8">[9]</ref> have shown that these lesions create animals with compromised spatial discrimination performance.</p><p coords="9,211.97,676.28,361.80,8.50;9,200.01,689.32,358.61,8.50;9,571.28,689.32,3.46,8.50;9,200.01,702.30,176.42,8.50;9,392.37,702.30,162.48,8.50;10,200.01,77.89,370.56,9.43;10,200.01,90.93,375.12,8.50;10,200.01,103.91,371.37,8.50;10,200.01,116.89,370.70,8.50;10,200.01,129.87,70.23,8.50;10,282.83,129.87,286.28,8.50;10,200.01,142.91,366.25,8.50;10,200.01,155.89,367.50,8.50;10,200.01,168.88,211.69,8.50">Spatial learning deficits have been previously reported when assessing the effect of different volumes and concentrations of vincristine injected bilaterally into the dorsal hippocampus <ref type="bibr" target="#b8">[9]</ref>. Interestingly, Eijkenboom and van der Staay <ref type="bibr" target="#b8">[9]</ref> reported that bilateral lesions induced by 1.0 μl vincristine at a concentration of 0.18 mg/ml (i.e., the volume and concentration used in the present study), did not impair acquisition and retention of Wistar rats tested in the MWM. A likely explanation for the differences observed between studies is the difference in timing of treatment and the complexity of the spatial orientation task used. In the study by Eijkenboom and van der Staay <ref type="bibr" target="#b8">[9]</ref>, vincristine was injected before the start of training, whereas vincristine in our study was injected after the animals had acquired the task. Furthermore, the conefield task may be more sensitive to disruption of the functions of the hippocampal formation than the MWM, perhaps because of its greater complexity.</p><p coords="10,211.97,181.92,353.77,8.50;10,200.01,194.90,372.96,8.50;10,200.01,207.88,340.27,8.50;10,571.57,207.88,4.15,8.50;10,200.01,220.92,371.33,8.50;10,200.01,233.90,194.18,8.50;10,422.92,233.90,143.46,8.50;10,200.01,246.89,365.29,8.50;10,200.01,259.93,312.41,8.50;10,529.45,259.93,46.51,8.50;10,200.01,272.91,364.86,8.50;10,200.01,285.89,370.97,8.50;10,200.01,298.87,362.87,8.50;10,200.01,311.91,370.29,8.50;10,200.01,324.90,374.72,8.50;10,214.87,337.88,350.35,8.50;10,200.01,350.92,188.15,8.50;10,408.92,350.92,151.07,8.50;10,200.01,363.90,375.96,8.50;10,200.01,376.88,363.11,8.50;10,200.01,389.92,166.52,8.50">In the present study, animals were first trained in the task, then received the chemotherapeutic drug and shortly after were tested. This is different from the majority of research in this field, in which chemotherapeutic drug treatments are typically applied before training <ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref><ref type="bibr" target="#b43">[44]</ref><ref type="bibr" target="#b44">[45]</ref><ref type="bibr" target="#b45">[46]</ref><ref type="bibr" target="#b46">[47]</ref>. Importantly, fear conditioning studies have reported differences in the effects of hippocampal lesions when performed prior to or after training <ref type="bibr" target="#b47">[48,</ref><ref type="bibr" target="#b48">49]</ref>. Likewise, differences in the formation of spatial memory in rats that were trained in a complex environment prior to and after receiving NMDA-induced excitotoxic hippocampal lesions have been reported <ref type="bibr" target="#b49">[50]</ref>. Thus, animals that were trained for as little as 2 weeks prior to hippocampal lesions, developed spatial memories which were resistant to hippocampal lesions, while animals that received training 3 months after hippocampal lesions, had a similarly impaired performance than animals with hippocampal lesions with no previous training, suggesting the importance of an intact hippocampus for developing a spatial representation of the environment. Similar to a previous study <ref type="bibr" target="#b49">[50]</ref>, rats in the present study were trained for a short period (13 days) prior to hippocampal lesions. Although animals in the previous study <ref type="bibr" target="#b49">[50]</ref> had good memory performance, challenges were observed when the task required flexible use of existing representations. For example, if a route was blocked, animals with hippocampal lesions took a longer way to reach the desired location compared to control rats.</p><p coords="10,211.97,402.90,356.87,8.50;10,200.01,415.89,362.58,8.50;10,200.01,428.87,341.83,8.50;10,558.94,428.87,3.71,8.50;10,200.01,441.91,371.24,8.50;10,200.01,454.89,118.10,8.50;10,335.17,454.89,231.56,8.50;10,200.01,467.87,355.15,8.50;10,200.01,480.91,371.47,8.50;10,200.01,493.90,371.60,8.50;10,200.01,506.88,120.52,8.50;10,341.23,506.88,206.94,8.50;10,565.23,506.88,3.71,8.50;10,200.01,519.92,358.97,8.50;10,200.01,532.90,365.94,8.50;10,200.01,545.88,369.37,8.50;10,200.01,558.92,32.00,8.50;10,249.05,558.92,321.52,8.50;10,200.01,571.90,101.74,8.50;10,318.90,571.90,252.68,8.50;10,200.01,584.89,374.97,8.50;10,200.01,597.87,372.78,8.50;10,200.01,610.91,338.07,8.50">Previous studies have shown that hippocampal lesions do not affect contextual fear conditioning when animals are trained prior to lesions, suggesting that although context learning requires the hippocampus, context representations also exist outside the hippocampus <ref type="bibr" target="#b50">[51]</ref>. Intact anterograde spatial memory has also been reported in rats trained in an open field task, prior to hippocampal damage <ref type="bibr" target="#b51">[52]</ref>. This may explain why the speed of reference memory reacquisition seems not to be affected by the surgery in the present study, whereas lesioning induced a generally lower level of reference memory performance. Thus training prior to hippocampal lesions could have created spatial representations outside the hippocampus, such as in the anterior thalamic nuclei <ref type="bibr" target="#b52">[53]</ref> or the hippocampal-diencephalic-cingulate network <ref type="bibr" target="#b53">[54]</ref>, which compensates for the loss caused by the dorsal hippocampal lesions. Importantly, the prefrontal cortex and the hippocampus have been reported to be involved in spatial working memory encoding, but they are not critical structures for the maintenance or retrieval of spatial cues <ref type="bibr" target="#b54">[55]</ref>. However, working memory during spatial navigation updating is highly dependent on the hippocampus <ref type="bibr" target="#b55">[56]</ref>, consistent with our finding that a bilateral hippocampal lesion had a lasting effect on spatial working memory. Testing the animals for a longer period of time will be needed to clarify if working memory as well as reference memory were permanently or transiently impaired by the damage of the hippocampal cells produced by vincristine.</p><p coords="10,211.97,623.89,363.95,8.50;10,200.01,636.87,372.96,8.50;10,200.01,649.91,49.00,8.50;10,276.72,649.91,169.63,8.50;10,468.38,649.91,105.13,9.55;10,200.02,662.90,373.25,9.54;10,200.02,675.88,322.62,8.50;10,539.66,675.88,21.53,8.50;10,200.02,688.92,370.57,8.50;10,200.02,701.90,86.36,8.50;10,303.43,701.90,254.79,8.50;11,200.01,77.89,341.09,8.50;11,200.01,90.93,370.01,8.50;11,200.01,103.91,136.26,8.50;11,336.25,101.66,4.37,5.67;11,342.82,103.91,126.99,8.50;11,486.94,103.91,80.60,8.50;11,200.01,116.89,365.08,8.50;11,200.01,129.87,371.12,8.50;11,200.01,142.91,369.62,8.50;11,200.01,155.90,364.49,8.50;11,200.01,168.88,357.25,8.50;11,200.01,181.92,197.02,8.50;11,414.09,181.92,140.47,8.50;11,200.01,194.90,351.04,8.50;11,200.01,207.88,186.87,8.50;11,403.94,207.88,165.40,8.50;11,200.01,220.92,372.59,8.50;11,200.01,233.90,160.58,8.50">Vincristine has been reported to interrupt the microtubule dynamics through the inhibition of the expression of tubulin and fibronectin and the downregulation of the gene matrix metalloproteinase <ref type="bibr">10 [8]</ref> which leads to mitotic arrest and apoptosis <ref type="bibr" target="#b3">[4]</ref><ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref>. Cells in the G 1 phase, are then susceptible to vincristine, which causes cell death. However, cells in the late G 1 phase and early S-phase are unaffected until mitosis, when they will die due to mitotic arrest <ref type="bibr" target="#b56">[57]</ref>. The effect of vincristine on the microtubule dynamics has been reported to affect axonal transport in the nervous system <ref type="bibr" target="#b57">[58]</ref>, which has been associated with an axon degeneration program consisting of a decrease of axonal nicotinamide mononucleotide adenylyltransferase 2 (NMNAT2) levels, activation of sterile alpha and toll/interleukin-1 receptor motif-containing 1 (SARM1) and depletion of NAD + followed by axon fragmentation <ref type="bibr" target="#b58">[59]</ref>. Persistent working memory, and transient reference memory deficits observed in this study, are therefore likely due to the dorsal hippocampus axon deterioration. Importantly, chemotherapeutic drugs that share the same mechanism of action, can have a different effect in the CNS. For example, colchicine and vincristine cause cell death by disrupting microtubule formation, but colchicine selectively damages dentate granule cells with minimal damage to hippocampal pyramidal cells, while vincristine damages both types of cells <ref type="bibr" target="#b59">[60]</ref>. Spatial learning deficits have been reported in rats tested in the MWM, after bilateral dentate gyrus injections of colchicine, which selectively damages dentate granule cells <ref type="bibr" target="#b60">[61]</ref>. Therefore, it is not surprising to observe spatial deficits after bilateral injections of vincristine, which damages all cell types in the target brain area and adjacent brain structures.</p><p coords="11,211.98,246.89,355.10,8.50;11,200.01,259.93,370.99,8.50;11,200.01,272.91,369.13,8.50;11,200.01,285.89,370.65,8.50;11,200.01,298.87,367.18,8.50;11,200.01,311.91,375.95,8.50;11,200.01,324.90,368.88,8.50;11,200.01,337.88,372.66,8.50;11,200.01,350.92,371.42,8.50;11,200.01,363.90,365.71,8.50;11,200.01,376.88,365.26,8.50;11,200.01,389.92,358.28,8.50;11,200.01,402.90,227.70,8.50;11,442.66,402.90,119.88,8.50;11,200.01,415.89,351.98,8.50;11,200.01,428.87,366.35,8.50;11,200.01,441.91,83.58,8.50;11,211.98,454.89,360.15,8.50;11,200.01,467.87,371.10,8.50;11,200.01,480.91,356.14,8.50;11,200.01,493.90,354.83,8.50;11,200.01,506.88,326.96,8.50;11,547.65,506.88,26.17,8.50;11,200.01,519.92,102.25,8.50;11,334.77,519.92,150.19,8.50">Histological analyses revealed variable lesion sizes within the treatment group; four out of nine animals of the treatment group presented unilateral instead of bilateral lesions. From the unilateral lesion group (n = 4), two animals presented total dorsal hippocampus lesions while two presented partial lesions. In the bilateral lesion group (n = 5) four animals presented total dorsal hippocampus lesions while one animal presented a partial dorsal hippocampus lesion. The reason for these variable lesions is unclear, but could include practical issues, such as problems with vincristine infusions, or relative resistance of these rats to vincristine-induced neurotoxicity. Based on our results we could hypothesize that a unilateral intact hippocampus can compensate for the loss of the affected hippocampal structure as no differences were observed between unilateral and control animals. However, no differences were observed between the unilateral and the bilateral lesion group to support this hypothesis, likely because the performance of the unilateral lesion group lay intermediate between that of the other two groups (control and bilaterally lesioned group). Inspection of Fig <ref type="figure" target="#fig_2">3B</ref> suggests that unilateral lesions may have impaired reference memory performance slightly. Caution should therefore be taken when interpreting these results as the number of animals in the unilateral and bilateral lesion group is small. After surgery, there were no group differences or trial block effects for trial duration, intervisit interval and first visit latency, meaning that animals did not have problems executing the task but that the problem was limited to memory deficits. Thus, the motivation to seek for food rewards was not affected, which is likely due to the fact that relevant brain structures involved in food intake such as the forebrain, hypothalamic and hindbrain circuits <ref type="bibr" target="#b61">[62]</ref> as well as the nucleus accumbens <ref type="bibr" target="#b62">[63,</ref><ref type="bibr" target="#b63">64]</ref> were spared by the vincristine lesions.</p><p coords="11,211.98,532.90,363.81,8.50;11,200.01,545.88,374.16,8.50;11,200.01,558.92,375.73,8.50;11,200.01,571.91,375.57,8.50;11,200.01,584.89,370.62,8.50;11,200.01,597.87,363.12,8.50;11,200.01,610.91,371.85,8.50;11,200.01,623.89,218.89,8.50;11,435.97,623.89,130.78,8.50;11,200.01,636.87,322.54,8.50">A comparison of block 12 (last trial block before surgery) and block 13 (first trial block after surgery) was done to assess if surgery affected acute retention of task performance. There were no block effects for working memory or inter-visit interval, however a trial block effect showed that rats had a lower reference memory performance, a greater trial duration and a greater first visit latency after lesioning (i.e. on trial block 13). The results observed for reference memory, trial duration and first visit latency could be due to the recovery time in which rats were not trained in the task. However, no signs of forgetting have been found in the cone-field task in a previous study after a retention interval of four months <ref type="bibr" target="#b64">[65]</ref>. Therefore, it is unlikely that the short period between the end of training and retention testing impaired memory.</p><p coords="11,211.98,649.91,344.41,8.50;11,200.01,662.90,356.57,8.50;11,200.01,675.88,360.32,8.50;11,200.01,688.92,375.93,8.50;11,200.01,701.90,256.00,8.50;11,491.41,701.90,76.22,8.50;12,200.01,77.89,363.26,8.50;12,200.01,90.93,374.33,8.50;12,200.01,103.91,364.66,8.50;12,200.01,116.89,367.51,8.50;12,200.01,129.87,246.09,8.50;12,463.12,129.87,3.71,8.50">Limitations of the present study that need to be considered include a small sample size, lesions extending to cortical areas outside of the dorsal hippocampus, and that in practice, humans do not receive intra-hippocampal vincristine. It would be interesting to repeat this same experimental procedure with a long-term systemic vincristine treatment, as it is common in clinical practice. Based on the previously mentioned literature <ref type="bibr" target="#b39">[40]</ref><ref type="bibr" target="#b40">[41]</ref><ref type="bibr" target="#b41">[42]</ref><ref type="bibr" target="#b42">[43]</ref><ref type="bibr" target="#b43">[44]</ref><ref type="bibr" target="#b44">[45]</ref><ref type="bibr" target="#b45">[46]</ref><ref type="bibr" target="#b46">[47]</ref> we would expect to see cognitive deficits after systemic vincristine treatment, but by training the animals before treatment we could see if chemotherapy affects a previously learned task or if it only affects the acquisition of new information. Of note, a previous study has shown that chemotherapy not only affects short term memory but also tasks that patients had learned before chemotherapy treatment, such as paying the bills or driving to a known place <ref type="bibr" target="#b65">[66]</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,200.01,156.36,65.09,11.10">Conclusion</head><p coords="12,200.01,175.23,375.91,8.50;12,200.01,188.27,365.77,8.50;12,200.01,201.25,209.24,8.50;12,425.25,201.25,147.41,8.50;12,200.01,214.23,375.92,8.50;12,200.01,227.27,361.92,8.50;12,200.01,240.25,373.40,8.50;12,200.01,253.24,94.72,8.50">In the present study, we found that bilateral dorsal hippocampus lesions induced by vincristine caused a decrease in performance in working and reference memory in the cone field spatial discrimination task. Together with previous findings <ref type="bibr" target="#b8">[9]</ref> this suggests that cytostatics reaching the brain can induce severe neuronal and cognitive damage. Future studies are needed to elucidate whether systemic chemotherapeutic treatment can result in, for example, blood-brainbarrier deficits or inflammatory processes that allow cytostatic drugs to reach the brain during the treatment of cancer.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="4,122.40,274.31,432.93,6.80;4,122.40,283.77,430.35,6.80;4,122.40,293.30,278.98,6.80;4,122.40,308.77,152.70,6.80;4,122.40,78.01,453.60,188.11"><head>Fig 1 .</head><label>1</label><figDesc>Fig 1. The conefield spatial discrimination apparatus. The pattern of baited cones used during the habituation sessions, and during the training and testing phase (A, B, C and D) are depicted. Cone numbers printed in bold and red indicate that they contained bait (slightly modified from Fig 2 in Bouger &amp; van der Staay, 2005 [32]; reproduced with permission). https://doi.org/10.1371/journal.pone.0231941.g001</figDesc><graphic coords="4,122.40,78.01,453.60,188.11" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="6,122.40,343.64,441.07,6.80;6,122.40,353.17,440.24,6.80;6,122.40,362.63,444.10,6.80;6,122.40,372.16,443.64,6.80;6,122.40,381.68,288.67,6.80;6,122.40,397.16,152.70,6.80;6,122.40,78.01,453.60,257.50"><head>Fig 2 .</head><label>2</label><figDesc>Fig 2. Panel A shows the extension of the smallest and largest unilateral and bilateral lesions schematically in slides based on the stereotaxic atlas by Paxinos and Watson (2004). The largest lesions are filled dark grey, the smallest lesions are filled light grey. Across all rats per lesion group, the rostro-caudal extensions of the unilateral lesions were (largest / smallest: -2.76 mm--3.24 mm / -3.12 mm--3.24 mm), and for the bilateral lesions (largest/smallest: -2.04 mm--4.36 mm / -3.00 mm--3.12 mm). In panel B, representative histological pictures of the different groups are depicted: left: Control lesion, centre: Unilateral lesion, and right: Bilateral lesion. https://doi.org/10.1371/journal.pone.0231941.g002</figDesc><graphic coords="6,122.40,78.01,453.60,257.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="8,86.06,632.83,480.43,6.80;8,86.06,642.36,208.55,6.80;8,86.06,657.83,152.82,6.80;8,86.06,78.01,489.94,546.69"><head>Fig 3 .</head><label>3</label><figDesc>Fig 3. Least square means and SEMs of (a) working memory, (b) reference memory, (c) trial duration, (d) inter-visit interval and (e) first visit latency of rats of control, unilateral and bilateral hippocampal lesion groups. https://doi.org/10.1371/journal.pone.0231941.g003</figDesc><graphic coords="8,86.06,78.01,489.94,546.69" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,36.00,750.26,257.58,7.40"><p>PLOS ONE | https://doi.org/10.1371/journal.pone.0231941 April 21, 2020</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="12,200.01,344.01,105.31,11.10">Acknowledgments</head><p coords="12,200.01,362.94,368.96,8.50;12,200.01,375.98,369.03,8.50;12,200.01,388.96,362.31,8.50;12,200.01,401.94,375.88,8.50;12,200.01,414.93,374.12,8.50;12,200.01,427.96,357.74,8.50">We gratefully acknowledge <rs type="person">J.H.G.M. Haverkamp</rs> and <rs type="person">J.A. Wisman</rs> (<rs type="affiliation">Faculty of Science, Engineering Design Department of Scientific Instrumentation, University Utrecht</rs>) for modifying the cone field and providing it with a new detection system and software for controlling the experiment and registering the rat's responses. We also acknowledge the expert technical assistance of <rs type="person">J.M. Baars</rs> with testing the animals, performing the surgery and the histological verification of the lesions and <rs type="person">E. Zeinstra</rs> for assessing and drawing the extension of the lesions.</p></div>
+			</div>
+			<div type="funding">
+<div><p coords="1,64.57,664.64,104.38,6.80;1,36.00,675.63,143.67,6.80">The study has been financed by the <rs type="institution">Faculty of Veterinary Science, University Utrecht</rs>.</p></div>
+			</div>
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,123.70,625.63,57.89,6.80;1,36.00,636.63,120.46,6.80;1,36.00,647.63,50.34,6.80">All relevant data are within the manuscript and its Supporting Information files.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,101.54,692.64,78.04,6.80;1,36.00,703.64,98.43,6.80">The authors have declared that no competing interests exist.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,200.01,454.40,120.05,11.10">Author Contributions</head><p coords="12,200.01,473.32,367.58,8.50;12,211.97,486.30,23.22,8.50">Conceptualization: Rebecca E. Nordquist, Louk J. M. J. Vanderschuren, Franz-Josef van der Staay.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,200.01,503.76,150.31,9.01">Data curation: Daniela M. Mele ´ndez.</head><p coords="12,200.01,521.79,263.09,9.01">Formal analysis: Daniela M. Mele ´ndez, Franz-Josef van der Staay.</p><p coords="12,200.01,539.76,147.30,9.01">Investigation: Daniela M. Mele ´ndez.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,200.01,558.30,162.97,8.50">Methodology: Franz-Josef van der Staay.</head><p coords="12,200.01,576.27,370.31,8.50;12,211.97,589.31,38.70,8.50">Project administration: Rebecca E. Nordquist, Louk J. M. J. Vanderschuren, Franz-Josef van der Staay.</p><p coords="12,200.01,607.28,357.82,8.50">Resources: Rebecca E. Nordquist, Louk J. M. J. Vanderschuren, Franz-Josef van der Staay.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,200.01,625.31,144.32,8.50">Software: Franz-Josef van der Staay.</head><p coords="12,200.01,643.28,365.36,8.50">Supervision: Rebecca E. Nordquist, Louk J. M. J. Vanderschuren, Franz-Josef van der Staay.</p><p coords="12,200.01,661.31,360.60,8.50">Validation: Rebecca E. Nordquist, Louk J. M. J. Vanderschuren, Franz-Josef van der Staay.</p><p coords="12,200.01,678.77,148.04,9.01">Visualization: Daniela M. Mele ´ndez.</p><p coords="12,200.01,696.80,191.13,9.01">Writing -original draft: Daniela M. Mele ´ndez.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,200.01,279.67,132.12,11.10">Supporting information</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="12,200.01,298.59,34.86,8.50;12,200.01,311.57,29.98,8.50">S1 Data. (XLSX)</head><p coords="13,200.01,77.38,367.98,9.01;13,211.97,90.93,152.48,8.50">Writing -review &amp; editing: Daniela M. Mele ´ndez, Rebecca E. Nordquist, Louk J. M. J. Vanderschuren, Franz-Josef van der Staay.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Cytotoxic thresholds of vincristine in a murine and a human leukemia cell line in vitro</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">V</forename><surname>Jackson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Bender</surname></persName>
+		</author>
+		<idno type="PMID">291476</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="4346" to="4349" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Riviere</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Papich</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.pharmthera.2009.10.009</idno>
+		<ptr target="https://doi.org/10.1016/j.pharmthera.2009.10.009" />
+		<title level="m">Veterinary Pharmacology and Therapeutics</title>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+	<note>Ninth edition ed. Iowa State University</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Central and peripheral nervous system toxicity of common chemotherapeutic agents</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sioka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Kyritsis</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00280-008-0876-6</idno>
+		<idno type="PMID">19034447</idno>
+		<ptr target="https://doi.org/10.1007/s00280-008-0876-6" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Chemother Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="761" to="767" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Vinorelbine induces apoptosis and caspase-3 (CPP32) expression in leukemia and lymphoma cells: a comparison with vincristine</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Toh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Koh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Aw</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/10428199809057599</idno>
+		<idno type="PMID">9720729</idno>
+		<ptr target="https://doi.org/10.3109/10428199809057599" />
+	</analytic>
+	<monogr>
+		<title level="j">Leuk Lymphoma</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="195" to="208" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Cell Cycle-Dependent Mechanisms Underlie Vincristine-Induced Death of Primary Acute Lymphoblastic Leukemia Cells</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kothari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">N</forename><surname>Hittelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Chambers</surname></persName>
+		</author>
+		<idno type="DOI">10.1158/0008-5472.CAN-15-2104</idno>
+		<idno type="PMID">27197148</idno>
+		<ptr target="https://doi.org/10.1158/0008-5472.CAN-15-2104" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="3553" to="3561" />
+			<date type="published" when="2016-06-15">2016 Jun 15</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Mechanism of action of antitumor drugs that interact with microtubules and tubulin</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jordan</surname></persName>
+		</author>
+		<idno type="DOI">10.2174/1568011023354290</idno>
+		<idno type="PMID">12678749</idno>
+		<ptr target="https://doi.org/10.2174/1568011023354290" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Medicinal Chemistry-Anti-Cancer Agents</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="17" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Mechanism of inhibition of cell proliferation by Vinca alkaloids</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Jordan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Thrower</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wilson</surname></persName>
+		</author>
+		<idno type="PMID">2009540</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page">2212</biblScope>
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Vincristine impairs microtubules and causes neurotoxicity in cerebral organoids</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Liu</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroscience.2018.12.047</idno>
+		<idno type="PMID">30599272</idno>
+		<ptr target="https://doi.org/10.1016/j.neuroscience.2018.12.047" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">404</biblScope>
+			<biblScope unit="page" from="530" to="540" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Spatial learning deficits in rats after injection of vincristine into the dorsal hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Eijkenboom</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0306-4522(98)00657-5</idno>
+		<idno type="PMID">10391437</idno>
+		<ptr target="https://doi.org/10.1016/s0306-4522(98)00657-5" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1299" to="1313" />
+			<date>1999 7</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Spatial learning with a minislab in the dorsal hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">B</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">I</forename><surname>Moser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Forrest</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Andersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rgm</forename><surname>Morris</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.92.21.9697</idno>
+		<idno type="PMID">7568200</idno>
+		<ptr target="https://doi.org/10.1073/pnas.92.21.9697" />
+	</analytic>
+	<monogr>
+		<title level="j">Proc Natl Acad Sci U S A</title>
+		<imprint>
+			<biblScope unit="volume">92</biblScope>
+			<biblScope unit="issue">21</biblScope>
+			<biblScope unit="page">9697</biblScope>
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Hippocampal lesions that abolish spatial maze performance spare object recognition memory at delays of up to 48 hours</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Forwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bussey</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20059</idno>
+		<idno type="PMID">15558543</idno>
+		<ptr target="https://doi.org/10.1002/hipo" />
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="347" to="355" />
+			<date type="published" when="2005">2005. 20059</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Double dissociation between the effects of peri-postrhinal cortex and hippocampal lesions on tests of object recognition and spatial memory: heterogeneity of function within the temporal lobe</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Forwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Cowell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Saksida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Bussey</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1346-04.2004</idno>
+		<idno type="PMID">15229237</idno>
+		<ptr target="https://doi.org/10.1523/JNEUROSCI.1346-04" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">26</biblScope>
+			<biblScope unit="page" from="5901" to="5908" />
+			<date type="published" when="2004-06-30">2004 Jun 30. 2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Effects of discrete kainic acid-induced hippocampal lesions on spatial and contextual learning and memory in rats</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Stubley-Weatherly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Harding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Wright</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-8993(95)01589-2</idno>
+		<idno type="PMID">8738217</idno>
+		<ptr target="https://doi.org/10.1016/0006-8993(95)01589-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">716</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="29" to="38" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">A comparison of the effects of fimbria-fornix, hippocampal, or entorhinal cortex lesions on spatial reference and working memory in rats: short versus long postsurgical recovery period</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Galani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Obis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Coutureau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jarrard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cassel</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nlme.2000.3998</idno>
+		<idno type="PMID">11749082</idno>
+		<ptr target="https://doi.org/10.1006/nlme.2000.3998" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="16" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Absence of impairments in spatial and temporal discrimination learning in Lewis rats after chronic ethanol consumption</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blokland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prickaerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Raaijmakers</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacology Biochemistry and Behavior</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="27" to="34" />
+			<date>1993 9</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Effects of haloperidol and d-amphetamine on working and reference memory performance in a spatial cone field task</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blokland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Honig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prickaerts</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">5-6</biblScope>
+			<biblScope unit="page" from="429" to="436" />
+			<date type="published" when="1998">1998 SEP 1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Metrifonate improves working but not reference memory performance in a spatial cone field task</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Prickaerts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Honig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">H</forename><surname>Schmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blokland</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0014-2999(99)00565-8</idno>
+		<idno type="PMID">10513563</idno>
+		<ptr target="https://doi.org/10.1016/s0014-2999" />
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">380</biblScope>
+			<biblScope unit="issue">2-3</biblScope>
+			<biblScope unit="page" from="565" to="568" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Effects of the cholinesterase inhibitors donepezil and metrifonate on scopolamine-induced impairments in the spatial cone field orientation task in rats</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Bouger</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2004.05.010</idno>
+		<idno type="PMID">15474645</idno>
+		<ptr target="https://doi.org/10.1016/j.bbr.2004.05.010" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">156</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Modelling Alzheimer-like cognitive deficits in rats using biperiden as putative cognition impairer</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Szczodry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Franz</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Josef</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Arndt</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2014.08.036</idno>
+		<idno type="PMID">25160769</idno>
+		<ptr target="https://doi.org/10.1016/j.bbr.2014.08.036" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">274</biblScope>
+			<biblScope unit="page" from="307" to="311" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Differential effects of fornix and caudate nucleus lesions on two radial maze tasks: evidence for multiple memory systems</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Packard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hirsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>White</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.09-05-01465.1989</idno>
+		<idno type="PMID">2723738</idno>
+		<ptr target="https://doi.org/10.1523/" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1465" to="1472" />
+			<date type="published" when="1989-05">1989 May</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Chronic nicotine working and reference memory effects in the 16-arm radial maze: interactions with D 1 agonist and antagonist drugs</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Levin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Meray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology (Berl)</title>
+		<imprint>
+			<biblScope unit="volume">127</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="25" to="30" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Differential effects of selective immunotoxic lesions of medial septal cholinergic cells on spatial working and reference memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Barnes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Wenk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<idno type="DOI">10.1037//0735-7044.110.5.1181</idno>
+		<idno type="PMID">8919021</idno>
+		<ptr target="https://doi.org/10.1037//0735-7044.110.5.1181" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page">1181</biblScope>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">The organization of recent and remote memories</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bontempi</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn1607</idno>
+		<idno type="PMID">15685217</idno>
+		<ptr target="https://doi.org/10.1038/nrn1607" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Reviews Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">119</biblScope>
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">The neuroscience of remote memory</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Bayley</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.conb.2007.02.006</idno>
+		<idno type="PMID">17336513</idno>
+		<ptr target="https://doi.org/10.1016/j.conb.2007.02.006" />
+	</analytic>
+	<monogr>
+		<title level="j">Curr Opin Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="185" to="196" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The decline of working memory in Alzheimer&apos;s disease: A longitudinal study</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Baddeley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bressi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Della</forename><surname>Sala S</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Logie R</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Spinnler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="2521" to="2542" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Working memory: Theories, models, and controversies</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Baddeley</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev-psych-120710-100422</idno>
+		<idno type="PMID">21961947</idno>
+		<ptr target="https://doi.org/10.1146/annurev-psych-120710-100422" />
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Psychol</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="page" from="1" to="29" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Release from proactive interference in rat spatial working memory</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Roberts</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Macdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Brown</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Macpherson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learning &amp; behavior</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="263" to="275" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<monogr>
+		<title level="m" type="main">Studies of working memory in the pigeon. Cognitive processes in animal behavior</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">K</forename><surname>Honig</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1978">1978</date>
+			<biblScope unit="page" from="211" to="248" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Spatial memory and hippocampal function</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Olton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">C</forename><surname>Paras</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0028-3932(79)90042-3</idno>
+		<idno type="PMID">522981</idno>
+		<ptr target="https://doi.org/10.1016/0028-3932(79)90042-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="669" to="682" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The structure and organization of memory</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Knowlton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Musen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu Rev Psychol</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="453" to="495" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Memory-a century of consolidation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcgaugh</surname></persName>
+		</author>
+		<idno type="DOI">10.1126/science.287.5451.248</idno>
+		<idno type="PMID">10634773</idno>
+		<ptr target="https://doi.org/10.1126/science.287.5451.248" />
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">287</biblScope>
+			<biblScope unit="issue">5451</biblScope>
+			<biblScope unit="page" from="248" to="251" />
+			<date type="published" when="2000-01-14">2000 Jan 14</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Rats with scopolamine-or MK-801-induced spatial discrimination deficits in the cone field task: animal models for impaired spatial orientation performance</title>
+		<author>
+			<persName><forename type="first">Pcm</forename><surname>Bouger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.euroneuro.2004.11.006</idno>
+		<idno type="PMID">15820423</idno>
+		<ptr target="https://doi.org/10.1016/j.euroneuro.2004.11.006" />
+	</analytic>
+	<monogr>
+		<title level="j">European Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="331" to="346" />
+			<date>2005 5</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Effects of the cholinesterase inhibitors donepezil and metrifonate on scopolamine-induced impairments in the spatial cone field orientation task in rats</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Bouger</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2004.05.010</idno>
+		<idno type="PMID">15474645</idno>
+		<ptr target="https://doi.org/10.1016/j.bbr.2004.05.010" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">156</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Applications of the Morris water maze in the study of learning and memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>D'hooge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">De</forename><surname>Deyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">P</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/s0165-0173(01)00067-4</idno>
+		<idno type="PMID">11516773</idno>
+		<ptr target="https://doi.org/10.1016/s0165-0173(01)00067-4" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res Rev</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="60" to="90" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">The appetitively motivated &quot;cognitive&quot; holeboard: a family of complex spatial discrimination tasks for assessing learning and memory</title>
+		<author>
+			<persName><forename type="first">Josef</forename><forename type="middle">F</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">T</forename><surname>Gieling</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Pinzo ´n</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Ne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Nordquist</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ohl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="379" to="403" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Hippocampal lesions that abolish spatial maze performance spare object recognition memory at delays of up to 48 hours</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Forwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bussey</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20059</idno>
+		<idno type="PMID">15558543</idno>
+		<ptr target="https://doi.org/10.1002/hipo" />
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="347" to="355" />
+			<date type="published" when="2005">2005. 20059</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Double dissociation between the effects of peri-postrhinal cortex and hippocampal lesions on tests of object recognition and spatial memory: heterogeneity of function within the temporal lobe</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Winters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Forwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Cowell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Saksida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Bussey</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.1346-04.2004</idno>
+		<idno type="PMID">15229237</idno>
+		<ptr target="https://doi.org/10.1523/JNEUROSCI.1346-04" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">26</biblScope>
+			<biblScope unit="page" from="5901" to="5908" />
+			<date type="published" when="2004-06-30">2004 Jun 30. 2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Effects of discrete kainic acid-induced hippocampal lesions on spatial and contextual learning and memory in rats</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Stubley-Weatherly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Harding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Wright</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-8993(95)01589-2</idno>
+		<idno type="PMID">8738217</idno>
+		<ptr target="https://doi.org/10.1016/0006-8993(95)01589-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">716</biblScope>
+			<biblScope unit="issue">1-2</biblScope>
+			<biblScope unit="page" from="29" to="38" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">A comparison of the effects of fimbria-fornix, hippocampal, or entorhinal cortex lesions on spatial reference and working memory in rats: short versus long postsurgical recovery period</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Galani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Obis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Coutureau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jarrard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cassel</surname></persName>
+		</author>
+		<idno type="DOI">10.1006/nlme.2000.3998</idno>
+		<idno type="PMID">11749082</idno>
+		<ptr target="https://doi.org/10.1006/nlme.2000.3998" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol Learn Mem</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="16" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Cognitive dysfunction induced by chronic administration of common cancer chemotherapeutics in rats</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Konat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kraszpulski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Abraham</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11011-008-9100-y</idno>
+		<idno type="PMID">18690526</idno>
+		<ptr target="https://doi.org/10.1007/s11011-008-9100-y" />
+	</analytic>
+	<monogr>
+		<title level="j">Metab Brain Dis</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="325" to="333" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Effects of chemotherapeutic agents 5-fluorouracil and methotrexate alone and combined in a mouse model of learning and memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Foley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Raffa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Walker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology (Berl)</title>
+		<imprint>
+			<biblScope unit="volume">199</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="527" to="538" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Recent and remote spatial memory in mice treated with cytosine arabinoside</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Fremouw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Fessler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Ferguson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Burguete</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacology Biochemistry and Behavior</title>
+		<imprint>
+			<biblScope unit="volume">100</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="451" to="457" />
+			<date>2012 1</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Profound destructive effects of adolescent exposure to vincristine accompanied with some sex differences in motor and memory performance</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Shabani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Larizadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Parsania</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Shekaari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">A</forename><surname>Shahrokhi</surname></persName>
+		</author>
+		<idno type="DOI">10.1139/Y11-132</idno>
+		<idno type="PMID">22432712</idno>
+		<ptr target="https://doi.org/10.1139/Y11-132" />
+	</analytic>
+	<monogr>
+		<title level="j">Can J Physiol Pharmacol</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="379" to="386" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Single high dose treatment with methotrexate causes longlasting cognitive dysfunction in laboratory rodents</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Fardell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vardy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Logge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Johnston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacology Biochemistry and Behavior</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="333" to="339" />
+			<date>2010 12</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Effects of AraC treatment on motor coordination and cerebellar cytoarchitecture in the adult rat: A possible protective role of NAC</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Koros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Papalexi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Anastasopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kittas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kitraki</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuro.2006.07.016</idno>
+		<idno type="PMID">16973216</idno>
+		<ptr target="https://doi.org/10.1016/j.neuro.2006.07.016" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurotoxicology</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="83" to="92" />
+			<date>2007 1</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Transient improvement in cognitive function and synaptic plasticity in rats following cancer chemotherapy</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Longo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Rifkind</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Abdul</forename><surname>Raman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Mamczarz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename></persName>
+		</author>
+		<idno type="DOI">10.1158/1078-0432.CCR-05-1286</idno>
+		<idno type="PMID">16397043</idno>
+		<ptr target="https://doi.org/10.1158/1078-0432.CCR-05-1286" />
+	</analytic>
+	<monogr>
+		<title level="j">Clinical cancer research</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="198" to="205" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Cytosine arabinoside treatment impairs the remote spatial memory function and induces dendritic retraction in the anterior cingulate cortex of rats</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">Q</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><forename type="middle">G</forename><surname>Luo</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.brainresbull.2008.07.010</idno>
+		<ptr target="https://doi.org/10.1016/j.brainresbull.2008.07.010PMID" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res Bull</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page">18755251</biblScope>
+			<date>2008 11/25</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Temporally graded retrograde amnesia of contextual fear after hippocampal damage in rats: within-subjects examination</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Anagnostaras</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Maren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Fanselow</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.19-03-01106.1999</idno>
+		<idno type="PMID">9920672</idno>
+		<ptr target="https://doi.org/10.1523/JNEUROSCI.19-03-01106.1999" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1106" to="1114" />
+			<date type="published" when="1999-02-01">1999 Feb 1</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Muscimol inactivation of the dorsal hippocampus impairs contextual retrieval of fear memory</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Holt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Maren</forename><forename type="middle">S</forename></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.19-20-09054.1999</idno>
+		<idno type="PMID">10516322</idno>
+		<ptr target="https://doi.org/10.1523/JNEUROSCI.19-20-09054" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="9054" to="9062" />
+			<date type="published" when="1999-10-15">1999 Oct 15. 1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">An investigation of the effects of hippocampal lesions in rats on pre-and postoperatively acquired spatial memory in a complex environment</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Winocur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moscovitch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Rosenbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sekeres</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20721</idno>
+		<idno type="PMID">20054817</idno>
+		<ptr target="https://doi.org/10.1002/hipo.20721" />
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1350" to="1365" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">The contextual brain: implications for fear conditioning, extinction and psychopathology</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Maren</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Phan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Liberzon</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn3492</idno>
+		<idno type="PMID">23635870</idno>
+		<ptr target="https://doi.org/10.1038/nrn3492" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature reviews neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page">417</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Similar development of cued and learned home bases in control and hippocampal-damaged rats in an open field exploratory task</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lehmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">Q</forename><surname>Whishaw</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20274</idno>
+		<idno type="PMID">17372977</idno>
+		<ptr target="https://doi.org/10.1002/hipo.20274" />
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="370" to="380" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Post-training inactivation of the anterior thalamic nuclei impairs spatial performance on the radial arm maze</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Harvey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Thompson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Sanchez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Yoder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Clark</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnins.2017.00094</idno>
+		<idno type="PMID">28321178</idno>
+		<ptr target="https://doi.org/10.3389/fnins.2017.00094" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">94</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Hippocampal-diencephalic-cingulate networks for memory and emotion: An anatomical guide</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Bubb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kinnavane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Aggleton</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2398212817723443</idno>
+		<idno type="PMID">28944298</idno>
+		<ptr target="https://doi.org/10.1177/2398212817723443" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain and neuroscience advances</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">2398212817723443</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Hippocampal-prefrontal input supports spatial encoding in working memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Spellman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rigotti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Ahmari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fusi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Gogos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Gordon</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nature14445</idno>
+		<idno type="PMID">26053122</idno>
+		<ptr target="https://doi.org/10.1038/nature" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">522</biblScope>
+			<biblScope unit="issue">7556</biblScope>
+			<biblScope unit="page">309</biblScope>
+			<date type="published" when="2015">2015. 14445</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Working memory and reference memory tests of spatial navigation in mice (Mus musculus)</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Tucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">A</forename><surname>Sovrano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vallortigara</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/a0039129</idno>
+		<idno type="PMID">25984938</idno>
+		<ptr target="https://doi.org/10.1037/a0039129" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Comparative Psychology</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">189</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Cell Cycle-Dependent Mechanisms Underlie Vincristine-Induced Death of Primary Acute Lymphoblastic Leukemia Cells</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kothari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">N</forename><surname>Hittelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Chambers</surname></persName>
+		</author>
+		<idno type="DOI">10.1158/0008-5472.CAN-15-2104</idno>
+		<idno type="PMID">27197148</idno>
+		<ptr target="https://doi.org/10.1158/0008-5472.CAN-15-2104" />
+	</analytic>
+	<monogr>
+		<title level="j">Cancer Res</title>
+		<imprint>
+			<biblScope unit="volume">76</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="3553" to="3561" />
+			<date type="published" when="2016-06-15">2016 Jun 15</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Effects of eribulin, vincristine, paclitaxel and ixabepilone on fast axonal transport and kinesin-1 driven microtubule gliding: implications for chemotherapy-induced peripheral neuropathy</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">E</forename><surname>Lapointe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Morfini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Feinstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Jordan</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuro.2013.05.008</idno>
+		<idno type="PMID">23711742</idno>
+		<ptr target="https://doi.org/10.1016/j.neuro.2013.05.008" />
+	</analytic>
+	<monogr>
+		<title level="j">Neurotoxicology</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="231" to="239" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Vincristine and bortezomib use distinct upstream mechanisms to activate a common SARM1-dependent axon degeneration program</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Geisler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Doan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Cheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cetinkaya-Fisgin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">X</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hoke</surname></persName>
+		</author>
+		<idno type="DOI">10.1172/jci.insight.129920</idno>
+		<idno type="PMID">31484833</idno>
+		<ptr target="https://doi.org/10.1172/jci.insight.129920" />
+	</analytic>
+	<monogr>
+		<title level="j">JCI Insight</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">17</biblScope>
+			<date type="published" when="2019-09-05">2019 Sep 5</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Comparison of the neurotoxic effects of colchicine, the vinca alkaloids, and other microtubule poisons</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Goldschmidt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Steward</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0006-8993(89)91285-7</idno>
+		<idno type="PMID">2720425</idno>
+		<ptr target="https://doi.org/10.1016/0006-8993" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">486</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="91285" to="91287" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">A behavioural analysis of spatial localization following electrolytic, kainate-or colchicine-induced damage to the hippocampal formation in the rat</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Sutherland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">Q</forename><surname>Whishaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kolb</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0166-4328(83)90188-2</idno>
+		<idno type="PMID">6830648</idno>
+		<ptr target="https://doi.org/10.1016/0166-4328(83)90188-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Behav Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="133" to="153" />
+			<date type="published" when="1983">1983</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Opioid mechanisms in the control of food consumption and taste preferences</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cooper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kirkham</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Opioids II</title>
+		<imprint>
+			<biblScope unit="page" from="239" to="262" />
+			<date type="published" when="1993">1993</date>
+			<publisher>Springer</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Modulation of feeding-induced activation of mesolimbic dopamine transmission by appetitive stimuli and its relation to motivational state</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Bassareo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Di</forename><surname>Chiara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename></persName>
+		</author>
+		<idno type="DOI">10.1046/j.1460-9568.1999.00843.x</idno>
+		<idno type="PMID">10594666</idno>
+		<ptr target="https://doi.org/10.1046/j.1460-9568.1999.00843.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Eur J Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="4389" to="4397" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Food reward and cocaine increase extracellular dopamine in the nucleus accumbens as measured by microdialysis</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Hernandez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">G</forename><surname>Hoebel</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0024-3205(88)90036-7</idno>
+		<idno type="PMID">3362036</idno>
+		<ptr target="https://doi.org/10.1016/0024-3205" />
+	</analytic>
+	<monogr>
+		<title level="j">Life Sci</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">18</biblScope>
+			<biblScope unit="page" from="90036" to="90037" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">The cone field: a spatial discrimination task for the automatic and simultaneous assessment of working and reference memory in rats</title>
+		<author>
+			<persName><forename type="first">Josef</forename><forename type="middle">F</forename><surname>Van Der Staay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Krechting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Blokland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Raaijmakers</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0165-0270(90)90004-y</idno>
+		<idno type="PMID">2308378</idno>
+		<ptr target="https://doi.org/10.1016/0165-0270(90)90004-y" />
+	</analytic>
+	<monogr>
+		<title level="j">J Neurosci Methods</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="13" to="22" />
+			<date type="published" when="1990">1990</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Confronting chemobrain: an in-depth look at survivors&apos; reports of impact on work, social networks, and health care response</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Boykoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moieni</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Subramanian</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11764-009-0098-x</idno>
+		<idno type="PMID">19760150</idno>
+		<ptr target="https://doi.org/10.1007/s11764-009-0098-x" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of cancer survivorship</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page">223</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

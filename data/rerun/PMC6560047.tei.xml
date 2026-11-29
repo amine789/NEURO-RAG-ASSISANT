@@ -1,0 +1,1904 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The Hippocampus and Neocortical Inhibitory Engrams Protect against Memory Interference</title>
+				<funder ref="#_fPazz83">
+					<orgName type="full">EPSRC/</orgName>
+				</funder>
+				<funder ref="#_yJPdHkv">
+					<orgName type="full">James S. McDonnell Foundation</orgName>
+				</funder>
+				<funder ref="#_2czD7at">
+					<orgName type="full">John Fell Oxford University Press Research Fund</orgName>
+				</funder>
+				<funder ref="#_gfs3fmw #_MhTwZYv">
+					<orgName type="full">Wellcome Trust</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2018-12-20">December 20, 2018</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Rene ´e</forename><forename type="middle">S</forename><surname>Koolschijn</surname></persName>
+							<email>renee.koolschijn@keble.ox.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Wellcome Centre for Integrative Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">University of Oxford</orgName>
+								<orgName type="institution" key="instit2">FMRIB</orgName>
+								<orgName type="institution" key="instit3">John Radcliffe Hospital</orgName>
+								<address>
+									<postCode>OX3 9DU</postCode>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Uzay</forename><forename type="middle">E</forename><surname>Emir</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Wellcome Centre for Integrative Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">University of Oxford</orgName>
+								<orgName type="institution" key="instit2">FMRIB</orgName>
+								<orgName type="institution" key="instit3">John Radcliffe Hospital</orgName>
+								<address>
+									<postCode>OX3 9DU</postCode>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">School of Health Sciences</orgName>
+								<orgName type="institution">Purdue University</orgName>
+								<address>
+									<postCode>47907</postCode>
+									<region>IN</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alexandros</forename><forename type="middle">C</forename><surname>Pantelides</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Wellcome Centre for Integrative Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">University of Oxford</orgName>
+								<orgName type="institution" key="instit2">FMRIB</orgName>
+								<orgName type="institution" key="instit3">John Radcliffe Hospital</orgName>
+								<address>
+									<postCode>OX3 9DU</postCode>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hamed</forename><surname>Nili</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Experimental Psychology</orgName>
+								<orgName type="institution">University of Oxford</orgName>
+								<address>
+									<addrLine>15 Parks Rd.</addrLine>
+									<postCode>OX1 3AQ</postCode>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Timothy</forename><forename type="middle">E J</forename><surname>Behrens</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Wellcome Centre for Integrative Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">University of Oxford</orgName>
+								<orgName type="institution" key="instit2">FMRIB</orgName>
+								<orgName type="institution" key="instit3">John Radcliffe Hospital</orgName>
+								<address>
+									<postCode>OX3 9DU</postCode>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department" key="dep1">The Wellcome Centre for Neuroimaging</orgName>
+								<orgName type="department" key="dep2">Institute of Neurology</orgName>
+								<orgName type="institution">University College London</orgName>
+								<address>
+									<postCode>WC1N 3BG</postCode>
+									<settlement>London</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Helen</forename><forename type="middle">C</forename><surname>Barron</surname></persName>
+							<email>helen.barron@pharm.ox.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department">Wellcome Centre for Integrative Neuroimaging</orgName>
+								<orgName type="institution" key="instit1">University of Oxford</orgName>
+								<orgName type="institution" key="instit2">FMRIB</orgName>
+								<orgName type="institution" key="instit3">John Radcliffe Hospital</orgName>
+								<address>
+									<postCode>OX3 9DU</postCode>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="laboratory">MRC Brain Network Dynamics Unit</orgName>
+								<orgName type="institution" key="instit1">University of Oxford</orgName>
+								<orgName type="institution" key="instit2">Mansfield Rd</orgName>
+								<address>
+									<postCode>OX1 3TH</postCode>
+									<settlement>Oxford</settlement>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The Hippocampus and Neocortical Inhibitory Engrams Protect against Memory Interference</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2018-12-20">December 20, 2018</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">5839F80BCCB7C762009CC0A0699A13E1</idno>
+					<idno type="DOI">10.1016/j.neuron.2018.11.042</idno>
+					<note type="submission">Received: June 26, 2018 Revised: October 12, 2018 Accepted: November 20, 2018</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:29+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Our experiences often overlap with each other, yet we are able to selectively recall individual memories to guide decisions and future actions. The neural mechanisms that support such precise memory recall remain unclear. Here, using ultra-high field 7T MRI we reveal two distinct mechanisms that protect memories from interference. The first mechanism involves the hippocampus, where the bloodoxygen-level-dependent (BOLD) signal predicts behavioral measures of memory interference, and representations of context-dependent memories are pattern separated according to their relational overlap. The second mechanism involves neocortical inhibition. When we reduce the concentration of neocortical GABA using trans-cranial direct current stimulation (tDCS), neocortical memory interference increases in proportion to the reduction in GABA, which in turn predicts behavioral performance. These findings suggest that memory interference is mediated by both the hippocampus and neocortex, where the hippocampus separates overlapping but context-dependent memories using relational information, and neocortical inhibition prevents unwanted co-activation between overlapping memories.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>Our decisions and actions are often guided by past experiences that overlap with each other in content or sensory information. To ensure that interference between related or overlapping experiences is minimized, a stable memory storage system is critical. However, the precise physiological mechanism that supports stable memory storage in the absence of memory interference remains unclear.</p><p>One way to minimize memory interference is to separate stored information using contextual representations <ref type="bibr" target="#b29">(McClelland et al., 1995;</ref><ref type="bibr" target="#b40">Norman and O'Reilly, 2003;</ref><ref type="bibr" target="#b48">Shapiro and Olton, 1994)</ref>. Behavioral data in humans provides supporting evidence for this mechanism, as contextual cues help mitigate memory interference between two lists of paired associates <ref type="bibr" target="#b4">(Bilodeau and Schlosberg, 1951)</ref>. At the neural level, anticorrelated firing patterns for opposing contexts can be observed in the hippocampal output regions <ref type="bibr" target="#b9">(Butterly et al., 2012;</ref><ref type="bibr" target="#b30">McKenzie et al., 2014)</ref>. These contextual representations likely reflect the natural consequence of pattern separation, a competitive mechanism supported by the architecture of the hippocampus that orthogonalizes representations of overlapping memories <ref type="bibr" target="#b65">(Yassa and Stark, 2011)</ref>. However, it remains unclear how information within contextual representations is organized. One possibility is that contextual information is organized in a manner that reflects the relational or configural structure of memory elements <ref type="bibr" target="#b10">(Cohen and Eichenbaum, 1993;</ref><ref type="bibr" target="#b55">Sutherland and Rudy, 1989)</ref>. Consistent with this suggestion, here we hypothesize that the hippocampus helps protect against memory interference by separating elements of a partially overlapping memory according to their relational similarity. Thus, elements that have different relational positions across two overlapping but context-dependent memories are maximally separated.</p><p>In addition, an alternative way to protect stored memories from interference involves using inhibition. Following learning, new information is thought to be stored in the brain via modification in the strength of excitatory connections <ref type="bibr" target="#b19">(Hebb, 1949;</ref><ref type="bibr" target="#b34">Nabavi et al., 2014;</ref><ref type="bibr" target="#b50">Song and Abbott, 2001)</ref>. In turn, these newly modified excitatory connections are opposed by equivalent changes in the strength of inhibitory connections <ref type="bibr" target="#b0">(Barron et al., 2016a;</ref><ref type="bibr" target="#b13">Froemke et al., 2007;</ref><ref type="bibr" target="#b59">Vallentin et al., 2016;</ref><ref type="bibr" target="#b62">Vogels et al., 2011)</ref>. This allows excitatory-inhibitory (EI) balance to be maintained despite new learning <ref type="bibr" target="#b13">(Froemke et al., 2007;</ref><ref type="bibr" target="#b18">Haider et al., 2006;</ref><ref type="bibr" target="#b41">Okun and Lampl, 2008;</ref><ref type="bibr" target="#b64">Wehr and Zador, 2003)</ref>, and ensures that memories lie dormant unless EI balance is disturbed <ref type="bibr" target="#b0">(Barron et al., 2016a;</ref><ref type="bibr" target="#b23">Jacobs and Donoghue, 1991;</ref><ref type="bibr" target="#b59">Vallentin et al., 2016)</ref>. Here, we hypothesize that the inhibitory component of a memory, otherwise termed the inhibitory engram <ref type="bibr" target="#b2">(Barron et al., 2017)</ref>, protects memories from interference by preventing runaway excitation.</p><p>Consistent with this hypothesis, context-dependent behavior in rodents is accompanied by modulation of neocortical interneurons <ref type="bibr" target="#b28">(Kuchibhotla et al., 2017)</ref>, while, in humans, an increase in neocortical GABA relative to glutamate accompanies overlearning, a process known to protect memories from interference <ref type="bibr" target="#b49">(Shibata et al., 2017)</ref>. Clinical investigations also support a key role for inhibitory regulation of memory expression, as impaired GABAergic regulation can readily account for delusions and hallucinations reported in schizophrenia <ref type="bibr" target="#b60">(Vogels and Abbott, 2007;</ref><ref type="bibr" target="#b66">Yizhar et al., 2011)</ref>. Thus, by gating memory expression <ref type="bibr" target="#b0">(Barron et al., 2016a</ref><ref type="bibr" target="#b2">(Barron et al., , 2017;;</ref><ref type="bibr" target="#b61">Vogels and Abbott, 2009)</ref>, inhibitory engrams may play a critical role in preventing unwanted interference between overlapping memories.</p><p>Here, we investigate the role of both the hippocampus and neocortical inhibition in protecting against memory interference. First, we test the hypothesis that contextual representations in the hippocampus are organized using a relational code, thus separating competing memories according to behaviorally relevant information. Second, we test the hypothesis that neocortical inhibition protects overlapping memories from interference.</p><p>To this end, we designed a task that required participants to encode two overlapping but context-dependent memories across two consecutive days. On the third day, interference between the two memories was measured using ultra-high field 7T MRI. In the hippocampus, we observed an increase in blood-oxygen-level-dependent (BOLD) signal during opportunities for memory interference, which predicted subsequent behavioral performance. In addition, representations of stimuli that had different relational positions across the two overlapping but context-dependent memories were maximally separated. Then, to investigate the role of neocortical inhibition in protecting memories from interference, halfway through the scan, we manipulated the concentration of neocortical GABA using brain stimulation and re-assessed evidence for memory interference. The drop in neocortical GABA induced by brain stimulation predicted an increase in neocortical memory interference, which in turn predicted deficits in behavioral performance. Together these results suggest that memory interference is mediated by two distinct mechanisms: a hippocampal mechanism in which contextual representations are organized according to behaviorally relevant relationships, and a neocortical mechanism in which inhibition protects overlapping memories from unwanted co-activation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RESULTS</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Associative Learning and Experimental Design</head><p>On day 1 of the experiment, participants learned a set of associations between seven rotationally invariant abstract stimuli (Figure <ref type="figure">1A</ref>), which together formed ''memory 1''. Within memory 1, each stimulus was associated with two other stimuli, giving seven bidirectional associations in total. The set of associations could be arranged into a ring structure (Figure <ref type="figure">1B</ref>), although this was never made explicit to the participants. Instead, participants were instructed to learn the associations using a three-alternative forced choice task (Figures <ref type="figure">1D</ref>, <ref type="figure">S1A</ref>, and S1C; see STAR Methods). Rotationally invariant abstract stimuli (Figure <ref type="figure">1A</ref>) were used so that we could later make precise predictions about the brain region sensitive to the learned associations <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref>.</p><p>On day 2 of the experiment, participants learned a second set of bidirectional associations between the same seven abstract stimuli (Figure <ref type="figure">1A</ref>), which together formed ''memory 2''. As in memory 1, each stimulus in memory 2 was associated with two other stimuli (Figure <ref type="figure">1C</ref>). Participants again learned these associations using the three-alternative forced choice task (Figures 1E, S1B, and S1D). Critically, the relational position of the seven stimuli within the ring differed between memory 1 and memory 2, as the positions of stimuli 3 and 6 were switched (Figures 1B and 1C). Consequently, four of the seven associations in memory 2 were different from those in memory 1, while three associations remained the same. To help participants distinguish between memory 1 and memory 2, contextual cues were used, consisting of a unique background color (yellow or blue, randomized across participants) (Figures <ref type="figure">1D</ref> and <ref type="figure">1E</ref>) and a time interval of approximately 24 hr between learning sessions (Figure <ref type="figure">1F</ref>).</p><p>Thus, memory 1 and memory 2 included the same stimuli but had different relational structures. The difference in relational structure was designed to ensure that a subset of associations across memory 1 and 2, those containing stimuli 3 or 6, were different, while the remaining associations were matched. We predicted that associations containing elements 3 or 6 were susceptible to memory interference, where memory interference manifests as recall of a relational neighbor from the alternative, inappropriate memory. Meanwhile, the matched portion of the two memories provided the necessary control. The experimental design, therefore, included precise and controlled markers of memory interference that could be assessed at both a behavioral and neural level.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hippocampus Mediates Memory Interference Using Context-Dependent Relational Codes</head><p>To identify the physiological mechanisms that protect memories from interference, we first considered the contribution made by the hippocampus. First, we sought to show evidence for pattern separation between memory 1 and 2 in the hippocampus, thus building on prior evidence <ref type="bibr" target="#b6">(Bonnici et al., 2012;</ref><ref type="bibr" target="#b21">Huffman and Stark, 2014;</ref><ref type="bibr" target="#b65">Yassa and Stark, 2011)</ref>. Second, we assessed the organization of contextual representations that reflect the output of pattern separation. In accordance with the idea that the hippocampus organizes representations according to a relational code <ref type="bibr" target="#b12">(Eichenbaum, 2004;</ref><ref type="bibr" target="#b35">Nadel, 2008)</ref>, we hypothesized that elements that have different relational positions across two overlapping but context-dependent memories are maximally separated. For the paradigm implemented here, we predicted that representations of stimuli 3 and 6 would show maximum pattern separation across memory 1 and memory 2.</p><p>To test these predictions, on day 3 of the experiment we used fMRI to measure the BOLD response to the associative memories learned in memory 1 and memory 2 (Figure <ref type="figure">1F</ref>). On each trial of the scan task, a pair of stimuli was presented on either a yellow or a blue background to provide a contextual cue for The associations could be arranged in a ring structure, although this was not explicitly shown to participants. (C) On day 2, participants learned seven associations between pairs of the seven stimuli. Four of the associations were different from those learned on day 1 as the position of stimuli 3 and 6 were swapped. A contextual cue was provided using a blue background, a different color from that used on day 1. To learn the associations on day 1 (D) and day 2 (E), participants performed a 3-alternative forced choice task where the appropriate background color was used to provide a contextual cue. (F) Schematic showing protocol used across all 3 days of the experiment. On day 1 and day 2, participants completed phase 1 (Figures <ref type="figure">S1A</ref> and <ref type="figure">S1B</ref>) and at least 5 blocks of phase 2 (Figures <ref type="figure">1D</ref> and <ref type="figure">1E</ref>) of the training task. On day 3 of the experiment, participants started with block 1 (''b1'') of the scan task, as shown in Figure <ref type="figure">1G</ref>, before Magnetic Resonance Spectroscopy (MRS) measurements (''t1'') were taken to estimate baseline measures of 19 different metabolites. Anodal tDCS was then applied for a total of 20 min to induce EI imbalance, with MRS measurements (''t2'') taken during the first 10 min, before block 2 (''b2'') of the scan task commenced. After block 2 of the scan task, a third set of MRS measurements (''t3'') were obtained before participants exited the scanner to perform a surprise memory test.</p><p>''b'' indicates block of fMRI acquisition. ''t'' indicates time point of MRS acquisition. (G) During the scan task, participants observed pairs of stimuli presented consecutively against either a yellow or blue background. All possible pairs of stimuli were presented in a random order.</p><p>memory 1 or memory 2 (Figure <ref type="figure">1G</ref>; see STAR Methods). We controlled for potential confounds introduced by expectation suppression <ref type="bibr" target="#b54">(Summerfield et al., 2008)</ref> by ensuring that each possible pair of stimuli was presented equally often in a fully randomized order. To ensure participants paid close attention to the stimuli presented during the scan, participants were instructed to detect ''odd-ball'' stimuli, which were not part of the seven experienced during training. To improve the signal to noise ratio (SNR) of the fMRI data in brain regions for which we had strong prior hypotheses, we restricted the fMRI sequence to a partial volume, thus increasing the number of measurements acquired (for example partial volume see Figures <ref type="figure">S2A-S2C</ref>).</p><p>Across the two fMRI task blocks (''block 1'' and ''block 2''), we observed an increase in the hippocampal BOLD signal to pairs of stimuli that had a different relational position across memory 1 and memory 2 (i.e., pairs of stimuli that included stimuli 3 and 6), relative to pairs of stimuli that had the same relational position across both memories (Figures <ref type="figure">2A-2C</ref>: contrast of interest; right hippocampus: t 23 = 4.34, p = 0.015, peak-level Family-Wise Error (FWE) corrected using small volume correction (SVC), Figure <ref type="figure">2A</ref>; left hippocampus: t 23 = 3.66, p = 0.056, peak-level FWE corrected using SVC, Figure <ref type="figure">2B</ref>). Therefore, the hippocampal BOLD signal increased on trials where there was opportunity for interference between the two memories.</p><p>Next, we asked whether this hippocampal BOLD signal could predict behavioral measures of memory interference. After the scan session, participants performed a surprise memory test and we assessed recall accuracy for all seven associations within memory 1 and memory 2. The memory test involved the three-alternative force choice task used during training, but now in the absence of feedback (Figure <ref type="figure">2D</ref>). On average, participants correctly recalled the appropriate association on 72.9% of trials, showing higher accuracy for more recent memories (paired-sample t test, t 25 = 3.99, p &lt; 0.001, Figure <ref type="figure">2E</ref>). In addition to participants' overall memory accuracy, behavioral memory interference was quantified using participants' performance on ''foil trials,'' namely those trials where the choice stimuli included the stimulus that was correct given the contextual background cue, but also a ''foil'' stimulus that would be correct in the alternative memory (Figure <ref type="figure">2F</ref>). The percentage of foil errors made by a participant corresponded to the percentage of foil trials where the foil stimulus was chosen rather than the correct stimulus. (A-C) Hippocampal BOLD signal was higher on trials where there was opportunity for memory interference (i.e., when trials include stimuli 3 or 6 that have a different relational position between memory 1 and memory 2; contrast estimated across block 1 and block 2 of the fMRI task, thresholded at p &lt; 0.01 for visualization). Hippocampal BOLD signal was significantly higher in right hippocampus (t 23 = 4.34, p = 0.015, FWE peak-corrected using a small-volume correction (SVC) method, (A), while a similar trend was observed in the left hippocampus (t 23 = 3.66, p = 0.056, FWE peak-corrected using a SVC method, (B). (C) Hippocampal BOLD signal across both hippocampi, for visualization. (D) After exiting the scanner on day 3, participants performed a surprise memory test. On each trial, participants were presented with a probe stimulus with the background color providing the contextual cue. They were then presented with three option stimuli and were required to choose the stimulus correctly paired with the probe stimulus in the absence of feedback.</p><p>(E) Memory accuracy on the surprise memory test (mean, ± SEM), for memory 1 (''mem1'') and memory 2 (''mem2''). The more recent associations in memory 2 were remembered more accurately than those in memory 1 (paired t test: t 25 = 3.99, p &lt; 0.001).</p><p>(F) Foil trials on the surprise memory test shown in (D) were identified as those trials where one of the three stimuli was incorrect given the current context but correct in the alternative context. (G) Hippocampal ROI across both right and left hippocampi, used to perform SVC method in (A) and (B), to extract parameter estimates in (H), and to extract activity patterns for Representational Similarity Analysis (RSA) in Figure <ref type="figure">3</ref>. (H) The hippocampal BOLD response to trials where there was opportunity for memory interference in block 1 (Figure <ref type="figure">1F</ref>) predicted the number of foil errors, a behavioral index for memory interference, on the post-scan surprise memory test (Pearson's correlation: r 23 = 0.54, p = 0.006, after accounting for differences in learning, see STAR Methods). ''a.u.'' refers to ''arbitrary units.'' Thus, the percentage of foil errors characterized the extent to which participants recalled associative memories learned in context 2 when in context 1 (or vice versa), providing a behavioral measure of memory interference that reflects inappropriate overgeneralization across contexts. Across participants, we observed a positive relationship between the hippocampal BOLD signal and the percentage of foil errors (hippocampal BOLD signal to pairs of stimuli that included stimuli 3 or 6 minus all other pairs in block 1, from ROI shown in Figure <ref type="figure">2G</ref>, versus percentage of foil errors: r 23 = 0.54, p = 0.006, Figure <ref type="figure">2H</ref>, after accounting for differences in learning; see STAR Methods).</p><p>While these results suggest that the hippocampus may play a key role in mediating memory interference, they leave open the nature of the hippocampal code. If the hippocampus uses contextual representations to pattern separate overlapping memories, then representations of stimuli within memory 1 should be more similar to representations of other stimuli within memory 1 compared to representations of stimuli in memory 2. To test this hypothesis, we extracted the pattern of activity across voxels in a hippocampal ROI (Figure <ref type="figure">2G</ref>) for each trial in both block 1 and block 2. Then, we used representational similarity analysis (RSA) to quantify the representational similarity between memory 1 and memory 2 for each of the seven stimuli using the Mahalanobis distance (Figure <ref type="figure">3A</ref>; see STAR Methods). We observed higher representational similarity within versus between memory (Figure <ref type="figure">3B</ref>; Wilcoxon sign rank test across the group: Z 23 = 3.34, p &lt; 0.001; Model RDM: Figure <ref type="figure">S2D</ref>). Consistent with previous literature <ref type="bibr" target="#b6">(Bonnici et al., 2012;</ref><ref type="bibr" target="#b21">Huffman and Stark, 2014;</ref><ref type="bibr" target="#b65">Yassa and Stark, 2011)</ref>, this suggests that stimulus representations in the hippocampus were pattern separated according to contextual information.</p><p>Having shown evidence for pattern separation between memory 1 and memory 2, we next asked how contextual representations for memory 1 and memory 2 are organized. We predicted that representations of stimuli within memory 1 and memory 2 are pattern separated in a manner that reflects the overlap in their relational positions. Given the structure of the learned information, the relational position of each stimulus was defined by its neighbors within the ring structures (Figures <ref type="figure">1B</ref> and <ref type="figure">1C</ref>). Therefore, only stimuli 3 and 6 had different relational positions across memory 1 and memory 2. Across memory 1 and memory 2, representational dissimilarity was higher for stimuli 3 and 6 relative to all other stimuli (stimuli 1, 2, 4, 5, and 7) (Figure <ref type="figure">3C</ref>; Wilcoxon sign rank test across the group: Z 23 = 2.26, p = 0.024; Model RDM: Figure <ref type="figure">S2E</ref>). Notably, for this cross-memory comparison, only the background color of the stimuli changed. This result suggests that contextual representations are organized according to the relational overlap of competing memories, where memory elements that have a different relational position across two memories are represented using more distinct neural codes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Manipulating Neocortical EI Balance to Measure the Effect of Inhibition on Memory</head><p>Having characterized a role for the hippocampus in mediating memory interference, we next asked whether inhibition in the neocortex also plays a key role. In neocortex, associative memories appear to be stored by excitatory connections that are later balanced by matched inhibition <ref type="bibr" target="#b0">(Barron et al., 2016a;</ref><ref type="bibr" target="#b13">Froemke et al., 2007;</ref><ref type="bibr" target="#b59">Vallentin et al., 2016;</ref><ref type="bibr" target="#b61">Vogels and Abbott, 2009)</ref>. Therefore, by day 3 of the experiment, we expected neocortical representations of memory 1 and memory 2 to be stored in balanced EI ensembles. However, if neocortical inhibition plays a critical role in protecting overlapping memories from unwanted interference then it should be possible to induce interference by reducing inhibitory tone. To test this prediction, in the second half of the day 3 scan session we applied non-invasive anodal transcranial direct current stimulation (tDCS) (Figure <ref type="figure" target="#fig_2">4A</ref>), a tool previously used to induce a transient reduction in the concentration of neocortical GABA <ref type="bibr" target="#b0">(Barron et al., 2016a;</ref><ref type="bibr" target="#b25">Kim et al., 2014;</ref><ref type="bibr" target="#b53">Stagg et al., 2009)</ref> and to unmask otherwise silent neocortical associative memories (Figure <ref type="figure" target="#fig_2">4B</ref>) <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>A B C Figure 3. Hippocampal Representations Show Evidence for Contextual Pattern Separation, Organized by Relational Overlap</head><p>For each trial in the scan task, the pattern of BOLD activity across voxels was extracted from the hippocampus (Figure <ref type="figure">2G</ref>), and representational dissimilarity between all trials containing each of the 7 stimuli was assessed using representational similarity analysis (RSA). For example, representations of stimulus 1 in memory 1 included all pairs of stimuli shown on a yellow background that included stimulus 1 (i.e., 1-1, 1-2, . 1-7).</p><p>(A) Representational dissimilarity matrix (RDM) showing the average representational dissimilarity between stimuli in memory 1 and memory 2, averaged across all participants, rank transformed and scaled into [0-1] for visualization. (B) The RDM for each participant was correlated with a model RDM shown in Figure <ref type="figure">S2D</ref> to test evidence for pattern separation of hippocampal representations by memory. Across participants, significant representational similarity within memory 1/2 versus between memory 1 and memory 2 was observed (Wilcoxon sign rank test: Z 23 = 3.34, p = &lt; 0.001), even if stimuli 3 and 6 were excluded (see Figure <ref type="figure">S2G</ref>). Note: the dissimilarity of a trial to itself was excluded from the analysis. ''a.u.'' refers to ''arbitrary units.'' (C) The RDM for each participant was correlated with a model RDM shown in Figure <ref type="figure">S2E</ref> to test evidence for increased representational dissimilarity of stimuli that had different relative position across memory 1 and memory 2 (stimuli 3 and 6). Across participants, significantly greater representational dissimilarity between memory 1 and memory 2 was observed for stimuli 3 and 6 compared to all other stimuli (Wilcoxon sign rank test: Z 23 = 2.26, p = 0.024). ''a.u.'' refers to ''arbitrary units.'' Direct current stimulation increases cortical excitability, such that neuronal firing rates increase <ref type="bibr" target="#b5">(Bindman et al., 1962)</ref> along with remote motor evoked potentials measured using transcranial magnetic stimulation (TMS) <ref type="bibr" target="#b39">(Nitsche et al., 2005)</ref>. After stimulation, the increase in cortical excitability is sustained for minutes to hours <ref type="bibr" target="#b5">(Bindman et al., 1962)</ref> via a protein synthesis dependent process <ref type="bibr" target="#b38">(Nitsche and Paulus, 2000)</ref>, which can be used to enhance learning <ref type="bibr" target="#b24">(Jacobson et al., 2012)</ref> and recovery from stroke <ref type="bibr" target="#b22">(Hummel and Cohen, 2006)</ref>. Critically, the mechanism responsible for this increase in cortical excitability appears to involve a reduction in the concentration of available GABA, as evidenced by in vivo spectroscopic measurements <ref type="bibr" target="#b0">(Barron et al., 2016a;</ref><ref type="bibr" target="#b25">Kim et al., 2014;</ref><ref type="bibr" target="#b52">Stagg and Nitsche, 2011;</ref><ref type="bibr" target="#b53">Stagg et al., 2009)</ref>.</p><p>Taking advantage of this non-invasive tool, we placed the anodal tDCS electrode over anterior Lateral Occipital Complex (aLOC) to induce variance in EI balance, in the target brain region known to encode learned associations for rotationally invariant shapes <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref> (Figure <ref type="figure" target="#fig_2">4B</ref>). The cathodal electrode was placed over the contralateral supraorbital ridge (Figures <ref type="figure" target="#fig_2">4A</ref> and <ref type="figure" target="#fig_3">S5A-S5D</ref>). Brain stimulation was applied immediately before participants performed a second run of the scan task (block 2, Figure <ref type="figure">1F</ref>). Before, during, and after brain stimulation, we used Magnetic Resonance Spectroscopy (MRS) to rapidly measure the concentration of 19 different neural metabolites (Figure <ref type="figure">1F</ref>), including GABA and glutamate, from a 23232cm 3 voxel placed just anterior of the anodal electrode (Figure <ref type="figure" target="#fig_2">4C</ref>). The concentration of each neural metabolite was assessed relative to the concentration of total Creatine (Cr), a suitable reference metabolite. Consistent with previous literature, application of anodal tDCS was accompanied by a significant reduction in the concentration of GABA relative to baseline (GABA:Cr for ''baseline'' &gt; ''tDCS,'' t 19 = 2.32, p = 0.016, Figures <ref type="figure" target="#fig_2">4E</ref> and <ref type="figure">S3E</ref>). As a consequence, block 2 of the scan task was performed in a state of EI imbalance, where excitation outweighed inhibition. The reduction in GABA was not sustained to the period after the task (GABA:Cr for ''baseline'' &gt; ''post-task,'' t 19 = 0.83, p = 0.414, Figure <ref type="figure" target="#fig_2">4E</ref>). In addition to this change in GABA, we also (E) MRS was used to quantify the concentration of GABA relative to total Creatine at three time points indicated in Figure <ref type="figure">1F</ref> (shown: mean ± SEM). A significant reduction in relative GABA was observed during tDCS (''Before tDCS'' -''During tDCS,'' t 19 = 2.32, p = 0.016). (F) MRS was used to quantify the concentration of glutamate relative to total creatine at three time points indicated in Figure <ref type="figure">1F</ref> (shown: mean ± SEM). A significant increase in relative glutamate was observed after the second scan-task (''Post-task'' -''Before tDCS,'' t 19 = 2.60, p = 0.018).</p><p>observed a significant increase in the concentration of glutamate but only after the second task session (glutamate:Cr for ''baseline'' &lt; ''post-tDCS,'' t 19 = 2.60, p = 0.018; Figures <ref type="figure" target="#fig_2">4F</ref> and <ref type="figure">S3F</ref>). This change in glutamate may be attributed to participants performing block 2 of the scan task and doing so in a state of EI imbalance. See Table <ref type="table">S1</ref> for list of all measured metabolites.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Measuring Associative Memories Using Cross-Stimulus Suppression</head><p>To test whether aLOC inhibition protects memories from interference, we assessed evidence for neural memory interference during the transient period of induced EI imbalance. To measure memory interference in aLOC, we sought to index co-activation between representations for different memory elements. We took advantage of fMRI repetition suppression, which relies on the fact that neurons show a relative suppression in their activity in response to repeated presentation of a stimulus to which they are sensitive <ref type="bibr" target="#b31">(Miller et al., 1991;</ref><ref type="bibr" target="#b46">Sawamura et al., 2005)</ref>. While typically used to access sub-voxel representations for single stimuli <ref type="bibr" target="#b16">(Grill-Spector et al., 2006)</ref>, ''cross-stimulus'' suppression can be used to index the relative co-activation or overlap between representations coding for two different stimuli <ref type="bibr" target="#b1">(Barron et al., 2016b)</ref>. We contrasted the BOLD response for each pair of stimuli where suppression was expected against the BOLD response to a control pair where suppression was not expected, thus controlling for attentional effects (Figures <ref type="figure" target="#fig_3">5A</ref> and <ref type="figure" target="#fig_2">S4A</ref>). The ring topology of memory 1 and memory 2 provided an efficient way to ensure that each stimulus contributed to both trials where suppression was expected (directly associated stimuli in one or both contexts) and control trials where suppression was not expected (stimuli separated by up to three associations in both contexts). We first replicated our previous findings <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref>, showing that cross-stimulus suppression increases during anodal transcranial direct current stimulation (tDCS) between directly associated stimuli that remain the same across memory 1 and 2 (Figure <ref type="figure" target="#fig_2">S4C</ref>). Furthermore, this increase in cross-stimulus suppression can be predicted by the relative decrease in GABA concentration (Figure <ref type="figure" target="#fig_2">S4H</ref>). This implies that inhibition in aLOC acts to quench memory expression of recently acquired associative memories, but during periods of EI balance these otherwise dormant memories are re-expressed. Interestingly, the extent to which associative memories were re-expressed during EI imbalance was significant for memory 2 but not memory 1 alone (Figures <ref type="figure" target="#fig_2">S4D-S4G</ref>). This difference between recent and more remote memories may in part be explained by a difference in the strength of associations in memory 1 compared to memory 2, which could be observed at a behavioral level (paired-sample t test, t 25 = 3.99, p &lt; 0.001, Figure <ref type="figure">2E</ref>), even for associations that remained the same across memory 1 and memory 2 (paired-sample t test, t 25 = 2.16, p = 0.040, Figure <ref type="figure" target="#fig_2">S4I</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Memory Interference Increases during Periods of EI Imbalance</head><p>Having replicated our previous findings (Figure <ref type="figure" target="#fig_2">S4</ref>, <ref type="bibr" target="#b0">Barron et al., 2016a)</ref>, we went on to investigate whether neocortical inhibition plays a critical role in protecting against memory interference. Capitalizing on the inter-subject variability to the anodal tDCS manipulation (Figure <ref type="figure" target="#fig_2">4E</ref>), we predicted a two-way relationship between the drop in relative GABA, our neural measures of memory interference and behavioral measures of memory interference: if neocortical inhibition protects memories from interference, the drop in relative GABA should predict neural measures of memory interference, which should in turn predict behavioral measures of memory interference.</p><p>As neural memory interference manifests as activation of a relational neighbor from the alternative, inappropriate memory, we sought to index this unwanted activation using cross-stimulus suppression. To this end, we identified trials during the scan task where participants were shown two stimuli that were unassociated given the memory indicated by the contextual cue, but directly associated in the alternative memory. During periods of EI imbalance, we predicted an increase in crossstimulus suppression on these trials, relative to trials where the presented stimuli were indirectly associated in both memory 1 and memory 2 (Figure <ref type="figure" target="#fig_3">5A</ref>). Thus, an increase in this cross-stimulus suppression measure provided a proxy for an increase in neural memory interference. Using this measure of memory interference, we assessed evidence for the predicted two-way relationship between the drop in concentration of relative GABA, neural memory interference, and behavioral memory interference.</p><p>First, we considered the relationship between the drop in relative GABA during application of anodal tDCS and the increase in neural memory interference from the first to the second fMRI scan task block. Across participants, the drop in relative GABA positively predicted the increase in neural memory interference measured using cross-stimulus suppression across memory 1 and memory 2 (r 17 = 0.55, p = 0.021, Figure <ref type="figure" target="#fig_3">5B</ref>, after accounting for changes in glutamate, see STAR Methods). Notably, crossstimulus suppression measured from participants with minimal change in the concentration of relative GABA provided effective parametric control for participants where a larger drop in relative GABA was observed, mitigating the need for a separate sham condition. Thus, the variation in the drop in relative GABA observed across participants provided a stringent framework in which to assess the effect of EI imbalance on cross-stimulus suppression. The positive correlation between the drop in GABA and the increase in neural memory interference observed across the group suggests that interference between overlapping memories is predicted by EI imbalance.</p><p>Second, we considered the relationship between neural and behavioral memory interference. Taking behavioral performance from the surprise memory test performed after the scan, we predicted a positive relationship between neural memory interference and the percentage of foil errors on the memory test, but a negative relationship between neural memory interference and overall accuracy on the memory test. Consistent with these predictions, our cross-stimulus suppression index for neural memory interference (block 2 À block 1) positively predicted the percentage of foil errors and negatively predicted overall behavioral memory accuracy (fMRI versus foil errors: r 17 = 0.58, p = 0.013, Figure <ref type="figure" target="#fig_3">5C</ref>; fMRI versus overall accuracy: r 17 = À0.67, p = 0.003, Figure <ref type="figure" target="#fig_3">5D</ref>; after accounting for differences in learning and changes in relative GABA and glutamate, see STAR Methods). In summary, participants who showed greater cross-stimulus suppression during periods of EI imbalance also made more errors.</p><p>Together, these results suggest that a reduction in neocortical GABAergic tone leads to an increase in neural memory interference, which manifests in behavior as an increase in memory errors. While this two-way relationship capitalizes on the variability observed across participants, we next asked whether there was a main effect of anodal tDCS on neural memory interference. Using cross-stimulus suppression as a proxy for memory interference, we predicted an overall increase in neocortical memory interference during the application of anodal tDCS. Furthermore, given that a reduction in neocortical GABA resulted In all panels, ''a.u.'' refers to ''arbitrary units''; XSS indicates cross-stimulus suppression; ''b'' indicates block of fMRI acquisition, as shown in Figure <ref type="figure">1F</ref>; ''t'' indicates ''time point'' of MRS measurement acquisition, as shown in Figure <ref type="figure">1F</ref>.</p><p>(A) When participants performed the scan task in EI imbalance, we predicted an increase in XSS on trials where participants observed pairs of stimuli that were unassociated in the current context but directly associated in the alternative context, relative to control trials where participants observed pairs of stimuli that were unassociated in both contexts. This difference between control and XSS trials could be measured using the BOLD signal and was used as an index for neural memory interference. (B) Across participants, the decrease in relative GABA concentration observed during tDCS (''Before tDCS'' -''During tDCS,'' Figure <ref type="figure" target="#fig_2">4E</ref>) positively predicted the increase in neural memory interference measured using fMRI cross-stimulus suppression (control -XSS for block 2 -block 1, memory 1 and memory 2) (Spearman correlation: r 17 = 0.55, p = 0.021, after accounting for changes in glutamate; see STAR Methods). (C) Across participants, the increase in cross-stimulus suppression used to measure memory interference (control -XSS for block 2 -block 1) positively predicted the percentage of foil errors participants made on the surprise memory test on day 3 (Spearman correlation: r 17 = 0.58, p = 0.013, after accounting for differences in learning and changes in relative GABA and glutamate). (D) Across participants, the increase in cross-stimulus suppression used to measure memory interference (control -XSS for block 2 -block 1, Figure <ref type="figure" target="#fig_3">5A</ref>) negatively predicted average memory accuracy on the surprise memory test on day 3 (Spearman correlation: r 17 = À0.67, p = 0.003, after accounting for differences in learning and changes in relative GABA and glutamate). in pronounced re-expression of more recent associations in memory 2 (Figures <ref type="figure" target="#fig_2">S4E-S4G</ref>), we predicted memory interference would manifest in memory 1 due to expression of associations in memory 2 intruding or overriding the appropriate expression of associations in memory 1.</p><p>To maximize sensitivity to the effect of anodal tDCS, we tested for memory interference using cross-stimulus suppression within an ROI defined from the peak anodal tDCS electrode location, averaged across all participants (Figure <ref type="figure" target="#fig_2">4C</ref>; see STAR Methods). Within this ROI, across both memory 1 and memory 2, we observed a trend toward an increase in cross-stimulus suppression during application of anodal tDCS (block 2 &gt; block 1, t 23 = 1.79, p = 0.087, Figure <ref type="figure">S6A</ref>). However, consistent with our prediction, for memory 1, but not memory 2, there was a pronounced increase in our cross-stimulus suppression measure of memory interference (block 2 &gt; block 1, memory 1: t 23 = 3.05, p = 0.006 Figures <ref type="figure" target="#fig_3">5E</ref>, <ref type="figure" target="#fig_3">5F</ref>, and S6B; memory 2: t 23 = 0.57, p = 0.573, Figure <ref type="figure">S6C</ref>). To confirm that memory interference was observed during application of anodal tDCS, we also assessed effects in block 2 alone. Within the same ROI we again observed significant cross-stimulus suppression for memory 1 but not memory 2 (memory 1: t 23 = 3.00, p = 0.006, Figures <ref type="figure" target="#fig_3">5E-5G</ref> and <ref type="figure">S6B</ref>) and within a 10mm sphere centered on the peak of the average anodal tDCS electrode location (memory 1: t 23 = 3.60, p = 0.027, peak-level FWE corrected using SVC with ROI shown in Figure <ref type="figure" target="#fig_2">4D</ref>). Critically, this crossstimulus measure of interference in memory 1 was anatomically proximal to the re-expression of directly associated memories in memory 2 reported previously (Figure <ref type="figure" target="#fig_3">5H</ref>).</p><p>These results suggest that re-expression of directly associated stimuli in memory 2 leads to interference with overlapping but contextually distinct associations in memory 1. In a final analysis, we asked whether the differential strength of memory 1 and memory 2 at encoding also predicts neural memory interference during periods of EI imbalance. We found that participants' average learning accuracy for associations in memory 2 positively predicted the cross-stimulus suppression measure for memory interference (r 17 = 0.68, p = 0.003, Figure <ref type="figure">6A</ref>, after accounting for differences in learning on day 1, memory accuracy and changes in relative GABA and glutamate; see STAR Methods), while a trend toward the reverse relationship was observed for memory 1 (r 17 = À0.47, p = 0.053, Figure <ref type="figure">6B</ref>, after accounting for differences in learning on day 2, memory accuracy and changes in relative GABA and glutamate; see STAR Methods). Therefore, participants that weakly encoded memory 1 but strongly encoded memory 2 were more prone to memory interference. Together with results above, this suggests that interference between two memories during periods of EI imbalance can be predicted by the extent to which EI imbalance is induced (Figure <ref type="figure" target="#fig_3">5B</ref>), but also the relative strength of the memories at encoding (Figures <ref type="figure">6A</ref> and <ref type="figure">6B</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The Interplay between the Hippocampus and aLOC</head><p>These data suggest that, in addition to hippocampal pattern separation mechanisms, neocortical inhibition plays a key role in protecting memories from interference. To assess the interplay between the hippocampal and neocortical mechanisms, we reconsidered the relationship between our neural and behavioral measures of memory interference. We noted that behavioral performance on the surprise memory test after the scan session was predicted by both the hippocampal BOLD signal prior to anodal tDCS (Figure <ref type="figure">2H</ref>) and the change in neocortical cross-stimulus suppression observed during anodal tDCS (Figures <ref type="figure" target="#fig_3">5C</ref> and <ref type="figure" target="#fig_3">5D</ref>). We asked whether hippocampal BOLD during anodal tDCS (block 2) also predicted behavioral performance. Unlike hippocampal BOLD prior to anodal tDCS (block 1), we observed</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>A B C D Figure 6. Relating Learning Accuracy to Neural Measures of Memory Interference</head><p>In all panels, ''a.u.'' refers to ''arbitrary units''; XSS indicates cross-stimulus suppression; ''b'' indicates block of fMRI acquisition, as shown in Figure <ref type="figure">1F</ref>.</p><p>(A) Across participants, learning accuracy for memory 2 (on day 2) positively predicted the cross-stimulus suppression index for neural memory interference (Spearman correlation: r 17 = 0.68, p = 0.003). (B) Across participants, learning accuracy for memory 1 (on day 1) showed a negative trend with the cross-stimulus suppression index for neural memory interference (Spearman correlation: r 17 = À0.47, p = 0.053). (C) During application of anodal tDCS in the second scan task (block 2, ''b2''), the hippocampal BOLD response to trials where there was opportunity for memory interference did not predict behavioral measures of memory interference (Pearson correlation: r 23 = À0.06, p = 0.764). (D) Both groups of participants (see STAR Methods) who received tDCS (''MRI'' and ''tDCS'') showed higher normalized foil errors on the surprise memory test on day 3, relative to participants who received no intervention (''Behav'') (two-sample t test: t 44 = 2.89, p = 0.006) (shown: mean ± SEM). However, there was no difference in the percentage of foil errors made by participants who received tDCS and ''Sham'' (two-sample t test: t 38 = 0.66, p = 0.515). Normalized foil errors were defined as the percentage of foil errors on foil trials, after subtracting the percentage of non-foil errors on foil trials.</p><p>no relationship between hippocampal BOLD during tDCS (block 2) and behavioral performance (hippocampal BOLD block 2 versus foil errors: r 23 = À0.06, p = 0.764, Figure <ref type="figure">6C</ref>, after accounting for differences in learning). Furthermore, this correlation between block 2 hippocampal BOLD and behavior was significantly different from the correlation observed between block 1 hippocampal BOLD and behavior (difference in correlation coefficient, block 1 versus block 2, permutation test: p = 0.032, Figure <ref type="figure">S6D</ref>; see STAR Methods). While this difference in the relationship between behavior and hippocampal BOLD signal in block 1 versus block 2 may be explained by the effect of time, this seems unlikely as there was no significant change in the magnitude of the hippocampal BOLD signal from block 1 to block 2 (paired t test: t 23 = 0.25, p = 0.802). Rather, these results suggest that, in the absence of brain stimulation, the degree to which irrelevant associative memories are represented in the hippocampus predicts memory interference. But, when neocortical GABAergic tone is reduced, signatures of neural memory interference in aLOC but not hippocampus predict memory interference. The hippocampus and aLOC thus appear to employ distinct mechanisms to mediate memory interference.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Inducing Behavioral Memory Interference Using Brain Stimulation</head><p>In a final set of experiments, we asked whether application of anodal tDCS alone might be sufficient to induce behavioral measures of memory interference. To this end, we repeated the experiment in three additional groups of participants: (2) anodal tDCS or (3) sham-anodal tDCS (delivered using a double-blind set-up, see STAR Methods), or (4) no intervention. These three additional groups of participants performed the same set of tasks as participants receiving MRI (group 1), but outside the scanner. On the day 3 surprise memory test, we observed a significant difference between groups in mean accuracy and in the percentage of normalized foil errors using a one-way ANOVA (mean accuracy: F 82 = 6.54, p &lt; 0.001, Figure <ref type="figure">S1E</ref>; normalized foil errors: F 82 = 4.39, p = 0.007, Figure <ref type="figure">6D</ref>), and a significant effect of stimulation when using multiple regression to control for variation in learning accuracy and gender that occurred by chance across the four experimental groups (effect of stimulation on mean accuracy: t 81 = 2.96, p = 0.004; normalized foil errors: t 81 = 2.87, p = 0.005). Post-hoc t tests revealed a significant difference between participants who received both anodal tDCS and MRI compared to participants who did not receive any intervention (group 1, ''MRI,'' versus group 4, ''Behav,'' foil errors: t 44 = 2.89, p = 0.006; group 2, ''tDCS,'' versus group 4, ''Behav,'' foil errors: t 38 = 2.30, p = 0.027; Figure <ref type="figure">6D</ref>). For participants who received sham-stimulation, there was no significant difference in behavioral performance compared to participants who did not receive any intervention (group 3, ''Sham,'' versus group 4, ''Behav,'' foil errors: t 38 = 1.07, p = 0.292; Figure <ref type="figure">6D</ref>). While these results suggest that anodal tDCS increased memory interference at the behavioral level, there was notably no significant difference in behavioral performance between participants who received anodal tDCS and those who received sham stimulation (group 2, ''tDCS,'' versus group 3, ''Sham'': foil errors: t 38 = 0.66, p = 0.515; Figure <ref type="figure">6D</ref>). Similar results were obtained when using multiple regression to assess differences in the percentage of foil errors while controlling for variation in learning accuracy and gender that occurred by chance across the experimental groups (''MRI'' versus ''Behav'': t 41 = 2.93, p = 0.005; ''tDCS'' versus ''Behav'': t 35 = 2.32, p = 0.026; ''Sham'' versus ''Behav'': t 35 = 1.38, p = 0.177; ''tDCS'' versus ''Sham'': t 35 = 0.59, p = 0.559), and when assessing differences in overall memory accuracy (Figure <ref type="figure">S1E</ref>). These results suggest that while anodal tDCS can induce behavioral memory interference, the expectation of anodal tDCS has a similar effect on some participants. Therefore, rather than mere application of brain stimulation, the change in the concentration of relative GABA and neural measures of memory interference are necessary to reliably predict behavioral measures of memory interference.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DISCUSSION</head><p>Our past experiences often overlap in their content but can nevertheless be selectively recalled without interference from other memories. Here, we investigated the neural mechanisms that help protect memories from interference. By training human participants to encode two context-dependent overlapping memories, memory 1 and memory 2, we reveal evidence for two distinct neural mechanisms that help mitigate memory interference. The first mechanism involves the hippocampus, where overlapping but context-dependent memories are pattern separated according to their relational overlap. The second mechanism involves neocortical inhibition, which protects against unwanted co-activation between neocortical representations. We discuss these two mechanisms in turn, before considering how they may interact.</p><p>In the hippocampus we observed an increase in hippocampal BOLD signal when participants observed pairs of stimuli that had different relative positions across memory 1 and 2. In the absence of brain stimulation this BOLD signal predicted participants' performance on a surprise memory test completed after the scan. When we investigated the nature of the underlying hippocampal representations, we found evidence for pattern separation by context, where representations of stimuli were more similar to representations of other stimuli within the same memory compared to representations of other stimuli in the alternative memory. This finding is in agreement with a large body of evidence suggesting an important role for the hippocampus in pattern separation <ref type="bibr" target="#b65">(Yassa and Stark, 2011)</ref>, a mechanism that is likely mediated by orthogonal contextual representations <ref type="bibr" target="#b9">(Butterly et al., 2012;</ref><ref type="bibr" target="#b30">McKenzie et al., 2014)</ref>.</p><p>But, in addition, we show that pattern separation appears to be organized according to the relational overlap between memory 1 and memory 2, as representations of stimuli 3 and 6 were more dissimilar between memory 1 and memory 2, compared to all other stimuli. Therefore, pattern separation is enhanced for elements that change relational position between competing memories. These results suggest that contextual representations, which emerge from a competitive pattern separation mechanism, may be analogous to a series of cognitive maps, where each set of learned relationships is stored in a unique map distorted by the relational overlap with competing maps. Interestingly, this account is consistent with the idea that the hippocampus represents a successor representation where stimuli that predict different future states have more distinct representations <ref type="bibr" target="#b11">(Dayan, 1993;</ref><ref type="bibr" target="#b51">Stachenfeld et al., 2017;</ref><ref type="bibr" target="#b14">Garvert et al., 2017;</ref><ref type="bibr" target="#b32">Momennejad et al., 2017)</ref>. In this light, contextual representations within the hippocampus may be construed as configurable representations <ref type="bibr" target="#b35">(Nadel, 2008)</ref>, where the same machinery responsible for coding spatial relationships is employed when representing abstract, non-spatial stimuli.</p><p>While the hippocampus may help minimize interference by separating context-dependent memories according to their relational overlap, the sensory neocortex appears to employ a different mechanism. By downregulating the concentration of neocortical GABA using anodal tDCS <ref type="bibr" target="#b0">(Barron et al., 2016a;</ref><ref type="bibr" target="#b25">Kim et al., 2014;</ref><ref type="bibr" target="#b53">Stagg et al., 2009)</ref>, here we show that during periods of EI imbalance, neocortical memory interference increases. To quantify neural memory interference, we used ultra-high field 7T MRI to measure cross-stimulus suppression, a proxy for representational similarity between different elements of the memories <ref type="bibr" target="#b1">(Barron et al., 2016b;</ref><ref type="bibr" target="#b26">Krekelberg et al., 2006)</ref>. We show that the drop in GABA quantified using MRS predicts our neural measure of memory interference, which, in turn, predicts behavioral measures of memory interference. This two-way relationship reveals a key role for neocortical inhibition in protecting against memory interference.</p><p>We note that in this study we used tDCS as a tool to induce variability in the concentration of GABA in aLOC, which our MRS measures show was successfully achieved. Indeed, the range in inter-subject variability in induced EI imbalance provided a stringent framework within which to test our hypotheses, as fMRI measures from participants with a low change in GABA parametrically controlled for fMRI measures from participants with a higher change in GABA. The variability in GABA thus mitigated the need for a sham control group, or a control voxel from which to measure MRS, and provided a precise prediction for neural and, in turn, behavioral memory interference. When we assessed the effect of tDCS alone on behavioral memory interference, no significant difference in behavioral measures of memory interference was observed between a group of participants receiving tDCS relative to a group receiving sham stimulation. These behavioral findings confirm that a measure of EI imbalance, not mere application of tDCS, is necessary to provide a reliable predictor of memory interference.</p><p>While our findings suggest that neocortical inhibition, or inhibitory engrams, are critical for stable memory storage, they also raise a number of questions regarding the formation of inhibitory engrams and the accompanying timescale of this process. In the rodent primary auditory cortex, changes in the strength of excitatory connections are accompanied by inhibitory rebalancing after approximately 90 min <ref type="bibr" target="#b13">(Froemke et al., 2007)</ref>. This implies that a ''critical period'' of EI imbalance and memory instability occurs between initial learning and the formation of inhibitory engrams. Consistent with this hypothesis, a transient period of memory instability has been reported immediately after learning, during which memories may be integrated with existing knowledge that share abstract or higherlevel properties <ref type="bibr" target="#b33">(Mosha and Robertson, 2016)</ref>. This integration is facilitated by offline reactivation and coordinated interactions between hippocampal and neocortical engrams <ref type="bibr" target="#b33">(Mosha and Robertson, 2016;</ref><ref type="bibr" target="#b43">Preston and Eichenbaum, 2013;</ref><ref type="bibr" target="#b47">Schlichting and Preston, 2014)</ref>.</p><p>While this opportunity to integrate newly encoded memories with existing knowledge has clear advantages, the relative instability of memories during this critical period makes them vulnerable to interference. This trade-off between integration and interference may determine the transient nature of the critical period. Indeed, if sufficient time is left between acquisition of memories that are overlapping or share a common structure, integration is no longer observed <ref type="bibr" target="#b33">(Mosha and Robertson, 2016)</ref>, nor is interference, as shown here in the absence of anodal tDCS stimulation. In addition to time, other factors such as overlearning also appear to terminate the critical period <ref type="bibr" target="#b33">(Mosha and Robertson, 2016)</ref> by restoring EI balance with a shift from glutamate-dominated excitation to GABA-dominated inhibition <ref type="bibr" target="#b49">(Shibata et al., 2017)</ref>.</p><p>But, in addition to the timescale of inhibitory engram formation, both memory expression and memory interference are also likely to be affected by the underlying strength of the encoded memory. For example, if the excitatory strength of an associative memory is weak, neural and behavioral expression of a memory during recall will be reduced. Here, we show a significant reduction in behavioral measures of memory accuracy for associations in memory 1 relative to memory 2 (Figure <ref type="figure">2E</ref>), even for associations that remain the same across memory 1 and 2 (Figure <ref type="figure" target="#fig_2">S4I</ref>). At the neural level, a relative weakening in the strength of excitatory connections in memory 1 relative memory 2 may explain why cross-stimulus suppression between directly associated stimuli, an index for memory expression, was only observed for memory 2 (Figures <ref type="figure" target="#fig_2">S4D</ref> and <ref type="figure" target="#fig_2">S4E</ref>), while memory interference effects were only observed for memory 1 (Figures 5E-5G).</p><p>By combining ultra-high field 7T fMRI with MRS, brain stimulation, and behavioral measures, the protocol described here illustrates how macroscopic measures of the human brain can be used to index micro-circuit processes. This has notable translational value for clinical populations where microcircuit disruption is not readily amenable to investigation, particularly conditions that have been attributed to disturbances in EI balance. For example, in schizophrenia delusions and hallucinations have been attributed to perturbed inhibitory gating <ref type="bibr" target="#b60">(Vogels and Abbott, 2007;</ref><ref type="bibr" target="#b66">Yizhar et al., 2011)</ref>, while memory loss and confusion in early stage dementia have been associated with hyperactivity <ref type="bibr" target="#b8">(Busche and Konnerth, 2016)</ref>. The data presented here may be considered a model for these clinical phenotypes, where neocortical EI imbalance causes unwanted reactivation of irrelevant memories that may have overlapping excitatory engrams with those activated by incoming stimuli. In the absence of appropriate inhibitory regulation, otherwise latent memory engrams are activated in an uncontrolled manner causing confusion or hallucinations. The protocol implemented here thus provides a basis from which to further explore mechanisms responsible for memory impairment in clinical conditions that report evidence for EI imbalance.</p><p>Finally, we considered the interplay between the hippocampal and neocortical mechanisms for mitigating against memory interference. When we reduced the concentration of neocortical GABA using anodal tDCS, interestingly, the hippocampal BOLD signal no longer predicted behavioral performance on the surprise memory test. This suggests that inhibitory gating in the aLOC may influence context-dependent hippocampal representations. Although beyond the scope of this investigation, it is also interesting to speculate about the reverse relationship, the influence of context-dependent relational hippocampal codes on neocortical memory engrams. One possibility is that analogous to cholinergic modulation of neocortical interneurons observed during context-dependent behavior <ref type="bibr" target="#b28">(Kuchibhotla et al., 2017)</ref>, the hippocampus mediates selective release of neocortical memory engrams by targeting neocortical inhibition <ref type="bibr" target="#b2">(Barron et al., 2017)</ref>. This interaction between the hippocampus and neocortex may facilitate selective reactivation of neocortical representations during memory recall, providing an index for distributed memory engrams <ref type="bibr" target="#b57">(Teyler and Rudy, 2007)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>STAR+METHODS</head><p>Detailed methods are provided in the online version of this paper and include the following:</p><formula xml:id="formula_0">d KEY RESOURCES</formula><p>TABLE d CONTACT FOR RESOURCE SHARING d EXPERIMENTAL MODEL AND SUBJECT DETAILS B Participants d METHOD DETAILS B Behavioral training B fMRI scan task B fMRI imaging protocol B MRS B tDCS B Double-blind procedure for anodal/sham tDCS B fMRI data analysis d QUANTIFICATION AND STATISTICAL ANALYSIS B fMRI statistics and ROI specification B Representational Similarity Analysis B Correlations between fMRI, behavioral and MRS data d DATA AND SOFTWARE AVAILABILITY SUPPLEMENTAL INFORMATION Supplemental Information includes six figures and one table and can be found with this article online at <ref type="url" target="https://doi.org/10.1016/j.neuron.2018.11.042">https://doi.org/10.1016/j.neuron.2018.11.042</ref>.</p><p>temporal lobe. To overcome this, we positioned two barium titanate dielectric pads (4:1 ratio of BaTiO3:D2O, with a relative permittivity of around:300, and size 110 3 110 3 5 mm 3 ) over the right temporal lobe in all 7T scanning sessions, causing a ''hotspot'' in the RF distribution at the expense of distal regions <ref type="bibr" target="#b7">(Brink and Webb, 2014;</ref><ref type="bibr" target="#b56">Teeuwisse et al., 2012)</ref>. The tDCS electrode was situated between the dielectric pad and the head.</p><p>To acquire fMRI data a multiband echo planar imaging (EPI) sequence was used to acquire 50 1.5 mm thick transverse slices with 1.5 mm gap, in-plane resolution of 1.5 3 1.5 mm 2 , repetition time (TR) = 1.512 s, echo time (TE) = 20 ms, flip angle = 85 , field of view 192 mm, and acceleration factor of two. To increase SNR in brain regions for which we had strong prior hypotheses, we restricted the fMRI sequence to a partial volume, thus increasing the number of measurements acquired. The partial volume covered occipital and temporal cortices (see Figures <ref type="figure">S2A-S2C</ref>) and in each session 644-723 volumes were collected (:20 min). For each participant, a T1-weighted structural image was acquired to correct for geometric distortions and perform co-registration between EPIs, consisting of 176 0.7 mm axial slices, in-plane resolution of 0.7 3 0.7 mm 2 , TR = 2.2 s, TE = 2.96 ms, and field of view = 224 mm. A field map with dual echo-time images was also acquired (TE1 = 4.08 ms, TE2 = 5.1 ms, whole-brain coverage, voxel size 2 3 2 3 2 mm 3 ).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>MRS</head><p>For participants in group 1, during the scan session MRS data was acquired as described in <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref>. B0 shimming was performed in a two-step process. First, GRE-SHIM (field of view, 384 3 384 mm 2 ; TR = 600 ms; TE1/2 = 2.04/4.08 ms; slice thickness 4 mm; flip angle 15 ; slices 64; scan time 45 s) was used to determine the optimal first-and second-order shim currents. The second step involved only fine adjustment of first-order shims using FASTMAP <ref type="bibr" target="#b17">(Gruetter and Tka ´c, 2000)</ref>. The modified semi-LASER sequence, previously shown to have minimal chemical shift displacement error (CSDE), was used with TE = 36 ms, TR = 5-6 s to acquire MRS measurements in a 2 3 2 3 2 cm 3 volume of interest (VOI), positioned next to the tDCS electrode (Figure <ref type="figure" target="#fig_2">4C</ref>) <ref type="bibr" target="#b42">(Oz and Tka ´ c, 2011)</ref>.</p><p>For each MRS measurement between 65 and 130 scan averages were collected, giving a total acquisition time of around 10 min. Three measurements were acquired for each participant, before and during tDCS, and after the second task block (Figure <ref type="figure">1F</ref>). Metabolites were quantified using LCModel (for example spectra: Figures <ref type="figure">S3A</ref> and <ref type="figure">S3B</ref>) <ref type="bibr" target="#b44">(Provencher, 1993</ref><ref type="bibr" target="#b45">(Provencher, , 2001))</ref>. The model spectra of alanine (Ala), aspartate (Asp), ascorbate/vitamin C (Asc), glycerophosphocholine (GPC), phosphocholine (PCho), creatine (Cr), phosphocreatine (PCr), GABA, glucose (Glc), glutamine (Gln), glutamate (Glu), glutathione (GSH), myo-inositol (myo-Ins), Lactate, N-acetylaspartate (NAA), N-acetylaspartylglutamate (NAAG), phosphoethanolamine (PE), scyllo-inositol (scyllo-Ins) and taurine (Tau) were generated based on previously reported chemical shifts and coupling constants by VeSPA Project (Versatile Simulation, Pulses and Analysis) <ref type="bibr" target="#b15">(Govindaraju et al., 2000;</ref><ref type="bibr" target="#b58">Tkac, 2008)</ref>.</p><p>The unsuppressed water signal acquired from the VOI was used to remove residual eddy current effects and to reconstruct the phased array spectra <ref type="bibr" target="#b36">(Natt et al., 2005)</ref>. To improve comparability across spectra, the water component of the spectra was then removed before single scan spectra were summed from 32 channels, corrected for frequency and phase variations induced by participants' motion, and then summed. LCModel analysis was performed on all spectra within the chemical shift range 0.5 to 4.2 ppm <ref type="bibr" target="#b44">(Provencher, 1993)</ref>.</p><p>Reliable LCModel fits were achieved in 20 of the 26 participants and metabolite concentration relative to total Creatine concentration were estimated, relative to unsuppressed water spectrum acquired from the same VOI. In the remaining 6 participants the relative GABA quantification was either unreliable or inestimable due to lipid contamination and broader linewidth. The lipid contamination could be observed directly in the spectral range 1.9-0.5 ppm (Figures <ref type="figure">S3A</ref> and <ref type="figure">S3B</ref>). The broader linewidth, quantified using Full-Width at Half Maximum (FWHM), was significantly higher in these six participants relative to the 20 participants included for analysis (two sample t test: t 24 = 3.73, p = 0.001, Figure <ref type="figure">S3C</ref>). Participants with inestimable GABA were excluded from all data analyses that included MRS data.</p><p>All measured metabolites included in the analysis had Crame ´r-Rao lower bound (CRLB) values % 50% <ref type="bibr" target="#b3">(Bedna rı ´k et al., 2015)</ref>. Relative to baseline concentrations ('Before tDCS'), the change in relative GABA (Figure <ref type="figure" target="#fig_2">4E</ref>), relative glutamate (Figure <ref type="figure" target="#fig_2">4F</ref>), and other metabolite concentrations (Table <ref type="table">S1</ref>) were compared across conditions using a two-tailed paired t test where the direction of the effect was unknown and a one-tailed paired t test in instances where the direction of the effect was predicted from previous data (i.e., for the change in relative GABA). Thus, all t tests were performed using within-subject comparisons.</p><p>tDCS Immediately before and during Block 2 of the scan task, participants in groups 1, 2 and 3 received tDCS using a DC-Stimulator (Eldith) which delivered a 1 mA current to the brain. For group 1, the current was delivered while participants were inside the 7T MRI scanner. For groups 2 and 3, the current was delivered outsider the scanner using a double-blind procedure (see below). To ensure that the tDCS was suitable for use in the 7T scanner, we used two 5 3 7 cm 2 MRI compatible electrodes (Easycap) fitted with 5 kOhm resistors to minimize the risk of heating or eddy current induction. Using high-chloride EEG electrode gel (Easycap) as a conducting paste, the anodal electrode was placed on the scalp above the region of right temporal cortex previously identified as encoding the association between paired shapes (Figures <ref type="figure" target="#fig_2">4A-4B</ref>), approximately at the 10-20 T6 node location. The cathodal electrode was placed over the contralateral supraorbital ridge (Figures <ref type="figure" target="#fig_2">4A</ref> and <ref type="figure" target="#fig_3">S5</ref>). For participants in group 1, a cod-liver oil capsule was taped to the anodal electrode, immediately underneath the resistor, to make the electrode MR-visible and allow for its location to be mapped onto the anatomical brain surface (Figure <ref type="figure" target="#fig_2">4C</ref>). For all participants, the impedance of tDCS was checked prior to stimulation. In group 1, this impedance check was performed before participants entered the scanner and again once the participant was lying inside the bore of the magnet with extension leads connected to the stimulator. For participants in group 1 and 2, tDCS was delivered using a 10 s ramp-up of the current, which was then held at 1 mA current for a total of 20 min, before a 10 s ramp-down. For participants in group 3, sham stimulation involved mimicking the prickling sensation of stimulation using a 10 s ramp-up of current, turning stimulation off for 20 minutes and then repeating the 10 s ramp-up. For participants in all groups 1-3, the stimulation protocol commenced 10 min prior to the start of the second fMRI scan task (Figure <ref type="figure">1F</ref>). At the end of the experiment, participants in groups 2 and 3 were debriefed: they were informed that they may have received sham stimulation and were asked to declare whether they believed they had received real or sham stimulation. The blinded researcher (R.K., see below) also declared whether they believed the participants had received real or sham stimulation.</p><p>Double-blind procedure for anodal/sham tDCS Participants in groups 2 and 3 were first recruited, before being randomly assigned to the anodal (group 2) or sham (group 3) stimulation condition using a random number generator. Randomization was performed by a researcher (H.B.) who was not involved in recruitment. Behavioral training, electrode placement, the scan tasks, surprise memory test and debrief were carried out by a researcher blind to the stimulation condition (R.K.). tDCS was delivered by a researcher who was aware of the stimulation conditions and who was not involved in any of the behavioral training or assessment (H.B.). Analysis of participants responses during the debrief indicated that 55% of participants in group 2 ('tDCS') and 75% of participants in group 3 ('sham') believed they received anodal tDCS stimulation. The blinded researcher believed that 55% of participants in group 2 ('tDCS') and 45% of participants in group 3 ('sham') received anodal tDCS stimulation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>fMRI data analysis</head><p>For all MRI datasets obtained from participants in group 1, pre-processing was carried out using SPM12 (<ref type="url" target="https://www.fil.ion.ucl.ac.uk/spm/">https://www.fil.ion.ucl.ac.  uk/spm/</ref>). Two participants were excluded from the fMRI analysis due to poor performance on the fMRI scan task (&lt; 80% accuracy on one or more of the two task blocks), suggesting that they may have fallen asleep during the task. For the remaining 24 participants images were corrected for signal bias, realigned to the first volume, corrected for distortion using field maps, normalized to a standard EPI template and smoothed using an 8-mm full-width at half maximum Gaussian kernel. To remove low frequency noise from the preprocessed data, a high-pass filter was applied to the data using SPM12 0 s default settings. For each participant and for each scanning block, the resulting fMRI data was analyzed in an event-related manner using two different general linear models (GLMs), one designed for univariate analyses and a second designed for multivariate analyses. In both GLMs explanatory variables used a delta function to indicate the onset of a trial and were then convolved with the hemodynamic response function.</p><p>The first GLM, used to analyze univariate BOLD effects, was applied to data from each of the two scan task blocks separately, and to data from both scan task blocks together. In the design, a total of 46 different explanatory variables were included per block. 42 of these explanatory variables were included to account for each possible pair of visual stimuli ('1' and '2 0 , '1' and '3 0 etc.) in each of the two background contexts (i.e., memory 1 or memory 2), regardless of the order in which the two stimuli were presented within the pair. An additional 4 explanatory variables were used to model trials that included repeating stimuli or trials were 'odd-ball' stimuli had been presented in each of the two background contexts (i.e., memory 1 or memory 2). Finally, for each task block an additional 6 scan-to-scan motion parameters produced during realignment were included in the GLM as additional nuisance explanatory variables to account for motion-related artifacts.</p><p>Using the output of this first GLM for the univariate analysis, the following three principal contrasts of interest were assessed. First, to measure cross-stimulus adaptation as an index for expression of directly associated stimuli (Figure <ref type="figure" target="#fig_2">S4</ref>), the contrast of interest involved comparing fMRI BOLD signal for trials with pairs of stimuli separated by more than one link across both memories ('unassociated'; i.e., memory 1 and memory 2 links 2-7, 5-7, 2-4, 1-5, 1-4, 2-5, 4-7, 3-6, 1-6, 1-3) with fMRI BOLD signal for trials with pairs of stimuli separated by one link in both memories ('associated'; i.e., memory 1 and memory 2 links 1-2,4-5,7-1). Second, to measure cross-stimulus adaptation as an index for memory interference (Figures <ref type="figure" target="#fig_3">5</ref> and <ref type="figure">6A-6B</ref>), the contrast of interest involved comparing fMRI BOLD signal for pairs of stimuli separated by more than one link across both memories ('unassociated'; i.e., memory 1 and memory 2 links 2-7, 5-7, 2-4, 1-5, 1-4, 2-5, 4-7, 3-6, 1-6, 1-3) with fMRI BOLD signal for pairs of stimuli separated by more than one link in the current context, but only one link in the alternative context ('hidden'; i.e., memory 1: links 3-5, 4-6, 2-6, 3-7; memory 2: links 3-4, 5-6, 2-3, 6-7). Third, to measure the BOLD response to trials where there was an opportunity for memory interference (Figures <ref type="figure">2A-2C</ref>, 2H, and 6C), the contrast of interest involved comparing fMRI BOLD signal for pairs of stimuli that shared the same topological relationship across the two memories ('stable', i.e., links that did not include stimuli 3 or 6) with fMRI BOLD signal for pairs of stimuli that had a different topological relationship across the two memories ('unstable'; i.e., links that included stimuli 3 or 6).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>QUANTIFICATION AND STATISTICAL ANALYSIS fMRI statistics and ROI specification</head><p>From the first GLM, the contrast images of all participants were entered into a second-level random effects analysis. To test for fMRI cross-stimulus suppression effects in an unbiased fashion, parameter estimates obtained from the relevant GLM were extracted from an independent region of interest (ROI) (see below). Paired t tests were used to assess differences in the main effect between sessions. When testing evidence for replication of our previous findings <ref type="bibr" target="#b0">(Barron et al., 2016a</ref>) a one-tailed test was used. In all other instances, two-tailed tests were used. The significance level was set to p &lt; 0.05.</p><p>To assess fMRI cross-stimulus suppression effects in the neocortex, three ROIs were defined. To assess evidence for replication of previously published results (Figure <ref type="figure" target="#fig_2">S4</ref>), an independent ROI was defined using the previously published dataset, after thresholding the contrast of interest at p &lt; 0.01 uncorrected (Figures <ref type="figure" target="#fig_2">4B</ref> and <ref type="figure" target="#fig_2">S4B</ref>) <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref>. To assess evidence for memory interference, an ROI was defined from the peak average location of the anodal tDCS electrode. This was estimated using the T1 scan to identify the location of the cod-liver oil capsule taped immediately underneath the resistor of the anodal electrode. For each participant, the ventral-dorsal coordinate was taken from the upper edge of the cod-liver capsule. The medial-lateral coordinate was projected 20mm from the lateral surface, consistent with the peak medial-lateral coordinate of previously published cross-stimulus suppression induced by application of tDCS (Figure <ref type="figure" target="#fig_2">4B</ref>) <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref>. For each participant, an 8mm sphere was then drawn around the identified coordinate, and the sphere was warped to a standard EPI template. Across individuals the peak average ROI was calculated (Figure <ref type="figure" target="#fig_2">4C</ref>). To perform SVC for multiple comparisons, a 10mm sphere was drawn around the peak of the group average tDCS electrode location (Figure <ref type="figure" target="#fig_2">4D</ref>) and statistical significance assessed using peak-level FWE correction at p &lt; 0.05. Capitalizing on variance across participants within this larger ROI, the extracted fMRI cross-stimulus suppression measures were correlated with changes in GABA and behavior (Figure <ref type="figure" target="#fig_3">5B-5D</ref>).</p><p>To assess changes in BOLD signal in the hippocampus (Figure <ref type="figure">2</ref>), an anatomical hippocampal mask was used to perform SVC for multiple comparisons (Figure <ref type="figure">2G</ref>), with peak-level FWE correction at p &lt; 0.05.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Representational Similarity Analysis</head><p>The second GLM was used to assess multivariate effects. In this GLM each trial was modeled as a unique explanatory variable. All trials across Block 1 and 2 were included. In addition, 6 scan-to-scan motion parameters produced during realignment were included in the GLM as additional nuisance explanatory variables to account for motion-related artifacts. The output of this GLM was used to estimate the representational similarity between each trial, using the representational similarity analysis toolbox (RSA) <ref type="bibr" target="#b27">(Kriegeskorte et al., 2008;</ref><ref type="bibr" target="#b37">Nili et al., 2014)</ref>. The dissimilarity between the response pattern elicited on each trial was estimated using the Mahalanobis distance <ref type="bibr" target="#b63">(Walther et al., 2016)</ref>, and expressed using correlation distances (1-r). For each participant, the dissimilarity value for the response patterns associated with each trial were represented in each cell of a representational dissimilarity matrix (RDM). Thus, for each stimulus, all trials containing the stimulus were included to estimate a stimulus representation, e.g., trials contributing to the representation of stimulus 1 in memory 1 included all pairs of stimuli shown on a yellow background that included stimulus 1, i.e., 1-1, 1-2, . 1-7. To estimate summary statistics, the Kendall rank correlation coefficient was estimated between the participant's RDM and a model RDM (Figures <ref type="figure">S2D-S2F</ref>). These summary statistics were then tested at the group level using a two-sided Wilcoxon signed-rank test across participants. This indicated whether the difference in correlation coefficients between two conditions was greater than zero. This approach allowed for significant within stimulus exemplar discrimination (Figures <ref type="figure">S2H-S2I</ref>). To estimate a confusion matrix across memory 1 and 2 (Figure <ref type="figure">3A</ref>), the RDM for each participant was sorted by stimulus type and average representational dissimilarity measure within and between each stimulus was calculated to generate a 7x7 matrix.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Correlations between fMRI, behavioral and MRS data</head><p>To assess the relationship between hippocampal BOLD signal and behavior, a Pearson's correlation was used. Due to outlier data points in the fMRI cross-stimulus suppression measure (see Figures <ref type="figure" target="#fig_3">5B-5D</ref>, 6A-6B, and S4H), Spearman's rank correlation was used to assess the relationship between fMRI cross-stimulus suppression and changes in GABA or behavior. Correlations were plotted between standardized residuals, using a partial correlation method to account for unwanted variance attributed to other variables, such as participants' performance on the training task. The partial correlation involved using ordinary-least-squares multiple regression to estimate the residuals:</p><formula xml:id="formula_1">Y i = b 0 + b 1 x i + ε i and Y j = c o + c 1 x j + ε j</formula><p>where Y i and Y j represent the variables for which there is hypothesized to be a predictive relationship (e.g., neural and behavioral measures), x i and x j represent 'nuisance' variables for which variance is to be accounted (e.g., learning accuracy shown in Figures <ref type="figure">S1C</ref> and <ref type="figure">S1D</ref>), b 0 and c 0 represent the intercepts, b 1 and c 1 represent the regression coefficients on the 'nuisance' variables. The partial correlation coefficient was then estimated as the correlation between the resulting residuals, with the mean of the original variables added to the standardized residuals to aid interpretability: (ε i + b 0 + mean(Y i )) and (ε j + c 0 + mean(Y j )).</p><p>A permutation test was used to quantify the difference in correlation between behavioral performance and hippocampal BOLD in Block 1 versus Block 2. To estimate a null distribution subject labels for hippocampal BOLD signal were permuted 10,000 times, before being correlated with behavioral performance. The difference in correlation between the Block 1 and Block 2 correlations was then computed for all 10,000 examples. The true difference between Block 1 and Block 2 correlations was compared against the null distribution to generate a p value (Figure <ref type="figure">S6D</ref>).</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>Figure 1. Experimental Design(A) Seven stimuli were used for the experiment, where each stimulus was an abstract shape which could appear in four possible rotations. (B-E) Example experimental protocol: (B) on day 1, participants learned seven associations between pairs of the seven stimuli shown in (A), and a contextual cue was provided using a yellow background. The associations could be arranged in a ring structure, although this was not explicitly shown to participants. (C) On day 2, participants learned seven associations between pairs of the seven stimuli. Four of the associations were different from those learned on day 1 as the position of stimuli 3 and 6 were swapped. A contextual cue was provided using a blue background, a different color from that used on day 1. To learn the associations on day 1 (D) and day 2 (E), participants performed a 3-alternative forced choice task where the appropriate background color was used to provide a contextual cue. (F) Schematic showing protocol used across all 3 days of the experiment. On day 1 and day 2, participants completed phase 1 (FiguresS1A and S1B) and at least 5 blocks of phase 2 (Figures1D and 1E) of the training task. On day 3 of the experiment, participants started with block 1 (''b1'') of the scan task, as shown in Figure1G, before Magnetic Resonance Spectroscopy (MRS) measurements (''t1'') were taken to estimate baseline measures of 19 different metabolites. Anodal tDCS was then applied for a total of 20 min to induce EI imbalance, with MRS measurements (''t2'') taken during the first 10 min, before block 2 (''b2'') of the scan task commenced. After block 2 of the scan task, a third set of MRS measurements (''t3'') were obtained before participants exited the scanner to perform a surprise memory test. ''b'' indicates block of fMRI acquisition. ''t'' indicates time point of MRS acquisition. (G) During the scan task, participants observed pairs of stimuli presented consecutively against either a yellow or blue background. All possible pairs of stimuli were presented in a random order.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc>Figure 2. The Hippocampus Mediates Memory Interference</figDesc><graphic coords="5,59.99,307.45,83.55,73.09" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 4 .</head><label>4</label><figDesc>Figure 4. Manipulating Neocortical EI Balance using Brain Stimulation A) After the first scan task (block 1) and while participants lay in the scanner, anodal tDCS was applied to the aLOC, with the cathodal electrode placed over the contralateral supraorbital ridge. (B) Previously published data (Barron et al., 2016a) shows re-expression of associative memories during application of anodal tDCS. This aLOC region was the target location for the anodal tDCS electrode in the current experimental protocol. Orientation: neurological. (C) Blue: average location of the MRS voxel across participants. Red: average location of the anodal tDCS electrode across participants, projected into the brain (see STAR Methods). Orientation: neurological. (D) 10mm radius sphere defined around the peak tDCS electrode location for all participants (see STAR Methods), used as a region of interest and for small volume correction. Orientation: neurological.(E) MRS was used to quantify the concentration of GABA relative to total Creatine at three time points indicated in Figure1F(shown: mean ± SEM). A significant reduction in relative GABA was observed during tDCS (''Before tDCS'' -''During tDCS,'' t 19 = 2.32, p = 0.016). (F) MRS was used to quantify the concentration of glutamate relative to total creatine at three time points indicated in Figure1F(shown: mean ± SEM). A significant increase in relative glutamate was observed after the second scan-task (''Post-task'' -''Before tDCS,'' t 19 = 2.60, p = 0.018).</figDesc><graphic coords="7,89.13,244.45,77.01,96.01" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. Memory Interference for More Remote Memories Increases with Brain Stimulation</figDesc><graphic coords="9,313.52,276.01,84.95,110.59" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>(E) Within an ROI defined from the peak average tDCS electrode location shown in Figure4C, extracted parameter estimates for memory 1 (shown: mean ± SEM) revealed a significant increase in the fMRI cross-stimulus suppression measure for memory interference (control -XSS, as shown in (A)) from block 1 to 2 and during block 2 alone (control -XSS for block 2 -block 1: t 23 = 3.05, p = 0.006; control -XSS for block 2: t 23 = 3.00, p = 0.006). (F) Extracted parameter estimates from (E) split into the control and XSS conditions, as described in (A) (shown: mean ± SEM). (G) T-statistic map for cross-stimulus suppression index for neural memory interference during block 2 between unassociated stimuli in memory 1 that are directly associated in memory 2 relative to pairs of stimuli that are unassociated in both memories (threshold at p &lt; 0.01 uncorrected for visualization). Orientation: neurological. (H) Illustrating the anatomical proximity between the effects shown in Figures5G (red) and S4G (blue) and previously acquired dataset shown in Figure4B(green). Orientation: neurological.</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="528" xml:id="foot_0"><p>Neuron 101, 528-541, February 6, 2019 ª 2018 The Author(s). Published by Elsevier Inc. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>Neuron 101, 528-541, February 6, 2019 529</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>Neuron 101, 528-541, February 6, 2019 531</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_3"><p>Neuron 101, 528-541, February 6, 2019 533</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_4"><p>Neuron 101, 528-541, February 6, 2019 535</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_5"><p>Neuron 101, 528-541, February 6, 2019 537</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_6"><p>Neuron 101, 528-541, February 6, 2019 541</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_7"><p>Neuron 101, 528-541.e1-e6, February 6, 2019 e2</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_8"><p>e3 Neuron 101, 528-541.e1-e6, February 6, 2019</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_9"><p>Neuron 101, 528-541.e1-e6, February 6, 2019 e4</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_10"><p>e5 Neuron 101, 528-541.e1-e6, February 6, 2019</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_11"><p>Neuron 101, 528-541.e1-e6, February 6, 2019 e6</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><p>ACKNOWLEDGMENTS R.S.K. is supported by an <rs type="funder">EPSRC/</rs><rs type="grantName">MRC-funded studentship</rs> (<rs type="grantNumber">EP/L016052/1</rs>). T.E.J.B. is supported by a <rs type="funder">Wellcome Trust</rs> <rs type="grantName">Senior Research Fellowship</rs> (<rs type="grantNumber">WT104765MA</rs>), together with a <rs type="funder">James S. McDonnell Foundation</rs> Award (<rs type="grantNumber">JSMF220020372</rs>). H.C.B. is supported by a <rs type="grantName">Junior Research Fellowship</rs> from <rs type="affiliation">Merton College (University of Oxford</rs>) and the <rs type="funder">John Fell Oxford University Press Research Fund</rs> (Grant <rs type="grantNumber">153/046</rs>). The <rs type="institution">Wellcome Centre for Integrative Neuroimaging</rs> is supported by core funding from the <rs type="funder">Wellcome Trust</rs> (<rs type="grantNumber">203139/Z/16/Z</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_fPazz83">
+					<idno type="grant-number">EP/L016052/1</idno>
+					<orgName type="grant-name">MRC-funded studentship</orgName>
+				</org>
+				<org type="funding" xml:id="_gfs3fmw">
+					<idno type="grant-number">WT104765MA</idno>
+					<orgName type="grant-name">Senior Research Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_yJPdHkv">
+					<idno type="grant-number">JSMF220020372</idno>
+					<orgName type="grant-name">Junior Research Fellowship</orgName>
+				</org>
+				<org type="funding" xml:id="_2czD7at">
+					<idno type="grant-number">153/046</idno>
+				</org>
+				<org type="funding" xml:id="_MhTwZYv">
+					<idno type="grant-number">203139/Z/16/Z</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DATA AND SOFTWARE AVAILABILITY</head><p>Upon publication MATLAB scripts for reproducing all figures will be made available on GitHub (<ref type="url" target="https://github.com/rskool/meminf/RK_00001">https://github.com/rskool/meminf/  RK_00001</ref>). Upon publication group t-stat images, anonymized subject-specific parameter estimates extracted from ROIs, and relevant experimental parameters that support the findings of this study will be made available on GitHub (https://github.com/ rskool/meminf/RK_00001). The accession number for data reported in this paper is [RK_00001].</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DECLARATION OF INTERESTS</head><p>The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AUTHOR CONTRIBUTIONS</head><p>All of the authors contributed to the preparation of the manuscript. R.S.K., U.E.E., A.C.P., T.E.J.B., and H.C.B. contributed to the design of the study; R.S.K., U.E.E., A.C.P., and H.C.B. acquired the data; R.S.K., H.N., U.E.E., and H.C.B. analyzed the data.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>STAR+METHODS KEY RESOURCES TABLE CONTACT FOR RESOURCE SHARING</head><p>Further information and requests for resources should be directed to and will be fulfilled by the lead contact, Dr. Helen Barron (<ref type="url" target="mailto:helen.barron@pharm.ox.ac.uk">helen.  barron@pharm.ox.ac.uk</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>EXPERIMENTAL MODEL AND SUBJECT DETAILS</head><p>Participants 91 healthy volunteers participated in the study (group 1: ''MRI'' with tDCS, n = 30, mean age of 24.0, 17 females; group 2: ''tDCS,'' n = 20, mean age of 21.9, 18 females; group 3: ''Sham,'' n = 20, mean age of 24.1, 9 females; group 4: ''Behav,'' n = 21, mean age of 23.2, 11 females). All experiments were approved by the Oxford University ethics committee (reference number ref R43594/RE001). All participants gave informed written consent.</p><p>In group 1, three participants dropped out after the first day as they were not able to achieve the day 1 training criteria (see below). In group 1, one participant was excluded due to a fault on the scanner which prevented data acquisition in the second half of the scan session. In group 4, one participant was excluded after revealing that they had an arteriovenous malformation in the cerebellum.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>METHOD DETAILS Behavioral training</head><p>All behavioral tasks were coded in MATLAB 2016b using Psychtoolbox (version 3.0.13). Seven different stimuli were presented to the participant, referred to as 1:7. Stimuli were rotationally invariant gray shapes (Figure <ref type="figure">1A</ref>), which were observed in one of four possible rotations, with each rotation separated by 90 (as described in <ref type="bibr" target="#b0">Barron et al., 2016a)</ref>. Learned associations between these rotating shapes are known to be represented in a localized and superficial region of neocortex <ref type="bibr" target="#b0">(Barron et al., 2016a)</ref>, thus providing a suitable target for anodal tDCS (see below). The experiment was conducted across three days (Figure <ref type="figure">1F</ref>). On the first day participants performed a training task, see below, to learn seven bidirectional associations between the seven stimuli. The set of associations could be arranged in a ring structure (Figure <ref type="figure">1B</ref>), where each stimulus was associated with two other stimuli (1 with 2, 2 with 3, etc. and 7 with 1). Participants were not explicitly made aware of the ring structure. Stimulus allocation within the ring structure was randomized across participants using MATLAB's random number generator.</p><p>The training task included two phases. During phase 1 of the training task participants were passively exposed to seven pairs of associated stimuli. On each trial of phase 1, a pair of associated stimuli was presented against a background color (blue or yellow, depending on the training day) for 3 s duration (see Figures <ref type="figure">S1A</ref> and <ref type="figure">S1B</ref>). The stimulus presented on the left hand-side was randomized on each trial. Each pair of stimuli was presented four times in total, once for each of the four possible orientations of each stimulus. Across trials, the order in which pairs of stimuli were presented was randomized. The background color was different on day 1 and day 2, thus providing a contextual cue for the learned associations. Participants were allowed to repeat phase 1 of the training task before each phase 2 block if they wished to do so.</p><p>REAGENT or RESOURCE SOURCE IDENTIFIER Software and Algorithms MATLAB 2016b Mathworks <ref type="url" target="https://www.mathworks.com">https://www.mathworks.com</ref> Psychtoolbox-3 Psychtoolbox developers <ref type="url" target="http://psychtoolbox.org">http://psychtoolbox.org</ref> SPM12 FIL Methods group <ref type="url" target="http://www.fil.ion.ucl.ac.uk/spm">http://www.fil.ion.ucl.ac.uk/spm</ref> LCModel Provencher, 1993 <ref type="url" target="http://s-provencher.com">http://s-provencher.com</ref> RSA Toolbox Nili et al., 2014 <ref type="url" target="http://www.mrc-cbu.cam.ac.uk/methods-and-resources/toolboxes/">http://www.mrc-cbu.cam.ac.uk/methods- and-resources/toolboxes/</ref> ROAST Huang et al., 2017 <ref type="url" target="https://www.parralab.org/roast/">https://www.parralab.org/roast/</ref> Supporting Data and Code Scripts and data for reproducing all figures Github <ref type="url" target="https://github.com/rskool/meminf/RK_00001">https://github.com/rskool/meminf/  RK_00001</ref> </p><p>During phase 2 of the training task participants performed an active task, involving a three-alternative forced-choice task (Figures <ref type="figure">1D</ref> and <ref type="figure">1E</ref>). On each trial of the three-alternative forced-choice task, one of the seven stimuli was shown as a probe stimulus for 1 s before three choice stimuli were presented in randomized positions across the screen. As in phase 1, stimuli were presented against a background color (blue or yellow, depending on the training day), used to provide a contextual cue. The three choice stimuli included one stimulus to which the probe stimulus was associated, and two stimuli to which the probe stimulus was not associated. Participants were instructed to select the correctly paired stimulus as fast as possible, without compromising their accuracy, using the appropriate keyboard button, 'b', 'n, or 'm'. If participants failed to make a response within 3 s they received an on-screen message indicating that they were too slow. Participants received feedback for each choice, where the probe stimulus together with the correctly paired choice stimulus was presented for 1.5 s. For each correct response, participants were assigned 50p. Each task block included 100 trials in total, and each pair of associated stimuli was presented at least 14 times. Across trials, the rotation of the presented stimuli and the trial order were randomized. At the end of each task block three percent of trials were randomly selected and participants received the sum total reward from these trials.</p><p>On the second day, participants again learned seven associations between the seven stimuli, however the position of the stimuli within the implicit ring structure was altered relative to the first day. In particular, stimuli '3 0 and '6' were switched, resulting in four new associations and three associations that remained the same across days (Figure <ref type="figure">1C</ref>). To indicate this change in the implicit associative structure, the background color of the screen (blue or yellow) was changed from day 1 to day 2. The color assigned to day 1 and 2 was randomized across participants. To learn the new arrangement of stimuli, participants underwent both phase 1 and 2 of the training task again, thus following the same protocol as used on day 1 (Figures <ref type="figure">1E</ref> and <ref type="figure">S1B</ref>).</p><p>On both day 1 and 2, the criterion for stopping the phase 2 training task was as follows: participants were required to complete at least five blocks and reach at least 90% accuracy on all of the seven associations. If after five blocks of phase 2 of the training task participants did not reach the criterion of 90% accuracy on all of the seven associations, then they were required to continue completing phase 2 task blocks until this criterion was met (Figure <ref type="figure">S1F</ref>). By ensuring that participants completed at least five blocks of phase 2 of the training task on both day 1 and 2, our experimental protocol minimized differences in the number of phase 2 trials completed on day 1 compared to day 2, and minimized differences in the number of phase 2 trials completed across participants. Across all 4 experimental groups, 3 out of 91 participants dropped out of the experiment after not reaching 90% accuracy on all seven associations despite completing multiple phase 2 training task blocks. Data from these participants was not included in any analyses. As some participants got tired during the final training blocks of the phase 3 training task, performance during the final and/or penultimate task block was sometimes compromised. For this reason, 'learning accuracy' on both day 1 and 2 was estimated as the average performance across trials on each participant's highest performing task block (Figures <ref type="figure">S1C</ref> and <ref type="figure">S1D</ref>).</p><p>On the third day of the experiment, participants were required to perform the fMRI scan task (see below, Figure <ref type="figure">1G</ref>). The fMRI scan task was performed inside the scanner for group 1, but outside the scanner for groups 2-4. Immediately after exiting the scanner (group 1), or immediately after the scan task (groups 2-4), participants were given a surprise memory test designed to assess participants' memory for the associations learned on both day 1 and day 2 (Figure <ref type="figure">2D</ref>). The memory test involved a variant of the three-alternative forced-choice task used during training on day 1 and 2 (Figures <ref type="figure">1D</ref> and <ref type="figure">1E</ref>). However, unlike the training task, the background color switched randomly between trials to indicate either the day 1 or day 2 context, and the task was presented in the absence of feedback. Given the probe stimulus and the background color, participants were instructed to select the correct associated stimulus. The memory test constituted 100 trials, with half presented on the yellow background and half on the blue background.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>fMRI scan task</head><p>The fMRI scan task involved participants viewing the seven visual stimuli used in the training task (1:7), presented via a computer monitor, which for group 1 was then projected onto a screen inside the scanner bore. On each trial two stimuli were presented consecutively for 800 ms each, with an inter-stimulus interval of 300 ms (Figure <ref type="figure">1G</ref>). The inter-trial interval was selected from a truncated gamma distribution with mean of 2.9 s, minimum of 1.5 s and maximum of 9.7 s. To control for potential confounding effects of expectation suppression <ref type="bibr" target="#b54">(Summerfield et al., 2008)</ref>, all stimuli, all possible pairs of non-repeating stimuli, and all possible rotations of each stimulus were presented equally often in a fully randomized order. Participants were required to perform a task incidental to the contrast of interest which involved identifying whether the presented stimuli were familiar or ''oddball.'' Oddball stimuli, defined as stimuli that did not belong to the training set 1 to 7, were randomly inserted into 7% of trials. Participants were instructed to press a button on an MR compatible button box using their right index finger when they identified ''oddball'' stimuli but not if both stimuli on the trial were familiar. No feedback was given. Each task block lasted twenty minutes and included 196 trials, with each stimulus presented 52 times, with 13 examples of each of the four possible rotations per stimulus. Within each block, each pair of nonrepeating stimuli was presented 4 times in each context, while each pair of repeating stimuli was presented 2 times in each context. Each participant performed two task blocks. </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><figDesc>fMRI imaging protocol Participants in group 1 completed the scan task within a 7 Tesla Magnetom MRI scanner (Siemens) with 1-channel transmit and a 32-channel phased-array head coil (Nova Medical, USA) at the Wellcome Centre for Integrative Neuroimaging Centre (University of Oxford). Current 7T radio-frequency (RF) coil designs suffer from B1 inhomogeneity effects which were pronounced in the right</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Unmasking latent inhibitory connections in human cortex to reveal dormant cortical memories</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Barron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Vogels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">E</forename><surname>Emir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Makin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'shea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Clare</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Jbabdi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E</forename><surname>Behrens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">90</biblScope>
+			<biblScope unit="page" from="191" to="203" />
+			<date type="published" when="2016">2016a</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Repetition suppression: a means to index neural representations using BOLD?</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Barron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Garvert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E J</forename><surname>Behrens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philos. Trans. R. Soc. Lond. B Biol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">371</biblScope>
+			<biblScope unit="page">371</biblScope>
+			<date type="published" when="2016">2016b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Inhibitory engrams in perception and memory</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">C</forename><surname>Barron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Vogels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E</forename><surname>Behrens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ramaswami</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="page" from="6666" to="6674" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Neurochemical and BOLD responses during neuronal activation measured in the human visual cortex at 7 Tesla</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bedna Rı ´k</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Tka ´ C</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Giove</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dinuzzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Deelchand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><forename type="middle">E</forename><surname>Emir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Eberly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mangia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cereb. Blood Flow Metab</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="601" to="610" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Similarity in stimulating conditions as a variable in retroactive inhibition</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">M</forename><surname>Bilodeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Schlosberg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Exp. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="199" to="204" />
+			<date type="published" when="1951">1951</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Long-lasting changes in the level of the electrical activity of the cerebral cortex produced bypolarizing currents</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">J</forename><surname>Bindman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">C</forename><surname>Lippold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Redfearn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">196</biblScope>
+			<biblScope unit="page" from="584" to="585" />
+			<date type="published" when="1962">1962</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Decoding representations of scenes in the medial temporal lobes</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">M</forename><surname>Bonnici</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kumaran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Chadwick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Weiskopf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hassabis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Maguire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="1143" to="1153" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">High permittivity pads reduce specific absorption rate, improve B1 homogeneity, and increase contrastto-noise ratio for functional cardiac MRI at 3 T</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Brink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Webb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="page" from="1632" to="1640" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Impairments of neural circuit function in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Busche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Konnerth</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philos. Trans. R. Soc. Lond. B Biol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">371</biblScope>
+			<biblScope unit="page">371</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Hippocampal context processing is critical for interference free recall of odor memories in rats</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Butterly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Petroccione</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="906" to="913" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<monogr>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Cohen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+		<title level="m">Memory, Amnesia, and the Hippocampal System</title>
+		<imprint>
+			<publisher>MIT Press</publisher>
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Improving generalization for temporal difference learning: the successor representation</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Dayan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neural Comput</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="613" to="624" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Hippocampus: cognitive processes and neural representations that underlie declarative memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="109" to="120" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">A synaptic memory trace for cortical receptive field plasticity</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Froemke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Merzenich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E</forename><surname>Schreiner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">450</biblScope>
+			<biblScope unit="page" from="425" to="429" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<title level="m" type="main">A map of abstract relational knowledge in the human hippocampal-entorhinal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Garvert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Dolan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">E</forename><surname>Behrens</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">6</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Proton NMR chemical shifts and coupling constants for brain metabolites</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Govindaraju</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Young</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Maudsley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NMR Biomed</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="129" to="153" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Repetition and the brain: neural models of stimulus-specific effects</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Grill-Spector</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Henson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Martin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="14" to="23" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Field mapping without reference scan using asymmetric echo-planar techniques</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Gruetter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Tka ´c</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="319" to="323" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Neocortical network activity in vivo is generated through a dynamic balance of excitation and inhibition</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Haider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Duque</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Hasenstaub</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Mccormick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page">539</biblScope>
+			<date type="published" when="2006-02-06">2006. February 6, 2019</date>
+		</imprint>
+	</monogr>
+	<note>Neuron</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<monogr>
+		<title level="m" type="main">The Organization of Behavior: A Neuropsychological Theory</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">O</forename><surname>Hebb</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1949">1949</date>
+			<publisher>Wiley</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Realistic vOlumetricapproach to simulate transcranial electric stimulation-ROAST-a fully automated open-source pipeline</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Datta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bikson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Parra</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/217331</idno>
+		<ptr target="https://doi.org/10.1101/217331" />
+	</analytic>
+	<monogr>
+		<title level="j">BioRXiv</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Multivariate pattern analysis of the human medial temporal lobe revealed representationally categorical cortex and representationally agnostic hippocampus</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Huffman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E L</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1394" to="1403" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Non-invasive brain stimulation: a new strategy to improve neurorehabilitation after stroke?</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Hummel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Cohen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Lancet Neurol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="708" to="712" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Reshaping the cortical motor map by unmasking latent intracortical connections</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Jacobs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Donoghue</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">251</biblScope>
+			<biblScope unit="page" from="944" to="947" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">tDCS polarity effects in motor and cognitive domains: a meta-analytical review</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Jacobson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Koslowsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lavidor</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">216</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">tDCSinduced alterations in GABA concentration within primary motor cortex predict motor learning and motor memory: a 7 T magnetic resonance spectroscopy study</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Stephenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Jackson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">99</biblScope>
+			<biblScope unit="page" from="237" to="243" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Adaptation: from single cells to BOLD signals</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Krekelberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Boynton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J A</forename><surname>Van Wezel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="250" to="256" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Representational similarity analysis -connecting the branches of systems neuroscience</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kriegeskorte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bandettini</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Syst. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page">4</biblScope>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Parallel processing by cortical inhibition enables context-dependent behavior</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">V</forename><surname>Kuchibhotla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">V</forename><surname>Gill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Lindsay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Papadoyannis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Field</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A H</forename><surname>Sten</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">D</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Froemke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="62" to="71" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Why there are complementary learning systems in the hippocampus and neocortex: insights from the successes and failures of connectionist models of learning and memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcclelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page" from="419" to="457" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Hippocampal representation of related and opposing memories develop within distinct, hierarchically organized neural schemas</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mckenzie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Frank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">R</forename><surname>Kinsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Porter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Rivie `re</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="202" to="215" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Habituation-like decrease in the responses of neurons in inferior temporal cortex of the macaque</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Gochin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Gross</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Vis. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="357" to="362" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">The successor representation in human reinforcement learning</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Momennejad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Russek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Cheong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Botvinick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">D</forename><surname>Daw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Gershman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Hum. Behav</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="680" to="692" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Unstable memories create a high-level representation that enables learning transfer</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Mosha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Robertson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="100" to="105" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Engineering a memory with LTD and LTP</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nabavi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">D</forename><surname>Proulx</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">Y</forename><surname>Lin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">Y</forename><surname>Tsien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Malinow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">511</biblScope>
+			<biblScope unit="page" from="348" to="352" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">The Hippocampus and Context Revisited. Hippocampal Place Fields Relev</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Nadel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Use of phased array coils for a determination of absolute metabolite concentrations</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Natt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Bezkorovaynyy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Michaelis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Frahm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="page" from="3" to="8" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">A toolbox for representational similarity analysis</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nili</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wingfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Walther</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Su</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Marslen-Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kriegeskorte</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">1003553</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Excitability changes induced in the human motor cortex by weak transcranial direct current stimulation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Nitsche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Paulus</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">527</biblScope>
+			<biblScope unit="page" from="633" to="639" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Modulating pa-rameters of excitability during and after transcranial direct current stimulation of the human motor cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Nitsche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Seeber</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Frommann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>Klein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Rochford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Nitsche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Fricke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Liebetanz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Antal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">568</biblScope>
+			<biblScope unit="page" from="291" to="303" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Modeling hippocampal and neocortical contributions to recognition memory: a complementary-learning-systems approach</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Norman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O'</forename><surname>Reilly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="611" to="646" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Instantaneous correlation of excitation and inhibition during ongoing and sensory-evoked activities</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Okun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Lampl</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="535" to="537" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Short-echo, single-shot, full-intensity proton magnetic resonance spectroscopy for neurochemical profiling at 4 T: validation in the cerebellum and brainstem</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Oz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Tka ´ C</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="901" to="910" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Interplay of hippocampus and prefrontal cortex in memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="764" to="R773" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Estimation of metabolite concentrations from localized in vivo proton NMR spectra</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Provencher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="672" to="679" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Automatic quantitation of localized in vivo 1H spectra with LCModel</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Provencher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NMR Biomed</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="260" to="264" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Using functional magnetic resonance imaging to assess adaptation and size invariance of shape processing by humans and monkeys</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sawamura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Georgieva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Vogels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Vanduffel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Orban</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="4294" to="4306" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Memory reactivation during rest supports upcoming learning of related content</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Schlichting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page" from="15845" to="15850" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<monogr>
+		<title level="m" type="main">Hippocampal Function and Interference</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Shapiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Olton</surname></persName>
+		</author>
+		<editor>Memory Systems, D.L. Schacter and E. Tulving</editor>
+		<imprint>
+			<date type="published" when="1994">1994</date>
+			<publisher>MIT Press</publisher>
+			<biblScope unit="page" from="87" to="117" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Overlearning hyperstabilizes a skill by rapidly making neurochemical processing inhibitory-dominant</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Shibata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sasaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Bang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">G</forename><surname>Walsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Machizawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tamaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L.-H</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Watanabe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="470" to="475" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Cortical development and remapping through spike timing-dependent plasticity</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Abbott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="339" to="350" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">The hippocampus as a predictive map</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Stachenfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Botvinick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Gershman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="1643" to="1653" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Physiological basis of transcranial direct current stimulation</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Stagg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Nitsche</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscientist</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="37" to="53" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Polarity-sensitive modulation of cortical neurotransmitters by transcranial stimulation</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Stagg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Best</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Stephenson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'shea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wylezinska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">T</forename><surname>Kincses</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Matthews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Johansen-Berg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="5202" to="5206" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Neural repetition suppression reflects fulfilled perceptual expectations</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Summerfield</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Trittschuh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Monti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M.-M</forename><surname>Mesulam</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Egner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="1004" to="1006" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Configural association theory: The role of the hippocampal formation in learning, memory, and amnesia</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Sutherland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rudy</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychobiology</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="129" to="144" />
+			<date type="published" when="1989">1989</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Quantitative assessment of the effects of high-permittivity pads in 7 Tesla MRI of the brain</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Teeuwisse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Brink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Webb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Magn. Reson. Med</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="1285" to="1293" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">The hippocampal indexing theory and episodic memory: updating the index</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Teyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rudy</forename></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1158" to="1169" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Refinement of simulated basis set for LCModel analysis</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Tkac</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. 16th Annu. Meet. ISMRM Tor</title>
+		<meeting>16th Annu. Meet. ISMRM Tor<address><addrLine>Can</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Neural circuits. Inhibition protects acquired song segments during vocal learning in zebra finches</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vallentin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Kosche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Lipkind</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Long</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">351</biblScope>
+			<biblScope unit="page" from="267" to="271" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Gating deficits in model networks: a path to schizophrenia?</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Vogels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Abbott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacopsychiatry</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">Suppl 1</biblScope>
+			<biblScope unit="page" from="73" to="S77" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Gating multiple signals through detailed balance of excitation and inhibition in spiking networks</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Vogels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Abbott</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="483" to="491" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Inhibitory plasticity balances excitation and inhibition in sensory pathways and memory networks</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>Vogels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sprekeler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Zenke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Clopath</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Gerstner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">334</biblScope>
+			<biblScope unit="page" from="1569" to="1573" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Reliability of dissimilarity measures for multi-voxel pattern analysis</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Walther</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Nili</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Ejaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Alink</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kriegeskorte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Diedrichsen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroimage</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page" from="188" to="200" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Balanced inhibition underlies tuning and sharpens spike timing in auditory cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wehr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Zador</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">426</biblScope>
+			<biblScope unit="page" from="442" to="446" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">Pattern separation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Yassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">E L</forename><surname>Stark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="515" to="525" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Neocortical excitation/inhibition balance in information processing and social dysfunction</title>
+		<author>
+			<persName><forename type="first">O</forename><surname>Yizhar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Fenno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Prigge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Schneider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Davidson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>O'shea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">S</forename><surname>Sohal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Goshen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Finkelstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Paz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">477</biblScope>
+			<biblScope unit="page" from="171" to="178" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

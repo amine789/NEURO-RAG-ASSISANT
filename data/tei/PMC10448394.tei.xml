@@ -1,0 +1,1834 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Cofilin overactivation improves hippocampus-dependent short-term memory</title>
+				<funder ref="#_p248C6y">
+					<orgName type="full">Human Frontiers Science Program Organization</orgName>
+					<orgName type="abbreviated">HFSP</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2023-08-10">10 August 2023</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Benjamin</forename><forename type="middle">J</forename><surname>Clark</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution">The University of New Mexico</orgName>
+								<address>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kasia</forename><surname>Radwanska</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="institution">The Polish Academy of Sciences</orgName>
+								<address>
+									<addrLine>Poland Ming Zhang</addrLine>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Robbert</forename><surname>Havekes</surname></persName>
+							<email>r.havekes@rug.nl</email>
+							<affiliation key="aff2">
+								<orgName type="institution">Kunming Medical University</orgName>
+								<address>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Frank</forename><surname>Raven</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Molecular, Cellular, and Developmental Biology</orgName>
+								<orgName type="institution">University of Michigan</orgName>
+								<address>
+									<settlement>Ann Arbor</settlement>
+									<region>MI</region>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Iris</forename><forename type="middle">W</forename><surname>Riemersma</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Neurobiology Expertise Group</orgName>
+								<orgName type="institution" key="instit1">Groningen Institute for Evolutionary Life Sciences (GELIFES)</orgName>
+								<orgName type="institution" key="instit2">University of Groningen</orgName>
+								<address>
+									<settlement>Groningen</settlement>
+									<country key="NL">Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Martha</forename><forename type="middle">F</forename><surname>Olthuis</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Neurobiology Expertise Group</orgName>
+								<orgName type="institution" key="instit1">Groningen Institute for Evolutionary Life Sciences (GELIFES)</orgName>
+								<orgName type="institution" key="instit2">University of Groningen</orgName>
+								<address>
+									<settlement>Groningen</settlement>
+									<country key="NL">Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ieva</forename><surname>Rybakovaite</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution">The University of New Mexico</orgName>
+								<address>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Elroy</forename><forename type="middle">L</forename><surname>Meijer</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Neurobiology Expertise Group</orgName>
+								<orgName type="institution" key="instit1">Groningen Institute for Evolutionary Life Sciences (GELIFES)</orgName>
+								<orgName type="institution" key="instit2">University of Groningen</orgName>
+								<address>
+									<settlement>Groningen</settlement>
+									<country key="NL">Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Peter</forename><surname>Meerlo</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Neurobiology Expertise Group</orgName>
+								<orgName type="institution" key="instit1">Groningen Institute for Evolutionary Life Sciences (GELIFES)</orgName>
+								<orgName type="institution" key="instit2">University of Groningen</orgName>
+								<address>
+									<settlement>Groningen</settlement>
+									<country key="NL">Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Eddy</forename><forename type="middle">A</forename><surname>Van Der Zee</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Neurobiology Expertise Group</orgName>
+								<orgName type="institution" key="instit1">Groningen Institute for Evolutionary Life Sciences (GELIFES)</orgName>
+								<orgName type="institution" key="instit2">University of Groningen</orgName>
+								<address>
+									<settlement>Groningen</settlement>
+									<country key="NL">Netherlands</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Cofilin overactivation improves hippocampus-dependent short-term memory</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2023-08-10">10 August 2023</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">1EA204BBD43E68FC19173EF10BFC0570</idno>
+					<idno type="DOI">10.3389/fnbeh.2023.1243524</idno>
+					<note type="submission">RECEIVED 20 June 2023 ACCEPTED 28 July 2023</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:39+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>cofilin, hippocampus, memory, synaptic plasticity, AMPA receptor Abbreviations: AMPA, a-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid</term>
+					<term>CaMKIIα, calcium/calmodulin-dependent protein kinase II alfa</term>
+					<term>Cofilin S3A , overactive cofilin</term>
+					<term>eGFP, enhanced Green Fluorescent Protein</term>
+					<term>LTP, long-term potentiation</term>
+					<term>OLM, object-location memory</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,214.79,308.61,330.86,8.29;1,214.79,321.57,330.86,8.29;1,214.79,334.52,330.86,8.29;1,214.79,347.47,330.86,8.29;1,214.79,360.42,330.86,8.29;1,214.79,373.37,330.86,8.29;1,214.79,386.32,330.86,8.29;1,214.79,399.27,330.86,8.29;1,214.79,412.23,330.86,8.29;1,214.79,425.18,330.86,8.29;1,214.79,438.13,330.86,8.29;1,214.79,451.08,330.86,8.29;1,214.79,464.03,330.86,8.29;1,214.79,476.98,330.86,8.29;1,214.79,489.93,330.86,8.29;1,214.79,502.89,330.86,8.29;1,214.79,515.84,330.86,8.29;1,214.79,528.79,330.86,8.29;1,214.79,541.74,330.86,8.29;1,214.79,554.69,143.62,8.29">Many living organisms of the animal kingdom have the fundamental ability to form and retrieve memories. Most information is initially stored as short-term memory, which is then converted to a more stable long-term memory through a process called memory consolidation. At the neuronal level, synaptic plasticity is crucial for memory storage. It includes the formation of new spines, as well as the modification of existing spines, thereby tuning and shaping synaptic efficacy. Cofilin critically contributes to memory processes as upon activation, it regulates the shape of dendritic spines by targeting actin filaments. We previously found that prolonged activation of cofilin in hippocampal neurons attenuated the formation of long-term object-location memories. Because the modification of spine shape and structure is also essential for short-term memory formation, we determined whether overactivation of hippocampal cofilin also influences the formation of short-term memories. To this end, mice were either injected with an adeno-associated virus expressing catalytically active cofilin, or an eGFP control, in the hippocampus. We show for the first time that cofilin overactivation improves short-term memory formation in the object-location memory task, without affecting anxiety-like behavior. Surprisingly, we found no effect of cofilin overactivation on AMPA receptor expression levels. Altogether, while cofilin overactivation might negatively impact the formation of long-lasting memories, it may benefit short-term plasticity.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="8" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="9" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+		<surface n="10" ulx="0.0" uly="0.0" lrx="595.276" lry="841.89"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1." coords="1,214.79,633.94,92.18,12.51">Introduction</head><p coords="1,228.84,662.41,316.81,7.96;1,214.79,674.37,221.16,7.96;1,296.99,686.32,248.66,7.96;1,214.79,698.28,330.86,7.96;1,214.79,710.24,330.86,7.96;2,49.31,78.05,43.45,7.96;2,217.11,78.05,73.14,7.96;2,49.31,89.92,240.95,7.96;2,49.31,101.79,88.21,7.96;2,68.01,113.65,222.24,7.96;2,49.31,125.52,240.95,7.96;2,49.31,137.39,240.95,7.96;2,49.31,149.26,115.61,7.96;2,257.26,149.26,3.74,7.96">The capacity to form and retrieve memories enables an organism to adapt to an everchanging environment, and therefore is necessary for survival <ref type="bibr" target="#b7">(Bruel-Jungerman et al., 2007;</ref><ref type="bibr" target="#b46">Rasch and Born, 2013)</ref>. Even though many types of memory require complex interactions between multiple brain structures, one brain structure highly important for declarative memories, including spatial and episodic memory processing, is the hippocampus. Earliest work from <ref type="bibr" target="#b55">Scoville and Milner (1957)</ref> indicated that the hippocampus is crucial for the acquisition and retention of memories (reviewed in: <ref type="bibr" target="#b58">Squire and Wixted, 2011;</ref><ref type="bibr" target="#b29">Kandel et al., 2014)</ref>. Numerous studies examining the role of the hippocampus in the different aspects of learning and memory, underscored the importance of this brain region in the formation of both short-term and long-term spatial memories <ref type="bibr" target="#b23">(Havekes and Abel, 2009)</ref>.</p><p coords="2,63.35,161.13,226.90,7.96;2,49.31,173.00,149.22,7.96;2,147.55,184.87,142.70,7.96;2,49.31,196.74,240.95,7.96;2,49.31,208.61,240.95,7.96;2,49.31,220.47,240.95,7.96;2,49.31,232.34,141.34,7.96;2,146.39,256.08,143.86,7.96;2,49.31,267.95,240.95,7.96;2,49.31,279.82,123.91,7.96;2,286.51,279.82,3.74,7.96;2,49.31,291.69,240.95,7.96;2,49.31,303.56,139.89,7.96;2,286.51,315.43,3.74,7.96;2,49.31,327.30,240.95,7.96;2,49.31,339.16,240.95,7.96;2,49.31,351.03,85.70,7.96;2,210.99,362.90,79.27,7.96;2,49.31,374.77,213.64,7.96;2,89.96,386.64,200.29,7.96;2,49.31,398.51,240.95,7.96;2,49.31,410.38,240.95,7.96;2,49.31,422.25,33.17,7.96;2,166.91,422.25,123.35,7.96;2,49.31,434.12,240.95,7.96;2,49.31,445.98,129.46,7.96;2,248.65,445.98,41.60,7.96;2,49.31,457.85,240.95,7.96;2,49.31,469.72,180.25,7.96;2,118.85,493.46,171.40,7.96;2,49.31,505.33,240.95,7.96;2,49.31,517.20,73.94,7.96">Within the hippocampus, memory formation requires both synaptic, as well as structural plasticity <ref type="bibr" target="#b62">(Yuste and Bonhoeffer, 2001;</ref><ref type="bibr" target="#b12">De Roo et al., 2008)</ref>, with the latter emphasizing changes in synaptic morphology. These phenomena take place at the level of the synapse, and involve dendritic spines, which are specialized actin-rich compartments that contain many neurotransmitter receptors and several other organelles <ref type="bibr" target="#b8">(Cajal, 1894;</ref><ref type="bibr" target="#b36">Matus et al., 1982;</ref><ref type="bibr" target="#b13">Dunaevsky et al., 1999;</ref><ref type="bibr" target="#b35">Matus, 2000;</ref><ref type="bibr" target="#b57">Sorra and Harris, 2000;</ref><ref type="bibr" target="#b30">Kasai et al., 2010)</ref>. Changes in the shape of a spine involves remodeling of actin filaments by balancing assembly and disassembly of the filaments <ref type="bibr" target="#b62">(Yuste and Bonhoeffer, 2001)</ref>. One important factor in the regulation of actin dynamics in dendritic spines, is the protein cofilin <ref type="bibr" target="#b0">(Bamburg and Bray, 1987;</ref><ref type="bibr">Moriyama et al., 1990;</ref><ref type="bibr" target="#b45">Racz and Weinberg, 2006;</ref><ref type="bibr" target="#b50">Rex et al., 2009)</ref>. Cofilin depolymerizes actin filaments, however, when it becomes phosphorylated on Ser3, it becomes inactive and therefore loses its destabilizing properties <ref type="bibr" target="#b1">(Bamburg and Wiggan, 2002;</ref><ref type="bibr" target="#b60">Van Troys et al., 2008;</ref><ref type="bibr" target="#b4">Bernstein and Bamburg, 2010)</ref>. Hence, the balance between active and inactive cofilin regulates spine dynamics <ref type="bibr" target="#b47">(Raven et al., 2017)</ref>. Interestingly, the level of (active) cofilin rises directly after the induction of long-term potentiation (LTP)-a cellular model to investigate memory based on the electrical properties of a neuron <ref type="bibr" target="#b5">(Bliss and Lømo, 1973</ref>)-indicating increased plasticity. Shortly after LTP induction, levels of cofilin return to baseline, implying a period of spine stability <ref type="bibr" target="#b9">(Chen et al., 2007)</ref>. After this period, during memory consolidation, levels of phosphorylated (inactive) cofilin are increased in the hippocampus <ref type="bibr" target="#b19">(Fukazawa et al., 2003;</ref><ref type="bibr" target="#b9">Chen et al., 2007;</ref><ref type="bibr" target="#b15">Fedulov et al., 2007;</ref><ref type="bibr" target="#b50">Rex et al., 2009;</ref><ref type="bibr" target="#b59">Suzuki et al., 2011)</ref>. However, it is unknown whether high levels of active cofilin might be beneficial for other memory types, such as short-term memory.</p><p coords="2,63.35,528.00,226.90,9.03;2,49.31,540.94,240.95,7.96;2,49.31,552.80,240.95,7.96;2,49.31,564.67,61.43,7.96;2,266.55,564.67,23.71,7.96;2,49.31,576.54,240.95,7.96;2,49.31,588.41,142.31,7.96;2,131.91,600.28,158.34,7.96;2,49.31,612.15,240.95,7.96;2,49.31,624.02,240.95,7.96;2,49.31,635.89,123.22,7.96;2,238.53,635.89,51.73,7.96;2,49.31,647.76,240.95,7.96;2,49.31,659.62,240.95,7.96;2,49.31,671.49,119.57,7.96;2,231.16,671.49,59.09,7.96;2,49.31,683.36,240.95,7.96;2,49.31,695.23,240.95,7.96;2,49.31,707.10,240.95,7.96;2,49.31,718.97,83.74,7.96">Cofilin is also involved in α-amino-3-hydroxy-5-methyl-4isoxazolepropionic acid (AMPA) glutamate receptor trafficking. The AMPA receptors are highly expressed on postsynaptic dendritic spines <ref type="bibr" target="#b3">(Beneyto and Meador-Woodruff, 2004</ref>) and facilitate synaptic transmission, which is essential for synaptic plasticity and learning and memory <ref type="bibr" target="#b34">(Matsuzaki et al., 2001;</ref><ref type="bibr" target="#b52">Sanderson et al., 2008)</ref>. Furthermore, AMPA receptors consist of four subunits. Phosphorylation of the GluR1 subunit at specific sites (e.g., serine site 831) is crucial for the retention of spatial memories and synaptic plasticity <ref type="bibr" target="#b33">(Lee et al., 2003)</ref>. In addition, during LTP, cofilin moderates AMPA receptor trafficking to the postsynaptic surface, which was surprisingly not directly coupled to changes in spine morphology <ref type="bibr" target="#b20">(Gu et al., 2010)</ref>. Therefore, the regulation of cofilin is crucial for synaptic plasticity memory, also via the regulation of AMPA receptors. However, it is unclear whether constitutive activation of cofilin alters AMPA receptor phosphorylation levels.</p><p coords="2,63.35,730.84,226.90,7.96;2,49.31,742.71,240.95,7.96;2,49.31,754.58,240.95,7.96;2,49.31,766.44,240.95,7.96;2,304.43,78.05,240.95,7.96;2,304.43,89.99,99.11,7.96;2,494.02,89.99,51.35,7.96;2,304.43,101.93,240.95,7.96;2,304.43,113.87,240.95,7.96;2,304.43,125.81,240.95,7.96;2,304.43,137.74,240.95,7.96;2,304.43,149.68,240.95,7.96;2,304.43,161.62,240.95,7.96;2,304.43,173.56,215.75,7.96">Altogether, these data suggest that elevating cofilin levels would negatively affect spine stability and long-term memory consolidation. Indeed, recent data showed that injecting an adenoassociated virus (AAV), leading to the expression of a dominant active form of cofilin specifically in the hippocampus, impaired long-term spatial memory <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. Despite the accumulating evidence that (active) cofilin is elevated directly after LTP induction and mediates AMPA receptor trafficking-which are both important for short-term memory-no studies have examined whether cofilin overactivation specifically in the hippocampus affects short-term spatial memory. Therefore, in the current study we investigated the effect of cofilin overactivation, specifically in the hippocampus, on short-term memory and related plasticity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2." coords="2,304.43,208.21,156.61,12.51">Materials and methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1." coords="2,304.43,235.70,68.71,11.12">Subjects</head><p coords="2,318.47,263.07,226.90,7.96;2,304.43,275.01,240.95,7.96;2,304.43,286.95,240.95,7.96;2,304.43,298.89,240.95,7.96;2,304.43,310.83,240.95,7.96;2,304.43,322.77,240.95,7.96;2,383.55,334.71,161.82,7.96;2,304.43,346.65,240.95,7.96;2,304.43,358.59,240.95,7.96;2,304.43,370.53,240.95,7.96;2,304.43,382.47,240.95,7.96;2,304.43,394.41,203.93,7.96;2,350.08,406.35,195.30,7.96;2,304.43,418.29,240.95,7.96;2,304.43,430.22,240.95,7.96;2,304.43,442.16,90.79,7.96">For this study, male and female C57BL/6 mice were obtained from Charles River Laboratories. The mice were housed on a 12/12 hr light/dark cycle with lights on at 10 a.m. Food and water were available ad libitum. Behavioral experiments started 4 weeks after surgery, at which point the viral cofilin expression levels were high enough to outcompete endogenous cofilin levels <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. All behavioral experiments were conducted at the beginning of the light phase, and different batches of mice were used for studying object-location memory and anxiety-like behavior. At 5-6 months of age mice were sacrificed by transcardial perfusion or cervical dislocation, and brains were collected for further immunohistochemical or biochemical analyses <ref type="bibr" target="#b24">(Havekes et al., 2012)</ref>. All experiments were approved by the national Central Authority for Scientific Procedures on Animals (CCD) and the Institutional Animal Care and Use Committee (IVD) of the University of Groningen.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2." coords="2,304.43,476.40,186.76,11.12">Viral constructs and surgeries</head><p coords="2,318.47,501.88,226.90,9.86;2,304.43,515.72,240.95,7.96;2,304.43,525.75,240.95,9.86;2,304.43,539.60,182.20,7.96;2,333.78,551.54,211.60,7.96;2,304.43,563.48,240.95,7.96;2,304.43,575.42,135.44,7.96;2,527.67,575.42,17.70,7.96;2,304.43,587.36,240.95,7.96;2,304.43,597.39,204.75,9.86;2,349.84,611.23,195.53,7.96;2,304.43,623.17,112.51,7.96">Adeno-associated viruses pAAV9-CaMKIIα0.4-Cofilin S3A -HA and pAAV9-CaMKIIα0.4-eGFP were used to overexpress active cofilin (cofilin S3A ) or enhanced Green Fluorescent Protein (eGFP, control), respectively, in the mouse hippocampus <ref type="bibr">(Havekes et al., 2016a,b)</ref>. The CaMKIIα (Calcium/calmodulin-dependent protein kinase II alpha) promoter was used to restrict the expression of the viruses to excitatory neurons <ref type="bibr">(Havekes et al., 2016a)</ref>. To discriminate endogenous cofilin from the viral exogenous cofilin, an HA-tag was added to the viral construct of cofilin S3A <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. The viral vectors were produced at the viral core of the University of Pennsylvania.</p><p coords="2,318.47,635.11,226.90,7.96;2,304.43,645.98,240.95,9.03;2,304.43,658.99,240.95,7.96;2,304.43,670.93,240.95,7.96;2,304.43,682.87,240.95,7.96;2,304.43,694.81,240.95,7.96;2,304.43,704.84,240.94,9.86;2,304.43,718.69,240.95,7.96;2,304.43,730.63,240.95,7.96;2,304.43,742.57,240.95,7.96;2,304.43,754.51,240.95,7.96;2,304.43,766.44,240.95,7.96;3,49.59,78.05,240.95,7.96;3,49.59,88.95,240.94,9.03;3,49.59,100.08,240.95,9.86;3,49.59,112.06,240.95,9.86;3,49.59,124.03,240.45,9.86;3,49.59,137.90,240.95,7.96;3,49.59,149.87,240.95,7.96;3,49.59,161.84,240.95,7.96;3,49.59,173.81,240.95,7.96;3,49.59,185.78,240.95,7.96;3,49.59,197.75,37.63,7.96">Before the start of the surgery, mice were anaesthetized with isoflurane and received Finadyne (50 µg/kg i.p.) as an analgesic. Throughout the surgery, the animals were placed on a heating pad to maintain body temperature. Artificial tears (Duratears Z; Alcon) were used to protect the eyes from drying out. Mice were positioned on a stereotax, and after making a small incision, Ketac TM Conditioner Polyacrylic Acid (3M) was used to identify Bregma, allowing the determination of the coordinates for hippocampal injection. The coordinates of the bilateral injections were; A/P -2.0 mm, L/M ± 1.5 mm and D/V -1.5 mm below bregma. Holes were drilled at the place of the injections using a microdrill (Foredom). A microsyringe pump (UMP3; WPI) connected to a mouse stereotax and controller (Micro4; WPI) was used to control the speed of injection (0.2 µL per min.). Mice were injected with 1 µL Cofilin S3A virus per hippocampus (titer: 2.52 × 10 13 genome copy numbers). Control animals were injected with eGFP virus, 0.25 µL per hippocampus (titer: 6.27 × 10 13 genome copy numbers). The holes in the mouse's skull were sealed with bone wax (Sharpoint bone wax; Surgical Specialties Corporation, PA, USA). The incision was sutured (Supramid USP 4/0 EP 1.5; SMI AG) and the mouse was removed from the stereotax and placed in a cage on a heating pad until it regained conscious.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3." coords="3,49.59,233.24,129.17,11.12">Elevated plus maze</head><p coords="3,63.63,260.65,226.90,7.96;3,49.59,272.62,240.95,7.96;3,49.59,284.59,240.95,7.96;3,49.59,296.56,125.56,7.96;3,90.11,308.53,200.43,7.96;3,49.59,320.50,240.95,7.96;3,49.59,332.47,240.95,7.96;3,49.59,344.44,240.95,7.96;3,49.59,356.41,240.95,7.96;3,49.59,368.38,240.95,7.96;3,49.59,380.35,240.95,7.96;3,49.59,392.32,240.95,7.96;3,49.59,404.29,16.71,7.96">An elevated-plus maze was used to investigate whether cofilin overactivation affects anxiety-like behavior. More time spent in the closed arms compared with the open arms is an indication of increased anxiety-like behavior <ref type="bibr" target="#b44">(Pellow et al., 1985;</ref><ref type="bibr" target="#b61">Walf and Frye, 2007)</ref>. The arms of the maze are 32.5 cm long and 5 cm wide, elevated 75 cm off the ground. The maze consists of two open arms and two arms enclosed by 16 cm high walls. The mouse was placed in the center of the maze and was allowed to freely explore for 8 min. Videos were recorded and analyzed with the program Media Recorder (Noldus Information Technology, Wageningen, The Netherlands). Time spent in open arms was scored which was defined as four limbs passing the threshold of an arm.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4." coords="3,49.59,439.77,161.10,11.12">Object-location memory</head><p coords="3,63.63,467.18,226.90,7.96;3,49.59,479.15,240.95,7.96;3,49.59,491.12,240.95,7.96;3,49.59,503.09,240.95,7.96;3,49.59,515.07,62.51,7.96;3,261.37,515.07,29.17,7.96;3,49.59,527.04,240.95,7.96;3,49.59,539.01,240.95,7.96;3,49.59,550.98,240.95,7.96;3,49.59,562.95,240.94,7.96;3,49.59,574.92,240.95,7.96;3,49.59,586.89,240.95,7.96;3,49.59,598.86,240.95,7.96;3,49.59,610.83,240.95,7.96;3,49.59,622.80,240.95,7.96;3,49.59,634.77,240.95,7.96;3,49.59,646.74,240.95,7.96;3,49.59,658.71,240.95,7.96;3,49.59,670.68,240.95,7.96;3,49.59,682.65,240.95,7.96;3,49.59,694.62,240.95,7.96;3,49.59,706.59,240.95,7.96;3,49.59,718.56,240.95,7.96;3,49.59,730.53,240.95,7.96;3,49.59,742.50,240.95,7.96;3,49.59,754.47,240.95,7.96;3,49.59,766.44,32.68,7.96">Object-location memory (OLM) test was used to examine spatial memories. The OLM task relies on the rodent's innate preference for spatial novelty, and previous work has shown that the consolidation of object-location memories are dependent on the hippocampus <ref type="bibr" target="#b42">(Oliveira et al., 2010;</ref><ref type="bibr" target="#b23">Havekes et al., 2014)</ref>. Before the start of the experiment, mice were handled for 2 min for five consecutive days in the testing room. On the training day, mice were first habituated to the test box. Mice were allowed to freely explore the rectangular test box (40 cm × 30 cm × 30 cm) with a visual cue placed on one of the test box walls, in absence of objects for 10 min. Subsequently, three training sessions were performed in which mice were placed in the same box containing three similar objects, and allowed to explore for 10 min. One hour later, the mouse was placed in the same test box containing three objects, of which one was moved to a novel location, and allowed to explore for 10 min. The box was cleaned with 70% alcohol and the objects were cleaned with 10% alcohol between sessions. Each training or test session was recorded, and the exploration time of each object was scored blindly by the experimenter using Observer (Noldus Information Technology, Wageningen, The Netherlands). Exploration was defined as being within 1 cm radius of the object with the nose directed toward the object and/or touching the object. Leaning or climbing the object was not considered exploration. Increased amount of time spent exploring the displaced object indicates object-location memory.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5." coords="3,304.70,76.75,152.21,11.12">Immunohistochemistry</head><p coords="3,318.75,104.14,226.90,7.96;3,304.70,116.09,240.95,7.96;3,304.70,128.05,240.95,7.96;3,304.70,140.00,240.95,7.96;3,304.70,151.95,240.95,7.96;3,304.70,163.91,124.39,7.96;3,429.10,163.84,3.42,3.09;3,433.01,163.91,112.63,7.96;3,304.70,174.79,240.95,9.03;3,304.70,187.75,166.27,8.02;3,471.47,187.81,8.04,7.96">Mice were perfused by transcardial perfusion and brains were collected for immunohistochemistry to determine whether the virus was injected in the correct location. Mice were first perfused with 0.9% NaCl and 2 U/mL heparin followed by fixation solution containing 4% PFA in 0.1M PB, after which the brains were post fixated in the fixative for 24 h at 4 • C. After dehydration with 30% sucrose, brains were frozen and sliced in 30 µm thick coronal sections in a cryostat (Leica LM 3050) at -14 • C.</p><p coords="3,318.75,197.86,226.90,9.86;3,304.70,211.72,37.62,7.96;3,428.33,211.72,117.32,7.96;3,304.70,221.77,240.94,9.86;3,304.70,235.63,240.95,7.96;3,304.70,247.58,145.14,7.96;3,515.38,247.58,30.27,7.96;3,304.70,259.53,240.95,7.96;3,304.70,271.49,55.03,7.96;3,427.71,271.49,117.94,7.96;3,365.96,283.44,179.69,7.96;3,304.70,295.40,240.95,7.96;3,304.70,307.35,240.95,7.96;3,304.70,319.30,43.88,7.96">Staining for the cofilin S3A HA-tag was performed as described previously <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. In short, sections were rinsed with TBS, blocked TBS with 3% BSA and 0.1% Triton TM X-100. Subsequently, sections were incubated with the following antibodies: anti-HA-tag (1:200, Roche, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_390918">RRID:AB_390918</ref>), anti-Mouse Anti-Glial Fibrillary Acidic Protein (GFAP; 1:20000, Sigma-Aldrich, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_477010">RRID:AB_477010</ref>), anti-Iba-1 (1:2500, Wako, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_839504">RRID:AB_839504</ref>), and corresponding Alexa fluor-conjugated secondary antibodies (1:500, Invitrogen, AB_162542, AB_162543, AB_2535794). Fluorescent images were taken using a confocal microscope.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.6." coords="3,304.70,354.11,94.06,11.12">Western blot</head><p coords="3,318.75,381.50,226.90,7.96;3,304.70,393.45,240.95,7.96;3,304.70,405.41,240.95,7.96;3,304.70,416.29,240.95,9.03;3,304.70,429.31,240.95,7.96;3,304.70,441.27,172.73,7.96;3,327.86,453.22,217.79,7.96;3,304.70,463.27,240.95,9.86;3,304.70,477.13,240.95,7.96;3,304.70,487.18,240.94,9.86;3,304.70,501.04,240.95,7.96;3,304.70,512.99,240.95,7.96;3,304.70,524.94,122.82,7.96;3,494.98,524.94,50.68,7.96;3,304.70,536.90,88.06,7.96;3,455.88,536.90,89.77,7.96;3,304.70,548.85,104.05,7.96;3,478.50,548.85,67.15,7.96;3,304.70,560.80,127.15,7.96;3,500.38,560.80,45.28,7.96;3,304.70,572.76,157.24,7.96;3,536.91,572.76,8.74,7.96;3,304.70,584.71,240.95,7.96;3,304.70,596.66,240.95,7.96;3,304.70,608.62,101.93,7.96;3,485.49,608.62,60.17,7.96;3,370.29,620.57,175.36,7.96;3,304.70,630.62,240.95,9.86;3,304.70,644.48,240.95,7.96;3,304.70,656.43,59.38,7.96">Animals were sacrificed by cervical dislocation and hippocampi were collected and homogenized in a cold homogenization buffer (Tris 50 mM, Sodium Deoxycholate 1%, NaF 50 mM, Sodium Vanadate 20 µM, EDTA 20 µM, Beta Glycerophosphate 40 µM) with Roche Tablets (catalogue number:11836170001) using a Tissuelyser Adapter Set (Qiagen, Germany) <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. Bradford analyses was used to determine the protein concentration. Samples were loaded in pre-cast Bolt TM 4-12% Bis-Tris Plus (Invitrogen, USA), and after electrophoresis blotted with iBlot TM Gel Transfer System (Invitrogen, USA). Then, the membranes were blocked for 1 h and incubated overnight with either one of the following primary antibodies: anti-p-cofilin (1:750, Cell Signaling Technology, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_2080597">RRID:AB_2080597</ref>), anti-cofilin (1:2000, BD Biosciences, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_399516">RRID:AB_399516</ref>), anti-GAPDH (1:3000, Thermo Fisher Scientific, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_568547">RRID:AB_568547</ref>), anti-p-AMPA receptor ser831 (1:3000, Millipore, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_1977218">RRID:AB_1977218</ref>), anti-total AMPA receptor GluR1 (1:1000 Genetex, <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_11168026">RRID:AB_11168026</ref>). Subsequently, membranes were incubated with the corresponding HRP-conjugated secondary antibodies for 2 h (goat-anti mouse, Santa Cruz Biotechnology <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_631736">RRID:AB_631736;</ref> goat-anti rabbit <ref type="url" target="https://scicrunch.org/resolver/RRID:AB_2099233">RRID:AB_2099233</ref>). GAPDH was used as loading control. Bands were visualized with Pierce TM ECL solution (ThermoFisher Scientific, USA) and Molecular Imager ChemiDoctm XRS System (Bio-Rad, USA).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.7." coords="3,304.70,691.24,70.45,11.12">Statistics</head><p coords="3,318.75,718.63,226.90,7.96;3,304.70,728.68,240.45,9.86;3,304.70,742.54,240.95,7.96;3,304.70,754.49,240.95,7.96;3,304.70,766.44,240.95,7.96;4,49.31,78.05,240.95,7.96;4,49.31,89.96,240.95,7.96;4,49.31,101.86,240.95,7.96;4,49.31,111.87,240.95,9.86;4,49.31,125.68,240.94,7.96;4,49.31,137.58,240.95,7.96;4,49.31,149.49,240.95,7.96;4,49.31,161.40,240.95,7.96;4,49.31,173.31,240.95,7.96;4,49.31,185.21,240.95,7.96;4,49.31,197.12,240.95,7.96;4,49.31,209.03,240.95,7.96;4,49.31,220.93,240.95,7.96;4,49.31,231.77,54.31,9.04">All analyses were conducted by an experimenter blind to treatment. Statistical differences in behavior between the cofilin S3A mice and control eGFP mice were examined using a two-way ANOVA. Sex was included as an independent variable. A repeatedmeasures ANOVA was used to investigate exploration times during the training phase of the OLM, in which training session was the within-subject factor, and sex and group were the betweensubject factors. Differences in protein levels between control and cofilin S3A mice were calculated with a one-way ANOVA. The Tukey procedure was used for post hoc analysis when necessary. A non-parametric Independent-Samples Mann-Whitney U Test was used in case variance was not homogeneously distributed between groups. Data are presented as the mean, the area (band) around the mean represents the SEM, the smoothed density curve (bean) indicates the full data distribution, dots show the individual data points (pirateplot, yarrr package, Nathaniel D. Phillips). Data were analyzed using the SPSS 24.0 software (IBM Corp., Armonk, NY, USA). Differences were considered statistically significant when p &lt; 0.05.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3." coords="4,49.31,266.21,59.16,12.51">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1." coords="4,49.31,293.69,58.28,11.12;4,107.59,291.41,16.87,8.45;4,128.04,293.69,80.46,11.12;4,49.31,307.64,179.81,11.12">Cofilin S3A is expressed in hippocampal excitatory neurons</head><p coords="4,63.35,333.08,226.89,9.86;4,49.31,346.89,240.95,7.96;4,49.31,356.89,240.95,9.86;4,49.31,370.70,240.95,7.96;4,49.31,382.61,54.02,7.96;4,113.84,382.56,176.41,8.01;4,49.31,392.61,240.95,9.86;4,49.31,406.43,93.59,7.96;4,153.38,406.37,136.88,8.01;4,49.31,418.33,240.95,7.96;4,49.31,429.17,169.75,9.83;4,230.20,430.19,60.05,8.01;4,49.31,440.24,240.95,9.86;4,49.31,454.05,240.95,7.96;4,49.31,465.96,240.95,7.96;4,49.31,477.87,240.95,7.96;4,49.31,489.72,35.41,8.01;4,96.52,489.72,111.09,8.01;4,236.77,489.78,53.49,7.96;4,49.31,501.68,240.95,7.96;4,49.31,513.59,240.95,7.96;4,49.31,525.50,240.95,7.96;4,49.31,537.40,240.95,7.96;4,49.31,549.31,212.77,7.96;4,281.55,549.26,8.70,7.84;4,49.31,561.22,225.32,7.96;4,64.09,573.07,226.17,8.01;4,49.31,583.13,240.94,9.86;4,49.31,596.94,31.73,7.96">We first assessed whether expression of cofilin S3A is limited to hippocampal neurons, and whether total cofilin levels were increased, as cofilin S3A is also detected by the total cofilin antibody. An overview of the different AAVs used in this study is shown (Figure <ref type="figure" target="#fig_0">1A</ref>). Western blot analyses of hippocampal lysates indicated that the cofilin S3A was indeed detectable as indicated by the HA-bands (Figure <ref type="figure" target="#fig_0">1B</ref>). In addition, the cofilin levels were increased by approximately a 6-fold compared to eGFP control (test statistic 1,19 = 110.00, p &lt; 0.001; Figure <ref type="figure" target="#fig_0">1B</ref>). Furthermore, viral expression of cofilin S3A did not alter p-cofilin levels, which was examined in a separate batch of animals (data not shown). We found that expression was restricted to the dorsal hippocampus and part of the ventral hippocampus (representative images are shown in Figure <ref type="figure" target="#fig_0">1C</ref>, see Supplementary Figures <ref type="figure" target="#fig_0">1A</ref>, <ref type="figure">B</ref> for dorsal and ventral images of the hippocampus, respectively). Subsequently, we wanted to verify that non-neuronal cells, such as microglia and astrocytes did not express the virus. Double labeling studies demonstrated that virally expressed neurons did not co-localize with microglia, as indicated by iba-1 positive cells (Figures <ref type="figure" target="#fig_0">1D-F</ref>), or astrocytes, as indicated by GFAP positive neurons (Figures <ref type="figure" target="#fig_0">1D</ref>, <ref type="figure">G</ref>, <ref type="figure">H</ref>). Together, these data show that we could successfully express cofilin S3A selectively and robustly into hippocampal excitatory neurons.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2." coords="4,49.31,629.89,195.80,11.12;4,49.31,643.84,200.33,11.12">Cofilin overactivation improves short-term object-location memory</head><p coords="4,63.35,671.19,226.90,7.96;4,49.31,683.09,240.95,7.96;4,49.31,695.00,240.95,7.96;4,212.98,706.91,77.27,7.96;4,49.31,718.82,240.95,7.96;4,49.31,730.72,240.95,7.96;4,49.31,742.63,180.21,7.96;4,72.47,754.54,217.79,7.96;4,49.31,766.44,240.95,7.96;4,304.43,78.05,240.95,7.96;4,304.43,88.96,221.50,9.83;4,537.36,89.98,8.01,7.84;4,304.43,102.01,240.94,8.76;4,304.43,113.99,240.95,8.76;4,304.43,125.98,240.95,7.96;4,304.43,137.96,240.95,8.76;4,304.43,149.94,240.95,7.96;4,304.43,161.92,240.95,8.76;4,304.43,173.90,240.95,8.76;4,304.43,183.98,240.95,9.86;4,304.43,197.87,240.95,7.96;4,304.43,209.80,120.99,8.01;4,436.79,209.85,108.58,7.96;4,304.43,221.83,16.52,7.96">As a next step, we investigated whether cofilin overactivation would have functional effects at the behavioral level. Because the consolidation of OLM requires the activation of the hippocampus <ref type="bibr" target="#b42">(Oliveira et al., 2010;</ref><ref type="bibr" target="#b16">Florian et al., 2011)</ref>, we used this task to examine the effect of hippocampal cofilin overactivation at the behavioral level. Even though previous work showed that cofilin overactivation decreased long-term OLM <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>, we questioned how overexpression of constitutively active cofilin levels would impact short-term OLM. As expected, there was a significant decrease in total exploration time across the three training sessions (F 2,110 = 60.406, p &lt; 0.001; Figure <ref type="figure" target="#fig_1">2A</ref>), which did not differ between groups (F 1,55 = 0.045, p = 0.832) or sexes (F 1,55 = 1.597, p = 0.212). There was also no significant three-way interaction effect between training session, group and sex (F 2,110 = 0.840, p = 0.435). Neither was there a significant interaction between training session and group (F 2,110 = 0.858, p = 0.427), nor an interaction between training session and sex (F 2,110 = 0.117, p = 0.890). These analyses indicate that hippocampal cofilin S3A expression does not affect exploratory activity during the training sessions of the OLM task (see Supplementary Figure <ref type="figure" target="#fig_1">2</ref> for OLM training results per sex).</p><p coords="4,318.47,233.76,118.72,8.01;4,451.09,231.91,94.28,9.86;4,304.43,245.80,240.95,7.96;4,304.43,256.71,240.95,9.83;4,304.43,269.76,240.95,7.96;4,304.43,281.74,240.95,7.96;4,304.43,292.65,240.95,9.83;4,304.43,305.71,240.95,7.96;4,304.43,317.69,240.95,8.76;4,304.43,327.77,240.95,9.86;4,304.43,339.75,240.94,9.86;4,304.43,352.56,234.70,9.04;4,304.43,365.62,240.95,7.96;4,304.43,377.60,240.95,7.96;4,304.43,389.58,240.95,7.96;4,304.43,400.49,240.95,9.04;4,304.43,413.54,240.95,7.96;4,304.43,425.53,240.94,7.96;4,304.43,437.45,86.20,7.84;4,409.39,437.51,135.98,7.96;4,304.43,449.49,240.95,7.96;4,304.43,459.57,240.94,10.66;4,304.43,473.45,240.94,8.76;4,304.43,485.44,240.94,8.76;4,304.43,495.51,240.95,9.86;4,304.43,509.40,134.95,7.96">As can be seen from Figure <ref type="figure" target="#fig_1">2B</ref>, cofilin S3A mice spent significantly more time exploring the relocated object relative to control animals (F 1,55 = 11.683, p &lt; 0.001) during the short-term memory test, 1 h after training. There was, however, a significant sex effect, in which males in general spent more time at the relocated object, independent of viral treatment (F 1,55 = 4.676, p &lt; 0.05). Furthermore, there was no significant interaction effect between group and sex (F 1,55 = 0.414, p = 0.522). These data indicate that the injection of cofilin S3A did not affect male and female mice differently. However, while the cofilin S3A mice performed above chance level (t1, 28 = 5.674, p &lt; 0.001; see Supplementary Figure <ref type="figure" target="#fig_1">2</ref> for male-female differences), upon closer inspection of the data we found that eGFP mice only showed a trend toward exploring the relocated object (t1, 29 = 1.741, p = 0.092). While male eGFP mice performed above chance level (t1, 13 = 2.679, p &lt; 0.05), female eGFP expressing mice did not spend more time with the relocated object compared to chance level (t1, 15 = -0.284, p = 0.781; see Supplementary Figure <ref type="figure" target="#fig_1">2B</ref> for graphs separated for males and females). In addition, total exploration during the test session did not differ between cofilin S3A and eGFP mice (F 1,55 = 1.273, p = 0.264), or sexes (F 1,55 = 0.868, p = 0.356), nor was there an interaction effect between group and sex (F 1,55 = 0.335, p = 0.565). Altogether, cofilin S3A expression in the hippocampus improved short-term memory in the OLM task.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3." coords="4,304.43,545.35,228.28,11.12;4,304.43,559.29,91.25,11.12">Cofilin overactivation does not affect anxiety behavior</head><p coords="4,318.47,586.71,226.90,7.96;4,304.43,596.79,240.45,9.86;4,304.43,610.68,240.95,7.96;4,304.43,622.66,71.38,7.96;4,462.86,620.76,82.51,9.86;4,304.43,634.64,240.95,7.96;4,304.43,646.57,118.16,8.81;4,432.81,646.57,112.56,8.01;4,304.43,658.55,240.95,8.81;4,304.43,670.53,24.54,7.84;4,345.71,670.59,199.66,7.96;4,304.43,682.52,221.24,8.81;4,537.50,682.52,7.87,7.84;4,304.43,692.65,240.95,9.86;4,304.43,706.53,240.95,8.76;4,304.43,718.46,24.54,7.84;4,341.07,718.46,204.31,8.01;4,304.43,730.50,240.95,8.76;4,304.43,742.48,240.95,7.96;4,304.43,753.39,220.80,9.83;4,537.11,754.41,8.26,7.84;4,304.43,766.44,240.95,7.96;6,61.51,452.31,455.55,6.45;6,61.51,459.94,461.59,7.79;6,61.51,470.00,470.63,7.00;6,61.51,479.21,36.35,6.45;6,49.31,561.21,240.94,9.86;6,49.31,575.18,77.94,7.96">Because a change in anxiety could affect the outcome in the OLM task, as a next step we assessed the impact of cofilin S3A overexpression on exploratory and anxiety-like behavior using the elevated plus maze <ref type="bibr" target="#b61">(Walf and Frye, 2007)</ref>. Cofilin S3A mice did not spend more time in the open arms compared to eGFP mice (F 1,35 = 1.898, p = 0.177; Figure <ref type="figure" target="#fig_1">2C</ref>). Furthermore, there was also no sex effect (F 1,35 = 0.916, p = 0.345; also see Supplementary Figure <ref type="figure" target="#fig_1">2C</ref> for results separated by sex), nor an interaction effect between group and sex (F 1,35 = 0.396, p = 0.533; Figure <ref type="figure" target="#fig_1">2C</ref>). Furthermore, mice expressing cofilin S3A made a similar amount of entries compared to eGFP injected mice (F 1,35 = 0.060, p = 0.808; Figure <ref type="figure" target="#fig_1">2D</ref>). Although there was no interaction effect of group and sex (F 1,35 = 0.410, p = 0.526), there was a significant sex effect in which males in general made more entries than female mice (F 1,35 = 7.029, p &lt; 0.05; see Supplementary Figure <ref type="figure" target="#fig_1">2D</ref>). In summary, even though male mice made more entries than  Cofilin overactivation in the hippocampus improves short-term memory and does not affect anxiety-related behavior. Mice either injected with cofilin S3A or eGFP were trained for object-location memory and tested 1 hr after training. (A) There was a significant decrease in exploration time across the three training sessions (p &lt; 0.001). In addition, there were no differences in total exploration time between the groups during the training (p = 0.832). female mice, hippocampal cofilin S3A overexpression did not affect anxiety-like behavior.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4." coords="6,49.31,614.51,181.46,11.12;6,49.31,628.46,215.47,11.12;6,49.31,642.41,116.62,11.12">Cofilin overactivation affects memory probably in an AMPA receptor independent manner</head><p coords="6,63.35,668.01,226.90,9.86;6,49.31,681.98,240.95,7.96;6,49.31,694.04,118.51,7.96;6,185.42,706.11,104.84,7.96;6,49.31,718.18,240.95,7.96;6,49.31,730.24,240.95,7.96;6,49.31,742.31,240.95,7.96;6,49.31,754.38,188.24,7.96;6,146.22,766.44,144.03,7.96;6,304.43,562.42,240.95,7.96;6,304.43,572.41,240.95,10.66;6,304.43,586.15,24.54,7.84;6,339.55,586.15,205.81,8.01;6,304.43,598.05,156.58,8.81;6,472.55,598.05,72.82,8.01;6,304.43,610.00,240.95,7.96;6,304.43,621.89,240.95,7.96;6,304.43,633.79,240.95,7.96;6,304.43,645.63,92.89,8.01;6,408.55,645.63,136.83,8.01;6,304.43,657.58,240.94,8.76;6,304.43,669.47,240.95,7.96;6,304.43,681.31,234.45,8.01;6,304.43,693.26,78.90,7.96">Next, we examined effects of cofilin S3A on the GluR1 subunit of the AMPA receptor, which is highly important for hippocampusdependent short-term memory <ref type="bibr" target="#b33">(Lee et al., 2003;</ref><ref type="bibr" target="#b31">Kessels and Malinow, 2009;</ref><ref type="bibr" target="#b53">Sanderson et al., 2010)</ref>. Specifically, we investigated whether cofilin overactivation would affect the phosphorylation status of Serine 831 on the GluR1 AMPA receptor, as this site is found to be crucial for integration of the GluR1 AMPA receptor into the synaptic membrane and LTP via CaMKII <ref type="bibr" target="#b2">(Banke et al., 2000;</ref><ref type="bibr" target="#b14">Esteban et al., 2003)</ref>. Surprisingly, there was no difference in phosphorylation levels of GluR1 receptor at Serine 831 between cofilin S3A and eGFP-injected animals (F 1,19 = 0.442, p = 0.514; Figure <ref type="figure" target="#fig_3">3A</ref>). In addition, total GluR1 levels did not differ between groups (F 1,19 = 0.000, p = 0.986; Figure <ref type="figure" target="#fig_3">3B</ref>). To see if cofilin overactivation affects the specific phosphorylation status compared to general GluR1 AMPA receptor levels, we calculated the ratio between GluR1 Serine 831 phosphorylation and total GluR1 levels. As can be seen in Figure <ref type="figure" target="#fig_3">3C</ref>, cofilin overactivation did not affect the pGluR1 (ser831):GluR1 ratio (F 1,19 = 0.453, p = 0.509). Hence, cofilin overactivation likely does not affect the phosphorylation or total levels of GluR1 AMPA receptor (see Supplementary Figure <ref type="figure" target="#fig_3">3</ref> for the original blots).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4." coords="6,304.43,726.13,81.66,12.51">Discussion</head><p coords="6,318.47,754.55,226.90,7.96;6,304.43,766.44,240.95,7.96;7,304.70,78.05,240.95,7.96;7,304.70,89.92,240.95,7.96;7,304.70,101.79,240.95,7.96;7,304.70,111.75,240.94,9.86;7,304.70,125.52,240.95,7.96;7,304.70,137.39,240.95,7.96;7,304.70,149.26,240.95,7.96;7,304.70,159.23,240.94,9.86;7,304.70,173.00,240.95,7.96;7,304.70,184.87,240.95,7.96;7,304.70,196.74,240.95,7.96;7,304.70,208.61,240.95,7.96;7,304.70,220.47,136.36,7.96">Here, we examined the effect of cofilin overactivation specifically in hippocampal excitatory neurons on aspects of cognition and related synaptic plasticity. This study demonstrates that cofilin overactivation improves hippocampus-dependent short-term memory in the object-location task, in both male and female mice. Furthermore, cofilin S3A overexpression did not affect anxiety-like behavior in the elevated plus maze in either sex. Interestingly, there were sex differences, as, for example, male mice performed better in the OLM task and made more entries in the EPM. Surprisingly, cofilin S3A overexpression did not affect phosphorylation of hippocampal GluR1 AMPA receptors. Together, these data suggest that constitutively active cofilin has a beneficial effect on hippocampus-dependent short-term memory, which possibly resulted from increased synaptic plasticity in an AMPA receptor-independent fashion.</p><p coords="7,318.75,232.34,226.90,7.96;7,304.70,244.21,240.95,7.96;7,304.70,256.08,240.95,7.96;7,304.70,267.95,55.70,7.96;7,467.30,267.95,78.35,7.96;7,304.70,279.82,240.95,7.96;7,304.70,291.69,240.95,7.96;7,304.70,303.56,240.95,7.96;7,304.70,315.43,240.95,7.96;7,304.70,327.30,81.01,7.96;7,474.99,327.30,70.66,7.96;7,304.70,339.16,240.95,7.96;7,304.70,351.03,240.95,7.96;7,304.70,362.90,177.87,7.96;7,327.86,374.77,217.79,7.96;7,304.70,386.64,240.95,7.96;7,304.70,398.51,240.95,7.96;7,383.64,410.38,162.02,7.96;7,304.70,422.25,240.95,7.96;7,304.70,434.12,240.95,7.96;7,304.70,445.98,240.95,7.96;7,304.70,457.85,240.95,7.96;7,304.70,469.72,240.95,7.96;7,304.70,481.59,121.79,7.96;7,541.91,481.59,3.74,7.96;7,304.70,493.46,240.95,7.96;7,304.70,505.33,142.39,7.96;7,503.38,505.33,42.27,7.96;7,304.70,517.20,240.95,7.96;7,304.70,529.07,240.95,7.96;7,304.70,540.94,150.66,7.96;7,323.41,552.80,222.24,7.96;7,304.70,564.67,240.95,7.96;7,304.70,576.54,240.95,7.96;7,304.70,588.41,240.95,7.96;7,304.70,600.28,240.95,7.96;7,304.70,612.15,240.95,7.96;7,304.70,624.02,240.95,7.96;7,304.70,635.89,240.95,7.96;7,304.70,647.76,22.82,7.96;7,467.81,647.76,77.85,7.96;7,304.70,659.62,240.95,7.96;7,304.70,671.49,240.95,7.96;7,304.70,683.36,240.95,7.96;7,304.70,695.23,240.95,7.96;7,304.70,707.10,69.32,7.96;7,323.41,718.97,222.24,7.96;7,304.70,730.84,240.95,7.96;7,304.70,742.71,240.95,7.96;7,304.70,754.58,240.95,7.96;7,304.70,766.44,240.95,7.96;8,49.31,78.05,165.46,7.96;8,49.31,89.92,240.95,7.96;8,49.31,101.79,240.95,7.96;8,49.31,113.65,240.95,7.96;8,49.31,125.52,92.52,7.96;8,226.66,125.52,63.59,7.96;8,49.31,135.49,240.95,9.86;8,49.31,149.26,240.95,7.96;8,49.31,161.13,240.95,7.96;8,49.31,173.00,240.95,7.96;8,49.31,184.87,113.48,7.96;8,252.76,184.87,37.49,7.96;8,49.31,196.74,240.95,7.96;8,49.31,208.61,32.68,7.96">As cofilin plays a key role in spine dynamics, it is not surprising that cofilin activity is altered in certain neurological disorders, such as autism, aggression, Alzheimer's disease, and sleep disorders <ref type="bibr" target="#b56">(Shaw and Bamburg, 2017)</ref>. Indeed, cofilin has been identified as an important factor in the memory impairments seen after sleep deprivation. A short period of only 5 h of sleep deprivation resulted in elevated cofilin levels, leading to spine loss in the hippocampus and eventually to hippocampus-dependent memory impairments <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. Furthermore, we also showed previously that expressing a dominant negative form of cofilin in the hippocampus prevents the spine loss and the memory deficits associated with sleep loss <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. Overactivating cofilin in the hippocampus, using the same viral approach same virus as used in the present study, impaired the formation of long-term object-location memories <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>. Therefore, cofilin most likely has a different role in long-term memory compared to short-term memory, as low cofilin activity, and therefore spine stability, might be needed for memories to persist, high cofilin activity might be beneficial for short-term memory. Indeed, long-term memory initially requires structural reorganization in spines, ultimately leading to stable actin filaments <ref type="bibr" target="#b27">(Hofer and Bonhoeffer, 2010)</ref>. This actin stability might restrict receptors in their movements to keep their localization in a synapse <ref type="bibr" target="#b22">(Hanley, 2014)</ref>. For longterm memory this stability might be beneficial, however, shortterm memory might be benefitted more by a highly dynamic environment within the dendritic spines <ref type="bibr" target="#b27">(Hofer and Bonhoeffer, 2010)</ref>. Therefore, short-term memory might rely less on stable actin filaments which require inactive or phosphorylated cofilin. Higher levels of active cofilin could lead to higher structural plasticity in actin filaments, which could facilitate trafficking of vesiclecontaining receptors toward the synaptic density. Therefore, higher levels of active cofilin might be beneficial for short-term memory. Furthermore, during a brief period of time after LTP cofilin seems to be active before inactivation by higher levels of phosphorylated cofilin <ref type="bibr" target="#b9">(Chen et al., 2007;</ref><ref type="bibr" target="#b6">Bosch et al., 2014)</ref>. This could indicate that active cofilin is needed for the initial period of increased plasticity after LTP. In addition, a study showed that blocking actin polymerization in adult rats by latrunculin prevents the development of late-phase LTP (8 h), but leaves early-phase (30-50 min.) LTP intact <ref type="bibr" target="#b19">(Fukazawa et al., 2003;</ref><ref type="bibr" target="#b32">Lamprecht and LeDoux, 2004)</ref>. This suggests that the late phase of LTP is dependent on the stabilization of the actin filaments but not early-phase LTP. Importantly, all animals were sacrificed after wash out period to exclude potential confounding effects of behavior. It would, however, also be interesting to know how endogenous levels of (p-)cofilin change during OLM. Interestingly, <ref type="bibr" target="#b37">Medina et al. (2020)</ref> investigated the LIMK-Cofilin 1-actin pathway in the context of fear learning, and found an ∼1.5× increase of p-cofilin 30 min after placing the mice back in the same context they were shocked in (context re-exposure) <ref type="bibr" target="#b37">(Medina et al., 2020)</ref>. In the current study, the mice injected with Cofilin S3A , in general have 6× higher cofilin levels compared to control, so we assume that it will outcompete any endogenous fluctuations as a result of learning. Altogether, even though cofilin activity is altered in various neurological disorders <ref type="bibr" target="#b25">(Havekes et al., 2016b)</ref>, elevated cofilin levels can also be beneficial, such as for short-term spatial memory.</p><p coords="8,63.35,220.47,226.90,7.96;8,49.31,232.34,240.95,7.96;8,49.31,244.21,240.95,7.96;8,49.31,256.08,240.95,7.96;8,246.50,267.95,43.75,7.96;8,49.31,279.82,240.95,7.96;8,49.31,291.69,92.52,7.96;8,207.85,291.69,82.40,7.96;8,49.31,303.56,240.95,7.96;8,49.31,315.43,240.95,7.96;8,49.31,327.30,240.95,7.96;8,49.31,339.16,240.95,7.96;8,49.31,351.03,240.95,7.96;8,49.31,362.90,240.95,7.96;8,49.31,374.77,240.95,7.96;8,49.31,386.64,240.95,7.96;8,49.31,398.51,240.95,7.96;8,49.31,410.38,51.47,7.96;8,286.51,410.38,3.74,7.96;8,49.31,422.25,240.95,7.96;8,49.31,434.12,240.95,7.96;8,49.31,445.98,240.95,7.96;8,49.31,457.85,240.95,7.96;8,49.31,469.72,240.95,7.96;8,49.31,481.59,240.95,7.96;8,49.31,493.46,240.95,7.96;8,49.31,505.33,240.95,7.96;8,49.31,517.20,240.95,7.96;8,49.31,529.07,240.95,7.96;8,49.31,540.94,240.95,7.96;8,49.31,552.80,240.95,7.96;8,49.31,564.67,240.95,7.96;8,49.31,576.54,221.98,7.96;8,88.49,588.41,201.77,7.96;8,49.31,600.28,240.95,7.96;8,49.31,612.15,240.95,7.96;8,49.31,624.02,240.95,7.96;8,49.31,635.89,240.95,7.96;8,49.31,647.76,126.65,7.96;8,90.22,659.62,200.03,7.96;8,49.31,671.49,240.95,7.96;8,49.31,683.36,240.95,7.96;8,49.31,695.23,240.95,7.96;8,49.31,707.10,70.16,7.96">The finding that hippocampal GluR1 AMPA receptor levels were unaffected in our study is unexpected. Previous findings show that these receptors are needed not only for long-term memory, but also for short-term memory by stabilizing spine morphology <ref type="bibr" target="#b28">(Izquierdo et al., 1998;</ref><ref type="bibr" target="#b32">Lamprecht and LeDoux, 2004)</ref>. Moreover, AMPA receptors and cofilin are functionally closely dependent on each other. For example, <ref type="bibr" target="#b20">Gu et al. (2010)</ref> showed that increased active cofilin enhances AMPA receptor insertion into the postsynaptic membrane after LTP, while cofilin inhibition stopped AMPA receptor addition. However, while LTP was used to induce plasticity in that study, different mechanisms might occur during the formation and retrieval of object-location memories during the behavioral task in the present study. Furthermore, we looked at the phosphorylation status of GluR1 at Serine 831 which is the binding site for PKC and CAMKII and phosphorylation at this site facilitates LTP, and was necessary for normal conditioned reinforcement <ref type="bibr">(Crombag et al., 2008;</ref><ref type="bibr" target="#b31">Kessels and Malinow, 2009)</ref>. Even though phosphorylated GluR1 (ser831) levels and total GluR1 levels were not elevated, it would be interesting to examine if the phosphorylated fraction of GluR1 (ser831) receptors is higher specifically in the synapse. Therefore, future experiments should use subcellular fractioning to identify in which organelles, or where specifically GluR1 AMPA receptors (ser831) are potentially affected by cofilin overactivation. Furthermore, only male mice were used to examine the effect of cofilin overactivation at the molecular level, and future studies examine if hippocampal (p-) GluR1 AMPA receptor levels differ between sexes in the context of learning. In addition, it would be interesting to investigate if other phosphorylation sites are affected by cofilin overactivation such as the Ser 845 phosphorylation site, which is the binding site for PKA, and has been associated with spatial memory <ref type="bibr" target="#b33">(Lee et al., 2003)</ref>. In addition, while we examined GluR1 AMPA receptor levels, it would be interesting to also investigate if other subunits are affected. The GluA3 subunit is expressed highly in AMPA receptors in the hippocampus and are activated upon high levels of cAMP where they mediate synaptic plasticity through activation of both PKA and the GTPase Ras <ref type="bibr" target="#b54">(Schwenk et al., 2014;</ref><ref type="bibr">Renner et al., 2017)</ref>. Lastly, while these experiments focused on how high levels of cofilin affect GluR1 AMPA receptor phosphorylation, it might be interesting to study the relationship between cofilin and AMPA receptors under more natural conditions, for example in the context of learning.</p><p coords="8,63.35,718.97,226.90,7.96;8,49.31,730.84,240.95,7.96;8,49.31,742.71,240.95,7.96;8,49.31,754.58,240.95,7.96;8,49.31,766.44,240.95,7.96;8,304.43,78.05,214.50,7.96;8,482.14,90.30,63.23,7.96;8,304.43,102.55,240.95,7.96;8,304.43,114.80,240.95,7.96;8,304.43,127.05,240.95,7.96;8,304.43,139.30,240.95,7.96;8,304.43,151.55,240.95,7.96;8,304.43,163.80,240.95,7.96;8,304.43,176.05,240.95,7.96;8,304.43,188.30,240.95,7.96;8,304.43,200.55,61.13,7.96;8,444.22,200.55,101.15,7.96;8,304.43,212.80,240.95,7.96;8,304.43,225.05,61.09,7.96;8,465.20,225.05,80.17,7.96;8,304.43,237.31,240.95,7.96;8,304.43,249.56,240.95,7.96;8,304.43,261.81,240.95,7.96;8,304.43,274.06,152.07,7.96;8,541.63,274.06,3.74,7.96;8,304.43,286.31,240.95,7.96;8,304.43,298.56,240.95,7.96;8,304.43,310.81,48.47,7.96;8,446.18,310.81,99.19,7.96;8,304.43,323.06,240.95,7.96;8,304.43,335.31,18.20,7.96;8,415.08,335.31,130.29,7.96;8,304.43,347.56,240.95,7.96;8,304.43,359.81,240.95,7.96;8,304.43,372.06,240.95,7.96;8,304.43,384.31,240.95,7.96;8,304.43,396.56,240.95,7.96;8,304.43,408.81,240.95,7.96;8,304.43,421.06,240.95,7.96;8,304.43,433.31,21.81,7.96">The present study used both male and female mice to examine the effect of cofilin overactivation on memory at the behavioral level. The finding that female eGFP mice, in comparison to the male eGFP mice, did not learn is unexpected. Some studies have shown that learning and hippocampus-dependent memory could be enhanced during proestrus compared with in estrus <ref type="bibr" target="#b18">(Frick and Berger-Sweeney, 2001;</ref><ref type="bibr" target="#b43">Paris and Frye, 2008)</ref>. So one possible explanation could be that some of the females were in estrus during the experiment, which unfortunately, we did not measure during the experiment. Future studies should measure the estrous cycle of female mice before testing in order to minimize the variation that normally could occur due to the cycle. Although there were no differences in anxiety-like behavior in the elevated plus maze, we did find increased entries in the maze in males compared to female eGFP controls. Estrogens generally have a stimulating effect on activity levels <ref type="bibr" target="#b39">(Morgan et al., 2004)</ref>. Therefore, female rodents are often found to be more active than males, in particular during estrus. However, <ref type="bibr" target="#b38">Morgan and Pfaff (2001)</ref> hypothesized that the effect of estrogens depends on the context. Estrogens lead to a generally increased arousal and this can result in increased activity in a safe environment but increased emotional reactivity or fear in a potentially dangerous environment <ref type="bibr" target="#b39">(Morgan et al., 2004)</ref>. Mice administered with estradiol benzoate made significantly fewer entries than control mice in the EPM but did not differ in time spent in open arms <ref type="bibr" target="#b39">(Morgan and Pfaff, 2002)</ref>. Moreover, estrogens have been shown to increase fear response as seen by lower entries in EPM <ref type="bibr" target="#b38">(Morgan and Pfaff, 2001)</ref>. These findings are in line with the data in the current study of the EPM. The mice were not handled or habituated before the EPM was performed. This could have led to an increased fear response in the EPM in females, which may have resulted in the decreased locomotor activity observed in females compared to males. Nonetheless, male and female eGFP mice showed no differences in the percentage of time spent in the open arms in the EPM, indicating no difference in anxiety levels.</p><p coords="8,318.47,445.56,226.90,7.96;8,304.43,457.81,240.95,7.96;8,304.43,470.07,240.95,7.96;8,304.43,482.32,240.95,7.96;8,304.43,494.57,240.95,7.96;8,304.43,506.82,240.95,7.96;8,304.43,519.07,240.95,7.96;8,304.43,531.32,240.95,7.96;8,304.43,543.57,240.95,7.96;8,304.43,555.82,240.95,7.96;8,304.43,568.07,240.95,7.96;8,304.43,580.32,240.95,7.96;8,304.43,592.57,240.95,7.96;8,304.43,604.82,240.95,7.96;8,304.43,617.07,240.95,7.96;8,304.43,629.32,240.95,7.96;8,304.43,641.57,240.95,7.96;8,304.43,653.82,240.95,7.96;8,304.43,666.07,240.95,7.96;8,304.43,678.32,184.02,7.96">Altogether, we demonstrate for the first time that cofilin overactivation specifically in the hippocampus could lead to improvements in short-term spatial memory. As most studies on, for example, sleep deprivation or cofilin have focused on long-term memory, it is of great relevance to investigate their effects on shortterm memory. Therefore, it would be of additional value to examine if the effect observed in OLM can be translated to other short-term memory tasks. In addition, the underlying molecular mechanisms that facilitate short-term hippocampus-dependent memory is currently unknown. It will be interesting to see under which conditions cofilin overactivation in the hippocampus, generating a flux of increased synaptic plasticity, influences formation and retrieval of hippocampus-dependent memories. For example, it might be interesting to activate or inactivate cofilin in a temporal fashion by using photoactive version of Rac1, which inhibits cofilin via LIMK, in combination with optogenetics. Ultimately, future research on how molecular mechanisms benefit shortterm memory could potentially contribute to new therapeutic approaches for patients that suffer from psychiatric disorders that are accompanied by short-term memory problems.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="5,61.79,666.55,23.75,5.05;5,61.79,674.14,464.53,7.79;5,61.79,683.10,452.40,7.79;5,61.79,693.37,448.70,6.49;5,61.79,701.04,451.08,7.79;5,61.79,711.10,454.33,7.58;5,61.79,720.31,469.34,6.45;5,61.79,727.93,469.07,7.79;5,61.79,736.90,471.66,7.79;5,61.79,747.16,434.70,6.49;5,61.79,755.93,229.92,7.00;5,120.82,88.96,351.56,568.62"><head>FIGURE 1</head><label>1</label><figDesc>FIGURE 1 Cofilin overactivation in the hippocampus. (A) Mice were bilaterally injected with pAAV9-CaMKIIa0.4-eGFP or pAAV9-CaMKIIa0.4-cofilin S3A -HA to express either eGFP or the catalytically active version of cofilin (cofilin S3A ) in hippocampal excitatory neurons. The active version of cofilin was created by replacing Serine 3 for Alanine. An HA-tag was used to discriminate between mutant and endogenous cofilin. (B) Western blot data showing that virally delivered cofilin S3A protein levels increased cofilin activity by an approximate 6-fold compared to protein levels of control animals (test statistic 1, 19 = 110.00, p &lt; 0.001). An HA-tag antibody was used to detect the mutant active form of cofilin. A representative blot is depicted in which each band represents an individual animal. Data are presented as the mean, the area (band) around the mean shows the SEM, the smoothed density curve (bean) indicates the full data distribution, dots represent the individual data points. eGFP n = 11 (all males); cofilin S3A n = 10 (all males). (C,D) Representative images showing that viral eGFP or cofilin S3A expression was restricted to the hippocampus, excluded from microglia (F) and astrocytes (H) in the dentate gyrus of the hippocampus, indicated by a lack of co-labeling with iba-1 (E) and GFAP (G) expression, respectively. Scale bar, 1 mm (C), 100 µm (D-H). ***Indicates p &lt; 0.001.</figDesc><graphic coords="5,120.82,88.96,351.56,568.62" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1" coords="6,61.51,443.39,24.13,5.05;6,97.76,88.96,397.12,345.45"><head>FIGURE 2</head><label>2</label><figDesc>FIGURE 2</figDesc><graphic coords="6,97.76,88.96,397.12,345.45" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2" coords="6,99.70,477.87,433.47,8.10;6,61.51,486.84,470.16,7.79;6,61.51,495.80,460.06,7.79;6,61.51,506.11,456.85,6.45;6,61.51,513.73,452.39,7.79;6,61.51,522.70,196.52,8.10"><figDesc>(B) Mice injected with cofilin S3A performed better than eGFP injected mice (p &lt; 0.001). (C) Percentage of time spent in open arms of the elevated plus maze of mice either injected with cofilin S3A or a control eGFP expressing virus. There were no differences in percentage of time spent in open arms (p = 0.166). (D) There was also no difference in the amount of entries made between cofilin S3A and eGFP injected mice (p = 0.775). Data are presented as the mean, the area (band) around the mean represents the SEM, the smoothed density curve (bean) indicates the full data distribution, dots show the individual data points. (A,B): eGFP, n = 30 (male: n = 14), cofilin S3A , n = 29 (male: n = 14). (C,D): eGFP, n = 19 (male: n = 9), cofilin S3A , n = 20 (male: n = 9). ***Indicates p &lt; 0.001.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3" coords="7,61.79,637.78,24.10,5.05;7,61.79,646.70,216.46,6.45;7,61.79,655.67,192.48,6.45;7,61.79,664.63,215.47,6.45;7,61.79,673.56,184.48,6.49;7,61.79,681.23,212.14,7.79;7,61.79,691.49,202.02,6.49;7,61.79,700.46,208.20,6.49;7,61.79,709.46,214.84,6.45;7,61.79,718.43,216.54,6.45;7,61.79,727.40,204.11,6.45;7,61.79,736.36,208.29,6.45;7,61.79,743.99,197.44,7.79;7,61.79,752.96,166.20,7.79;7,79.66,88.95,178.76,539.85"><head>FIGURE 3</head><label>3</label><figDesc>FIGURE 3 Cofilin overactivation does not affect phosphorylation or total levels of GluR1 AMPA receptors. Effects of cofilin overactivation on hippocampal phosphorylated and total GluR1 AMPA receptor levels. (A) Phosphorylated GluR1 (ser831) protein levels in lysated hippocampi from eGFP and Cofilin S3A expressing mice (p = 0.514). (B) Total GluR1 levels did not differ between groups (p = 0.986). (C) Cofilin overactivation did not affect the pGluR1 (ser831):GluR1 ratio (p = 0.509). A representative blot is shown in which each band represents an individual animal. Data are presented as the mean, the area (band) around the mean represents the SEM, the smoothed density curve (bean) indicates the full data distribution, dots show the individual data points. Cof S3A : Cofilin S3A -expressing mice. eGFP, n = 11 (all males); cofilin S3A , n = 10 (all males).</figDesc><graphic coords="7,79.66,88.95,178.76,539.85" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,49.31,801.04,118.96,6.49"><p>Frontiers in Behavioral Neuroscience</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1" coords="2,499.04,801.04,46.33,6.49"><p>frontiersin.org</p></note>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,49.59,380.82,116.56,12.51">Acknowledgments</head><p coords="9,63.63,409.25,226.90,7.96;9,49.59,421.15,240.95,7.96;9,49.59,433.05,94.75,7.96">We would like to thank members of the neurobiology expertise group in the GELIFES institute for useful input on a previous version of the manuscript.</p></div>
+			</div>
+
+
+			<div type="funding">
+<div><head coords="9,49.59,307.24,50.80,12.51">Funding</head><p coords="9,63.63,335.66,226.90,7.96;9,49.59,347.57,221.75,7.96">This work was supported by the <rs type="funder">Human Frontiers Science Program Organization (HFSP)</rs> (grant <rs type="grantNumber">RGY0063/2017</rs> to RH).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_p248C6y">
+					<idno type="grant-number">RGY0063/2017</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="8,304.43,725.42,164.29,12.51">Data availability statement</head><p coords="8,318.47,754.19,226.90,7.96;8,304.43,766.44,209.03,7.96">The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,49.59,466.30,117.05,12.51">Conflict of interest</head><p coords="9,63.63,494.73,226.90,7.96;9,49.59,506.63,240.95,7.96;9,49.59,518.54,155.19,7.96">The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,49.59,186.04,130.67,12.51">Author contributions</head><p coords="9,63.63,214.47,226.90,7.96;9,49.59,226.37,240.95,7.96;9,49.59,238.27,240.95,7.96;9,49.59,250.18,240.95,7.96;9,49.59,262.08,240.95,7.96;9,49.59,273.99,165.94,7.96">FR, RH, PM, and EV contributed to the conception and design of the study. FR, IWR, MO, IR, and EM collected the data. FR, IWR, MO, and IR performed the statistical analysis. FR wrote the first draft of the manuscript. IWR, MO, and IR wrote sections of the manuscript. All authors contributed to the manuscript revision and read and approved the submitted version.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,49.59,76.75,104.02,12.51">Ethics statement</head><p coords="9,63.63,105.17,226.90,7.96;9,49.59,117.08,240.95,7.96;9,49.59,128.98,240.95,7.96;9,49.59,140.88,240.95,7.96;9,49.59,152.79,201.88,7.96">The animal study was approved by the National Central Authority for Scientific Procedures on Animals (CCD) and the Institutional Animal Care and Use Committee (IVD) of the University of Groningen. The study was conducted in accordance with the local legislation and institutional requirements.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,49.59,551.79,99.41,12.51">Publisher's note</head><p coords="9,63.63,580.22,226.90,7.96;9,49.59,592.12,240.95,7.96;9,304.70,78.05,240.95,7.96;9,304.70,90.21,240.95,7.96;9,304.70,102.38,240.95,7.96;9,304.70,114.54,95.53,7.96">All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,304.70,158.24,149.04,12.51">Supplementary material</head><p coords="9,318.75,186.93,226.90,7.96;9,304.70,199.09,240.95,7.96;9,304.70,211.26,137.06,7.96;9,318.75,186.93,226.90,7.96;9,304.70,199.09,34.28,7.96">The Supplementary Material for this article can be found online at: <ref type="url" target="https://www.frontiersin.org/articles/10.3389/fnbeh.2023.1243524/full#supplementary-material">https://www.frontiersin.org/articles/10.3389/fnbeh.2023.  1243524/full#supplementary-material</ref> </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,304.70,235.17,70.70,5.05">SUPPLEMENTARY FIGURE 1</head><p coords="9,304.70,243.10,228.37,6.45;9,304.70,252.06,164.83,6.45;9,304.70,259.69,240.36,7.79;9,304.70,268.66,235.22,7.79;9,304.70,278.92,239.59,6.49;9,304.70,286.59,145.00,7.79">Cofilin overactivation in the dorsal and ventral hippocampus. Mice were bilaterally injected with pAAV9-CaMKIIa0.4-eGFP or pAAV9-CaMKIIa0.4-cofilin S3A -HA to express either eGFP or the catalytically active version of cofilin (cofilin S3A ). Labeling was present in (A) dorsal, and (B) parts of the ventral hippocampus. An HA-tag antibody was used to label viral expression of cofilin S3A . Scale bar, 1 mm.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,304.70,302.42,71.07,5.05">SUPPLEMENTARY FIGURE 2</head><p coords="9,304.70,310.35,233.67,6.45;9,304.70,317.97,219.75,7.79;9,304.70,328.24,220.58,6.49;9,304.70,337.25,239.18,6.45;9,304.70,345.97,240.95,7.58;9,304.70,353.84,217.21,7.79;9,304.70,364.10,238.24,7.38;9,304.70,371.77,224.57,7.79;9,304.70,382.07,220.38,7.34;9,304.70,390.81,220.84,7.00;9,304.70,400.01,227.95,6.45;9,304.70,407.64,225.88,8.68;9,304.70,416.60,211.78,8.68;9,304.70,426.91,240.95,6.45;9,304.70,435.88,226.56,6.45;9,304.70,443.50,224.27,7.79;9,304.70,453.77,227.74,7.38;9,304.70,461.44,231.45,7.79;9,304.70,471.73,231.53,7.35;9,304.70,480.70,232.49,6.45;9,304.70,489.44,238.77,7.58;9,304.70,498.64,240.95,6.45;9,304.70,507.61,227.98,6.45;9,304.70,515.23,224.19,7.79;9,304.70,525.50,151.43,6.49;9,466.76,525.53,68.75,6.45;9,304.70,535.05,0.92,2.40">Sex differences in short-term memory and anxiety-related behavior. Mice were injected with cofilin S3A or eGFP, and trained for object-location memory and tested 1 hr after training. (A) Both male and female mice displayed a significant lower total exploration time across the three training sessions (Male: F 2,52 = 18.232, p &lt; 0.001; Female F 2,58 = 57.704, p &lt; 0.001), that did not differ between eGFP and Cofilin S3A injected mice (Male: F 2,52 = 1.109, p = 0.338; Female F 2,58 = 0.021, p = 0.979). (B) Mice injected with cofilin S3A performed better than eGFP injected mice in both male (F 1,26 = 3.768, p = 0.063) and female mice (Test Statistic 1,29 = 175.00, p &lt; 0.05). All groups, except eGFP-injected female mice explored the moved object significantly more compared to chance level (eGFP male, t 1,13 = 2.679, p &lt; 0.05; Cofilin S3A , t 1,13 = 5.134, p &lt; 0.001; eGFP female t 1,15 = -0.284, p = 0.781; Cofilin S3A female t = 3.149, p &lt; 0.01). (C) Percentage of time spent in the open arms of the elevated plus maze. There were no differences in percentage of time spent in open arms between cofilin S3A or eGFP injected mice for both male and female mice (Male: F 1,16 = 1.666, p = 0.215; Female F 1,19 = 0.338, p = 0.568). (D) There was also no difference in the amount of entries made between cofilin S3A and eGFP injected mice (Male: F 1,16 = 0.578, p = 0.458; Female F 1,19 = 0.065, p = 0.802). However, male mice in general made more entries compared with female mice (F 1,35 = 7.029, p &lt; 0.05). Data are presented as the mean, the area (band) around the mean represents the SEM, the smoothed density curve (bean) indicates the full data distribution, dots show the individual data points. (A,B): eGFP, n = 30 (male: n = 14), cofilin S3A , n = 29 (male: n = 14). (C,D): eGFP, n = 19 (male: n = 9), cofilin S3A , n = 20 (male: n = 9).</p><p coords="9,305.63,534.27,133.86,7.00">* Indicates p &lt; 0.05; # indicates p = 0.063.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="9,304.70,549.00,71.04,5.05">SUPPLEMENTARY FIGURE 3</head><p coords="9,304.70,556.92,239.44,6.45;9,304.70,565.89,73.35,6.45">Original blots for cofilin overactivation on phosphorylation or total levels of GluR1 AMPA receptors. </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4" coords="9,379.93,565.85,147.26,6.49;9,304.70,573.52,240.95,7.79;9,304.70,583.78,236.03,6.49;9,304.70,591.45,103.96,7.79"><figDesc>(A) Hippocampal phosphorylated GluR1 (S831) protein levels from eGFP and Cofilin S3A expressing mice, with (B) respective GAPDH control. (C) Total GluR1 levels, with (D) respective GAPDH control. S3A: Cofilin S3A -expressing mice.</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Distribution and cellular localization of actin depolymerizing factor</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Bamburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bray</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="page" from="2817" to="2825" />
+			<date type="published" when="1987">1987</date>
+		</imprint>
+	</monogr>
+	<note>Pt 1</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">ADF/cofilin and actin dynamics in disease</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Bamburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">P</forename><surname>Wiggan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page" from="598" to="605" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Control of GluR1 AMPA receptor function by cAMP-dependent protein kinase</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">G</forename><surname>Banke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bowie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Huganir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schousboe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">F</forename><surname>Traynelis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="89" to="102" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Expression of transcripts encoding AMPA receptor subunits and associated postsynaptic proteins in the macaque brain</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Beneyto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Meador-Woodruff</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cne.10981</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Comp. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">468</biblScope>
+			<biblScope unit="page" from="530" to="554" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">ADF/cofilin: A functional node in cell biology</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">W</forename><surname>Bernstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Bamburg</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tcb.2010.01.001</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="187" to="195" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">V P</forename><surname>Bliss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lømo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">232</biblScope>
+			<biblScope unit="page" from="331" to="356" />
+			<date type="published" when="1973">1973</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Structural and molecular remodeling of dendritic spine substructures during longterm potentiation</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bosch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Castro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Saneyoshi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Matsuno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hayashi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="444" to="459" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Brain plasticity mechanisms and memory: A party of four</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Bruel-Jungerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Laroche</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1073858407302725</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscientist</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="492" to="505" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">The croonian lecture: La fine structure des centres nerveux</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R Y</forename><surname>Cajal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. R. Soc. Lond</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="page" from="444" to="468" />
+			<date type="published" when="1894">1894</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Changes in synaptic morphology accompany actin signaling during LTP</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Rex</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Casale</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Gall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lynch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="5363" to="5372" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">S</forename><surname>Crombag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Sutton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Takamiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">C</forename><surname>Holland</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Gallagher</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">A necessary role for GluR1 serine 831 phosphorylation in appetitive incentive learning</title>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1016/j.bbr.2008.03.026</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">191</biblScope>
+			<biblScope unit="page" from="178" to="183" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Spine dynamics and synapse remodeling during LTP and memory processes</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>De Roo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Klauser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Garcia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Poglia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Muller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Prog. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page" from="199" to="207" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Developmental regulation of spine motility in the mammalian central nervous system</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dunaevsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tashiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Majewska</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Yuste</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="volume">96</biblScope>
+			<biblScope unit="page" from="13438" to="13443" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">PKA phosphorylation of AMPA receptor subunits controls synaptic trafficking underlying plasticity</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Esteban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">H</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nuriya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Huganir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Malinow</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn997</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="136" to="143" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Evidence that long-term potentiation occurs within individual hippocampal synapses during learning</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Fedulov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Rex</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Simmons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Palmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Gall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Lynch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="8031" to="8039" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><surname>Florian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Vecsey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Halassa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Haydon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Astrocyte-derived adenosine and A1 receptor activity contribute to sleep loss-induced deficits in hippocampal synaptic plasticity and memory in mice</title>
+		<idno type="DOI">10.1523/JNEUROSCI.5761-10.2011</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="6956" to="6962" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Spatial reference memory and neocortical neurochemistry vary with the estrous cycle in C57BL/6 mice</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Frick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Berger-Sweeney</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0735-7044.115.1.229</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="229" to="237" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fukazawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Saitoh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ozawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Ohta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Mizuno</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Inokuchi</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Hippocampal LTP is accompanied by enhanced F-actin content within the dendritic spine that is essential for late LTP maintenance in vivo</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">W</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Fan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Komlos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sun</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0896-6273(03)00206-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="447" to="460" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">ADF/cofilin-mediated actin dynamics regulate AMPA receptor trafficking during synaptic plasticity</title>
+		<idno type="DOI">10.1038/nn.2634</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="1208" to="1215" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Actin-dependent mechanisms in AMPA receptor trafficking</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Hanley</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fncel.2014.00381</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Cell. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">381</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Transiently increasing cAMP levels selectively in hippocampal excitatory neurons during sleep deprivation prevents memory deficits caused by sleep loss</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bruinenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Tudor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Ferri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Baumann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Meerlo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.2403-14.2014</idno>
+		<idno>doi: 10.1523/JNEUROSCI.2403-14.2014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">65</biblScope>
+			<biblScope unit="page" from="15715" to="15721" />
+			<date type="published" when="2009">2009. 2014</date>
+		</imprint>
+	</monogr>
+	<note>Genetic dissection of neural circuits and behavior in Mus musculus Adv. Genet.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Gravin orchestrates protein kinase A and beta2-adrenergic receptor signaling critical for synaptic plasticity and memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Canton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">P</forename><surname>Day</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.3612-12.2012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="18137" to="18149" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Sleep deprivation causes memory deficits by negatively impacting neuronal connectivity in hippocampal area CA1</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Tudor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">G</forename><surname>Luczak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">T</forename><surname>Hansen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Ferri</surname></persName>
+		</author>
+		<idno type="DOI">10.7554/eLife.13424</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Elife</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">13424</biblScope>
+			<date type="published" when="2016">2016b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Compartmentalized PDE4A5 signaling impairs hippocampal synaptic plasticity and long-term memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Tolentino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Bruinenberg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Tudor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Lee</surname></persName>
+		</author>
+		<idno type="DOI">10.1523/JNEUROSCI.0248-16.2016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="8936" to="8946" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Dendritic spines: The stuff that memories are made of?</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Hofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bonhoeffer</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cub.2009.12.040</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="157" to="R159" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Mechanisms for memory types differ</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Izquierdo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Barros</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mello E Souza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>De Souza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Izquierdo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Medina</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">393</biblScope>
+			<biblScope unit="page" from="635" to="636" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The molecular and systems biology of memory</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Dudai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Mayford</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">157</biblScope>
+			<biblScope unit="page" from="163" to="186" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Structural dynamics of dendritic spines in memory and cognition</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kasai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Fukuda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Watanabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hayashi-Takagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Noguchi</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.tins.2010.01.001</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="121" to="129" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Kessels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Malinow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Synaptic AMPA receptor plasticity and behavior</title>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="page" from="340" to="350" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Structural plasticity and memory</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Lamprecht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ledoux</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="45" to="54" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Phosphorylation of the AMPA receptor GluR1 subunit is required for synaptic plasticity and retention of spatial memory</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">K</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Takamiya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Man</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Rumbaugh</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0092-8674(03)00122-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="631" to="643" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Dendritic spine geometry is critical for AMPA receptor expression in hippocampal CA1 pyramidal neurons</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Matsuzaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Ellis-Davies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nemoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Miyashita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Iino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kasai</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn736</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="1086" to="1092" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Actin-based plasticity in dendritic spines</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Matus</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">290</biblScope>
+			<biblScope unit="page" from="754" to="758" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">High actin concentrations in brain dendritic spines and postsynaptic densities</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Matus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ackermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Pehling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Byers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Fujiwara</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="volume">79</biblScope>
+			<biblScope unit="page" from="7590" to="7594" />
+			<date type="published" when="1982">1982</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">LIMK, Cofilin 1 and actin dynamics involvement in fear memory processing</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Medina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>De La Fuente</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tom Dieck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Nassim-Assir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Dalmay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Bartnik</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.nlm.2020.107275</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">173</biblScope>
+			<biblScope unit="page">107275</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Effects of estrogen on activity and fear-related behaviors in mice</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Morgan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Pfaff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Horm. Behav</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="472" to="482" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Estrogen&apos;s effects on activity, anxiety, and fear in two mouse strains</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Morgan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Pfaff</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0166-4328(01)00398-9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci. Biobehav. Rev</title>
+		<editor>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Morgan</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Schulkin</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">W</forename><surname>Pfaff</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="page" from="55" to="63" />
+			<date type="published" when="2002">2002. 2004</date>
+		</imprint>
+	</monogr>
+	<note>Estrogens and nonreproductive behaviors related to activity and fear Behav. Brain Res.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">K</forename><surname>Moriyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nishida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yonezawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Sakai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Matsumoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Iida</surname></persName>
+		</author>
+		<imprint/>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">a mammalian actin-depolymerizing protein, is closely related to cofilin</title>
+		<author>
+			<persName><surname>Destrin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">265</biblScope>
+			<biblScope unit="page" from="5768" to="5773" />
+		</imprint>
+	</monogr>
+	<note>Cloning and expression of porcine brain destrin cDNA</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Post-training reversible inactivation of the hippocampus enhances novel object recognition memory</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Oliveira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Hawk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Abel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/lm.1625310</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="155" to="160" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Estrous cycle, pregnancy, and parity enhance performance of rats in object recognition or object placement tasks</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Paris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Frye</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Reproduction</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="page" from="105" to="115" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Validation of open:closed arm entries in an elevated plus-maze as a measure of anxiety in the rat</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Pellow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Chopin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>File</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Briley</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0165-0270(85)90031-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. Methods</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="149" to="167" />
+			<date type="published" when="1985">1985</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Spatial organization of cofilin in dendritic spines</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Racz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Weinberg</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuroscience.2005.11.025</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">138</biblScope>
+			<biblScope unit="page" from="447" to="456" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">About sleep&apos;s role in memory</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rasch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Born</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="681" to="766" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">The role of sleep in regulating structural plasticity and synaptic strength: Implications for memory and cognitive function</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Raven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Van Der Zee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Meerlo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Havekes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sleep Med. Rev</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="3" to="11" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Renner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Albers</surname></persName>
+		</author>
+		<imprint>
+			<pubPlace>Gutierrez-Castellanos, N., Reinders, N. R., van</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<monogr>
+		<title level="m" type="main">Synaptic plasticity through activation of GluA3-containing AMPA-receptors</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Huijstee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Xiong</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>ELife 6:e25462</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Rex</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Sharma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">H</forename><surname>Babayan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Gall</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Different Rho GTPase-dependent signaling pathways initiate sequential steps in the consolidation of long-term potentiation</title>
+		<idno type="DOI">10.1083/jcb.200901084</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">186</biblScope>
+			<biblScope unit="page" from="85" to="97" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">The role of the GluR-A (GluR1) AMPA receptor subunit in learning and memory</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Sanderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Good</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Seeburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sprengel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Bannerman</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0079-6123(07)00009-X</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">169</biblScope>
+			<biblScope unit="page" from="159" to="178" />
+			<date type="published" when="2008">2008</date>
+			<publisher>Prog</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Spatial working memory deficits in GluA1 AMPA receptor subunit knockout mice reflect impaired short-term habituation: Evidence for Wagner&apos;s dual-process memory model</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>-X Sanderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">B</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Good</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sprengel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Seeburg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rawlins</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2010.03.018</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="2303" to="2315" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Regional diversity and developmental dynamics of the AMPA-receptor proteome in the mammalian brain</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Schwenk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Baehrens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Haupt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Bildl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Boudkkazi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Roeper</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2014.08.044</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="41" to="54" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Loss of recent memory after bilateral hippocampal lesions</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Scoville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Milner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="11" to="21" />
+			<date type="published" when="1957">1957</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Peptide regulation of cofilin activity in the CNS: A novel therapeutic approach for treatment of multiple neurological disorders</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Shaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Bamburg</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.pharmthera.2017.02.031</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Pharmacol. Ther</title>
+		<imprint>
+			<biblScope unit="volume">175</biblScope>
+			<biblScope unit="page" from="17" to="27" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Overview on the structure, composition, function, development, and plasticity of hippocampal dendritic spines</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">E</forename><surname>Sorra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Harris</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1098-1063(2000)10:5&lt;501::AID-HIPO1&gt;3.0.CO;2-T</idno>
+		<idno>AID-HIPO1&gt;3.0.CO</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page" from="501" to="511" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">The cognitive neuroscience of human memory since H.M</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Wixted</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/1098-1063(2000)10:5&lt;501::AID-HIPO1&gt;3.0.CO;2-T</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="259" to="288" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Astrocyte-neuron lactate transport is required for long-term memory formation</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Suzuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Stern</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Bozdagi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Huntley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Magistretti</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">144</biblScope>
+			<biblScope unit="page" from="810" to="823" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Ins and outs of ADF/cofilin activity and regulation</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Van Troys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Huyck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Leyman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Dhaese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Vandekerkhove</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ampe</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ejcb.2008.04.001</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Cell Biol</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="649" to="667" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">The use of the elevated plus maze as an assay of anxiety-related behavior in rodents</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Walf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Frye</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Protoc</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="322" to="328" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Morphological changes in dendritic spines associated with long-term synaptic plasticity</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Yuste</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Bonhoeffer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1071" to="1089" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

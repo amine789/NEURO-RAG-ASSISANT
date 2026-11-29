@@ -1,0 +1,1527 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">The prefrontal cortex controls memory organization in the hippocampus</title>
+				<funder ref="#_9hYBr4R">
+					<orgName type="full">National Institute on Aging</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2026-04-28">28 April 2026</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">André</forename><forename type="middle">F</forename><surname>De Sousa</surname></persName>
+							<email>andrefil.sousa@gmail.com</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Departments of Neurobiology, Psychiatry &amp; Biobehavioral Sciences, and Psychology</orgName>
+								<orgName type="department" key="dep2">Integrative Center for Learning and Memory</orgName>
+								<orgName type="institution">Brain Research Institute, UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zachary</forename><forename type="middle">E</forename><surname>Zeidler</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Physiology and Neurobiology</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Daniel</forename><forename type="middle">G</forename><surname>Almeida-Filho</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Departments of Neurobiology, Psychiatry &amp; Biobehavioral Sciences, and Psychology</orgName>
+								<orgName type="department" key="dep2">Integrative Center for Learning and Memory</orgName>
+								<orgName type="institution">Brain Research Institute, UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="institution" key="instit1">SENAI Institute of Innovation in Advanced Health Systems</orgName>
+								<orgName type="institution" key="instit2">University Center SENAI</orgName>
+								<orgName type="institution" key="instit3">CIMATEC</orgName>
+								<address>
+									<region>Salvador Bahia</region>
+									<country key="BR">Brazil</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Yang</forename><surname>Shen</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Departments of Neurobiology, Psychiatry &amp; Biobehavioral Sciences, and Psychology</orgName>
+								<orgName type="department" key="dep2">Integrative Center for Learning and Memory</orgName>
+								<orgName type="institution">Brain Research Institute, UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alessand</forename><surname>Luchetti</surname></persName>
+							<idno type="ORCID">0000-0002-7607-4773</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Departments of Neurobiology, Psychiatry &amp; Biobehavioral Sciences, and Psychology</orgName>
+								<orgName type="department" key="dep2">Integrative Center for Learning and Memory</orgName>
+								<orgName type="institution">Brain Research Institute, UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sha</forename><surname>Simanian</surname></persName>
+							<idno type="ORCID">0000-0002-1587-4558</idno>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Departments of Neurobiology, Psychiatry &amp; Biobehavioral Sciences, and Psychology</orgName>
+								<orgName type="department" key="dep2">Integrative Center for Learning and Memory</orgName>
+								<orgName type="institution">Brain Research Institute, UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mouaz</forename><surname>Mardini</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Departments of Neurobiology, Psychiatry &amp; Biobehavioral Sciences, and Psychology</orgName>
+								<orgName type="department" key="dep2">Integrative Center for Learning and Memory</orgName>
+								<orgName type="institution">Brain Research Institute, UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Laura</forename><forename type="middle">A</forename><surname>Denardo</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Departments of Physiology and Neurobiology</orgName>
+								<orgName type="institution">UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="institution" key="instit1">Neurosciences &amp; Mental Health</orgName>
+								<orgName type="institution" key="instit2">Hospital for Sick Children</orgName>
+								<address>
+									<settlement>Toronto</settlement>
+									<region>Ontario</region>
+									<country key="CA">Canada</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Alcino</forename><forename type="middle">J</forename><surname>Silva</surname></persName>
+							<email>silvaa@mednet.ucla.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Departments of Neurobiology, Psychiatry &amp; Biobehavioral Sciences, and Psychology</orgName>
+								<orgName type="department" key="dep2">Integrative Center for Learning and Memory</orgName>
+								<orgName type="institution">Brain Research Institute, UCLA</orgName>
+								<address>
+									<settlement>Los Angeles</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Bioscience and Biomedical Engineering Thrust, Brain and Intelligence Research Institute</orgName>
+								<orgName type="institution">The Hong Kong University of Science and Technology (Guangzhou)</orgName>
+								<address>
+									<settlement>Guangzhou</settlement>
+									<country key="CN">China</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">The prefrontal cortex controls memory organization in the hippocampus</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2026-04-28">28 April 2026</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">9BCED20BBF3AA62F9023C274E2C76453</idno>
+					<idno type="DOI">10.1038/s41593-026-02231-1</idno>
+					<note type="submission">Received: 14 July 2024 Accepted: 28 January 2026</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:28+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract/>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Prior memories can be integrated with novel experiences during learning to facilitate memory organization. This process must be tightly regulated to prevent inappropriate integration of unrelated memories. However, the biological mechanisms underlying such control are currently unknown. Using multiple imaging, chemogenetic and optogenetic techniques in mice, we demonstrate that the ventromedial prefrontal cortex is recruited over time to control memory integration in the hippocampus according to contextual similarities between experiences. This control is achieved through direct projections to the medial entorhinal cortex that modulate entorhinal activity, ensemble overlap in the dorsal hippocampus, memory linking, activity of neurogliaform cells in the dorsal CA1 and memory allocation. Together, our results provide new insights into the mechanisms controlling crucial processes of memory organization in the mammalian brain.</p><p>Memories are not formed in isolation and previous knowledge often influences how novel information is acquired and organized <ref type="bibr" target="#b0">1</ref> . Memory organization is influenced by different dimensions of experience including the temporal and spatial contexts in which memories are encoded, as well as the existence of perceptual and conceptual similarities between memories <ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref><ref type="bibr" target="#b3">[4]</ref> . When two memories share these dimensions, they tend to be encoded in many of the same neurons such that retrieving one memory increases the likelihood of retrieving the other, a process known as memory integration <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b2">3</ref> . This process must be tightly regulated to prevent inappropriate integration of unrelated memories, which can lead to the formation of false associations often observed in many psychiatric disorders <ref type="bibr" target="#b4">[5]</ref><ref type="bibr" target="#b5">[6]</ref><ref type="bibr" target="#b6">[7]</ref> . Nonetheless, the biological mechanisms that modulate the integration or separation of memories remain poorly understood. In particular, little is known about the processes that control the organization of memories acquired several days apart, a timeframe that allows for long-term memories to influence novel encoding.</p><p>The prefrontal cortex (PFC) is thought to store and process long-term memories <ref type="bibr" target="#b7">8</ref> and several studies have suggested that interactions between this brain region and the hippocampus (HPC) may be important for the organization of memories in the context of prior knowledge <ref type="bibr" target="#b8">[9]</ref><ref type="bibr" target="#b9">[10]</ref><ref type="bibr" target="#b10">[11]</ref><ref type="bibr" target="#b11">[12]</ref> . However, the biological mechanisms and neuronal pathways supporting this process remain poorly understood.</p><p>Here, we demonstrate that, in mice, the ventromedial PFC (vmPFC) can directly influence memory organization by controlling whether two memories are integrated or separated in the HPC. This top-down modulation of memory integration depends on whether both episodes share the same spatial context and is evident when memories are encoded 7 days but not 5 hours apart, suggesting a gradual involvement of the vmPFC in controlling memory organization. We further demonstrate that the vmPFC exerts its control over HPC memory integration through direct projections to the medial entorhinal cortex (MEC), which can modulate MEC activity, directly change which HPC neurons are recruited to encode new information and alter the function of neurogliaform (NGF) inhibitory neurons in the dorsal CA1 (dCA1) to control memory integration. These vmPFC projections synapse onto MEC neurons in layers II, III and V that directly project to the dCA1. Together, these findings provide evidence for a biological mechanism through which prior knowledge can influence Article <ref type="url" target="https://doi.org/10.1038/s41593-026-02231-1">https://doi.org/10.1038/s41593-026-02231-1</ref> of exploration of each context and persisted when mice sequentially visited three contexts 7 days apart (Extended Data Fig. <ref type="figure" target="#fig_11">1c-e</ref>).</p><p>Similar to previous observations made in the HPC <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> , when mice explored two different contexts 5 h apart, the overlap between active neurons in the vmPFC was higher than when mice visited two different contexts 7 days apart. In contrast, when mice explored the same context, there was no difference in the percentage of overlapping active neurons with either 5-h or 7-day intervals (Fig. <ref type="figure" target="#fig_11">1f</ref>). This result is different from what was previously reported in the HPC <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> and suggests that the vmPFC maintains a more stable representation of spatial contexts that is less affected by representational drift.</p><p>Together, the results presented here demonstrate that vmPFC activity is modulated by both the time between spatial context exposures and the similarity between these contexts. In particular, the vmPFC appears to become highly engaged when two different contexts are explored 7 days apart (Fig. <ref type="figure" target="#fig_11">1e</ref>), a condition that promotes maximal separation between memories <ref type="bibr" target="#b19">20</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>vmPFC activity controls the integration of distant memories</head><p>The results presented above suggest that the observed increase in vmPFC activity could be involved in separating unrelated memories encoded days apart. To test this hypothesis, we chemogenetically inhibited vmPFC neurons while mice performed a 'memory linking' task, where different memories are integrated when encoded 5 h apart but separated when encoded 7 days apart <ref type="bibr" target="#b15">16</ref> . Mice were exposed to context A and, 7 days later, were exposed to context B while the vmPFC was inhibited in one of the groups using a pan-neuronal viral construct. Then, 2 days following exploration of context B, all mice received an immediate shock in this context (Fig. <ref type="figure" target="#fig_12">2a</ref>). In this behavioral paradigm, memory integration is tested by measuring the magnitude of the conditioned response (freezing) in the context (context A) where mice were never shocked. Thus, 1 day following the immediate shock, mice were exposed again to context A and their freezing levels were recorded. Remarkably, mice that had the vmPFC inhibited during exploration new memory formation and demonstrate how the vmPFC is directly involved in organizing memories in the HPC.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>vmPFC activity is modulated by the spatial and temporal contexts in which memories are acquired</head><p>Previous studies in humans and mice have demonstrated that the temporal and spatial contexts in which memories are encoded are critical dimensions for memory integration and organization <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b12">[13]</ref><ref type="bibr" target="#b13">[14]</ref><ref type="bibr" target="#b14">[15]</ref> . In mice, memories involving the encoding of a spatial context are integrated when acquired 5 h but not 7 days apart, independently of the identity of the context <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> . In contrast, when these memories are encoded days apart, they are only integrated if the spatial context is very similar <ref type="bibr" target="#b15">16,</ref><ref type="bibr" target="#b18">19</ref> , suggesting the existence of an 'integration zone' that is determined by the temporal and spatial contexts in which memories are acquired (Fig. <ref type="figure" target="#fig_11">1a</ref>). Thus, to understand a possible role for the PFC in modulating memory organization according to these two dimensions, we recorded calcium transients in vmPFC neurons (here defined has the region of the PFC that contains the prelimbic (PL) and infralimbic (ILA) cortices <ref type="bibr" target="#b19">20</ref> ) using University of California, Los Angeles (UCLA) head-mounted fluorescence microscopes (that is, UCLA miniscopes) as mice visited the same or different contexts 5 h or 7 days apart (Fig. <ref type="figure" target="#fig_11">1b-d</ref>).</p><p>Analyses of the frequency of calcium events of individual cells (a proxy for neuronal activity) revealed striking differences in vmPFC activity across different conditions. When mice encoded different contexts, we observed a significant increase in the number of calcium events per second when the exposures were separated by 7 days but a significant decrease when the contexts were visited 5 h apart. In contrast, when the same context was visited, activity of vmPFC neurons decreased irrespectively of the time interval used (that is, 5 h or 7 days; Fig. <ref type="figure" target="#fig_11">1e</ref>). We found different groups of neurons with different magnitudes of activity change, suggesting the existence of a heterogeneous population in the vmPFC during this task (Extended Data Fig. <ref type="figure" target="#fig_11">1a</ref>,<ref type="figure">b</ref>). Importantly, this effect was independent of the identity and order Article <ref type="url" target="https://doi.org/10.1038/s41593-026-02231-1">https://doi.org/10.1038/s41593-026-02231-1</ref> </p><p>of context B froze significantly more than control mice in context A and to levels similar to those displayed in context B, indicating robust memory integration. Importantly, this increase in the percentage of freezing was not because of memory generalization, as these mice exhibited significantly less freezing when exposed to a novel context C (Fig. <ref type="figure" target="#fig_12">2b</ref>). The same behavioral results were also obtained when preferentially inhibiting excitatory neurons in the vmPFC, suggesting that this cell type is critical for the observed effect (Supplementary Fig. <ref type="figure" target="#fig_0">1</ref>). Of note, vmPFC inhibition did not affect single memory encoding, total exploration time during inhibition or spontaneous social preference on a three-chamber assay, a set of findings that demonstrates the behavioral specificity of the vmPFC chemogenetic inhibition used here (Supplementary Fig. <ref type="figure" target="#fig_1">2</ref>). We also performed the same chemogenetic inhibition of the vmPFC when mice explored two contexts encoded 5 h apart, a condition that promotes memory integration <ref type="bibr" target="#b19">20</ref> and a natural reduction in vmPFC activity (Fig. <ref type="figure" target="#fig_11">1e</ref>). This time, freezing levels of the vmPFC-inhibited group during reexposure to context A did not differ from control mice, indicating that the vmPFC is not involved in memory integration within this timeframe. Inhibition of the vmPFC did not affect either context memory encoding or generalization (Fig. <ref type="figure" target="#fig_12">2c</ref>). Moreover, inhibition of vmPFC during retrieval of a linked memory (that is, two contexts encoded 5 h apart) also did not affect freezing levels (Fig. <ref type="figure" target="#fig_12">2d</ref>,<ref type="figure">e</ref>), indicating that this brain region is also not involved in the retrieval of integrated memories. Additional analyses comparing the groups at 5 h and 7 days (Fig. <ref type="figure" target="#fig_12">2b</ref>,<ref type="figure">c</ref>) revealed no significant differences in any context, except for the well-documented difference between 5 h and 7 days <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> in the control group (Supplementary Fig. <ref type="figure" target="#fig_3">3</ref>).</p><p>Our results (Figs. <ref type="figure" target="#fig_11">1e</ref> and <ref type="figure" target="#fig_12">2b</ref>) suggest that a natural increase in vmPFC activity, when mice visit two different contexts 7 days apart, might prevent memory integration. To further investigate this possibility, we used a double-transgenic mouse line (TRAP2×Ai14) that allows for the permanent expression of the tdTomato protein in neurons that are active during encoding of a given memory (TRAP neurons) <ref type="bibr" target="#b20">21</ref> upon injection of 4-hydroxy-tamoxifen (4-OH-TAM; administered interperitoneally). These mice were exposed to context A and, 7 days later, they were exposed to context B and injected with 4-OH-TAM to label c-Fos-positive (tdTomato-positive) cells activated during this context exposure. Then, 2 days later, mice received an immediate shock in context B and, the following day, we recorded their freezing levels in context A, as a measure of memory integration. The mice were killed 5 days later to quantify the number of tdTomato-positive cells in the vmPFC using confocal microscopy (Fig. <ref type="figure" target="#fig_12">2f</ref>). Consistent with our hypothesis, we observed a negative correlation between the number of tdTomato-positive cells in the vmPFC and freezing levels during reexposure to context A (Fig. <ref type="figure" target="#fig_12">2g</ref>), which was not observed for freezing levels in context A or B before the shock (Supplementary Fig. <ref type="figure" target="#fig_4">4</ref>).</p><p>0 1 × 10 -4 2 × 10 -4 3 × 10 -4 4 × 10 -4 0 10 20 30 TRAP cell density Freezing (%) r = -0.5630 P = 0.0361 7 days A B 4-OH-TAM 2 days B A 1 day Control Inhibited 0 20 40 60 80 Freezing (%) NS A C B A C B 0 20 40 60 80 Freezing (%) NS NS A C B A C B 0 20 40 60 80 Freezing (%) NS NS 2 days 5 h A B CNO B A 1 day 2 days 5 h or 7 days A B CNO B A C B 1 day 1 day 1 day d a 5 h 7 days b c e f g Inhibited Control Inhibited Control *** *** *** **** ******** * * * 200 µm TRAP2 × Ai14 the retrieval of linked memories. e, Freezing levels during reexposure to context A while vmPFC was inhibited in one group. Statistical analysis was conducted using a two-tailed unpaired t-test. t(17) = 0.3720, P = 0.7145 (control, N = 10; inhibited, N = 9). f, Schematic representation of the behavioral protocol used to evaluate the relationship between vmPFC activity and memory linking at 7 days in TRAP2×Ai14 mice. g, Linear regression between freezing levels in context A after the shock and number of TRAP cells per ROI area (pixels) in vmPFC. Pearson correlation: r = -0.5630, P = 0.0361 (N = 14). Inset: representative image of TRAP cells in the vmPFC. Scale bar, 200 µm. In b,c,e, bars represent the mean ± s.e.m. *P &lt; 0.05, **P &lt; 0.01, ***P &lt; 0.001 and ****P &lt; 0.0001. Together, these results strongly suggest that higher activity in vmPFC at the time of encoding of the second context (context B), 7 days after exposure to the first context (context A), reduces the likelihood that mice integrate both events into a mnemonic structure that modulates behavior during memory retrieval.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>vmPFC activity modulates the integration of memory ensembles in dCA1</head><p>To understand which mechanisms allow for memory integration in the absence of vmPFC activity, we measured the percentage of overlapping neurons in the dCA1 when mice visited different contexts with or without vmPFC inhibition, as this overlap has been shown to mediate memory linking <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> . To this end, we chemogenetically inhibited the vmPFC while recording calcium activity in dCA1 neurons. Mice were exposed to different contexts, 5 h or 7 days apart, and vmPFC activity was inhibited during exposure to the second context in one group of mice (Fig. <ref type="figure" target="#fig_3">3a</ref>,<ref type="figure">b</ref>). With a 5-h interval, inhibition of vmPFC activity did not affect the percentage of active overlapping neurons in the dCA1 (Fig. <ref type="figure" target="#fig_3">3c</ref>). In contrast, with a 7-day interval, vmPFC inhibition triggered a significant increase in the percentage of overlapping dCA1 neurons between the two contexts (Fig. <ref type="figure" target="#fig_3">3d</ref>), a result consistent with our behavioral results described above. This increase in overlap persisted during memory retrieval (Extended Data Fig. <ref type="figure" target="#fig_3">3a</ref>,<ref type="figure">b</ref>). Moreover, this effect was not because of an unusual number of active neurons in the dCA1, as the total number of these cells detected upon vmPFC inhibition did not change significantly (Fig. <ref type="figure" target="#fig_3">3e</ref>). The magnitude of the increase in overlapping ensembles was consistent with the magnitude of the difference normally observed when mice explored the same or different contexts 7 days apart (Extended Data Fig. <ref type="figure" target="#fig_1">2</ref>), suggesting that this difference might be functionally important. Further investigation of the activity levels of single neurons revealed a significant increase in the number of calcium events per second in dCA1 when the vmPFC was inhibited during exploration of the second context (Fig. <ref type="figure" target="#fig_3">3f</ref>). Interestingly, in a different group of mice, we observed that vmPFC inhibition specifically increased the overlap between neurons active during the exploration of two contexts visited 7 days apart but not between a context and the home cage (Extended Data Fig. <ref type="figure" target="#fig_3">3c</ref>,<ref type="figure">d</ref>) or between a context and a different HPC-dependent task (social transmission of food preference) encoded 7 days apart (Extended Data Fig. <ref type="figure" target="#fig_3">3e-g</ref>).</p><p>We next determined whether the neurons that participated in the increase in overlapping representations described above were part of the neurons encoding each memory, so-called engram cells <ref type="bibr" target="#b21">22</ref> . We again used the TRAP2×Ai14 mice introduced above to label (with tdTomato) c-Fos-positive cells activated during the first episode (engram of context A) and performed immunohistochemistry to detect c-Fos-positive cells activated by the second context (engram of context B). Both contexts were explored 7 days apart and the vmPFC was inactivated in one group of mice during exploration of the second context (Fig. <ref type="figure" target="#fig_3">3g</ref>). We measured these different populations of cells in dCA1, dCA3 and dorsal dentate gyrus (dDG) (Fig. <ref type="figure" target="#fig_3">3h</ref>,<ref type="figure">i</ref>). Consistent with our results presented above, we observed a significant increase in the percentage of overlapping cells relative to chance levels in dCA1 when the vmPFC was inhibited. In contrast, there was no difference between groups in the other hippocampal subfields (Fig. <ref type="figure" target="#fig_3">3h</ref>). Of note, there was also no difference in the number of tdTomato-positive or c-Fos-positive cells between groups in any of the analyzed subfields (Supplementary Fig. <ref type="figure" target="#fig_6">5</ref>). Importantly, we used a third approach combining TRAP2 mice with viral expression of mCherry in the dCA1 and confirmed the findings just described (Extended Data Fig. <ref type="figure" target="#fig_4">4</ref>).</p><p>Together, the results presented here demonstrate that vmPFC activity specifically regulates memory integration in dCA1 and is crucial to control the integration of two related memories (that is, two spatial contexts) but is not necessary when two memories do not have features in common.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Whole-brain survey of c-Fos expression reveals candidate brain regions involved in top-down control of memory integration in the HPC</head><p>While multiple studies suggest that PFC activity regulates memory processes in the HPC, the actual anatomical pathway through which this occurs is still largely unknown. To investigate how the inhibition of vmPFC described here could control memory integration in the HPC, we performed a whole-brain survey of neuronal activity (through quantification of c-Fos expression) after mice explored context B, 7 days after context A, with or without vmPFC chemogenetic inhibition (Fig. <ref type="figure" target="#fig_4">4a</ref>). Although we did not detect significant changes in any particular brain area after correcting for multiple comparisons (Fig. <ref type="figure" target="#fig_4">4b</ref>), we observed altered correlations of c-Fos expression between several regions of interest (ROIs). When the vmPFC was inhibited, we detected a loss of significant correlation between the PL and ILA area in the vmPFC and many other brain regions, with particularly pronounced changes in areas of the parahippocampal region, including the perirhinal cortex, entorhinal cortex and ectorhinal cortex. Additionally, the hippocampal CA1 subfield showed a marked decrease in correlation with areas of the frontal cortex including the frontal pole, PL, ILA and orbital frontal cortex (Fig. <ref type="figure" target="#fig_4">4c</ref>).</p><p>These observations led us to hypothesize that the vmPFC might be exerting its effects on the HPC through areas of the parahippocampal region. In particular, the entorhinal cortex is ideally suited for this</p><p>Cell density (cells per region) 0 2 × 10 -3 4 × 10 -3 6 × 10 -3 8 × 10 -3 1 × 10 -2 7 days A B Light-sheet microscopy c-Fos CNO/Saline a b c P HY DORpm DORsm MB STR PAL CA1 CA2 CA3 DG POST PRE PRO SUB PARA ENT GU FRP PTLp AUD RSP ACA ILA SS MO TEA VIS VISC ORB ECT PERI AI PL OLF LA BLA BMA CLA PA EP Control Inhibited</p><p>0.3 0.5 0.7 0.9 Sal. CNO TEA ECT AUD VISC PERI PRO VIS PARA POST SUB CA1 PTLp PA CA3 CA2 DG PRE BMA DORsm BLA LA SS PAL EP DORpm STR CLA MB OLF HY AI MO RSP GU ORB ACA ILA PL P FRP Sal. CNO PL GU AI ORB CLA OLF MO ACA EP LA SS BLA STR PAL CA2 BMA FRP DORpm CA3 DORsm CA1 DG PRE HY PRO RSP MB PTLp VIS PA P SUB VISC POST PARA AUD TEA ECT ENT PERI Sal. CNO ILA GU ORB AI CLA OLF MO ACA EP SS LA BLA STR PAL CA2 BMA FRP DORpm CA3 DORsm CA1 DG PTLp PRO VIS PA HY PRE RSP MB SUB VISC P POST AUD PARA ECT TEA ENT PERI Sal. CNO VIS CA2 CA3 DG PA SUB PRO DORsm PTLp BLA BMA LA SS PAL EP DORpm POST PRE VISC STR PARA TEA CLA AUD HY MB ECT MO ENT RSP OLF ACA AI GU PERI ILA ORB PL P FRP CA1 ENT ILA PL ------------+ + + + + + + -------------------------------------+ --- unpaired t-test with Holm-Šídák correction. Saline, N = 6; CNO, N = 7. Bars represent the mean ± s.e.m. c, Pearson correlation coefficients sorted from highest to lowest in the inhibited group for HPC CA1, PL, ILA and entorhinal cortex (ENT). Saline, N = 6; CNO, N = 7. Overlaid '+' or '-' indicates a region that gained or lost a significant correlation upon vmPFC inhibition, respectively. function given its well-characterized bidirectional connectivity with the HPC and PFC and its proposed role in gating memory retrieval processes in the HPC <ref type="bibr" target="#b22">23</ref> . Interestingly, the main changes observed in the entorhinal cortex included a decrease in correlation with the frontal pole, PL, ILA and orbital frontal cortex and an increase in correlation with areas of the hippocampal region (Fig. <ref type="figure" target="#fig_4">4c</ref>). Further analyses of the separate regions of the entorhinal cortex revealed differences between the medial (MEC) and lateral (LEC) portions of this brain region. The MEC was more correlated with frontal areas in the control group, including the PL and ILA, and these correlations were lost upon vmPFC inhibition. In contrast, the LEC increased its correlation with all areas of the hippocampal region and other brain regions upon inhibition of the vmPFC (Supplementary Fig. <ref type="figure" target="#fig_7">6</ref>).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>vmPFC neurons projecting to the MEC control the linking and integration of distant memories</head><p>Given the results presented above, we tested whether direct connections between the vmPFC and the entorhinal cortex or dorsal HPC (dHPC) <ref type="bibr" target="#b23">24</ref> could be controlling memory integration tested with a 7-day interval. To this end, we used an intersectional viral approach to chemogenetically inhibit vmPFC neurons that project to either the MEC, LEC or dHPC in different groups of mice. Mice were exposed to context A and, 7 days later, they were exposed to context B while specific vmPFC-projecting neurons were inhibited. Then, all mice underwent the same immediate shock in context B and retrieval protocol described above (Fig. <ref type="figure" target="#fig_6">5a</ref>). Our results showed that inhibiting the vmPFC-MEC-projecting neurons was sufficient to recapitulate the memory linking results obtained after inhibition of the vmPFC. In contrast, inhibiting vmPFC-dHPC-projecting neurons appeared to directly affect the encoding of context B and inhibiting the vmPFC-LEC-projecting neurons increased freezing in both context A and in a novel context C, a sign of memory generalization (Fig. <ref type="figure" target="#fig_6">5b</ref>). Identification of vmPFC neurons that project to the MEC using the viral strategy described above or a retrograde tracer (cholera toxin B) revealed that these neurons are more abundant in deeper layers of the vmPFC and do not express the glutamic acid decarboxylase 67 (GAD67) enzyme, an enzyme commonly used to identify inhibitory neurons. Moreover, we observed that the majority of projections from the vmPFC terminate primarily in layers II and V of the MEC (Extended Data Fig. <ref type="figure" target="#fig_6">5</ref> and Supplementary Fig. <ref type="figure" target="#fig_8">7</ref>).</p><p>We then used a similar intersectional viral approach to record the activity of vmPFC-MEC-projecting neurons while mice explored either two different contexts (memory separation) or the same context (memory integration) 7 days apart (Fig. <ref type="figure" target="#fig_6">5c</ref>,<ref type="figure">d</ref>). Similarly to the results presented above for general vmPFC activity, the vmPFC neurons projecting to the MEC showed a significant decrease in activity when mice explored the same context 7 days apart but not when they explored different contexts with the same time interval (Fig. <ref type="figure" target="#fig_6">5e</ref>,<ref type="figure">f</ref>). Although we did not observe the same robust increase in activity detected in the entire vmPFC when mice visited two different contexts 7 days apart (Fig. <ref type="figure" target="#fig_11">1e</ref>), there was a significant difference between the ratio of neuronal activity in both contexts across the different groups (Fig. <ref type="figure" target="#fig_6">5g</ref>).</p><p>Lastly, we asked whether activity of the vmPFC-MEC projections also controlled memory ensemble overlap in dCA1. Thus, we optogentically inhibited vmPFC-MEC terminals and recorded calcium activity in the dCA1 while mice explored different contexts 7 days apart. We used a mosquito-derived rhodopsin (eOPN3) that allows for long-lasting inhibition of axonal terminals following a brief light pulse <ref type="bibr" target="#b24">25</ref> . To avoid spectral interference between the laser and the recording of calcium activity in the dCA1, axonal projections were inhibited for 2 min before mice were introduced in the context and again for 1 min at 5 min during  <ref type="figure">b-d</ref>, Percentage of neurons in the top 10% most active cells in context B that are also in the top 10% active cells in context A, home cage before the second context (HC2), both context A and HC2 (A/HC2) and exclusively active in the second context (B or A2) for different groups (control, N = 11; inhibited, N = 11; same context, N = 10). e, Same as in b-d, but in a different representation. f, Percentage of highly active cells in context A and HC2 (top 10% most active) that are also on the top 10% most active cells in the second context (B or A2) (TopAB -TopHCB/TopAB + TopHCB). Statistical analysis was conducted using a one-way ANOVA with two-tailed Tukey multiple-comparison test. F(2, 29) = 6.181, P = 0.0058 (control, N = 11; inhibited, N = 11; same context, N = 10). g, Schematic representation of the protocol used to excite vmPFC-MEC terminals and measure memory allocation and integration. h,i, Percentage of neurons in the top 10% most active cells in context A2 that are also in the top 10% active cells in context A1 (A1), home cage before A2 (HC2), both context A1 and HC2 (A/HC2) and exclusively active in the second context (A2) for different groups (n = 5 per group). j, Same as h,i, but in a different representation. k, Direct comparison of the percentage of highly active cells form the first context (A1) that are also highly active in the second context (A2 or B top 10%) across all groups. Statistical analysis conducted using a one-way ANOVA with two-tailed Tukey multiple-comparison test. F(3, 37) = 6.089, P = 0.0018 (same context off, N = 14; same context on, N = 5; different context off, N = 11; different context on, N = 11). In <ref type="figure">b-d</ref>,<ref type="figure">f</ref>,<ref type="figure">h</ref>,<ref type="figure">i</ref>,<ref type="figure">k</ref>, averages represent the mean ± s.e.m. *P &lt; 0.05 and **P &lt; 0.01. Credit: Brain images adapted from Daniel Aharoni under a GNU GPL-3.0 license.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Article</head><p><ref type="url" target="https://doi.org/10.1038/s41593-026-02231-1">https://doi.org/10.1038/s41593-026-02231-1</ref> context exploration (Fig. <ref type="figure" target="#fig_6">5h</ref>). Calcium activity was also recorded for 5 min in the home cage before laser activation and context exploration (Fig. <ref type="figure" target="#fig_7">6</ref>). We used a counterbalanced design where all mice visited two different pairs of contexts (each context of a pair separated by 7 days) with or without inhibition of vmPFC-MEC projections (light on and light off conditions, respectively; Methods). Remarkably, we observed a significant increase in the percentage of overlapping cells in the light on condition versus light off condition in almost all mice, indicating that inhibition of these axonal projections is sufficient to recreate the overall effect observed upon inhibition of vmPFC activity (Fig. <ref type="figure" target="#fig_6">5I</ref>). Similar to the results reported in Fig. <ref type="figure" target="#fig_3">3</ref>, we did not observe an overall increase in the number of active cells when light was delivered (Fig. <ref type="figure" target="#fig_6">5j</ref>). Moreover, we did not observe an increase in the percentage of overlapping neurons between the second context and a home-cage event recorded immediately before the first context, despite high overlap between the latter two (Extended Data Fig. <ref type="figure" target="#fig_7">6a</ref>). During exploration of the first pair of contexts, we observed a significant increase in the number of calcium events per second in individual dCA1 neurons when vmPFC-MEC projections were inhibited (Fig. <ref type="figure" target="#fig_6">5k</ref>,<ref type="figure">l</ref>). Further analyses demonstrated that this effect was mainly driven by overlapping neurons that do not decrease their activity during the second context in the light on condition (Extended Data Fig. <ref type="figure" target="#fig_7">6b</ref>,<ref type="figure">c</ref>).</p><p>Overall, the results presented here demonstrate that vmPFC neurons that project to the MEC are crucial to mediate behavioral and neuronal memory integration between events experienced several days apart.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>vmPFC-MEC projections modulate memory allocation in the HPC</head><p>Neurons that are highly excitable immediately before learning are preferentially recruited to encode new memories, a process known as memory allocation <ref type="bibr" target="#b25">[26]</ref><ref type="bibr" target="#b26">[27]</ref><ref type="bibr" target="#b27">[28]</ref><ref type="bibr" target="#b28">[29]</ref><ref type="bibr" target="#b29">[30]</ref> . Our results demonstrate that, when two distant memories are integrated, neurons encoding the first memory are reactivated during encoding of the second, leading to the coallocation of the two memories into the same neurons (Fig. <ref type="figure" target="#fig_3">3</ref>). These findings suggest that the vmPFC may control memory integration by modulating memory allocation mechanisms based on prior experiences.</p><p>To test this, we analyzed mice from Fig. <ref type="figure" target="#fig_6">5h</ref>-l to determine whether inhibition of vmPFC-MEC projections altered recruitment of prelearning highly active neurons during encoding of context B (Fig. <ref type="figure" target="#fig_7">6a</ref>). Recent studies suggest that, in the HPC, encoding of a spatial context relies on neurons that are highly active during context exploration <ref type="bibr" target="#b16">17,</ref><ref type="bibr" target="#b30">31</ref> . Therefore, we examined whether the top 10% of neurons active in context B overlapped with neurons that were highly active in the home cage immediately beforehand (HC2) or during exploration of context A 7 days earlier (top 10%) (total number of neurons per mouse and condition in Supplementary Tables <ref type="table">1</ref> and <ref type="table">2</ref>).</p><p>Under control conditions (light off), the top 10% of neurons active in context B consisted of ~15% context A neurons, ~24% home-cage neurons, ~16% neurons active in both and ~45% neurons unique to context B. Inhibiting vmPFC-MEC projections markedly shifted this distribution, increasing the contribution of context A neurons (27%) while reducing home-cage neurons (18%) and context B unique neurons (38%) (Fig. <ref type="figure" target="#fig_7">6b-e</ref>). Interestingly, the distribution profile of active neurons observed in the inhibited group was very similar to the profile observed when these mice explored the same context 7 days apart (Fig. <ref type="figure" target="#fig_7">6b-e</ref>; other percentiles of activity in Supplementary Fig <ref type="figure">8</ref>; calculation of the probability of overlap for different combinations of percentiles of activity in Extended Data Fig. <ref type="figure" target="#fig_8">7</ref>). Lastly, the ratio of home-cage to context A neurons differed significantly between all conditions (Fig. <ref type="figure" target="#fig_7">6f</ref>).</p><p>We next asked whether activity of vmPFC-MEC projections could also increase the separation between memories that would otherwise be integrated. To this end, we performed a similar experiment but activated vmPFC-MEC terminals using a ChrimsonR-td virus <ref type="bibr" target="#b31">32</ref> while mice explored the same context twice 7 days apart (Fig. <ref type="figure" target="#fig_7">6g</ref>), a condition that normally promotes memory integration and a reduction in the activity of vmPFC-MEC projections (Fig. <ref type="figure" target="#fig_6">5e</ref>). Again, we used a counterbalanced design where all mice visited two different pairs of contexts with or without activation of vmPFC-MEC projections during exploration of the second context (Fig. <ref type="figure" target="#fig_7">6g</ref>). Remarkably we observed a significant reduction in the overlap of highly active neurons between the two sessions when these terminals were activated (from ~24% to ~12%) (Fig. <ref type="figure" target="#fig_7">6h-j</ref>), the opposite of the effect observed when these projections were inhibited during exploration of different contexts (Fig. <ref type="figure" target="#fig_7">6b-e</ref>). Similar to the result observed in the inhibition experiment, we also observed a reduction (from 19% to 8%) in the percentage of neurons that were highly active in the home cage before the second context exploration (HC2), suggesting that inhibition and activation of these projections do not exactly produce opposite effects on memory allocation. Interestingly, activating these projections also decreased ensemble overlap between different contexts explored 5 h apart (Extended Data Fig. <ref type="figure">8</ref>), indicating that these projections can overcome local hippocampal integration mechanisms <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> .</p><p>Lastly, we compared the percentage of highly active neurons from the first context that were also highly active in the second context across all groups encoding contexts 7 days apart (Fig. <ref type="figure" target="#fig_7">6k</ref>). Without optogenetic manipulation, overlap was higher when mice explored the same context (25%) than different contexts (15%). Activating vmPFC-MEC projections during repeated exposure to the same context reduced overlap to levels indistinguishable from those observed during exploration of different contexts (~15%), whereas inhibiting these projections during exploration of different contexts increased overlap to levels observed during repeated exposure (~25%). Together, these results suggest that memory allocation is not solely dependent on neuronal intrinsic excitability or activity before a learning event <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b29">30</ref> but is influenced by prior experiences and can be bidirectionally modulated by vmPFC-MEC projections that determine whether memories are integrated or maintained as distinct representations.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>vmPFC-MEC projections modulate the activity of inhibitory cells in the stratum lacunosum moleculare through an MEC-HPC circuit</head><p>To further elucidate how the vmPFC controls ensemble overlap and memory allocation in the HPC, we used an intersectional viral approach to investigate how inhibition of vmPFC-MEC-projecting neurons impacted the activity in MEC neurons and local inhibitory circuits in the dHPC. Mice were exposed to context A and, 7 days later, exposed to context B, while vmPFC-MEC projecting neurons were chemogenetically inhibited in one group. We then performed immunohistochemistry to quantify c-Fos expression in the MEC and in different populations of dHPC inhibitory cells (Fig. <ref type="figure" target="#fig_8">7a</ref>). We observed a striking reduction in the number of c-Fos-positive cells in the MEC when vmPFC-MEC-projecting neurons were inhibited during exploration of context B (Fig. <ref type="figure" target="#fig_8">7b</ref>,<ref type="figure">c</ref>). Moreover, we observed a significant reduction in the number of double-positive GAD67/c-Fos cells in the stratum lacunosum moleculare (SLM) but not in the stratum oriens or stratum radiatum in the inhibited group (Fig. <ref type="figure" target="#fig_8">7d</ref>,<ref type="figure">e</ref>). There was no difference in the total number of GAD67-positive or c-Fos-positive cells between groups (Supplementary Fig. <ref type="figure">9a</ref>,<ref type="figure">b</ref>). To identify which inhibitory neuronal subtype(s) might be affected, we quantified c-Fos expression in somatostatin (SOM)-positive, parvalbumin (PV)-positive and vasoactive intestinal peptide (VIP)-positive inhibitory neurons across the dCA1. We did not detect significant differences between groups in any of these classes (Supplementary Fig. <ref type="figure">9c</ref>). Interestingly, in control mice, c-Fos expression in the MEC positively correlated with the number of c-Fos/GAD67-positive cells in the SLM, suggesting that MEC activity may regulate local dCA1 disinhibition and memory integration (Fig. <ref type="figure" target="#fig_8">7f</ref>).</p><p>To test this possibility, we directly inhibited MEC-HPC-projecting neurons using a similar intersectional chemogenetic approach during exploration of context B, 7 days after context A, and quantified GAD67/c-Fos-positive cells in the SLM. We observed a significant decrease in double-positive cells in the inhibited group compared to controls (Fig. <ref type="figure" target="#fig_8">7g</ref>,<ref type="figure">h</ref>). We next tested whether inhibition of these projections also influenced behavioral linking at 7 days. Using a behavioral paradigm similar to Fig. <ref type="figure" target="#fig_6">5a</ref>, we chemogenetically inhibited MEC-HPC-projecting neurons during exploration of the second context. This manipulation impaired memory acquisition for context B and, therefore, precluded us from testing the impact of this manipulation on memory integration (Extended Data Fig. <ref type="figure">9</ref>).</p><p>The observation that inhibitory neurons in the SLM are directly affected by inhibition of the vmPFC-MEC-projecting neurons suggests that this manipulation may affect local network computations and the flow of information to CA1 pyramidal cells. In particular, NGF inhibitory neurons in the SLM have been proposed to modulate the relative balance of encoding and retrieval processes by gating entorhinal cortex and CA3 inputs into CA1 (refs. 33,34), which could be relevant for the integration effect described here. Thus, we investigated whether NGF neurons were affected by vmPFC-MEC inhibition. To this end, we chemogentically inhibited vmPFC-MEC-projecting neurons and performed RNAscope to detect c-Fos and neuron-derived neurotrophic factor (NDNF) mRNA in the SLM, as NDNF has been identified as a marker of hippocampal NGF neurons <ref type="bibr" target="#b32">[33]</ref><ref type="bibr" target="#b33">[34]</ref><ref type="bibr" target="#b34">[35]</ref> . Mice were exposed to context A and, 7 days later, to context B, while vmPFC-MEC-projecting neurons were inhibited in one group (Fig. <ref type="figure" target="#fig_8">7i</ref>). We observed a significant reduction in NDNF/c-Fos double-positive cells in the inhibited group compared to controls (Fig. <ref type="figure" target="#fig_8">7j</ref>).</p><p>We then asked whether the activity of NGF neurons was naturally modulated during memory integration. Mice were exposed to the same (integration) or different (separation) contexts 7 days apart and killed after the final exposure. RNAscope analysis revealed significantly fewer NDNF/c-Fos double-positive cells when mice explored the same context compared to different contexts (Fig. <ref type="figure" target="#fig_8">7k-m</ref>), suggesting that these neurons are more active when memories need to be separated.</p><p>Lastly, to test a causal role for NGF neurons in memory integration, we chemogenetically inhibited NDNF-positive cells in the SLM of NDNF-Cre mice while recording calcium activity in dCA1 pyramidal neurons. As before, mice explored two different contexts 7 days apart and clozapine N-oxide (CNO) was administered during the second context (Fig. <ref type="figure" target="#fig_8">7n</ref>). Inhibition of NDNF neurons increased ensemble overlap (Fig. <ref type="figure" target="#fig_8">7o</ref>) and elevated calcium event rates (Fig. <ref type="figure" target="#fig_8">7p</ref>), mirroring the results obtained following inhibition of vmPFC or vmPFC-MEC projections. Interestingly, this manipulation also slightly increased the total number of neurons recorded (Fig. <ref type="figure" target="#fig_8">7q</ref>,<ref type="figure">r</ref>).</p><p>To further define the vmPFC-MEC-HPC circuit involved in memory integration, we selectively targeted MEC neurons receiving vmPFC input by using an intersectional viral approach that included the injection of an anterograde transsynaptic virus in the vmPFC <ref type="bibr" target="#b35">36</ref> and expression of mCherry or an excitatory rhodopsin (ChrimsonR) in the MEC. Moreover, we injected a retrograde GFP virus in the dCA1 to identify MEC-dCA1-projecting neurons. Neurons in the MEC that receive direct input from the vmPFC were primarily detected in layers V (48%), II (25%) and III (23%). Approximately 6% of these neurons were Calbindin positive, 22% were Reelin positive and none were GAD67 positive. Notably, we observed mCherry-labeled projections in both the SLM and the molecular layer of the DG, suggesting that these neurons can directly direct influence dHPC processing (Extended Data Fig. <ref type="figure" target="#fig_11">10</ref>). To test this hypothesis, mice were exposed to a novel context, while MEC neurons were optogenetically stimulated in one of the groups. Then, 90 min later, mice were killed and we quantified the number of c-Fos-positive neurons in the SLM, where the majority of NDNF cells are located. We observed a significant increase in the number of these neurons in the SLM in the stimulated group compared to the control group (Extended Data Fig. <ref type="figure" target="#fig_11">10</ref>).</p><p>Together, these results indicate that NGF neuron activity is modulated by prior contextual experience, regulates ensemble overlap in dCA1 and is controlled by a vmPFC-MEC-HPC circuit, suggesting that they may be an integral part of memory organization processes controlled by the vmPFC.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Prior memories have long been known to influence novel encoding and change how memories are organized <ref type="bibr" target="#b0">1,</ref><ref type="bibr" target="#b3">4</ref> . However, the biological mechanisms underlying these processes remain poorly understood. Here, we demonstrate that the vmPFC, a brain region involved in long-term memory storage <ref type="bibr" target="#b7">8</ref> and formation of memory schemas <ref type="bibr" target="#b36">37,</ref><ref type="bibr" target="#b37">38</ref> , is recruited over time to modulate dCA1 ensemble overlap (through the MEC) and this determines how distant memories are integrated.</p><p>Hippocampal memories rely on prefrontal areas over time <ref type="bibr" target="#b7">8</ref> and interactions between these brain regions during learning are thought to be important for memory integration and organization 2-4,9-12 . Our results demonstrate that the vmPFC is involved in controlling the integration of context memories in the HPC through modulation of memory allocation mechanisms <ref type="bibr" target="#b25">26</ref> . Activity of vmPFC neurons was highly modulated by the temporal distance and spatial context similarities Article <ref type="url" target="https://doi.org/10.1038/s41593-026-02231-1">https://doi.org/10.1038/s41593-026-02231-1</ref> between episodes, two factors that often determine memory integration. On average, the vmPFC appears to be more active during memory separation (7 days apart, different contexts) and less active during memory integration (5 h or 7 days, same context), suggesting a permissive role of this brain region during memory integration. Accordingly, chemogenetic inhibition of vmPFC activity, when mice encoded two different memories 7 days apart, led to the linking of both contexts and an increase in the number of overlapping neurons in the dCA1 encoding each context (observed with calcium imaging and c-Fos labeling). Interestingly, this increase in overlap was not observed between neurons active during contextual encoding and an event in the home cage or when mice encoded two different HPC-dependent tasks 7 days apart. These results suggest that the vmPFC is only necessary to control the integration of two memories when they share sufficient similarities.</p><p>Our results suggest that memories are preferentially integrated in the dCA1, while keeping some degree of segregation in the DG and CA3, perhaps to allow for the organization of memories according to their similarities while preserving the details of each episode, as previously proposed by computational models <ref type="bibr" target="#b38">39</ref> . We should note that, when using TRAP2×Ai14 mice, we observed levels of overlap that were higher than expected by chance in the control group, which might have resulted from the low number of trapped cells in all groups. Indeed, when using a viral strategy to label neurons in TRAP2 mice, we observed overlapping levels that were consistent with the previous literature <ref type="bibr" target="#b39">40</ref> and still observed the same increase in overlapping neurons upon vmPFC inhibition, suggesting that the high levels observed in the double-transgenic mice did not affect the overall interpretation of the data. We further demonstrated that the vmPFC is naturally involved in controlling the integration of memories acquired 7 days apart but not memories acquired 5 h apart. This may indicate that a mature memory trace must develop in the PFC through systems consolidation <ref type="bibr" target="#b40">41,</ref><ref type="bibr" target="#b41">42</ref> for the PFC to selectively control memory integration in the HPC.</p><p>We uncovered the existence of a direct pathway from the vmPFC to the MEC that is able to selectively control memory organization in the HPC without affecting normal encoding processes. We should note that, because of the high variability of the behavioral data and lack of histological quantification of viral expression for every mouse in Fig. <ref type="figure" target="#fig_6">5b</ref>, we cannot completely rule out the possibility of some contribution of vmPFC-LEC-projecting and vmPFC-HPC-projecting neurons in controlling memory integration at 7 days. However, we provide multiple lines of convergent evidence indicating that vmPFC-MEC projections are crucial to control memory integration. Specifically, we showed that activity of vmPFC-MEC projections is modulated by context familiarity at distant time points and inhibiting these projections (1) decreased activity (that is, c-Fos expression) in the MEC; (2) decreased the activity of putative NGF cells in the SLM; (3) increased ensemble overlap in the dCA1; and (4) led to memory integration at a time when this is not normally observed (that is, 7 days). In addition, activating vmPFC-MEC projections led to a decrease in ensemble overlap when memories are naturally integrated, suggesting that these projections can bidirectionally modulate memory integration in the HPC.</p><p>The vmPFC-MEC projections identified here appear to be mainly excitatory and target neurons in layers V, III and II of the MEC. In turn, these neurons directly project to the SLM (temporoammonic pathway) and DG molecular layer (trisynaptic pathway) of the HPC (Extended Data Fig. <ref type="figure" target="#fig_11">10</ref>), pathways that are thought to be involved in memory encoding and retrieval, respectively <ref type="bibr" target="#b42">43</ref> . Thus, the vmPFC is ideally positioned to control these processes through the MEC. In line with this possibility, the population of putative NGF cells studied here has also been shown to influence encoding and retrieval processes by modulating the activity of these pathways <ref type="bibr" target="#b32">33,</ref><ref type="bibr" target="#b43">44</ref> . We demonstrated that these neurons can be directly modulated by vmPFC-MEC projections, MEC-HPC projections and are crucial to prevent inappropriate integration of different contexts encoded 7 days apart.</p><p>Lastly, our results suggest the existence of a previously unknown mechanism by which memory allocation is controlled. Previous studies indicated that memory allocation is dependent on the excitability or activity of neurons in a circuit, such that neurons with higher excitability or activity go on to encode a given memory <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b29">30</ref> . However, examples when neuronal excitability or activity might not be sufficient to control memory allocation were shown previously <ref type="bibr" target="#b44">45,</ref><ref type="bibr" target="#b45">46</ref> . Even though we did not directly measure intrinsic neuronal excitability in this manuscript, we demonstrated that vmPFC-MEC inhibition not only led to the reactivation of ensembles from prior memories but also resulted in the inhibition of neurons that were highly active before the learning event and otherwise would had been recruited to encode it <ref type="bibr" target="#b29">30</ref> . Moreover, we observed that the percentage of highly active neurons that were naturally allocated to encode the second episode were dependent on whether mice had explored the same or a different context 7 days before. Together, these results reveal the existence of a novel memory allocation mechanism mediated by vmPFC-MEC-HPC interactions, which goes beyond the activity of individual neurons immediately before learning and is dependent on the content of prior memories.</p><p>Overall, the results reported here are consistent with the view that the PFC monitors and controls proper reactivation of memories in the HPC <ref type="bibr" target="#b46">47</ref> . We provide evidence for a specific neuronal circuit that mediates this process and demonstrate that this circuit can control memory organization. These findings shed light on normal processes of memory organization and may also help to explain memory organization deficits associated with aging <ref type="bibr" target="#b47">48</ref> and several psychiatric disorders <ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6</ref> where PFC-HPC communication is known to be compromised <ref type="bibr" target="#b48">[49]</ref><ref type="bibr" target="#b49">[50]</ref><ref type="bibr" target="#b50">[51]</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Online content</head><p>Any methods, additional references, Nature Portfolio reporting summaries, source data, extended data, supplementary information, acknowledgements, peer review information; details of author contributions and competing interests; and statements of data and code availability are available at <ref type="url" target="https://doi.org/10.1038/s41593-026-02231-1">https://doi.org/10.1038/s41593-026-02231-1</ref>. All mice used in this study were group-housed with free access to food and water and maintained on a 12-h light-dark cycle. The temperature set point was 72 °F with humidity between 30% and 70%. Mice were single-housed for 1 week before behavioral experiments except following a surgical procedure, in which case they were single-housed for 2 weeks before the beginning of a behavioral experiment. Littermates were assigned to different experimental groups to prevent confounding effects of cage. All experiments were performed during the light phase of the cycle. All studies were approved by the Chancellor's Animal Research Committee at UCLA.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Subjects</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Memory linking task</head><p>All mice were handled and habituated to transportation and the behavioral room before initiating a behavioral experiment. Single-housed mice were first handled for three consecutive days in their colony room. Mice were handled by allowing them to freely rest or explore on the palm of the experimenter for 1 min on the first day, 1.5 min on the second day and 2 min on the third day. Then, mice were transported to the behavioral room every day for the next five consecutive days. Four cages (one mouse per cage) were transported at a time on a wheeled cart and covered with a black plastic bag to prevent mice from seeing their surroundings. Once inside the behavioral room, each mouse was handled for 2 min. All handling and habituation were performed at the same time of day (between 10 a.m. and 12 p.m.) and gloves were changed between each mouse.</p><p>Then, 1 day following the end of the habituation sessions, mice underwent a context linking experiment <ref type="bibr" target="#b15">[16]</ref><ref type="bibr" target="#b16">[17]</ref><ref type="bibr" target="#b17">[18]</ref> . Mice were first exposed to context A for 10 min and, 5 h or 7 days later, were exposed to context B for 10 min, as detailed below. Then, 2 days later, mice were reexposed to context B, received a 2-s foot shock (0.75 mA) 10 s upon entering the context and remained in the context for an additional 30 s. During the next three consecutive days, mice were exposed to context A, a novel context C or context B and their freezing levels were recorded using an automated scoring system (Med Associates).</p><p>Each context consisted of a small chamber with particular visual, tactile and odor cues (Med Associates contextual fear condition system). Context 1 consisted of a smooth white plastic floor, a white plastic insert with round walls and a black insert ceiling and was cleaned with a 5% solution of Simple Green all-purpose cleaner. Context 2 consisted of a smooth white plastic floor topped with a roughed transparent floor, black triangle enclosure and one black-white checkered wall and was cleaned with a 5% solution of Windex glass cleaner. Context 3 consisted of horizontal metal rods (shocker) and a square enclosure with metal walls and was cleaned with 70% ethanol. All contexts were illuminated with white visible light. Contexts 1 and 2 were used for context A described in our experiments and were counterbalanced to be either the 'linked context' or a novel context. Context 3 was used as context B where mice received a mild foot shock.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Miniscope recordings</head><p>All mice were handled and habituated to the behavioral room and the weight of the miniscope before starting a recording session. Then, 3 days after implantation of the baseplate, as described below, mice were handled in the colony room for 2 mins per day for five consecutive days. Then, 2 days later, mice were transported to the behavioral room as described above and handled for 2 min per day for five consecutive days. During the last 3 days of habituation, a V4 UCLA miniscope was attached to the baseplate and mice were allowed to freely move in their home cage for 2 min. On the last day of habituation, a 5-min recoding was performed in the home cage. Then, 2 days later, mice were allowed to explore context A for 10 min and, 7 days or 5 h later, explored context A, B or C while calcium activity was recorded in all sessions. In experiments where vmPFC was chemogenetically inhibited, as described below, CNO (5 mg kg -1 ) was injected 30 min before exposure to context B or C.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Three-chamber social test</head><p>Mice with hSyn-hM4Di-mCherry, CamKII-hM4Di-mCherry or hSyn-Cherry in the vmPFC were tested on a classic three-chamber spontaneous social preference assay <ref type="bibr" target="#b51">52</ref> . All mice were injected with CNO (5 mg kg -1 ) 30 min before being introduced into the three-chamber apparatus. Mice were first introduced in the central chamber and allowed to explore it for 5 min without access to the adjacent chambers. After this, mice gained access to the adjacent chambers and were allowed to explore the entire apparatus for 10 min. One of the outer chambers contained a conspecific inside a wire cup. The opposite outer chamber contained an object inside a wire cup. The object and conspecific chambers were counterbalanced across mice. Mouse behavior was recorded and the time spent on each chamber was manually scored during the 10-min exploration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Social transmission of food preference</head><p>Observer mice were tested for their relative preference for two new odor-laced foods after interacting with a demonstrator mouse. First, all mice were habituated to eating ground food in a bowl for 1 week in their home cage and were habituated to daily transport to the behavioral room. Demonstrator mice were then food deprived for 24 h and subsequently fed cinnamon-laced food (2% w/w) for 1 h. These mice were then introduced to the home cage of observer mice inside a wire cup and allowed to interact for 10 min. Observer mice were then food deprived for 24 h. The following day, observer mice were given a choice between cinnamon-laced food (2% w/w) or cocoa-laced food (1% w/w) in their home cage for 1 h. Total food consumption was determined by weighing each bowl before and after the trial. Innate preference for these two flavors was tested in naive mice.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Chemogenetics</head><p>Mice were injected with CNO in saline (5 mg kg -1 ; Tocris, 4936) 30 min before being introduced to a context.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Optogenetics</head><p>Following recovery from surgery, mice were handled and habituated as described above but an optic fiber cable was connected to the optic fiber during habituation. On the first day of recordings, calcium activity was first recorded for 5 min while mice were in their home cage. Immediately after, mice were exposed to a novel context (A) for 10 min and calcium activity was recorded. Then, 7 days later, calcium activity was again recorded in the home cage for 5 min followed by optogenetic stimulation of vmPFC-MEC terminals.</p><p>Optogenetic inhibition was achieved by delivering 535-nm laser light (500 ms, 0.5 Hz, 10-15 mA) for 2 min to half the mice while in their home cage. Immediately following light stimulation, mice were introduced to a novel context (B) and activity was recorded for 5 min. Recording was then stopped and laser light was again delivered for 1 min using the same pulse parameters. Activity was recorded for an additional 5 min before mice were returned to their home cage. Then, 10 days later, the procedure described above was repeated with new contexts (C and D) and light was delivered to the other half of mice. Optogenetic activation was achieved by by delivering 653-nm laser light (10 ms, 20 Hz, 10-15 mA) for 10 min to half of the mice while they explored context A, 7 days after having visited the same context. Calcium activity in the dCA1 was recorded as described above. Then, 10 days later the procedure described above was repeated with a new context (B) and light was delivered to the other half of mice. This procedure was similar for the 5-h experiment but all mice visited two different pairs of contexts with light on or off.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stereotaxic surgery</head><p>Anesthesia was induced with 5% isoflurane in oxygen in an anesthesia chamber before mice were placed on a stereotaxic alignment system (Kopf Model 1900). Anesthesia was maintained using 1.5% isoflurane in oxygen. Petrolatum eye ointment was applied in both eyes (Puralube vet ointment) to prevent them from drying. Body temperature was maintained using a heating pad. Aseptic techniques were used throughout the entire surgery. Carprofen (5 mg kg -1 ) and dexamethasone (0.2 mg kg -1 ) were subcutaneously injected at the end of each surgery and for two (virus surgery) or seven (miniscope surgery) additional days. Following surgery, mice were allowed to recover over a heating pad in their home cage. Amoxicillin was provided in water for 2 weeks following the surgery.</p><p>For intracranial injection of viral vectors, a midline incision was made in the scalp and a small craniotomy was performed over the desired brain region using an air-driven dental drill (Henry Schein). A glass pipette was used in a nanoliter injector (World Precision Instruments) with a Micro4 Controller (World Precision Instruments) to inject viral vectors. All coordinates for injections were relative to Bregma unless otherwise specified. For vmPFC viral injections, +1.8 mm anterior-posterior (AP), ±0.35 mm medial-lateral (ML) and -2.1 mm dorsal-ventral (DV). For dHPC, -2.1 mm AP, ±2 mm ML and -1.65 DV. For MEC, -4.85 mm AP, ±3.4 mm ML and -3.5 mm DV. For LEC, -3.65 mm AP, ±4 mm ML and -4.25 mm DV. Viral vectors were injected at a rate of 50 nl min -1 . After injection, the scalp was closed using 9-mm wound clips (Clay Adams) that were removed after 8 days.</p><p>For in vivo imaging of calcium activity, a GRIN lens was implanted over the target region 30 min following viral injection. To this end, the skull was scorched and a 1.2-mm-diameter screw was implanted over the posterior parietal cortex on the opposite side of the lens to improve adherence of dental cement. A circular craniotomy (diameter: 1 mm) was then carefully performed over the target region. Part of the neocortex was carefully aspirated using a blunt hypodermic needle (27 G)  while artificial cerebrospinal fluid was applied to prevent drying. Once bleeding stopped, a 1-mm GRIN lens was slowly lowered to the target position. For vmPFC, the lens was implanted at +1.8 mm AP, -0.5 mm ML and -1.9 mm DV. For dHPC, the lens was implanted at -2.1 mm AP, -2 mm MLand -1.35 mm DV (from the top of the craniotomy). The GRIN lens was secured to the skull using cyanoacrylate glue and dental cement (Ortho-Jet, LANG). Kwik-Sil (World Precision Instruments) was used to cover the GRIN lens. Then, 2 weeks later, a baseplate was cemented over the GRIN lens using the V4 miniscope to determine the position that ensured the best focal plane.</p><p>For experiments involving in vivo calcium imaging and optogenetics, surgeries were performed in two phases. First, all viruses were injected as described above. Then, 1 week later, both the GRIN lens and the optic fiber were implanted on their respective target areas. The optic fiber was implanted over the MEC at an angle to ensure sufficient space between the miniscope and optic fiber (-4.85 mm AP ±3.4 mm ML and -3 mm DV; 16° angle on AP axis towards posterior).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Viral vectors</head><p>The viral vectors described below were injected using the coordinates and methodology described above.</p><p>For vmPFC, the vectors consisted of 200 nl of pAAV-hSyn-mCherry (Addgene, 114472-AAV5), 200 nl of pAAV-hSyn-hM4D(Gi)-mCherry (Addgene, 50475-AAV5), 400 nl of pAAV.Syn.GCaMP6f.WPRE.SV40 (Addgene, 100837-AAV1), 400 nl of pAAV.CAG.Flex.GCaMP6f. WPRE.SV40 (Addgene, 100835-AAV1), 250 nl of pAAV-hSyn-DIO-hM4D(Gi)-mCherry (Addgene, 44362-AAV8), 250 nl of AAV8-hSyn-DIO-mCherry (Addgene, 50459-AAV8), 200 nl of pAAV-CaMKIIa-hM4D(Gi)-mCherry (Addgene, 50477-AAV5), 200 nl of pOTTC1484-pAAV SYN1 HA-hM4D(Gi) (Addgene, 121538-AAV5), 200 nl of pAAV-hSy n1-SIO-eOPN3-mScarlet-WPRE (Addgene, 125713-AAV5), 250 nl of pENN.AAV.hSyn.Cre.WPRE.hGH (Addgene, 105553-AAV1) and 250 nl of pAAV-Syn-ChrimsonR-tdT (Addgene, 59171-AAV5).</p><p>For dHPC, the vectors consisted of 400 nl of pAAV.Syn.GCaMP6f. WPRE.SV40 (Addgene, 100837-AAV1), 300 nl of pAAV-EF1a-Cre (Addgene, 55636-AAVrg) and 300 nl of AAV8-hSyn-DIO-mCherry (Addgene, 50459-AAV8).</p><p>For MEC, the vectors consisted of 350 nl of pAAV-EF1a-Cre (Addgene, 55636-AAVrg), 400 nl of pAAV-hSyn-DIO-hM4D(Gi)-mCherry (Addgene, 44362-AAV8), 400 nl of AAV8-hSyn-DIO-mCherry (Addgene, 50459-AAV8) and 400 nl of` pAAV-Syn-FLEX-rc[ChrimsonR-tdTomato] (Addgene, 62723-AAV5).</p><p>For LEC, the vector consisted of 350 nl of pAAV-EF1a-Cre (Addgene, 55636-AAVrg).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Immunohistochemistry</head><p>First, 90 min after behavior, mice were transcardially perfused with PBS followed by 4% paraformaldehyde (PFA) in 0.1 M phosphate buffer. Brains were collected, incubated overnight in 4% PFA and then transferred to PBS for storage at 4 °C. Brains were sliced at 50 µm using a vibratome (Leica VT100S) or incubated in a 30% sucrose solution to be sliced at 50 µm using a cryostat (Leica CM1850).</p><p>Free-floating brain slices were incubated with a blocking solution containing 0.3% Triton X-100 in PBS and 10% normal goat serum (Vector Laboratories, S-1000) at room temperature for 1 h to minimize nonspecific antibody binding in the subsequent steps. Primary and secondary antibodies were diluted in the same blocking solution. Free-floating sections were incubated with the primary antibody overnight at 4 °C with constant shaking, repeatedly washed in PBS and then incubated with the secondary antibody for 2 h at room temperature with constant shaking. Slices where then incubated with DAPI (Invitrogen; 1:1,000) for 20 min and repeatedly washed in PBS before being mounted on glass slides (VWR Superfrost Plus) using DAPI Fluoromount-G mounting media (Southern Biotech).</p><p>Primary antibodies were as follows: rabbit anti-c-Fos (Cell Signaling, 9F6, 2250; 1:700), chicken anti-RFP (Synaptic Systems, 409006; 1:700), mouse anti-GAD67, clone 1G10.2. (EMD Millipore, MAB5406; 1:1,000), rabbit anti-cholera toxin B antibody (Abcam, ab34992; 1:1,000), mouse anti-PV (Sigma-Aldrich, P3088; 1:1,000), guinea pig anti-VIP (Synaptic Systems, 443005; 1:100), rat anti-SOM (EMD Millipore, MAB354; 1:100), guinea pig anti-Calbindin D28k (Synaptic Systems, 214004; 1:700) and goat anti-Reelin polyclonal antibody (Invitrogen, PA5-47537; 1:1,000).</p><p>Secondary antibodies were as follows: goat anti-rabbit Alexa Fluor 647 (Invitrogen, A-21244; 1:1,000), goat anti-rabbit Alexa Fluor 488 (Invitrogen, A-11008; 1:1,000), goat anti-chicken Alexa Fluor 594 (Invitrogen, A-11042; 1:1,000), goat anti-mouse Alexa Fluor 488 (Invitrogen, A-11001; 1:1,000), goat anti-guinea pig Alexa Fluor 568 (Invitrogen, A-11075; 1:1,000), goat anti-rat Alexa Fluor 594 (Invitrogen, A-11007; 1:1,000) and donkey anti-goat Alexa Fluor 647 (Invitrogen, A-21447; 1:1,000).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>RNAscope</head><p>Brains were collected 60 min after behavior and fast-frozen in optimal cutting temperature compound by dry ice without PFA fixation. Frozen brains were sliced at 15 µm using a Leica Cryostat. In situ hybridization was performed using the RNAscope fluorescent multiplex reagent (ACD, 323120) according to the instructions from the manufacturer.</p><p>Probe-Mm-Ndnf (ACD, 447471) and Probe-Mm-Fos (316921) were used for mRNA labeling.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Confocal microscopy</head><p>Images were acquired using a Nikon A1 laser scanning confocal microscope and analysis was performed using NIS-Elements AR Analysis software (Nikon; version 4.40.00).</p><p>Slices from TRAP2×Ai14 mice (Fig. <ref type="figure" target="#fig_12">2e</ref>) were imaged at ×10 magnification and 6-8 slices per mouse were used to automatically determine the number of tdTomato-positive cells in the vmPFC.</p><p>Slices from TRAP2×Ai14 mice (Fig. <ref type="figure" target="#fig_3">3h</ref>) were imaged using at ×20 magnification with a z step of 2 µm for a total of 27 steps per slice. A maximum z projection was generated for each field of view and a total of four slices per mouse were used to determine the number of DAPI-positive, c-Fos-positive and RFP-positive cells in the HPC. In this case, DAPI-positive cells were automatically counted but c-Fos-positive, RFP-positive and double-positive cells were obtained by averaging the manual counts of 2-3 experimenters blind to the experimental conditions. Chance levels were calculated as (c-Fos/DAPI) × (TRAP/DAPI).</p><p>Slices from WT mice (Fig. <ref type="figure" target="#fig_8">7b</ref>) were imaged at ×20 magnification with a z step of 2 µm for a total of 27 steps per slice. A total of four slices per mouse was used to determine the number of c-Fos-positive, PV-positive, SOM-positive, VIP-positive and GAD67-positive cells in the dCA1. Counts were obtained by averaging the manual counts of 2-3 experimenters blind to the experimental conditions. DAPI was automatically counted. MEC DAPI and c-Fos were also automatically counted.</p><p>For RNAscope (Fig. <ref type="figure" target="#fig_8">7f</ref>), brain slices were imaged at ×20 magnification and 2-3 slices per mouse were used to manually count NDNF-positive and C-Fos-positive cells in the SLM. Final counts were obtained by averaging the scores of three experimenters blind to the experimental conditions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Miniscope analysis</head><p>One-photon calcium imagining was performed using the UCLA V4 miniscope (<ref type="url" target="https://github.com/Aharoni-Lab/Miniscope-v4">https://github.com/Aharoni-Lab/Miniscope-v4</ref>) <ref type="bibr" target="#b16">17</ref> . Specifically, during recordings, digital imaging data were sent from the complementary metal-oxide-semiconductor (CMOS) imaging sensor (Aptina, MT9V032) to custom data acquisition electronics and a USB host controller (Cypress, CYUSB3013) over a lightweight, highly flexible coaxial cable. Images were acquired at 30 frames per second, using a display resolution of 600 × 600 pixels (1 pixel = 1-2 µm) and saved into uncompressed mp4v files. The analysis pipeline was written in MATLAB R2020b using the ConcatMiniscope pipeline <ref type="bibr" target="#b52">53</ref> . The algorithm first runs the NoRMCorre algorithm for motion correction (rigid registration) of individual sessions from a single animal <ref type="bibr" target="#b53">54</ref> , followed by the alignment and normalization of brightness across sessions and concatenation into a single long video. Alignment was performed aligned using a semiautomatic alignment tool based on the 'imregtform' function (MATLAB R2020b, image-processing toolbox) followed by manual checking of landmarks (usually blood vessels). Individual neurons were identified and extracted using the CNMF-E algorithm <ref type="bibr" target="#b54">55</ref> . During motion correction, videos were 2× spatially downsampled using the default built-in NoRMCorre protocol. During CNMF-E initialization, videos were further 2× spatially downsampled and 5× temporally downsampled. The quality of neuron extraction was then verified using a MATLAB R2020b custom-made neuron deletion GUI. We excluded the detected putative neurons exhibiting ROI morphology or calcium trace abnormalities or incoherencies between the calcium trace peaks and the expected correspondent fluorescence increases in the video.</p><p>For quantification of neuronal activity across sessions, after the detection of individual neurons, CNMF-E projects their raw activity as a relative brightness of each ROI and compiles them into the variable neuron.C_raw. To quantify the activity of the same neuron across multiple sessions, we first separated the neuron.C_raw from each session and deconvolved the calcium signal form each neuron using an empirical method based on multiple one-dimensional convolutions of the raw signal with gaussian kernels. According to the assumption that true calcium transients are represented by steep increases in fluorescence followed by slow exponential decay, we devised a fast method to separate steep increases in brightness that are related to actual calcium transients from the background noise using a nonparametric analysis. Briefly, we convolved the raw data separately with two Gaussian kernels with s.d. of 50 and 100 ms. Then, for each convolution, we performed a 3× decimation (each data point comprised ~100 ms) and calculated the first derivative of the data. The distribution of first derivatives represents the distribution of steepness of calcium increases within 100-ms time windows, well within the timeframe of the calcium indicator. For each convolution with each of the two kernels, we calculated a threshold as the third quartile plus 1.5× the interquartile range (~3 s.d. above the mean in a normal distribution). We only considered actual calcium transients the data points with steepness that were higher than both thresholds, which were deemed as 1, while the remaining data points were deemed as 0. As an additional quality-control step, putative noisy neurons were automatically detected and then manually removed. Neurons were deemed noisy and sorted out for further inspection if their peak-to-noise ratio was lower than 20 or if the distribution of the noise showed a difference between the first and third quartiles higher than 200%. The number of calcium events (putative firing rates) per second for each neuron was calculated as the number of 1 values per time interval and their average on each session was determined by the total number of 1 values divided by the number of data points. The top 10% of active cells (Fig. <ref type="figure" target="#fig_7">6</ref>) were identified by sorting the average number of calcium events per second on a given session from highest to lowest.</p><p>For overlap quantification, for the determination of the percentage of overlapping ensembles between two sessions, the 10-min recordings of each session were individually analyzed, as described above (without concatenation). Recordings from both sessions in the same mouse were first aligned using the spatial footprints (neuron.A, output from CNMF-E) of each one of the detected cells for individual sessions. The centroid distance and spatial correlation were calculated for all cell pairs. Cell pairs from different sessions were considered to match if their spatial correlation was at least 0.8 and their centroid distance was 5 pixels or less. Overlapping percentages between two sessions were calculated as the number of matched cells over the average of the total number of detected cells in each one of the two sessions. Overlapping index = matched cells from session 1 and session 2 (number of overlapping cells)/((number of session 1 cells + number of session 2 cells)/2).</p><p>The probability in Extended Data Fig. <ref type="figure" target="#fig_8">7a-c</ref> was calculated by determining the probability of a subset of neurons from one session (for example, top 10% of Ctx A) to be present in the subset of neurons from a given percentile of activity in Ctx B (for example, top 20%) <ref type="bibr" target="#b16">17</ref> . This was defined as P A10,B20 = N A10,B20 /U, where N A10,B20 is the real number of neurons present on both percentiles and U is the universe of all cells detected in the concatenated video. The probability values were normalized by chance defined as P A10 × P B20 (0.1 × 0.2).</p><p>For statistical analyses of overlap significance in top 10% active neurons (Extended Data Fig. <ref type="figure" target="#fig_8">7d</ref>), to evaluate whether the observed overlap of high-firing neurons between sessions exceeded chance levels, we performed a one-sided permutation test. For each subject, the top 10% most active neurons in Ctx A, HC1 and Ctx B were identified on the basis of descending firing rates. The real overlap between Ctx A and Ctx B or HC1 and Ctx B was computed as the proportion of top 10% neurons shared across the two sessions, excluding neurons present in the three sessions (that is, CtxA∩HC1∩CtxB). To establish a null distribution, we generated 1,000 shuffled datasets per subject by randomly permuting neuron identities in Ctx B while keeping the firing rate ranks in Ctx A and HC1 fixed. For each shuffle, we recalculated the overlap proportion. The P value was computed as the proportion of shuffled overlaps that were greater than or equal to the real (observed) overlap, reflecting the probability of obtaining such overlap by chance under the null hypothesis of no structured reactivation across sessions. Group-level P values were derived from aggregating real and shuffled overlap distributions across subjects.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Whole-brain clearing</head><p>Brains were cleared according to the Adipo-clear protocol <ref type="bibr" target="#b55">56</ref> , itself an adaption of the iDISCO protocol <ref type="bibr" target="#b56">57</ref> . Animals were transcardially perfused as described above. Brains were then left overnight in 4% PFA at 4 °C. Hemisections of samples were taken by sagitally cutting the sample 2 mm to the right of the midline before being treated and immunostained <ref type="bibr" target="#b20">21</ref> . Briefly, samples were dehydrated in a series of methanol washes before being washed in a dichloromethane solution. Samples were then bleached, rehydrated and incubated with primary antibody (rabbit anti-c-Fos; Synaptic Systems, 226008) at 1:500 for 11 days on a nutating orbital shaker at 37 °C. Following 2 days of washes, samples were then incubated with anti-rabbit Alexa Fluor 647 at 1:2,000 for 8 days at 37 °C. Samples were then washed for 3 days, dehydrated, washed in dichloromethane and finally cleared in dibenzyl ether.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Whole-brain imaging</head><p>Brains were imaged using a light-sheet microscope (Ultramicroscope II, LaVision Biotec) that contained a ×2 (numerical aperture: 0.5) objective lens (MVPLAPO 2x), a dipping cap with a 6-mm working distance and a scientific CMOS camera (Andor Neo). Inspector Microscope v285 controller software was used to acquire images. All images were acquired at ×0.8 optical zoom. Samples were imaged with a step-size of 3 µm with a contrast adaptive algorithm for the 640-nm signal channel (set at 20 acquisitions per plane). The 488-nm channel was acquired without horizontal scanning.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Whole-brain analysis</head><p>For model training, Light-sheet images of fluorescently labeled cell bodies were used to train a new model for c-Fos-positive detection, as described and implemented in the TrailMap pipeline <ref type="bibr" target="#b57">58</ref> . Initial model weights were derived from a model previously trained on c-Fos-positive cells and further refined for this dataset. Three sessions of training with 20 steps per epoch and 100 epochs per session were performed. Each session included 8-12 hand-labeled image cubes (120 × 120 × 120 pixels). Training cubes were selected from different subjects across a variety of brain regions. Model performance was tested on new training cubes and compared to expert scoring.</p><p>For whole-brain c-Fos-positive quantification, image segmentation, registration and quantification were performed using the Deep-COUNT pipeline <ref type="bibr" target="#b58">59</ref> . Briefly, the 488-nm autofluorescence channel was scaled and registered to the Gubra Lab light-sheet fluorescence microscopy atlas average template using annotations from the Allen CCF <ref type="bibr" target="#b59">60,</ref><ref type="bibr" target="#b60">61</ref> . The same transformation was applied to the 640-nm channel. Transformed 640-nm images were processed using c-Fos-positive detection model in TrailMap. Model output probability maps were processed in MATLAB R2020b using the extended-maxima transform function and the connected component's function. Count values per region are reported as the number of c-Fos-positive cells per volume of brain region in pixels.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics and reproducibility</head><p>Data collection and manual analysis were performed by experimenters blind to the experimental conditions. Sample sizes were based on prior studies from the laboratory and the field of study. Mice were pseudorandomly assigned to each group in all experiments. Control and experimental groups were matched by age and sex. Littermates were assigned to different groups whenever possible. All statistical analyses were performed using GraphPad Prism (version 10.2.3; Graph-Pad Software). In all figures, n designates the number of neurons and N designates the number of mice. Statistical significance was assessed using a Friedman test, multiple paired t-test with Holm-Šídák correction, one-way analysis of variance (ANOVA), two-way repeated measures (RM) ANOVA, Wilcoxon matched-pairs test, Mann-Whitney test or paired or unpaired Student's t-test where appropriate, followed by the post hoc test indicated in figures. Normality was tested by Shapiro-Wilk and Kolmogorov-Smirnov tests. The level of significance was set at α &lt; 0.05. Mice were excluded on the basis of an outlier test (Grubbs' test 95% confidence) performed by GraphPad Prism software. A minimum of two experimental cohorts was used for Figs. <ref type="figure" target="#fig_11">1e</ref>,<ref type="figure">f</ref>, <ref type="figure" target="#fig_12">2b</ref>,<ref type="figure">c</ref>, <ref type="figure" target="#fig_3">3c-h</ref>, <ref type="figure" target="#fig_6">5a-l</ref> and <ref type="figure" target="#fig_7">6a-f</ref> and Extended Data Figs. <ref type="figure" target="#fig_11">1a</ref>,<ref type="figure">b</ref>, <ref type="figure" target="#fig_7">6a-c</ref> and <ref type="figure" target="#fig_8">7a-d</ref>. Representative histological images were repeated independently in different mice with similar results in Figs. <ref type="figure" target="#fig_11">1c</ref>,<ref type="figure">d</ref>, <ref type="figure" target="#fig_3">3b</ref>,<ref type="figure">i</ref>, <ref type="figure" target="#fig_6">5d</ref> and <ref type="figure" target="#fig_8">7e</ref>,<ref type="figure">m</ref>,r and Extended Data Figs. <ref type="figure" target="#fig_4">4e</ref>, <ref type="figure" target="#fig_6">5a-c</ref>, <ref type="figure">9c</ref> and <ref type="figure" target="#fig_11">10c</ref>,<ref type="figure">d</ref>. For visualization purposes, outliers were removed using the ROUT method. C) Analysis of changes in activity from home cage to contextual encoding at different timepoints. Average of the number of calcium events per second of each cell across different episodes, normalized to context A. Friedman test, two-tailed Dunn's multiple comparisons test χ2(3) = 188.5, p &lt; 0.0001, n = 2267, N = 6. D) Changes in vmPFC activity are independent of context identity. Average of the number of calcium events per second of each cell across different episodes, normalized to the first episode. Friedman test, two-tailed Dunn's multiple comparisons test. Different context group: χ2(2) = 15.71, p = 0.0004, n = 437, N = 3. Same context group: χ2(2) = 113.0, p &lt; 0.0001 n = 509, N = 3 E) Sequential exposure to different or same context 7 days apart. Average of the number of calcium events per second of each cell across different episodes, normalized to the first episode. ABC: Friedman test, two-tailed Dunn's multiple comparisons test, χ2(3) = 71.79, p &lt; 0.0001, n = 2317, N = 6. B2-E: Mann-Whitney U = 539027, p &lt; 0.0001, B2n = 1110, N = 3. En=1207, N = 3. Points represent mean ± SEM. *p &lt; 0.05, **p &lt; 0.01,***p &lt; 0.001,****p &lt; 0.0001. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Extended data</head></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Fig. 1 |</head><label>1</label><figDesc>Fig. 1 | vmPFC activity is modulated by the time interval and context similarity between episodes. a, Graphical representation of two dimensions of memory organization and their influence on memory linking. b, Schematic representation of the experimental design. c, Representative confocal image showing GCaMP6f expression and GRIN lens placement in the vmPFC. Scale bar, 200 µm. d, Field of view and representative calcium trace from neurons recorded in the vmPFC. Scale bars, 50 µm and 1 min. e, Average of the number of calcium events per second of each cell across different episodes, normalized to the first episode. Statistical analysis was conducted using a Friedman test with two-tailed Dunn's multiple-comparison test. NS, not significant. Different context group: χ 2 (2) = 29.33, P &lt; 0.0001, n = 2,235, N = 6. Same context group: χ 2 (2) = 228.9, P &lt; 0.0001, n = 1054, N = 4. f, Percentage of overlapping neurons in the vmPFC for different episodes. Statistical analysis was conducted using a multiple two-tailed paired t-test with Holm-Šídák correction. Different context: t(5) = 4.332, adjusted P = 0.0149, N = 6. Same context: t(3) = 0.8682, adjusted P = 0.4491, N = 4. In e,f, averages represent the mean ± s.e.m. *P &lt; 0.05, **P &lt; 0.01, ***P &lt; 0.001 and ****P &lt; 0.0001. Credit: Brain image adapted from Daniel Aharoni under a GNU GPL-3.0 license.</figDesc><graphic coords="2,85.30,172.90,58.34,53.50" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Fig. 2 |</head><label>2</label><figDesc>Fig. 2 | vmPFC activity controls memory integration at 7 days but not 5 h. a, Schematic representation of the behavioral protocol used to test the role of the vmPFC in memory linking. b,c, Freezing levels during exposure to context A, C or B after immediate shock in context B with (vmPFC inhibited) or without (control) vmPFC inhibition. Statistical analysis was conducted using a twoway RM ANOVA with two-tailed Tukey multiple-comparison test. For 7 days, main effect of context, F(2, 66) = 15.29, P &lt; 0.0001; main effect of group, F(1, 33) = 6.208, P = 0.0179 (control, N = 17; inhibited, N = 18). For 5 h, main effect of context, F(2, 64) = 34.21, P &lt; 0.0001 (control, N = 16; inhibited, N = 18). d, Schematic representation of the protocol used to test the role of vmPFC on</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>Article https://doi.org/10.1038/s41593-026-02231-1</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Fig. 3 |</head><label>3</label><figDesc>Fig. 3 | vmPFC activity controls ensemble overlap in the dCA1 during exposure to different contexts 7 days apart. a, Schematic representation of the protocol used to record calcium activity in the dHPC while inhibiting vmPFC activity. b, Representative confocal image of GCaMP6f expression in the dHPC. Scale bar, 200 µm. c,d, Percentage of overlapping active neurons in the dCA1 while mice explore different contexts separated by different time points with (inhibited) or without (control) chemogenetic inhibition of vmPFC. Statistical analysis was conducted using a multiple two-tailed unpaired t-test with Holm-Šídák correction. For 5 h, t(13) = 0.2783, adjusted P = 0.7851 (control, N = 8; inhibited, N = 7). For 7 days, t(13) = 3.626, adjusted P = 0.0061 (control, N = 8; inhibited, N = 7). e, Total number of cells per mouse for each group in the different contexts. Statistical analysis was conducted using a two-way RM ANOVA with two-tailed Šídák multiple-comparison test. F(2, 26) = 1.212, P = 0.3137 (N = 7-8 per group). f, Number of calcium events per second for each neuron across different contexts, normalized to the first episode. Statistical analysis was conducted using a Friedman test with two-tailed Dunn's multiple-comparison test. Control: χ 2 (2) = 161.1, P &lt; 0.0001, n = 2,177, N = 8. Inhibited: χ 2 (2) = 325.4, P &lt; 0.0001, n = 1,583, N = 7. g, Schematic representation of the protocol used to identify neurons active during contexts A and B using TRAP2×Ai14 mice. h, Percentage of overlapping cells divided by chance levels for each subfield and each group. The dashed horizontal line indicates the change level. Statistical analysis was conducted using a multiple two-tailed unpaired t-test with Holm-Šídák correction. dCA1: t(9) = 3.601, adjusted P = 0.0171 (control, N = 5 for dCA1, 6 for dCA3 and 7 for dDG; inhibited, N = 6 for dCA1, 6 for dCA3 and 6 for dDG). i, Maximum-intensity projection of representative confocal images of the dHPC displaying neurons active in context A (red) and context B (green). Arrowheads indicate overlapping cells. Scale bars, 50 µm. In c-e,h, averages represent the mean ± s.e.m. *P &lt; 0.05, **P &lt; 0.01, ***P &lt; 0.001 and ****P &lt; 0.0001. Credit: Brain images adapted from Daniel Aharoni under a GNU GPL-3.0 license.</figDesc><graphic coords="4,306.35,225.71,200.73,106.26" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Fig. 4 |</head><label>4</label><figDesc>Fig. 4 | Whole-brain analysis of c-Fos expression reveals candidate regions for top-down control of HPC activity during memory integration. a, Schematic representation of the protocol used to quantify c-Fos-positive cells across the brain in mice with (CNO) or without (saline) inhibition of the vmPFC during exploration of context B. b, Average number of c-Fos-positive cells per region volume (in pixels). Statistical analysis was conducted using a multiple two-tailed</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><figDesc>Article https://doi.org/10.1038/s41593-026-02231-1</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Fig. 5 |</head><label>5</label><figDesc>Fig. 5 | vmPFC-MEC projections control memory integration and ensemble overlap in the dHPC. a, Schematic representation of the protocol used to inhibit long-range projection neurons in the vmPFC. b, Freezing levels of different groups during exposure to contexts A, C or B following immediate shock in context B b. Statistical analysis was conducted using a two-way RM ANOVA with two-tailed Tukey post hoc test. Group × context interaction, F(6, 106) = 4.739, P = 0.0003 (control, N = 14; MEC, N = 16; LEC, N = 16; HPC, N = 9). c, Schematic representation of the protocol used to record calcium activity of vmPFC-MEC-projecting neurons. d, Representative confocal image showing expression of DIO-GCaMP6f and GRIN lens placement in the vmPFC. Scale bar, 200 µm. e,f, Average number of calcium events for each neuron across the same (e) or different contexts (f) normalized to the first episode. Statistical analysis was conducted using a two-tailed Wilcoxon matched-pairs test (W). Group AA, W = -21,145, P &lt; 0.0001, n = 260, N = 4. Group AB, W = -3,993, P = 0.1866, n = 301, N = 4. g, Ratio of the calcium events for each neuron (episode 1 -episode 2/ episode 1 + episode 2) in the different groups from e,f. Statistical analysis was conducted using a two-tailed Mann-Whitney test. U = 24835, P &lt; 0.0001 (AA, n = 258; AB, n = 301). h, Schematic representation of the protocol used to inhibit vmPFC-MEC axonal terminals while recording calcium activity in the dHPC. i, Percentage of overlapping cells in the dHPC with (on) or without (off) inhibition of vmPFC-MEC projections. Statistical analysis was conducted using a two-tailed paired t-test. t(10) = 2.508, P = 0.0310, N = 11. j, Total number of active cells across context with (on) or without (off) inhibition. Statistical analysis was conducted using a multiple two-tailed paired t-test with Holm-Šídák correction. Off, t(10) = 1.479, adjusted P = 0.1700; on, t(10) = 2.046, adjusted P = 0.1312 (N = 11). k,l, Number of calcium events per second for each neuron across different contexts without (k) or with (l) vmPFC-MEC projection inhibition, normalized to the first episode. Statistical analysis was conducted using a two-tailed Wilcoxon matched-pairs test. In k, W = 7,196, P = 0.6637, n = 936, N = 11. In l, W = 82,980, P &lt; 0.0001, n = 900, N = 11. In b-g,i-l, averages represent the mean ± s.e.m. *P &lt; 0.05, **P &lt; 0.01, ***P &lt; 0.001 and ****P &lt; 0.0001. Credit: Brain images adapted from Daniel Aharoni under a GNU GPL-3.0 license.</figDesc><graphic coords="6,49.33,274.52,85.68,91.08" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_7"><head>hFig. 6 |</head><label>6</label><figDesc>Fig. 6 | vmPFC-MEC projections control memory allocation and ensemble overlap in the dHPC. a, Schematic representation of the protocol used to inhibit vmPFC-MEC terminals and measure memory allocation and integration. b-d, Percentage of neurons in the top 10% most active cells in context B that are also in the top 10% active cells in context A, home cage before the second context (HC2), both context A and HC2 (A/HC2) and exclusively active in the second context (B or A2) for different groups (control, N = 11; inhibited, N = 11; same context, N = 10). e, Same as in b-d, but in a different representation. f, Percentage of highly active cells in context A and HC2 (top 10% most active) that are also on the top 10% most active cells in the second context (B or A2) (TopAB -TopHCB/TopAB + TopHCB). Statistical analysis was conducted using a one-way ANOVA with two-tailed Tukey multiple-comparison test. F(2, 29) = 6.181, P = 0.0058 (control, N = 11; inhibited, N = 11; same context, N = 10). g, Schematic</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_8"><head>Fig. 7 |</head><label>7</label><figDesc>Fig. 7 | vmPFC-MEC projections control the activity of the MEC and of inhibitory cells in the SLM during memory integration. a, Schematic representation of the protocol used to investigate the impact of vmPFC-MEC projection inhibition on the activity of the MEC and inhibitory cells in the dHPC. b, Percentage of c-Fos-positive cells in the MEC of different groups. Statistical analysis was conducted using a two-tailed unpaired t-test. t(10) = 3.608, P = 0.0048, (control, N = 6; inhibited N = 6). c, Representative confocal images of c-Fos-positive cells in the MEC of different groups. Scale bars, 200 µm. d, Percentage of GAD67-positive cells that are c-Fos positive in different subfields of the dHPC. Statistical analysis was conducted using a multiple two-tailed unpaired t-test with Holm-Šídák correction. SLM, t(10) = 5.757, adjusted P = 0.000550; RAD, t(10) = 1.171, adjusted P = 0.465263; Oriens, t(10) = 1.136, adjusted P = 0.465263 (N = 6). e, Representative confocal images of DAPI-positive, GAD67-positive and c-Fos-positive cells in different subfields of the dCA1. Arrowheads indicate overlapping cells. Scale bars, 50 µm. f, Linear regression between the percentage of c-Fos-positive cells in MEC and GAD67/c-Fos double-positive cells in the SLM (N = 6 per group). g, Schematic representation of the protocol used to investigate the impact of MEC-HPC projection inhibition on the activity of SLM GAD67 neurons. h, Percentage of SLM GAD67-positive cells that are c-Fos positive in different groups. Statistical analysis was conducted using a two-tailed unpaired t-test. t(7) = 4.873, P = 0.0018 (control, N = 4; inhibited, N = 4). i, Schematic representation of the protocol used to investigate the impact of vmPFC-MEC projection inhibition on the activity of SLM NDNF-positive cells using RNAscope. j, RNAscope analysis measuring the percentage of NDNF-positive cells that are c-Fos positive in SLM. Statistical analysis was conducted using a two-tailed unpaired t-test. t(10) = 3.351, P = 0.0074 (control, N = 6; inhibited, N = 6). k, Schematic representation of the protocol used to investigate the activity of SLM NDNF cells upon exposure to the same or different context 7 days apart, using RNAscope. l, RNAscope analysis measuring the percentage of NDNF-positive cells that are c-Fos positive in SLM. Statistical analysis was conducted using a two-tailed unpaired t-test. t(15) = 2.995, P = 0.0091 (AA, N = 9; AB, N = 8). m, Maximum-intensity projection of RNAscope representative image showing DAPI-positive, NDNF-positive and c-Fos-positive cells. Arrowhead indicates overlapping cells. Scale bar, 50 µm. n, Schematic representation of the protocol used to investigate the impact of NDNF inhibition on memory integration. o, Percentage of overlapping cells in dCA1. Statistical analysis was conducted using a two-tailed unpaired t-test. t(7) = 2.937, P = 0.0218 (control, N = 4; inhibited, N = 5). p, Number of calcium events per second for each neuron across different contexts, normalized to the first episode. Statistical analysis was conducted using a two-tailed Wilcoxon matched-pairs test. Control: W = 2,136, P = 0.7986, n = 598, N = 4. Inhibited: W = 451,232, P &lt; 0.0001, n = 1,236, N = 5. q, Total number of active cells across contexts. Statistical analysis was conducted using a multiple two-tailed paired t-test with Holm-Šídák correction. Control t(3) = 0.04161, adjusted P = 0.9694, N = 4. Inhibited, t(4) = 4.667, adjusted P = 0.0189, N = 5. r, Representative image of the HPC in NDNF-Cre mice. Blue, DAPI; green, GCaMP6f; red, mCherry. Scale bar, 100 µm. In b,d,h,j,l,o,q, bars represent the mean ± s.e.m. *P &lt; 0.05, **P &lt; 0.01 and ****P &lt; 0.0001. RAD, stratum radiatum; Oriens, stratum oriens; Pyr, pyramidal layer. Credit: Brain images adapted from Daniel Aharoni under a GNU GPL-3.0 license.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_9"><figDesc>/doi.org/10.1038/s41593-026-02231-1</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_10"><figDesc>Wild-type (WT) C57BL/6NTac (Taconic Farms) male and female 12-24-week-old mice were used in most experiments. Fos2A-iCreER (TRAP2) (RRID:IMSR_JAX:030323, Jackson Laboratory) mice were crossed with R26AI14/+ (AI14) (RRID:IMSR_JAX:007914, Jackson Laboratory) mice to generate double-transgenic TRAP2×Ai14 mice and maintained on a C57BL/6 Jackson background. Double-transgenic TRAP2×Ai14 or single-transgenic TRAP2 male and female 12-32-week-old mice were used in designated experiments. Male and female 12-32-week-old Ndnftm1.1(cre)Rudy/J (NDNF-Cre) (RRID:IMSR_ JAX:030757, Jackson Laboratory) mice were used in designated experiments.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_11"><head>Extended data Fig. 1 |</head><label>1</label><figDesc>Analysis of vmPFC activity during contextual encoding.Related to Fig. 1. A) Histogram of neuronal activity during exposure to different contexts at different timepoints. Percentage of neurons VS Neuronal activity (calcium events). B) Histogram of ratio of activity between contexts. Percentage of neurons VS Activity ratio (calcium events) between sessions. Top panel: Activity ratio for different contexts B/A (7 days) and C/B (5 hours). Bottom panel: Activity ratio for same context D2/D1 (7 days) and D3/D2 (5 hours).</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_12"><head>Fig. 2 |</head><label>2</label><figDesc>Representations of context in the HPC are more similar when mice visit the same context twice. A) Schematic representation of the protocol used to test the impact of context similarity on dCA1 representation. B) Percentage of overlapping neurons in the different groups. Two-tailed unpaired t-test t(5) = 3.840, p = 0.0121, Same N = 4, Diff N = 3. Bars represent mean ± SEM. *p &lt; 0.05. Extended data Fig. 3 | Analysis of the consequences of inhibiting vmPFC on HPC overlapping populations. Related to Fig. 3. A) Schematic representation of the protocol used to test wether memories linked due to vmPFC inhibition have more overlap during memory retrieval. B) Percentage of overlapping active neurons in the dCA1 during retrieval, following vmPFC inhibition during encoding of context B. One-tailed paired t-test. t(3) = 2.366, p = 0.0494, N = 4. C) Schematic representation of the protocol used to test if vmPFC inhibition links unrelated events. D) Percentage of overlapping active neurons in the dCA1between context A-B, Context A and home cage (HC-A), and Context B and home cage (HC-B). Multiple two-tailed unpaired t-test with Holm-Šídák correction. t(4) = 4.116, adjusted p = 0.0273, Control N = 3, Inhibited N = 4. E) Schematic representation of the protocol used to test if vmPFC inhibition links unrelated memories. F) Percentage of overlapping active neurons in the dCA1between the first memory (Social Transmission of Food Preference; STFP), and a new context. Two-tailed paired t-test. t(6) = 0.3607 p = 07307, N = 4 per group. G) Preference index between Cinnamon and Cocoa flavored food in naive mice (Innate) or mice that interacted with another mouse fed cinnamon-flavored food (Cued). Index = (Cin-Coc)/(Cin+Coc). Two-tailed paired t-test. t(13) = 2.175 p = 0.0487, Innate N = 8, Cued N = 7. In all panels, averages represent mean ± SEM. *p &lt; 0.05. Credit: Brain images adapted from Daniel Aharoni under a GNU GPL-3.0 license. Extended data Fig. 4 | Quantification of c-Fos-and TRAP-positive cells in dorsal CA1 using TRAP2 mice and an AAV expressing hSyn-DIO-mCherry. A) Schematic representation of the protocol used to label neurons active during context A and context B in the dorsal CA1. B) Percentage of overlapping cells divided by chance levels for control (Saline) and inhibited (CNO) groups. Two-tailed unpaired t-test. t(10) = 3.685, p = 0.0042, N = 6 per group. C) Number of TRAP-positive cells (Red cells from context A) divided by the number of DAPI-positive cells in dCA1. Two-tailed unpaired t-test t(11) = 0.1522, p = 0.8818, Saline N = 7, CNO N = 6. D) Number of c-Fos-positive cells (Green cells from context B) divided by the number of DAPI-positive cells in dCA1. Two-tailed unpaired t-test. t(11) = 0.4204, p = 0.6823, Saline N = 7, CNO N = 6. E) Maximum-intensity projection of representative confocal images of the dorsal HPC displaying neurons active in context A (magenta) and context B (green). Arrows indicate overlapping cells. Scale bar: 100 µm Bars represent mean ± SEM. **p &lt; 0.01. Extended data Fig. 5 | Characterization of vmPFC-MEC projecting neurons. A) Confocal image of vmPFC showing vmPFC-MEC projecting neurons identified by injecting CTB in the MEC (Green), and the inhibitory neuronal marker GAD67 (Magenta). B) Magnification of a particular area from the vmPFC image presented in B). C) Confocal image showing the site of CTB injection in the MEC. D) Quantification of the percentage of CTB-positive cells in different areas of the PFC, N = 4. E) Quantification of the percentage of CTB-positive cells per layer in different areas of the PFC, N = 4. Scale bar: 100 µm. No statistical analysis was performed. Bars represent mean ± SEM. Extended data Fig. 6 | Detailed analysis of the overlapping population described in Fig. 5. Analysis of the activity of overlap and non-overlap neurons from Fig. 5k-l. A) The increase in overlapping neurons was specific to the visited contexts and not to a homage event recorded immediately before context A (Fig. 6 diagram). Two-way Repeated measures ANOVA, Two-tailed Šídák's post-hoc test, Event x Light Interaction F (2, 20) = 6.961, p = 0.0051, N = 11. B) Number of calcium events per second for each neuron across different contexts without vmPFC-MEC projection inhibition normalized to the first episode. Two-tailed Wilcoxon matched-pairs test. Overlap: W = -1829, p = 0.0054, n = 109, N = 11. Non-Overlap: W = 6542, p = 0.0365, n = 308, N = 11. C) Number of calcium events per second for each neuron across different contexts with vmPFC-MEC projection inhibition normalized to the first episode. Two-tailed Wilcoxon matched-pairs test. Overlap: W = 155.0, p = 0.7974, n = 102, N = 11. Non-Overlap: W = 12537, p = 0.0003, n = 333, N = 11. In all panels, averages represent mean ± SEM. *p &lt; 0.05, ***p &lt; 0.001. Extended data Fig. 7 | Analysis of overlap probability for different percentiles of activity. Related to Fig. 6. A-C) Matrices of overlap probability normalized to chance for different percentiles of activity in different groups. A difference matrix (matrix 1-matrix 2) is also shown, N = 11. D) Kernel density estimation (KDE) curves show the distribution of shuffled unique overlaps for top 10% most active neurons in Ctx A and Ctx B (blue), and HC2 and Ctx B (red), across all subjects. For each subject, unique overlap was defined as the fraction of neurons present in both sessions (CtxA-CtxB or HC2-CtxB), excluding neurons present in the 3 sessions (that is, CtxA∩HC2∩CtxB). Shuffled distributions were generated by randomly permuting CtxB activity 1,000 times. Dashed vertical lines indicate the group average of real (non-shuffled) unique overlaps for each comparison. p-values represent the proportion of shuffled overlaps that are greater than or equal to the observed real overlap (one-sided permutation test), indicating whether the real overlap exceeds chance. This analysis evaluates whether the overlap between top-firing neurons in early sessions and CtxB exceeds what is expected by chance, while excluding neurons active across the 3 sessions, N = 11. Extended data Fig. 8 | Activation of vmPFC-MEC projections decreases memory ensemble overlap when mice are exposed to two different context 5 hours apart. A) Schematic representation of the protocol used to activate vmPFC-MEC terminals and measure ensemble integration. B) Percentage of overlapping cells in the dCA1 with (ON) or without (OFF) activation of vmPFC-MEC projections. Two-tailed paired t-test, t(5) = 2.584,p = 0.0492, N = 6. C) Total number of active cells across context with (ON) or without (OFF) activation. Multiple paired t-test with two-tailed Holm-Šídák correction. OFF: t(10) = 0.04004, adjusted p = 0.9971, N = 6. ON: t(10) = 0.06898, adjusted p = 0.9971, N = 6. Credit: Brain images adapted from Daniel Aharoni under a GNU GPL-3.0 license. Extended data Fig. 9 | Inhibition of MEC-HPC projections impairs context encoding. A) Schematic representation of the protocol used to investigate the role of MEC-HPC projections in the linking of distal memories. B) Freezing levels in context A, C, and B, following immediate shock in context B. Two-way Repeated measures ANOVA, two=tailed Šídák's post-hoc test, Context x Group Interaction F(2, 26) = 9.255, p = 0.0009, Control N = 7, Inhibited N = 8. C) Representative confocal image of mCherry expression in the MEC. Scale bar: 100 µm. Bars represent mean ± SEM. **p &lt; 0.01. Extended data Fig. 10 | Characterization of the vmPFC-MEC-HPC circuit. A) Schematic representation of the protocol used. B) Number of c-Fos-positive cells in the SLM in the stimulated group (DIO-Chrimson) or control group (DIO-mCherry). Two tailed unpaired t-test t(9) = 2.465, p = 0.0359. Bars in represent mean ± SEM. *p &lt; 0.05 C) Representative image of the HPC for each group. Red= mCherry, Cyan= c-Fos, SLM= Stratum Lacunosum Moleculare, Mol= Molecular layer of the DG. Scale bar: 100 µm. D) Representative z-stack image of the MEC. mCherry= MEC neurons that receive vmPFC inputs. GPF = MEC neurons that project to the dCA1. Reelin-, Calbindin, and GAD67-positive neurons in MEC and their overlap with neurons that receive vmPFC input. Scale bar large panel: 200 µm. Scale bar small panels: 50 µm E) Quantification of the number of neurons that receive vmPFC input on different layers of the MEC (n = 304 cells). F-H) Quantification of the percentage of vmPFC-MEC neurons that are positive for Reelin, Calbindin, and GAD67 across layers (total) or for each layer. Total number of mCherry cells counted: Reelin n = 50, Calbindin n = 98, Gad67 n = 137.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_13"><graphic coords="22,40.37,48.96,520.20,312.60" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_14"><graphic coords="24,40.37,48.96,520.20,419.04" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_15"><graphic coords="27,40.37,48.96,520.20,141.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_16"><graphic coords="28,40.37,48.96,520.20,282.72" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Nature Neuroscience | Volume 29 | May 2026 | 1191-1202</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>https://doi.org/10.1038/s41593-026-02231-1 Extended data Fig. 1 | See next page for caption.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>https://doi.org/10.1038/s41593-026-02231-1 Extended data Fig. 7 | See next page for caption.</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head>Acknowledgements</head><p>We thank <rs type="person">T. Silva</rs>, <rs type="person">K. Cai</rs>, <rs type="person">E. Fuller</rs> and <rs type="person">A. Hunt</rs> for technical support and advice. This study was supported by grants from the <rs type="funder">National Institute on Aging</rs> (<rs type="grantNumber">R01 AG013622</rs>) and from the <rs type="person">Dr. Miriam</rs> and</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_9hYBr4R">
+					<idno type="grant-number">R01 AG013622</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data availability</head><p>All raw data reported in this study are available from the corresponding authors upon request. We chose to share raw data upon request because of the large size of all the videos and images used in our analysis. Source data are provided with this paper.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Code availability</head><p>Code for miniscope analysis (concat pipeline) can be found via Zenodo at <ref type="url" target="https://doi.org/10.5281/zenodo.5676164">https://doi.org/10.5281/zenodo.5676164</ref> (ref. <ref type="bibr" target="#b52">53)</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Competing interests</head><p>The authors declare no competing interests.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author contributions</head><p>A.F.S. and A.J.S. conceptualized the study and wrote the paper. A.F.S. performed the experiments and analyses. A.J.S. supervised the study. Z.E.Z. performed the whole-brain imaging and analyses. D.G.A.F. developed the code for miniscope analysis and assisted with the surgeries. Y.S. performed the RNAscope analysis. A.L. assisted with the surgeries and miniscope experiments. S.S. and M.M. assisted with the experiments and analysis. L.A.D. and A.J.S. provided resources and guidance.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting summary</head><p>Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article. Sheldon G. Adelson Medical Research Foundation attributed to A.J.S. The funders had no role in study design, data collection and analyses, decision to publish or preparation of the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional information</head><p>Extended data is available for this paper at <ref type="url" target="https://doi.org/10.1038/s41593-026-02231-1">https://doi.org/10.1038/s41593-026-02231-1</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Supplementary information</head><p>The online version contains supplementary material available at <ref type="url" target="https://doi.org/10.1038/s41593-026-02231-1">https://doi.org/10.1038/s41593-026-02231-1</ref>.</p><p>Correspondence and requests for materials should be addressed to André F. de Sousa or Alcino J. Silva.</p><p>Peer review information Nature Neuroscience thanks Takashi Kitamura, Gisella Vetere and the other, anonymous, reviewer(s) for their contribution to the peer review of this work.</p><p>Reprints and permissions information is available at <ref type="url" target="http://www.nature.com/reprints">www.nature.com/reprints</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>nature portfolio | reporting summary</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>April 2023</head><p>Corresponding author(s): André F. de Sousa; Alcino J. Silva Last updated by author(s): Jul 30, 2024   Reporting Summary Nature Portfolio wishes to improve the reproducibility of the work that we publish. This form provides structure for consistency and transparency in reporting. For further information on Nature Portfolio policies, see our Editorial Policies and the Editorial Policy Checklist.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistics</head><p>For all statistical analyses, confirm that the following items are present in the figure legend, table legend, main text, or Methods section.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>n/a Confirmed</head><p>The exact sample size (n) for each experimental group/condition, given as a discrete number and unit of measurement A statement on whether measurements were taken from distinct samples or whether the same sample was measured repeatedly</p><p>The statistical test(s) used AND whether they are one-or two-sided Only common tests should be described solely by name; describe more complex techniques in the Methods section.</p><p>A description of all covariates tested A description of any assumptions or corrections, such as tests of normality and adjustment for multiple comparisons A full description of the statistical parameters including central tendency (e.g. means) or other basic estimates (e.g. regression coefficient) AND variation (e.g. standard deviation) or associated estimates of uncertainty (e.g. confidence intervals) For null hypothesis testing, the test statistic (e.g. F, t, r) with confidence intervals, effect sizes, degrees of freedom and P value noted</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Give P values as exact values whenever suitable.</head><p>For Bayesian analysis, information on the choice of priors and Markov chain Monte Carlo settings For hierarchical and complex designs, identification of the appropriate level for tests and full reporting of outcomes Estimates of effect sizes (e.g. Cohen's d, Pearson's r), indicating how they were calculated Our web collection on statistics for biologists contains articles on many of the points above.  All manuscripts must include a data availability statement. This statement should provide the following information, where applicable:</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Software and code</head><p>-Accession codes, unique identifiers, or web links for publicly available datasets -A description of any restrictions on data availability -For clinical datasets or third party data, please ensure that the statement adheres to our policy Source data for all figures are provided with this paper. All raw data reported in this study are available from the corresponding authors upon request. We chose to share raw data upon request due to the large size of all the videos and images used in our analysis.</p><p>Research involving human participants, their data, or biological material Policy information about studies with human participants or human data. See also policy information about sex, gender (identity/presentation), and sexual orientation and race, ethnicity and racism.</p><p>Reporting on sex and gender</p><p>Use the terms sex (biological attribute) and gender (shaped by social and cultural circumstances) carefully in order to avoid confusing both terms. Indicate if findings apply to only one sex or gender; describe whether sex and gender were considered in study design; whether sex and/or gender was determined based on self-reporting or assigned and methods used. Provide in the source data disaggregated sex and gender data, where this information has been collected, and if consent has been obtained for sharing of individual-level data; provide overall numbers in this Reporting Summary. Please state if this information has not been collected. Report sex-and gender-based analyses where performed, justify reasons for lack of sex-and gender-based analysis.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reporting on race, ethnicity, or other socially relevant groupings</head><p>Please specify the socially constructed or socially relevant categorization variable(s) used in your manuscript and explain why they were used. Please note that such variables should not be used as proxies for other socially constructed/relevant variables (for example, race or ethnicity should not be used as a proxy for socioeconomic status). Provide clear definitions of the relevant terms used, how they were provided (by the participants/respondents, the researchers, or third parties), and the method(s) used to classify people into the different categories (e.g. self-report, census or administrative data, social media data, etc.) Please provide details about how you controlled for confounding variables in your analyses.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Population characteristics</head><p>Describe the covariate-relevant population characteristics of the human research participants (e.g. age, genotypic information, past and current diagnosis and treatment categories). If you filled out the behavioural &amp; social sciences study design questions and have nothing to add here, write "See above."</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Recruitment</head><p>Describe how participants were recruited. Outline any potential self-selection bias or other biases that may be present and how these are likely to impact results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics oversight</head><p>Identify the organization(s) that approved the study protocol.</p><p>Note that full information on the approval of the study protocol must also be provided in the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Field-specific reporting</head><p>Please select the one below that is the best fit for your research. If you are not sure, read the appropriate sections before making your selection.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Life sciences Behavioural &amp; social sciences Ecological, evolutionary &amp; environmental sciences</head><p>For a reference copy of the document with all sections, see nature.com/documents/nr-reporting-summary-flat.pdf</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Life sciences study design</head><p>All studies must disclose on these points even when the disclosure is negative.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sample size</head><p>Sample size was determined based on prior studies in the field, including multiple studies from our lab that used the same behavioral paradigm, miniscope imaging and immunohistochemistry (Cai et al., 2016 PMID: 27251287; Shen etal., 2022 PMID: 35614219). Data exclusions Data were excluded based on outlier test (Grubbs' test 95% confidence) performed by Graphpad Prism software unless otherwise indicated. Replication Behavioral and miniscope experiments were repeated and results were reproducible. In addition, our main finding (increased overlap following vmPFC inhibition) was observed using 3 different techniques.For behavioral tasks, each result was collected from at least 2 independent experiments with similar results. Representative histological images were repeated independently in different mice (no less than 3) with similar results. Randomization Mice were pseudo-randomly assigned to each group in all experiments. Control and experiemntal groups were matched by age and sex. Litter mates were assigned to different groups whenever possible. Blinding Experimenter was blind during collection of behavioral data, with the exception of optogenetic experiments with light ON or OFF conditions. nature portfolio | reporting summary April 2023 Blinding Experimenter was always blind to the groups during analysis of all experiments. Drug administration: experimenter was blinded to the vehicle/ drug aliquot identity. Reporting for specific materials, systems and methods We require information from authors about some types of materials, experimental systems and methods used in many studies. Here, indicate whether each material, system or method listed is relevant to your study. If you are not sure if a list item applies to your research, read the appropriate section before selecting a response. Materials &amp; experimental systems n/a Involved in the study Antibodies Eukaryotic cell lines Palaeontology and archaeology Animals and other organisms Clinical data Dual use research of concern Plants Methods n/a Involved in the study ChIP-seq Flow cytometry MRI-based neuroimaging Field-collected samples NA</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethics oversight</head><p>All studies were approved by the Chancellor's Animal Research Committee at UCLA.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>nature portfolio | reporting summary</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>April 2023</head><p>Note that full information on the approval of the study protocol must also be provided in the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Novel plant genotypes</head><p>Describe the methods by which all novel plant genotypes were produced. This includes those generated by transgenic approaches, gene editing, chemical/radiation-based mutagenesis and hybridization. For transgenic lines, describe the transformation method, the number of independent lines analyzed and the generation upon which experiments were performed. For gene-edited lines, describe the editor used, the endogenous sequence targeted for editing, the targeting guide RNA sequence (if applicable) and how the editor was applied.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Seed stocks</head><p>Report on the source of all seed stocks or other plant material used. If applicable, state the seed stock centre and catalogue number. If plant specimens were collected from the field, describe the collection location, date and sampling procedures.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Authentication</head><p>Describe any authentication procedures for each seed stock used or novel genotype generated. Describe any experiments used to assess the effect of a mutation and, where applicable, how potential secondary effects (e.g. second site T-DNA insertions, mosiacism, off-target gene editing) were examined.</p><p>Plants</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_17"><figDesc>Policy information about availability of computer code Data collection NIS-Elements AR Analysis software (Nikon, v.4.40.00); DAQ software (written in C++ and Open Computer Vision libraries for miniscope image acquisition (v0.171); Video Fear Conditioning "Video Freeze" Software (Med Associates); Imspector Microscope (v285) Data analysis NIS-Elements AR Analysis software (Nikon, v.4.40.00); Matlab R2020b (v9.9.01524771); GraphPad Prism, version 10.2.3 (347); TrailMap pipeline (2019 AlbertPun); DeepCOUNT 2019 pipeline; Python 3.7; ConcatMiniscope pipeline: Almeida-FilhoDG/ConcatMiniscope (vl.0.0, DOI: 10.5281/zenodo.5676164). Fear conditioning data was analyzed using Med Associates in built analysis.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_18"><head>For</head><figDesc>manuscripts utilizing custom algorithms or software that are central to the research but not yet described in published literature, software must be made available to editors and reviewers. We strongly encourage code deposition in a community repository (e.g. GitHub). See the Nature Portfolio guidelines for submitting code &amp; software for further information.nature portfolio | reporting summaryApril 2023Data Policy information about availability of data</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_19"><figDesc>antibodies: rabbit anti-c-Fos (Cell Signaling, 9F6, #2250, 1:700); chicken anti-RFP (Synaptic Systems, #409006, 1:700); Mouse anti-GAD67, clone 1G10.2. (EMD Millipore, #MAB5406, 1:1000); rabbit anti-beta subunit Cholera Toxin antibody (Abcam, #ab34992, 1:1000); mouse anti-PV (Sigma-Aldrich, #P3088, 1:1000); guinea pig anti-VIP (Synaptic Systems, #443005, 1:100); rat anti-SOM (EMD Millipore, # MAB354, 1:100); guinea pig anti-Calbindin D28k (Synaptic Systems #214 004, 1:700); goat anti-Reelin polyclonal antibody (Invitrogen # PA5-47537, 1:1000). Secondary antibodies: Goat anti-rabbit Alexa FluorTM 647 (Invitrogen, #A-21244, 1:1000); Goat anti-rabbit Alexa FluorTM 488 (Invitrogen, #A-11008, 1:1000); Goat anti-chicken Alexa FluorTM 594 (Invitrogen, #A-11042, 1:1000); Goat anti-mouse Alexa FluorTM 488 (Invitrogen, #A-11001, 1:1000); Goat anti-guinea pig Alexa FluorTM 568 (Invitrogen, #A-11075, 1:1000); Goat anti-Rat Alexa FluorTM 594 (Invitrogen, #A-11007, 1:1000); Donkey anti-goat Alexa FluorTM 647 (Invitrogen, #A-21447, 1:1000).ValidationAll antibodies were previously validated in other publications: rabbit anti-c-Fos, Cell Signaling, 9F6, #2250: PMID: 40405277. chicken anti-RFP, Synaptic Systems, #409006: PMID: 39962274. Mouse anti-GAD67, clone 1G10.2. EMD Millipore, #MAB5406: PMID: 18980950. rabbit anti-beta subunit Cholera Toxin antibody, Abcam, #ab34992: PMID: 40063795. mouse anti-PV, Sigma-Aldrich, #P3088:PMID: 19892435. guinea pig anti-VIP, Synaptic Systems, #443005: PMID: 39738072. rat anti-SOM, EMD Millipore, # MAB354: PMID: 25787832. guinea pig anti-Calbindin D28k, Synaptic Systems #214 004: PMID: 41288860. goat anti-Reelin polyclonal antibody, Invitrogen # PA5-47537: PMID: 36468693. Animals and other research organisms Policy information about studies involving animals; ARRIVE guidelines recommended for reporting animal research, and Sex and Gender in Research Laboratory animals Mus musculus, male and female 12-24 week-old, (1) C57BL/6NTac, Taconic Farms, (2) Fos2A-iCreER (TRAP2) (RRID:IMSR_JAX:030323, Jackson Laboratory), (3) R26AI14/+ (AI14) (RRID:IMSR_JAX:007914, Jackson Laboratory), (3) Ndnftm1.1(cre)Rudy/J (NDNF-CRE) (RRID:IMSR_JAX:030757, Jackson Laboratory). Transgenic mice were maintained on a C57BL/6 Jackson background. All mice used in this study were housed in AAALAC accredited facility with free access to food and water, and maintained on a 12:12 hour light: dark cycle. All studies were approved by the Chancellor's Animal Research Committee at UCLA. Housing conforms to The Guide for Care and USe of Laboratory Animals, 8th ed. Temperature setpoint was 72 degrees Fahrenheit and humidity between 30-70% Wild animals NA Reporting on sex Both male and female mice were used. No sex-specific analysis was performed.</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<monogr>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Bartlett</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Remembering</surname></persName>
+		</author>
+		<title level="m">A Study in Experimental and Social Psychology</title>
+		<imprint>
+			<publisher>Cambridge Univ. press</publisher>
+			<date type="published" when="1932">1932</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Dimensions and mechanisms of memory organization</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>De Sousa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Chowdhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Silva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="2649" to="2662" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Memory integration constructs maps of space, time, and concepts</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">W</forename><surname>Morton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Sherrill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Behav. Sci</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="161" to="168" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Memory: organization and control</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="page" from="19" to="45" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">The organization of autobiographical memory in patients with schizophrenia</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Morise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Berna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-M</forename><surname>Danion</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Schizophr. Res</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="156" to="160" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Recall and recognition confabulation in psychotic and bipolar disorders: evidence for two different types without unitary mechanisms</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Salazar-Fraile</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Compr. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="281" to="288" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Shakeel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">M</forename><surname>Docherty</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Confabulations in schizophrenia</title>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="1" to="13" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">The organization of recent and remote memories</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bontempi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="119" to="130" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Hippocampal and ventral medial prefrontal activation during retrieval-mediated learning supports novel inference</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zeithamova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Dominick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page" from="168" to="179" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Learning-related representational changes reveal dissociable integration and separation signatures in the hippocampus and prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Schlichting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Mumford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">8151</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Prefrontal cortex: role in acquisition of overlapping associations and transitive inference</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Devito</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lykken</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">R</forename><surname>Kanter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="161" to="167" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Hippocampal-prefrontal theta oscillations support memory integration</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Backus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-M</forename><surname>Schoffelen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Szebényi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hanslmayr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Doeller</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="450" to="457" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Temporal proximity promotes integration of overlapping events</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Zeithamova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Preston</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Cogn. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="1311" to="1323" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<monogr>
+		<title level="m" type="main">An event map of memory space in the hippocampus</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Deuker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Bellmund</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">N</forename><surname>Schröder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">F</forename><surname>Doeller</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">16534</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Hippocampal representation of related and opposing memories develop within distinct, hierarchically organized neural schemas</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Mckenzie</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="202" to="215" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A shared neural ensemble links distinct contextual memories encoded close in time</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Cai</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">534</biblScope>
+			<biblScope unit="page" from="115" to="118" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">CCR5 closes the temporal window for memory linking</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">606</biblScope>
+			<biblScope unit="page" from="146" to="152" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">A locus coeruleus-dorsal CA1 dopaminergic circuit modulates memory linking</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Chowdhury</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">110</biblScope>
+			<biblScope unit="page" from="3374" to="3388" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Selective engram coreactivation in idling brain inspires implicit learning</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Aly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Abdou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Okubo-Suzuki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Nomoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Inokuchi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">119</biblScope>
+			<biblScope unit="page">2201578119</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The mouse prefrontal cortex: unity in diversity</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Merre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ährlund-Richter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Carlén</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="1925" to="1944" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Temporal evolution of cortical ensembles promoting remote memory retrieval</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Denardo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="460" to="469" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Memory engram cells have come of age</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ramirez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Redondo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="page" from="918" to="931" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Prefrontal-hippocampal pathways underlying inhibitory control over memory</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Anderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">G</forename><surname>Bunce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Barbas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">134</biblScope>
+			<biblScope unit="page" from="145" to="161" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Top-down control of hippocampal signal-to-noise by prefrontal long-range inhibition</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Malik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Schamiloglu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">S</forename><surname>Sohal</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">185</biblScope>
+			<biblScope unit="page" from="1602" to="1617" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Efficient optogenetic silencing of neurotransmitter release with a mosquito rhodopsin</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mahn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="1621" to="1635" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Molecular and cellular approaches to memory allocation in neural circuits</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Rogerson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Shobe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Balaji</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">326</biblScope>
+			<biblScope unit="page" from="391" to="395" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Neuronal competition and selection during memory formation</title>
+		<author>
+			<persName><forename type="first">J.-H</forename><surname>Han</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">316</biblScope>
+			<biblScope unit="page" from="457" to="460" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Neurons are recruited to a memory trace based on relative neuronal excitability immediately before training</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Yiu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="722" to="735" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Arc expression identifies the lateral amygdala fear memory trace</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Gouty-Colomer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="364" to="375" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Excitability mediates allocation of pre-configured ensembles to a hippocampal engram supporting contextual conditioned threat in mice</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Mocle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">112</biblScope>
+			<biblScope unit="page" from="1487" to="1497" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">The hippocampal engram maps experience but not place</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Z</forename><surname>Tanaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">361</biblScope>
+			<biblScope unit="page" from="392" to="397" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Independent optical excitation of distinct neural populations</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">C</forename><surname>Klapoetke</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Methods</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="338" to="346" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<monogr>
+		<title level="m" type="main">Stratum lacunosum-moleculare interneurons of the hippocampus coordinate memory encoding and retrieval</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Guo</surname></persName>
+		</author>
+		<idno type="DOI">10.1101/2021.06.11.448103</idno>
+		<ptr target="https://doi.org/10.1101/2021.06.11.448103" />
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="report_type">Preprint at bioRxiv</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Neurogliaform cells and other interneurons of stratum lacunosum-moleculare gate entorhinal-hippocampal dialogue</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Capogna</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">589</biblScope>
+			<biblScope unit="page" from="1875" to="1883" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Long-term potentiation in neurogliaform interneurons modulates excitation-inhibition balance in the temporoammonic pathway</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Mercier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Magloire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Cornford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Kullmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Physiol</title>
+		<imprint>
+			<biblScope unit="volume">600</biblScope>
+			<biblScope unit="page" from="4001" to="4017" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">AAV-mediated anterograde transsynaptic tagging: mapping corticocollicular input-defined neural pathways for defense behaviors</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Zingg</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="33" to="47" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Neurobiology of schemas and schema-mediated memory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gilboa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Marlatte</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends Cogn. Sci</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="618" to="631" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Schema-dependent gene activation and memory encoding in neocortex</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Tse</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">333</biblScope>
+			<biblScope unit="page" from="891" to="895" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Complementary learning systems within the hippocampus: a neural network modelling approach to reconciling episodic memory with statistical learning</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Schapiro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">B</forename><surname>Turk-Browne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Botvinick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Norman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philos. Trans. R. Soc. Lond. B</title>
+		<imprint>
+			<biblScope unit="volume">372</biblScope>
+			<biblScope unit="page">20160049</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Reactivation of neural ensembles during the retrieval of recent and remote memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Tayler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Z</forename><surname>Tanaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Reijmers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Wiltgen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="99" to="106" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Engrams and circuits crucial for systems consolidation of a memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kitamura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">356</biblScope>
+			<biblScope unit="page" from="73" to="78" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Optogenetic reactivation of memory ensembles in the retrosplenial cortex induces systems consolidation</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>De Sousa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl Acad. Sci. USA</title>
+		<meeting>Natl Acad. Sci. USA</meeting>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page">201818432</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Frequency of gamma oscillations routes flow of information in the hippocampus</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Colgin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">462</biblScope>
+			<biblScope unit="page" from="353" to="357" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Neurogliaform cells dynamically decouple neuronal synchrony between brain areas</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Sakalar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Klausberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lasztóczi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">377</biblScope>
+			<biblScope unit="page" from="324" to="328" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Synaptic plasticity-dependent competition rule influences memory formation</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Jeong</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">3915</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Excitability-independent memory allocation for repeated event</title>
+		<author>
+			<persName><forename type="first">H.-Y</forename><surname>Cho</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">860027</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">An integrative theory of prefrontal cortex function</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Cohen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="167" to="202" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Relational memory and its relevance to aging</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Giovanello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">T Z</forename><surname>Dew</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The Wiley Handbook on the Cognitive Neuroscience of Memory</title>
+		<editor>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Addis</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Wiley-Blackwell</publisher>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Hippocampal-prefrontal interactions in cognition, behavior and psychiatric disease</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Sigurdsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Duvarci</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Syst. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">190</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Prefrontal-hippocampal interactions in episodic memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Eichenbaum</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="547" to="558" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">The role of the medial prefrontal cortex in cognition, ageing and dementia</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">D</forename><surname>Jobson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Hase</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Clarkson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Kalaria</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Commun</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page">125</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Sociability and preference for social novelty in five inbred strains: an approach to assess autistic-like behavior in mice</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Moy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Brain Behav</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="287" to="302" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<monogr>
+		<title level="m" type="main">ConcatMiniscope pipeline: from minsicope recordings to tracking inidividual cells across multiple sessions (version 1.0.0)</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Almeida-Filho</surname></persName>
+		</author>
+		<idno type="DOI">10.5281/zenodo.5676163</idno>
+		<ptr target="https://doi.org/10.5281/zenodo.5676163" />
+		<imprint>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">NoRMCorre: an online algorithm for piecewise rigid motion correction of calcium imaging data</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Pnevmatikakis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Giovannucci</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. Methods</title>
+		<imprint>
+			<biblScope unit="volume">291</biblScope>
+			<biblScope unit="page" from="83" to="94" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<monogr>
+		<title level="m" type="main">Efficient and accurate extraction of in vivo calcium signals from microendoscopic video data</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zhou</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">28728</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Adipo-Clear: a tissue clearing method for three-dimensional imaging of adipose tissue</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Chi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Crane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cohen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Vis. Exp</title>
+		<imprint>
+			<biblScope unit="volume">137</biblScope>
+			<biblScope unit="page">58271</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">iDISCO: a simple, rapid method to immunolabel large tissue samples for volume imaging</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Renier</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">159</biblScope>
+			<biblScope unit="page" from="896" to="910" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Mapping mesoscale axonal projections in the mouse brain using a 3D convolutional network</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Friedmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page" from="11068" to="11075" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Brain-wide projections and differential encoding of prefrontal neuronal classes underlying learned and innate threat avoidance</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">W</forename><surname>Gongwer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page" from="5810" to="5830" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">The Allen Mouse Brain Common Coordinate Framework: a 3D reference atlas</title>
+		<author>
+			<persName><forename type="first">Q</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">181</biblScope>
+			<biblScope unit="page" from="936" to="953" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">An optimized mouse brain atlas for automated mapping and quantification of neuronal activity using iDISCO+ and light sheet fluorescence microscopy</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Perens</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroinformatics</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="433" to="446" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

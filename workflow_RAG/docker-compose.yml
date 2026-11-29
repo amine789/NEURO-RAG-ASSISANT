@@ -1,0 +1,38 @@
+# The two services the workflow needs, the same as in the project's docker-compose.yml:
+#   - qdrant: the vector database (stage 3 writes chunks into it, search reads them);
+#   - grobid: PDF -> structured XML (stage 1, only for PDFs not parsed before).
+#
+# No Dockerfile is needed: both teams publish ready-made images, and Docker downloads them on first
+# start. This file only says which image to run, which port to open, and where Qdrant keeps its data.
+#
+#   docker compose -f workflow_RAG/docker-compose.yml up -d qdrant      # start Qdrant only
+#   docker compose -f workflow_RAG/docker-compose.yml up -d             # start both
+#   curl -s localhost:6333/collections                                  # Qdrant: lists its collections
+#   curl -s localhost:8070/api/isalive                                  # GROBID: "true" once ready (~30 s)
+#   docker compose -f workflow_RAG/docker-compose.yml down              # stop (Qdrant's data is kept)
+#
+# Only one Qdrant can use port 6333 at a time: if the project's Qdrant is already running, the
+# workflow can simply use it (step4_index.py writes to its own collection, "papers_workflow").
+
+services:
+  qdrant:
+    # the official image, pinned to the version the project was built and measured with
+    image: qdrant/qdrant:v1.19.1
+    ports:
+      - "6333:6333"     # Qdrant's HTTP API (what qdrant_client talks to); also a web UI at /dashboard
+    volumes:
+      # Qdrant stores its collections inside the container at /qdrant/storage; mapping it to a named
+      # Docker volume keeps the data when the container is stopped, removed or upgraded
+      - qdrant_storage:/qdrant/storage
+
+  grobid:
+    # pinned so the parsed text never changes under us. "-crf": GROBID's lighter build, CRF models
+    # only (0.5 GB, runs on a CPU); the "full" image (14.8 GB) adds deep-learning models and wants a
+    # GPU. The CRF one was measured good enough: median recall 97.8%, precision 95.9% against PMC's XML.
+    image: grobid/grobid:0.9.1-crf
+    ports:
+      - "8070:8070"     # GROBID listens on 8070 inside the container; published on the same port here
+
+# named volumes: storage managed by Docker, outside any container, surviving "docker compose down"
+volumes:
+  qdrant_storage:

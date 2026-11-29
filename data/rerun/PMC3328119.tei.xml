@@ -1,0 +1,969 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Circadian oscillations within the hippocampus support memory formation and persistence</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2012-04-17">17 April 2012</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Kristin</forename><forename type="middle">L</forename><surname>Eckel-Mahan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Center for Epigenetics and Metabolism</orgName>
+								<orgName type="department" key="dep2">Department of Biological Chemistry</orgName>
+								<orgName type="institution" key="instit1">Sassone-Corsi Lab</orgName>
+								<orgName type="institution" key="instit2">University of California</orgName>
+								<address>
+									<settlement>Irvine Irvine</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution">Goethe University Frankfurt</orgName>
+								<address>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Erik Maronde</orgName>
+								<orgName type="institution">University of Fribourg</orgName>
+								<address>
+									<country key="CH">Switzerland</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution">University of Frankfurt</orgName>
+								<address>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="department" key="dep1">Center for Epigenetics and Metabolism</orgName>
+								<orgName type="department" key="dep2">Department of Biological Chemistry</orgName>
+								<orgName type="institution" key="instit1">Sassone-Corsi Lab</orgName>
+								<orgName type="institution" key="instit2">University of California, Irvine</orgName>
+								<address>
+									<settlement>Irvine</settlement>
+									<region>CA</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Circadian oscillations within the hippocampus support memory formation and persistence</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2012-04-17">17 April 2012</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">E9EAF16C5F40ABDC2A66F7FE791ED0C3</idno>
+					<idno type="DOI">10.3389/fnmol.2012.00046</idno>
+					<note type="submission">Received: 30 September 2011; accepted: 22 March 2012; published online: 17 April 2012.</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:29+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>circadian</term>
+					<term>hippocampus</term>
+					<term>memory</term>
+					<term>mitogen-activated protein kinase</term>
+					<term>adenylyl cyclase</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The ability to sustain memories over long periods of time, sometimes even a lifetime, is one of the most remarkable properties of the brain. Much knowledge has been gained over the past few decades regarding the molecular correlates of memory formation. Once a memory is forged, however, the molecular events that provide permanence are as of yet unclear. Studies in multiple organisms have revealed that circadian rhythmicity is important for the formation, stability, and recall of memories <ref type="bibr" target="#b11">(Gerstner et al., 2009)</ref>. The neuronal events that provide this link need to be explored further. This article will discuss the findings related to the circadian regulation of memory-dependent processes in the hippocampus. Specifically, the circadian-controlled mitogen-activated protein kinase (MAPK) and cAMP signal transduction pathway plays critical roles in the consolidation of hippocampus-dependent memory. A series of studies have revealed the circadian oscillation of this pathway within the hippocampus, an activity that is absent in memory-deficient, transgenic mice lacking Ca 2+ -stimulated adenylyl cyclases. Interference with these oscillations proceeding the cellular memory consolidation period impairs the persistence of hippocampus-dependent memory. These data suggest that the persistence of long-term memories may depend upon reactivation of this signal transduction pathway in the hippocampus during the circadian cycle. New data reveals the dependence of hippocampal oscillation in MAPK activity on the suprachiasmatic nucleus, again underscoring the importance of this region in maintaining the circadian physiology of memory. Finally, the downstream ramification of these oscillations in terms of gene expression and epigenetics should be considered, as emerging evidence is pointing strongly to a circadian link between epigenetics and long-term synaptic plasticity.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>Circadian rhythms are oscillations that occur with approximately 24-h periodicity. These rhythms persist throughout the body and play essential roles in physiology. Single cell oscillators interact within specific tissues to drive tissue-specific activities, which in turn provide information for the rest of the body <ref type="bibr" target="#b25">(Schibler and Sassone-Corsi, 2002)</ref>. Neurons of the central nervous system are among the single cell oscillators in the body and these coordinately function within specific brain regions to direct activities as disparate as melatonin secretion, thermoregulation, and memory formation and maintenance. As a region devoted to short-term to long-term memory conversion, the hippocampus provides a pivotal node for the intersection of circadian rhythms and memory formation.</p><p>The circadian clock is organized hierarchically. The suprachiasmatic nucleus (SCN) of the brain provides synchronization of circadian clocks throughout the body and lesions of the small bilateral nuclei that make up this region produce molecular and behavioral arrhythmicity in mammals <ref type="bibr" target="#b26">(Stephan and Zucker, 1972;</ref><ref type="bibr" target="#b8">Eastman et al., 1984)</ref>. Some CNS tissues including the pineal gland and the hypothalamus host robust SCN-driven oscillations, resulting in the rhythmic release of melatonin, for example. More recent studies have focused on rhythmicity in other CNS tissues, including those involved in memory processing and cognition. The expression and oscillation of various circadian clock genes has been noted in cells of the cortex, basolateral and central amygdala, olfactory bulb, and the hippocampus, among other CNS regions <ref type="bibr" target="#b16">(Jilg et al., 2005</ref><ref type="bibr" target="#b15">(Jilg et al., , 2010;;</ref><ref type="bibr" target="#b23">Prolo et al., 2005;</ref><ref type="bibr" target="#b13">Granados-Fuentes et al., 2006;</ref><ref type="bibr" target="#b9">Eckel-Mahan et al., 2008;</ref><ref type="bibr" target="#b21">Pantazopoulos et al., 2011;</ref><ref type="bibr" target="#b22">Phan et al., 2011)</ref>.</p><p>Surprisingly little is clear, however, concerning the ramifications of the presence of the circadian clock on synaptic plasticity in distinct regions of the forebrain. With more precise in vivo recording technologies, more attention is being paid to the idea that neuronal synaptic plasticity, and particularly, firing rates themselves, may be modulated by the circadian clock. Several studies now show that the magnitude of hippocampal LTP varies based on the time of day. Specifically, when population spikes were measured following hippocampal Schaffer collateral stimulation, the degree of population spike enhancement was much greater during LTP in slices prepared at night at opposed to the day <ref type="bibr" target="#b3">(Chaudhury et al., 2005)</ref>. Interestingly, this was true of strains of mice that rhythmically secrete melatonin as well as those that are deficient in melatonin production. Furthermore, recordings from hippocampal pyramidal cells of the CA1 region demonstrate that the basal firing rates are not static over time but rather, when measured the calcium-stimulated adenylyl cyclases and ultimately control downstream signaling events including de novo transcription and translation. Rhythmicity within this cascade controls not only the efficiency with which memories are formed but also their persistence once forged.</p><p>for many hours in vivo, exhibit firing rates of a sinusoidal nature and with a 25-h period <ref type="bibr" target="#b18">(Munn and Bilkey, 2011)</ref>. Fluctuations in synaptic plasticity that depend on diurnal luminescence have also been observed in the visual cortex. The induction of LTP and LTD in areas 2/3 of the primary visual cortex after stimulation of the dorsal lateral geniculate nucleus shows a strong dependence on the lighting cycle. Interestingly, while low frequency stimulation of 3 Hz can generate LTD in light-exposed animals, the same stimulus generates LTP in dark-exposed animals <ref type="bibr" target="#b28">(Tsanov and Manahan-Vaughan, 2007)</ref>. While the idea that synaptic plasticity in the visual cortex would be affected by circadian fluctuations in lighting may seem obvious, it provides an example of just how disparate neuronal responses can be -even after the same stimulus -depending on the basal firing state of the integrating network.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DEPENDENCE OF CIRCADIAN RHYTHMICITY AND HIPPOCAMPAL LONG-TERM MEMORY ON MAPK ACTIVATION</head><p>While the mechanisms underlying the circadian effects on LTP are still being explored, some pathways implicated in synaptic plasticity, particularly those associated with hippocampal potentiation, have been explored in detail. Among the singling events known to be important for the induction of hippocampal LTP is the activation of the mitogen-activated protein kinase (MAPK) cascade. Activation of this pathway is necessary for both the transcriptional and the translational events underlying long-term memory formation in the hippocampus (Figure <ref type="figure" target="#fig_0">1</ref>) <ref type="bibr" target="#b1">(Atkins et al., 1998;</ref><ref type="bibr" target="#b5">Davis et al., 2000;</ref><ref type="bibr" target="#b17">Kelleher III et al., 2004)</ref>. The MAPK cascade encompasses important proteins in signal transduction. The MAPKs are highly conserved across all eukaryotes and their roles extend beyond the cytoplasm to the nucleus, where they can directly modulate gene transcription. The MAPK cascade generally consists of three tiered kinase proteins. The kinase upstream of MAPK is typically referred to as the MAPK kinase, MKK, or MEK protein. These kinases lie downstream of a third activator kinase, the MAPK kinase kinase, MEK kinase, or MKKs. Five MAPK cascades have been identified including the ERK1/2, JNK, p38, ERK5, and the atypical MAPK proteins which include ERK3 and ERK4 among others (reviewed in <ref type="bibr" target="#b10">Gaestel, 2008)</ref>. The ERK1/2 pathway is well known to regulate cell differentiation and growth while the JNK and p38 pathways are involved in stress response (reviewed in <ref type="bibr" target="#b24">Schaeffer and Weber, 1999)</ref>. Several mitogens and growth factors are known to activate these pathways. In neurons (unlike many other cell types), however, the activation of calcium-sensitive adenylyl cyclases appears to be important for the transduction of membrane stimulation to activation of the MAPK cascade <ref type="bibr" target="#b14">(Impey et al., 1998;</ref><ref type="bibr" target="#b7">Dugan et al., 1999)</ref>. While the contribution of MAPK to memory consolidation is largely based on the administration of inhibitors (which are often dirty and impair the function of additional relevant pathways), the administration of MAPK antisense oligonucleotides in area CA1 of the hippocampus underscores the importance of this kinase in hippocampal plasticity <ref type="bibr" target="#b30">(Wu et al., 1999)</ref>.</p><p>The role of the MAPK pathway in circadian rhythmicity is beginning to be established. The p442/44 MAPK pathway is light responsive in neurons of the rodent SCN <ref type="bibr" target="#b19">(Obrietan et al., 1998;</ref><ref type="bibr" target="#b2">Butcher et al., 2002)</ref> and several MAPK isoforms have been implicated in cellular timekeeping in a variety of other organisms <ref type="bibr" target="#b6">(de Paula et al., 2008)</ref>. While cAMP levels are antagonistic to MAPK phosphorylation and activation in some cell types, in neurons the activation of the MAPK is tightly coupled to increases in cAMP. This coupling appears to be important for clock time keeping in the brain. Circadian oscillations in cAMP are essential modulators of SCN rhythmicity and infusion of adenylate cyclase agonists or antagonists into the third ventricle can alter the phase of rhythmic gene expression in the SCN <ref type="bibr" target="#b20">(O'Neill et al., 2008)</ref>. cAMP has also been observed as oscillatory in the hippocampus where its reliance on the calcium-sensitive adenylate cyclases seems to be critical for its oscillatory presence <ref type="bibr" target="#b9">(Eckel-Mahan et al., 2008)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DEPENDENCE OF HIPPOCAMPAL LONG-TERM MEMORY FORMATION AND PERSISTENCE ON NORMAL CIRCADIAN RHYTHMICITY</head><p>Recent work centered on the role of hippocampal P-ERK oscillations has revealed that hippocampal oscillations are actually maintained by the SCN. While sham lesions of the SCN produce no changes in the rhythmicity by which the hippocampal MAPK pathway is activated, electrolytic lesions of the SCN ablate circadian oscillations in this pathway's activation. Long-term memory deficits are also incurred by such lesions <ref type="bibr" target="#b22">(Phan et al., 2011)</ref>. The control of hippocampal MAPK oscillations by the SCN demonstrates the tight links between the pacemaker and memory formation. As some oscillations can persist independently of the SCN, or can be entrained by alternative zeitgebers to light (such as food), the fact that SCN lesions impair oscillations in hippocampal MAPK activity indicates that hippocampal circadian oscillationsat least in this signaling cascade, are not intrinsic to this region, and rather rely on a network of neurons that provide circadian information from the SCN. This is supported by the idea that constant light ablates circadian fluctuations in hippocampal MAPK activity <ref type="bibr" target="#b9">(Eckel-Mahan et al., 2008)</ref>. What remains to be seen is whether memory training can function as a zeitgeber for the hippocampus and other memory-associated areas such as the cortex and the amygdala. For example, in the liver feeding restriction can restore rhythmicity to a liver rendered arrhythmic by loss of SCN rhythmicity <ref type="bibr" target="#b4">(Damiola et al., 2000;</ref><ref type="bibr" target="#b27">Stokkan et al., 2001)</ref>. Are there temporal windows at which memory training might compromise the synchronous nature of circadian communication from the SCN to the hippocampus? What about situations in which circadian rhythms are involuntarily disrupted? In the event that cross time zone travel or other inopportune (from a circadian standpoint) events render one's rhythms disrupted, are there training paradigms or schedules that we might employ to overcome the deficit that this may cause on CNS regions involved in learning and memory, such as the hippocampus? Such behavioral approaches may not be so farfetched considering the similarities by which zeitgebers entrain other tissues. A striking example of a zeitgeber overcoming circadian rhythm loss has been noted recently. In genetically arrhythmic animals, the restriction of food to a small time window restores rhythmicity in vivo. Rhythms induced by food availability can even override the rhythmicity imposed by the light/dark cycle and interestingly, can accelerate reentrainment speed after phase shifting in rodents <ref type="bibr" target="#b0">(Angeles-Castellanos et al., 2011)</ref>. These data implicate a non-SCN food-entrainable oscillator that in isolation can compensate for the loss of SCN rhythmicity while in concert with the SCN, keeps the body ticking normally during periods of ample nutrient availability. Such an override of local clocks in the brain seems achievable and may be an avenue worthy of consideration for individuals that suffer from regular circadian disturbance.</p><p>Becoming increasingly clear is that baseline synaptic plasticity is not a static phenomenon but rather changes over time with the circadian cycle. These changes are dependent on the time of day -as discussed here -but also on the previous state of sleep and wakefulness in an organism <ref type="bibr" target="#b29">(Vyazovskiy et al., 2008;</ref><ref type="bibr" target="#b12">Gilestro et al., 2009)</ref>. Such changes in synaptic plasticity ultimately rely on intracellular fluctuations in small molecules (such as cAMP and calcium), circadian changes in enzyme activity (i.e., adenylyl cyclase, and MAPK activity), and circadian changes in gene transcription. As circadian oscillating events, such changes are essential modifiers of memory formation and maintenance. As the concept that synaptic plasticity and therefore cognition are greatly influenced by the circadian clock has become empirically validated, it becomes necessary to address the role of circadian rhythmicity in behavioral study design.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1 |</head><label>1</label><figDesc>FIGURE 1 | Long-term memory formation is linked to circadian time and the suprachiasmatic nucleus. Activity oscillations within the MAPK pathway are dependent on the SCN, ultimately linking them to external zeitgebers such as light. Oscillations of the MAPK pathway depend on the rhythmic activation of Ras activity as well as that of</figDesc><graphic coords="2,118.74,68.49,358.50,208.05" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Frontiers in Molecular Neuroscience www.frontiersin.org April 2012 | Volume 5 | Article 46 | 2</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>April 2012 | Volume 5 | Article 46 | 3</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>April 2012 | Volume 5 | Article 46 | 4</p></note>
+		</body>
+		<back>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of Interest Statement:</head><p>The author declares that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Scheduled food hastens re-entrainment more than melatonin does after a 6-h phase advance of the light-dark cycle in rats</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Angeles-Castellanos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Amaya</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Salgado-Delgado</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Buijs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Escobar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Rhythms</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="324" to="334" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">The MAPK cascade is required for mammalian associative learning</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Atkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Selcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Petraitis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Trzaskos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Sweatt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="602" to="609" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">The p42/44 mitogen-activated protein kinase pathway couples photic input to circadian clock entrainment</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">Q</forename><surname>Butcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Doner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Dziema</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Collamore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Burgoon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Obrietan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">277</biblScope>
+			<biblScope unit="page" from="29519" to="29525" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Circadian regulation of hippocampal long-term potentiation</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Chaudhury</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">S</forename><surname>Colwell</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Rhythms</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="225" to="236" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Restricted feeding uncouples circadian oscillators in peripheral tissues from the central pacemaker in the suprachiasmatic nucleus</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Damiola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Le Minh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Preitner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kornmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Fleury-Olela</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Schibler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Genes Dev</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="2950" to="2961" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The MAPK/ERK cascade targets both Elk-1 and cAMP response elementbinding protein to control long-term potentiation-dependent gene expression in the dentate gyrus in vivo</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Vanhoutte</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Pages</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Caboche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Laroche</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="4563" to="4572" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">A connection between MAPK pathways and circadian clocks</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>De Paula</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Lamb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bennett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bell-Pedersen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Cycle</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="2630" to="2634" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Differential effects of cAMP in neurons and astrocytes. Role of B-raf</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">L</forename><surname>Dugan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Bart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Holtzman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Gutmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">274</biblScope>
+			<biblScope unit="page" from="25842" to="25848" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Suprachiasmatic nuclei lesions eliminate circadian temperature and sleep rhythms in the rat</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">I</forename><surname>Eastman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Mistlberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rechtschaffen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Behav</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="357" to="368" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Circadian oscillation of hippocampal MAPK activity and cAMP: implications for memory persistence</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Eckel-Mahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Phan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Han</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">S</forename><surname>Scheiner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="1074" to="1082" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Specificity of signaling from MAPKs to MAPKAPKs: kinases&apos; tango nuevo</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gaestel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Biosci</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page" from="6050" to="6059" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Cycling behavior and memory formation</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Gerstner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">C</forename><surname>Lyons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">P</forename><surname>Wright</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">H</forename><surname>Loh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Rawashdeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Eckel-Mahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Roman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="12824" to="12830" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Widespread changes in synaptic markers as a function of sleep and wakefulness in Drosophila</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">F</forename><surname>Gilestro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Tononi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cirelli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">324</biblScope>
+			<biblScope unit="page" from="109" to="112" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">A circadian clock in the olfactory bulb controls olfactory responsivity</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Granados-Fuentes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tseng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Herzog</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="12219" to="12225" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Cross talk between ERK and PKA is required for Ca 2+ stimulation of CREBdependent transcription and ERK Frontiers in Molecular Neuroscience www</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Impey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Obrietan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Poser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Wayman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Deloulme</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="869" to="883" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+	<note>frontiersin.org nuclear translocation</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Temporal dynamics of mouse hippocampal clock gene expression support memory processing</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jilg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lesny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Peruzki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Schwegler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Selbach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Dehghani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Stehle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="377" to="388" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Rhythms in clock proteins in the mouse pars tuberalis depend on MT1 melatonin receptor signalling</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Jilg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Moek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Weaver</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">W</forename><surname>Korf</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Stehle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gall</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="2845" to="2854" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Translational control by MAPK signaling in long-term synaptic plasticity and memory</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Kelleher</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Iii</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Govindarajan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">Y</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page" from="467" to="479" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">The firing rate of hippocampal CA1 place cells is modulated with a circadian period</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Munn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">K</forename><surname>Bilkey</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/hipo.20969</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Light and circadian rhythmicity regulate MAP kinase activation in the suprachiasmatic nuclei</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Obrietan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Impey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="693" to="700" />
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">cAMP-dependent signaling as a core component of the mammalian circadian pacemaker</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>O'neill</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Maywood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Chesham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Hastings</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">320</biblScope>
+			<biblScope unit="page" from="949" to="953" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">A fear-inducing odor alters PER2 and c-Fos expression in brain regions involved in fear memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Pantazopoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Dolatshad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">C</forename><surname>Davis</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0020658</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">20658</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">The diurnal oscillation of MAP (mitogen-activated protein) kinase and adenylyl cyclase activities in the hippocampus depends on the suprachiasmatic nucleus</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">X</forename><surname>Phan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Chan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">B</forename><surname>Sindreu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Eckel-Mahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="10640" to="10647" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Circadian rhythm generation and entrainment in astrocytes</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Prolo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Herzog</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="404" to="408" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Mitogen-activated protein kinases: specific messages from ubiquitous messengers</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Schaeffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Weber</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Mol. Cell. Biol</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="2435" to="2444" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">A web of circadian pacemakers</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Schibler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Sassone-Corsi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">111</biblScope>
+			<biblScope unit="page" from="919" to="922" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Circadian rhythms in drinking behavior and locomotor activity of rats are eliminated by hypothalamic lesions</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">K</forename><surname>Stephan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Zucker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl. Acad. Sci. U.S.A</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="1583" to="1586" />
+			<date type="published" when="1972">1972</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Entrainment of the circadian clock in the liver by feeding</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Stokkan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Yamazaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Tei</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sakaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Menaker</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">291</biblScope>
+			<biblScope unit="page" from="490" to="493" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">The adult visual cortex expresses dynamic synaptic plasticity that is driven by the light/dark cycle</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tsanov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Manahan-Vaughan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="8414" to="8421" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Molecular and electrophysiological evidence for net synaptic potentiation in wake and depression in sleep</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">V</forename><surname>Vyazovskiy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Cirelli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pfister-Genskow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Faraguna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Tononi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="200" to="208" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Involvement of mitogen-activated protein kinase in hippocampal long-term potentiation</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">T</forename><surname>Lu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">C</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Gean</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biomed. Sci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="409" to="417" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

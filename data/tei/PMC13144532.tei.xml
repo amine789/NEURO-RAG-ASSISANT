@@ -1,0 +1,2222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Role of the hippocampus in systems consolidation of remote fear memory</title>
+				<funder ref="#_cepHmv3">
+					<orgName type="full">Institute for Basic Science</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2026-04-13">13 April 2026</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Hyunmin</forename><surname>Park</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Center for Memory and Glioscience</orgName>
+								<orgName type="department" key="dep2">Institute for Basic Science</orgName>
+								<orgName type="laboratory">Learning and Memory Group</orgName>
+								<address>
+									<settlement>Daejeon</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Interdisciplinary Program in Neuroscience</orgName>
+								<orgName type="institution" key="instit2">Seoul National University</orgName>
+								<address>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Bong-Kiun</forename><surname>Kaang</surname></persName>
+							<email>kaang@snu.ac.kr</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Center for Memory and Glioscience</orgName>
+								<orgName type="department" key="dep2">Institute for Basic Science</orgName>
+								<orgName type="laboratory">Learning and Memory Group</orgName>
+								<address>
+									<settlement>Daejeon</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution" key="instit1">Interdisciplinary Program in Neuroscience</orgName>
+								<orgName type="institution" key="instit2">Seoul National University</orgName>
+								<address>
+									<settlement>Seoul</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Biological Sciences</orgName>
+								<orgName type="institution">Korea Advanced Institute of Science and Technology</orgName>
+								<address>
+									<settlement>Daejeon</settlement>
+									<country key="KR">Republic of Korea</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Role of the hippocampus in systems consolidation of remote fear memory</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2026-04-13">13 April 2026</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">60466F73FEF98720F3EB2D37DBDFDE33</idno>
+					<idno type="DOI">10.1038/s12276-026-01680-9</idno>
+					<note type="submission">Received: 12 August 2025 Revised: 18 December 2025 Accepted: 6 January 2026</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-03T11:40+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[p, head, figure], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p coords="1,57.26,210.64,489.63,7.92;1,57.26,221.58,490.18,7.92;1,57.26,232.58,490.17,7.92;1,57.26,243.52,490.17,7.92;1,57.26,254.46,484.84,7.92;1,57.26,265.46,490.18,7.92;1,57.26,276.40,490.20,7.92;1,57.26,287.34,490.15,7.92;1,57.26,298.34,466.14,7.92;1,57.26,309.28,451.98,7.92;1,57.26,320.22,470.73,7.92;1,57.26,331.16,54.78,7.92">For decades, the processing and retrieval of memories over weeks or even years have been crucial and fundamental subjects in neuroscience. The hippocampus is essential for episodic memory, including associative fear memory. During remote fear memory formation, the hippocampus serves as an original source of fear memory and distributes memory contents to various brain regions, including the neocortex. Remote memory has a unique feature in terms of the cooperation between distributed regions to restore the original memory trace. Although the hippocampus has traditionally been considered crucial for recent memory processing, several studies have demonstrated that it is also directly involved in remote memory processing. This raises the crucial question: how does the hippocampus transfer the memory trace and at the same time retain recent memory properties? In this Review, we summarize various systems consolidation theories and compare the time-dependent changes in the hippocampus and neocortex. Subsequently, we address the role of the hippocampus and the molecular factors involved in remote memory processing, emphasizing the long-term engagement of the hippocampus. Finally, we aim to investigate memory transfer from the hippocampus to the cortical areas during systems consolidation and examine how this process contributes to fear memory generalization.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<facsimile>
+		<surface n="1" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="2" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="3" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="4" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="5" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="6" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+		<surface n="7" ulx="0.0" uly="0.0" lrx="595.276" lry="790.866"/>
+	</facsimile>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,45.35,400.05,62.53,7.92">INTRODUCTION</head><p coords="1,45.35,409.97,248.01,7.92;1,45.35,419.95,248.02,7.92;1,45.35,429.92,248.05,7.92;1,45.35,439.90,248.03,7.92;1,45.35,449.82,116.70,7.92;1,172.86,449.82,120.54,7.92;1,45.35,459.80,99.99,7.92;1,149.10,459.80,144.27,7.92;1,45.35,469.78,248.08,7.92;1,45.35,479.76,247.99,7.92;1,45.35,489.68,115.85,7.92;1,175.12,489.68,118.28,7.92;1,45.35,499.66,248.05,7.92;1,45.35,509.63,242.54,7.92;1,291.63,509.64,1.77,7.92;1,45.35,519.56,248.05,7.92;1,45.35,529.53,248.02,7.92;1,45.35,539.51,248.03,7.92;1,45.35,549.49,109.57,7.92;1,158.63,549.49,134.78,7.92;1,45.35,559.41,177.35,7.92;1,226.43,558.73,66.98,8.97;1,45.35,569.39,248.05,7.92;1,45.35,579.37,248.05,7.92;1,45.35,589.34,248.10,7.92;1,45.35,599.27,248.09,7.92;1,45.35,609.24,248.03,7.92;1,45.35,619.22,248.04,7.92;1,45.35,629.20,248.04,7.92;1,45.35,639.12,123.93,7.92">The hippocampus is well known as a critical region for the formation and retrieval of episodic memories, including fear memories. For decades, small populations of neurons known as engram neurons have been identified as key mediators of memory storage and retrieval <ref type="bibr" target="#b0">[1]</ref><ref type="bibr" target="#b1">[2]</ref><ref type="bibr" target="#b2">[3]</ref> . The neocortex is essential for remote memory storage <ref type="bibr" target="#b3">4</ref> . Rodent studies have shown that hippocampal engram cells are reactivated during recent memory recall, whereas neocortical engram cells are reactivated during remote memory recall <ref type="bibr" target="#b2">3,</ref><ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b5">6</ref> . This temporal reorganization between brain regions is considered to underlie remote memory formation, referred to as systems consolidation <ref type="bibr" target="#b6">7</ref> . However, accumulating evidence supports the idea that the hippocampus plays an active role in remote memory processing. For instance, hippocampal lesion after learning impairs remote memory formation <ref type="bibr" target="#b7">8</ref> , and inhibition of hippocampal subregions disrupts remote memory recall <ref type="bibr" target="#b8">9</ref> . These findings challenge the classical concept of systems consolidation and raise the question of how and when the hippocampus transfers information to the cortical regions. In this Review, we discuss the development of systems consolidation theories and recent studies that support sustained hippocampal involvement in remote memory. In addition, we elaborate on the hippocampusto-cortex circuits involved in this process and their implication for fear memory generalization.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="1,311.36,400.05,22.02,7.92;1,311.36,409.97,125.42,7.92">MAIN Systems consolidation theories</head><p coords="1,311.36,419.94,248.08,7.92;1,311.36,429.92,248.01,7.92;1,311.36,439.90,248.03,7.92;1,311.36,449.82,248.04,7.92;1,311.36,459.80,248.00,7.92;1,311.36,469.78,195.77,7.92;1,522.20,469.78,37.18,7.92;1,311.36,479.76,248.04,7.92;1,311.36,489.68,239.38,7.92;1,557.63,489.68,1.77,7.92;1,311.36,499.66,248.05,7.92;1,311.36,509.63,248.04,7.92;1,311.36,519.56,248.02,7.92;1,311.36,529.53,42.74,7.92;1,360.05,529.53,5.88,7.92">Memory consolidation is the stabilization process through which a newly formed memory is converted into a solid and enduring form. Memory consolidation includes synaptic consolidation and systems consolidation, which differ in mechanisms and temporal dynamics. Synaptic consolidation involves molecular and structural changes at individual synapses and neurons <ref type="bibr" target="#b9">10,</ref><ref type="bibr" target="#b10">11</ref> , whereas systems consolidation is a process of memory storage reorganization throughout the distributed regions for long-term retention <ref type="bibr" target="#b11">12</ref> . Various theories have sought to explain when and how the hippocampus interacts with cortical regions for remote memory formation, based on lesion studies and activity patterns in each region (Fig. <ref type="figure">1</ref>).</p><p coords="1,320.31,539.51,239.05,7.92;1,311.36,549.49,248.04,7.92;1,311.36,559.41,248.02,7.92;1,311.36,569.39,123.60,7.92;1,454.85,569.39,104.53,7.92;1,311.36,579.37,248.03,7.92;1,311.36,589.35,223.83,7.92;1,542.10,589.35,17.30,7.92;1,311.36,599.27,248.03,7.92;1,311.36,609.24,248.00,7.92;1,311.36,619.22,199.18,7.92;1,517.44,619.22,41.93,7.92;1,311.36,629.20,248.02,7.92;1,311.36,639.12,248.05,7.92;2,35.89,348.12,248.03,7.92;2,35.89,358.10,72.52,7.92;2,115.31,358.10,1.77,7.92">The standard consolidation theory (SCT) represents a classical view of systems consolidation, in which memories are initially stored in the hippocampus and then transferred to the neocortex, forming a solid state of memory <ref type="bibr" target="#b6">7,</ref><ref type="bibr" target="#b12">13,</ref><ref type="bibr" target="#b13">14</ref> . In the SCT, the hippocampus is regarded as a temporary memory system, whereas cortical regions are a storage for the permanent form of memory <ref type="bibr" target="#b14">15</ref> . For instance, Rempel-Clower et al. reported that patients with bilateral hippocampal damage exhibited temporally graded retrograde and pronounced anterograde types of amnesia <ref type="bibr" target="#b15">16</ref> . Likewise, patients with damage to the medial temporal lobe showed intact distant past and future memories, emphasizing the discrete roles of the hippocampus and cortex in memory storage based on temporal dynamics <ref type="bibr" target="#b16">17</ref> .</p><p coords="2,44.84,368.07,239.04,7.92;2,35.89,377.99,248.02,7.92;2,35.89,387.97,248.10,7.92;2,35.89,397.95,248.01,7.92;2,35.89,407.93,248.06,7.92;2,35.89,417.85,239.93,7.92;2,282.16,417.85,1.77,7.92;2,35.89,427.83,248.00,7.92;2,35.89,437.81,248.06,7.92;2,35.89,447.73,248.11,7.92;2,35.89,457.70,206.84,7.92;2,249.05,457.70,34.88,7.92;2,35.89,467.68,248.09,7.92;2,35.89,477.66,248.03,7.92;2,35.89,487.58,248.10,7.92;2,35.89,497.56,248.06,7.92;2,35.89,507.54,248.04,7.92;2,35.89,517.51,161.40,7.92;2,203.58,517.52,1.77,7.92">Although the SCT accounts for the retention of remote memory following lesions in the hippocampus, accumulating evidence indicates that hippocampal damage also disrupts remote memory accuracy. In this regard, Nadel and Moscovitch argued that the SCT inadequately addresses this remote memory inaccuracy following lesions and subsequently proposed the multiple trace theory (MTT) <ref type="bibr" target="#b14">15</ref> . According to the MTT, the hippocampus remains involved in detailed information, whereas the neocortex supports generalized remote memories, highlighting that continued interaction between these regions plays a crucial role in remote memory retrieval <ref type="bibr" target="#b17">18</ref> . Building upon this MTT, trace transformation theory has been proposed to further account for the relationship between hippocampal lesions and retrograde amnesia. According to trace transformation theory, the hippocampus and distributed cortical regions encode distinct aspects of memory and engage in dynamic, bidirectional interactions throughout memory formation and retrieval <ref type="bibr" target="#b18">19</ref> .</p><p coords="2,44.84,527.44,239.07,7.92;2,35.89,537.41,248.10,7.92;2,35.89,547.39,248.07,7.92;2,35.89,557.37,248.06,7.92;2,35.89,567.29,248.08,7.92;2,35.89,577.27,31.87,7.92;2,75.06,577.27,208.91,7.92;2,35.89,587.25,248.10,7.92;2,35.89,597.17,248.14,7.92;2,35.89,607.15,248.17,7.92;2,35.89,617.12,248.03,7.92;2,35.89,627.10,248.03,7.92;2,35.89,637.02,248.02,7.92;2,35.89,647.00,247.99,7.92;2,35.89,656.30,248.09,8.97;2,35.89,666.96,248.01,7.92;2,35.89,676.88,248.02,7.92;2,35.89,686.86,159.47,7.92;2,202.68,686.86,81.25,7.92;2,35.89,696.84,248.17,7.92;2,35.89,706.76,248.08,7.92;2,35.89,716.73,248.00,7.92;2,35.89,726.71,50.97,7.92">An intermediate explanation, the indexing theory (IT), is a modified version of MTT that adapts the SCT framework. Although remote memories are consolidated within cortical networks, a small population of hippocampal neurons retains an index that enables the retrieval of these distributed neocortical patterns <ref type="bibr" target="#b19">20</ref> . Although the SCT conceptualizes the hippocampus and neocortex as functionally distinct storage systems, the IT suggests that integrated neocortical activity patterns reconstruct the original memory trace via the hippocampal index during remote retrieval. Supporting this explanation, O'Reilly and Rudy demonstrated that the hippocampus-associated entorhinal cortex could be the main cortical interface, suggesting that the entorhinal cortex forms hippocampus-modulated activity patterns. The findings support the IT in that the hippocampus plays a pivotal role in the retrieval of remote fear memory through its dynamic interaction with cortical regions encoding consolidated memory traces <ref type="bibr" target="#b20">21</ref> . Collectively, these theories highlight the continuing involvement of the hippocampus in remote memories and that the hippocampus and neocortex are interdependent during remote memory formation and retrieval.</p><p coords="2,301.89,59.21,155.98,7.92;2,301.89,69.18,248.06,7.92;2,301.89,79.11,248.05,7.92;2,301.89,89.08,51.13,7.92;2,368.11,89.09,181.83,7.92;2,301.89,99.07,247.99,7.92;2,301.89,109.04,248.03,7.92;2,301.89,118.96,248.02,7.92;2,301.89,128.94,247.99,7.92;2,301.89,138.92,248.03,7.92;2,301.89,148.90,86.02,7.92;2,403.03,148.90,1.77,7.92">Hippocampus for remote fear memory During systems consolidation, memory is gradually processed in distributed brain regions and becomes less dependent on the hippocampus <ref type="bibr" target="#b11">12,</ref><ref type="bibr" target="#b21">22</ref> . Multiple studies have suggested that the hippocampus contributes to memory formation and subsequent reorganization in a temporally limited manner. For instance, hippocampal lesions more than 7 days after contextual fear conditioning did not result in impaired behavior in rats, suggesting a dissociation between the hippocampus integrity and memory retention <ref type="bibr" target="#b22">23,</ref><ref type="bibr" target="#b23">24</ref> .</p><p coords="2,310.85,158.82,239.06,7.92;2,301.89,168.80,248.02,7.92;2,301.89,178.78,248.05,7.92;2,301.89,188.75,248.02,7.92;2,301.89,198.67,28.07,7.92;2,345.03,198.67,204.90,7.92;2,301.89,208.65,248.00,7.92;2,301.89,218.63,55.49,7.92;2,364.25,218.63,185.68,7.92;2,301.89,228.55,154.82,7.92;2,468.40,228.55,81.55,7.92;2,301.89,238.53,248.02,7.92;2,301.89,248.51,248.05,7.92;2,301.89,258.49,230.86,7.92;2,536.20,258.49,13.75,7.92;2,301.89,268.41,248.05,7.92;2,301.89,278.38,165.22,7.92;2,470.61,278.39,79.31,7.92;2,301.89,288.36,248.01,7.92;2,301.89,298.34,248.01,7.92;2,301.89,308.26,248.05,7.92;2,301.89,318.24,247.99,7.92;2,301.89,328.22,248.06,7.92;2,301.89,338.14,183.18,7.92;2,500.14,338.14,49.75,7.92;2,301.89,348.12,248.00,7.92;2,301.89,358.09,248.05,7.92;2,301.89,368.07,248.01,7.92;2,301.89,377.99,132.10,7.92;2,440.84,377.99,109.07,7.92;2,301.89,387.97,248.05,7.92;2,301.89,397.95,248.03,7.92;2,301.89,407.93,248.05,7.92;2,301.89,417.85,231.11,7.92;2,548.16,417.85,1.77,7.92;2,301.89,427.83,248.05,7.92;2,301.89,437.81,248.03,7.92;2,301.89,447.78,248.05,7.92;2,301.89,457.70,119.12,7.92;2,427.92,457.02,122.00,8.97;2,301.89,467.68,248.04,7.92;2,301.89,477.66,248.04,7.92;2,301.89,487.58,135.43,7.92">However, accumulating evidence indicates that the hippocampus also plays a role in the formation and retrieval of remote fear memories. Lesion studies have shown that damage in the hippocampus impairs both short-term and long-term memories in rats <ref type="bibr" target="#b24">25,</ref><ref type="bibr" target="#b25">26</ref> . At the subregional level, optogenetic engram reactivation in the dentate gyrus (DG) induces freezing behavior in infant mice <ref type="bibr" target="#b26">27</ref> , and optogenetic manipulation of DG engram neurons affects 2-week memory retrieval <ref type="bibr" target="#b4">5,</ref><ref type="bibr" target="#b27">28</ref> . Similarly, using CA3-TeTx mice, disruption of CA3 during memory acquisition blocks the consolidation of fear memory and intrinsic oscillation within the hippocampus, leading to impairment of remote memory <ref type="bibr" target="#b7">8</ref> . By contrast, optogenetic inhibition of the CA1 impairs very remote memory persisting more than 6 months <ref type="bibr" target="#b8">9</ref> . Collectively, these studies suggest that distinct hippocampal subregions are essential for remote memory formation. The hippocampus is actively engaged in remote memory recall. Several studies have demonstrated that the hippocampus is reactivated during remote retrieval, indicating that it can store information and engage in memory retrieval for up to 14 days after learning <ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b29">30</ref> . A functional connectome study further revealed that, whereas the absolute hippocampal activity decreases over time, the connectivity of the hippocampus with other brain regions is strengthened, which is associated with remote memory <ref type="bibr" target="#b30">31</ref> . In addition, hippocampal oscillatory coupling is important for remote memory recall. For memories older than 7 days, anterior cingulate cortex (ACC) theta oscillation modulates the CA1 gamma activity, exhibiting phaselocked activity that is related to context information <ref type="bibr" target="#b31">32,</ref><ref type="bibr" target="#b32">33</ref> . Furthermore, during the recall of 4-week remote memory, the coupling of amygdala gamma oscillation and hippocampal theta oscillation becomes more synchronized and refined, even as the overall activity became weaker <ref type="bibr" target="#b33">34</ref> . Together, these findings highlight that hippocampal engram cells retain the original memory trace and modulate signals to cortical regions for remote memory retrieval and systems consolidation.</p><p coords="2,310.85,497.56,239.07,7.92;2,301.89,507.54,247.97,7.92;2,301.89,517.51,248.06,7.92;2,301.89,527.44,248.02,7.92;2,301.89,537.41,119.28,7.92;2,436.31,537.41,113.58,7.92;2,301.89,547.39,248.02,7.92;2,301.89,557.37,152.08,7.92;2,460.86,557.37,89.05,7.92;2,301.89,567.29,248.05,7.92;2,301.89,577.27,248.07,7.92;2,301.89,587.25,248.01,7.92;2,301.89,597.17,142.28,7.92;2,451.11,596.49,98.80,8.97;2,301.89,607.15,248.02,7.92;2,301.89,617.12,248.04,7.92;2,301.89,627.10,185.02,7.92;2,493.80,627.10,56.15,7.92;2,301.89,637.02,247.99,7.92;2,301.89,647.00,248.05,7.92;2,301.89,656.98,57.75,7.92;2,366.58,656.98,183.36,7.92;2,301.89,666.96,248.03,7.92;2,301.89,676.88,116.48,7.92">Memory traces can be reactivated and become hippocampus dependent again, a process referred to as systems reconsolidation. During systems reconsolidation, inhibition of protein synthesis in the hippocampus using anisomycin disrupts the reconsolidation of memory older than 4 weeks <ref type="bibr" target="#b34">35,</ref><ref type="bibr" target="#b35">36</ref> . During systems reconsolidation, the reactivated hippocampal trace is thought to provide a scaffold for integrating new information <ref type="bibr" target="#b36">37</ref> . For example, rats with hippocampus lesions showed higher freezing in a generalized context, even when the reminder triggered reconsolidation of specific fear memory, indicating that the hippocampus is essential for remote memory reconsolidation <ref type="bibr" target="#b37">38</ref> . Recent findings further demonstrated that the hippocampus recruits new engram cells through new proteins synthesis and restabilizes updated memory representation via interaction with the amygdala <ref type="bibr" target="#b38">39</ref> . In addition to the dorsal hippocampus, ventral hippocampal CA1 also interacts with basolateral amygdala and plays a crucial role in remote reconsolidation <ref type="bibr" target="#b39">40</ref> . Collectively, these studies suggest that the hippocampus is important for remote reconsolidation through interacting with the amygdala.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="2,301.89,696.84,248.06,7.92">Associated molecules in the hippocampus for remote memory</head><p coords="2,301.89,706.76,248.04,7.92;2,301.89,716.73,248.01,7.92;2,301.89,726.71,108.62,7.92;2,417.43,726.71,132.51,7.92;2,35.89,237.49,10.75,8.04;2,61.00,238.13,222.87,7.48;2,35.89,247.09,248.03,7.49;2,35.89,256.04,248.05,7.49;2,35.89,265.06,248.04,7.49;2,35.89,274.02,248.05,7.49;2,35.89,282.97,248.05,7.49;2,35.89,291.93,248.00,7.49;2,35.89,300.89,248.10,7.49;2,35.89,309.85,248.04,7.49;2,35.89,318.80,175.93,7.49">Although the molecular mechanisms underlying recent memory encoding in the hippocampus, such as the calcium-calmodulindependent kinase II pathway <ref type="bibr" target="#b40">41</ref> , are well established, relatively few Fig. <ref type="figure">1</ref> Systems consolidation theories focusing on the interaction between the hippocampus and neocortex. Top: SCT postulates that recent memory is dependent on the hippocampus, whereas remote memory becomes independent of it but instead acquires dependence on the neocortex over time. Middle: MTT shows the interdependence of the hippocampus and neocortex at a remote time point, with new hippocampal ensemble being recruited during remote retrieval. Bottom: IT represents the continuous interplay between the hippocampus and neocortex by maintaining coactivity between activated populations in both regions.</p><p coords="3,45.35,338.14,247.98,7.92;3,45.35,348.12,248.03,7.92;3,45.35,358.09,248.04,7.92;3,45.35,368.07,248.03,7.92;3,45.35,377.99,181.30,7.92;3,232.62,377.99,5.92,7.92">studies have investigated the molecular substrates that contribute to remote memory formation. However, recent studies have begun to identify molecular substrates related to signaling pathways, structural plasticity and epigenetic modifications associated with remote memory formation (Fig. <ref type="figure" target="#fig_0">2</ref>).</p><p coords="3,54.31,387.97,239.09,7.92;3,45.36,397.95,248.00,7.92;3,45.36,407.93,248.06,7.92;3,45.36,417.85,248.05,7.92;3,45.36,427.83,248.03,7.92;3,45.36,437.80,248.03,7.92;3,45.36,447.72,228.08,7.92;3,280.35,447.73,13.07,7.92;3,45.35,457.70,248.06,7.92;3,45.35,467.68,248.02,7.92;3,45.35,477.66,248.02,7.92;3,45.35,487.58,248.03,7.92;3,45.35,497.56,248.04,7.92;3,45.35,507.54,248.02,7.92;3,45.35,517.51,248.02,7.92;3,45.35,527.44,248.02,7.92;3,45.35,537.41,139.32,7.92;3,188.11,537.41,105.27,7.92;3,45.35,547.39,248.04,7.92;3,45.35,557.37,235.04,7.92">One extensively studied molecule is cAMP response elementbinding protein (CREB), which is a transcription factor essential for long-term potentiation. Following fear retrieval after 50 days in rats, phosphorylated CREB (pCREB) levels increase in the hippocampus, correlating with the freezing ratio, suggesting that the CREB pathway contributes not only to the formation of recent memory but also to the maintenance of remote memory <ref type="bibr" target="#b41">42</ref> . In addition, corticotropin-releasing hormone receptor 1 (CRHR1) in the limbic system is involved in the consolidation of remote fear memories, modulating hippocampal protein expression. Specifically, limbic CRHR1 facilitates remote memory consolidation by promoting the expression and stabilization of the GluR1containing AMPA receptors in the DG. Twenty-eight days after learning, treatment of CRHR1 antagonist induced the decreased GluR1 expression in the DG, which is closely correlated with changes in remote freezing behavior <ref type="bibr" target="#b0">1</ref> . These studies suggest that the signaling pathways that are involved in recent memory encoding may also be involved in remote memory processes.</p><p coords="3,54.31,567.29,239.06,7.92;3,45.35,577.27,166.34,7.92;3,218.61,577.27,74.80,7.92;3,45.35,587.25,248.02,7.92;3,45.35,597.17,248.03,7.92;3,45.35,607.15,248.06,7.92;3,45.35,617.12,177.62,7.92;3,229.89,617.13,63.49,7.92;3,45.35,627.10,248.00,7.92;3,45.35,637.02,248.00,7.92;3,45.35,647.00,96.89,7.92;3,149.16,647.00,144.21,7.92;3,45.35,656.98,248.06,7.92;3,45.35,666.96,248.01,7.92;3,45.35,676.88,248.02,7.92;3,45.35,686.86,248.01,7.92;3,45.35,696.83,248.02,7.92;3,45.35,706.76,93.26,7.92;3,145.53,706.76,147.80,7.92;3,45.35,716.73,248.01,7.92;3,45.35,726.71,189.30,7.92;3,241.57,726.71,51.81,7.92;3,311.36,59.21,248.04,7.92;3,311.36,69.19,248.02,7.92;3,311.36,79.11,248.05,7.92;3,311.36,89.08,248.04,7.92;3,311.36,99.06,248.06,7.92;3,311.36,109.04,90.61,7.92;3,408.87,109.04,150.51,7.92;3,311.36,118.96,181.54,7.92;3,499.75,118.96,59.62,7.92;3,311.36,128.94,248.01,7.92;3,311.36,138.92,247.99,7.92;3,311.36,148.90,248.02,7.92;3,311.36,158.82,248.03,7.92;3,311.36,168.80,248.01,7.92;3,311.36,178.77,248.03,7.92;3,311.36,188.75,248.01,7.92;3,311.36,198.67,165.14,7.92;3,483.42,198.67,75.96,7.92;3,311.36,207.97,248.05,8.97;3,311.36,218.63,248.04,7.92;3,311.36,228.55,169.88,7.92">Furthermore, structural plasticity within the hippocampus is associated with remote memory formation <ref type="bibr" target="#b42">43</ref> . EphrinB2, a molecule that regulates spinogenesis, is upregulated shortly after learning. EphrinB2 is increased in CA1 shortly after learning, and this might affect the cortical engram formation, impairing the ACC synaptogenesis for remote memory formation <ref type="bibr" target="#b43">44</ref> . Similarly, extracellular signal-regulated kinase 5 (ERK5), essential for adult neurogenesis, is involved in both hippocampal neurogenesis and memory formation <ref type="bibr" target="#b44">45</ref> . Conditional ERK5 knockout after memory acquisition disrupted remote but not short-term or recent memory formation. Furthermore, ERK5 knockout before memory acquisition, as well as 1 and even 5 weeks after acquisition, impaired remote fear memory, indicating that ERK5 is critically involved in both memory formation and long-term maintenance of memory <ref type="bibr" target="#b45">46</ref> . In addition to signaling and structural mechanisms, epigenetic modifications have emerged as essential regulators of remote memory in the hippocampus <ref type="bibr" target="#b46">47</ref> . For instance, 30 min after memory acquisition, histone variant H2A.Z binding around the transcription start site becomes altered, which consequently affects the expression of immediate-early genes (IEGs). Depletion of H2A.Z in the CA1 region enhanced both 1-day and 2-week fear memory, which was accompanied by changes in IEG expression patterns <ref type="bibr" target="#b47">48</ref> . Moreover, blocking of H2A.Z through Tip60 inhibition improves 7-day fear memory <ref type="bibr" target="#b48">49</ref> . These studies suggest that histone H2A.Z modification might regulate both recent and remote memories, with distinct modification patterns contributing to each memory phase. Furthermore, overexpression of the DNA methyltransferase Dnmt3a2 in the hippocampus enhanced the activation of the ACC neurons, and inhibition of these neurons impaired 2-week memory, suggesting that DNA methylation within the hippocampus influences cortical activity involved in remote memory maintanance <ref type="bibr" target="#b49">50</ref> . Collectively, these findings suggest that epigenetic modification may influence the hippocampal structural plasticity, enabling a subset of engram neurons to retain the original memory trace.</p><p coords="3,311.36,248.51,200.79,7.92;3,311.36,258.49,248.08,7.92;3,311.36,268.41,248.02,7.92;3,311.36,278.38,248.01,7.92;3,311.36,288.36,248.03,7.92;3,311.36,298.34,248.05,7.92;3,311.36,308.26,224.50,7.92">Hippocampus to cortex for systems consolidation Interaction between the hippocampus and other brain regions is a fundamental process of systems consolidation that underlies remote memory formation. Regarding fear memory, the hippocampus primarily interacts with the neocortex, amygdala and thalamus. This section focuses on the interaction between the hippocampus and neocortex during systems consolidation.</p><p coords="3,311.36,327.89,248.02,8.24;3,311.36,338.14,248.05,7.92;3,311.36,348.12,31.36,7.92;3,359.83,348.12,199.55,7.92;3,311.36,358.10,23.99,7.92;3,345.66,358.10,213.70,7.92;3,311.36,368.07,173.25,7.92;3,496.29,368.07,63.12,7.92;3,311.36,377.99,248.00,7.92;3,311.36,387.97,248.02,7.92;3,311.36,397.95,248.02,7.92;3,311.36,407.93,177.39,7.92;3,495.67,407.93,63.71,7.92;3,311.36,417.17,248.03,8.97;3,311.36,427.83,248.02,7.92;3,311.36,437.80,248.05,7.92;3,311.36,447.78,109.86,7.92;3,428.14,447.78,1.77,7.92">Hippocampus to mPFC. The medial prefrontal cortex (mPFC) plays a central role in encoding and retrieval of remote memory <ref type="bibr" target="#b50">[51]</ref><ref type="bibr" target="#b51">[52]</ref><ref type="bibr" target="#b52">[53]</ref> . Lesions in the mPFC impair remote fear retrieval in rats <ref type="bibr" target="#b23">24</ref> and activity within this region increases during remote, but not extinguished, fear memory retrieval <ref type="bibr" target="#b5">6,</ref><ref type="bibr" target="#b53">54</ref> . During remote memory formation, the hippocampus transfers the memory trace to the mPFC. Based on the c-Fos activity, network connectivity analyses suggested that hippocampal activity correlates with mPFC activity during remote memory retrieval <ref type="bibr" target="#b53">54</ref> . Consistent with this finding, functional ultrasound imaging has demonstrated that the hippocampus is functionally connected to the prelimbic cortex, indicating that this connectivity correlates with the behavioral expression of fear <ref type="bibr" target="#b54">55</ref> .</p><p coords="3,320.31,457.70,239.09,7.92;3,311.36,467.68,21.65,7.92;3,339.87,467.68,210.87,7.92;3,557.63,467.68,1.77,7.92;3,311.36,477.66,248.01,7.92;3,311.36,487.58,247.99,7.92;3,311.36,497.56,248.03,7.92;3,311.36,507.54,159.20,7.92;3,477.47,507.54,81.92,7.92;3,311.36,517.52,248.03,7.92;3,311.36,527.44,248.02,7.92;3,311.36,537.41,231.16,7.92;3,557.63,537.41,1.77,7.92;3,311.36,546.71,248.03,8.97;3,311.36,557.37,248.00,7.92;3,311.36,567.29,248.05,7.92;3,311.36,577.27,158.35,7.92">Anatomically, the hippocampus directly projects axons to the mPFC <ref type="bibr" target="#b55">56</ref> , and this circuit is crucial for remote memory expression <ref type="bibr" target="#b56">57</ref> . Through the modulation of this pathway, hippocampal activity influences mPFC function, thereby contributing to systems consolidation. For instance, lesions in the mPFC and hippocampus induced impaired fear memory in rats <ref type="bibr" target="#b57">58</ref> . Within the ventral CA1-mPFC circuit, hippocampal neurons projecting to the mPFC are preferentially activated during context exposure and are thought to modulate the transfer of the fear memory trace <ref type="bibr" target="#b56">57,</ref><ref type="bibr" target="#b58">59</ref> . Taken together, these findings indicate that the interaction between the hippocampus and mPFC is a key candidate for systems consolidation, which progressively transfers memory from the hippocampus to the mPFC over time.</p><p coords="3,311.36,596.85,248.05,8.24;3,311.36,607.15,248.00,7.92;3,311.36,617.12,248.04,7.92;3,311.36,627.10,248.05,7.92;3,311.36,637.02,149.85,7.92;3,476.33,637.02,83.05,7.92;3,311.36,647.00,248.01,7.92;3,311.36,656.98,248.04,7.92;3,311.36,666.96,248.00,7.92;3,311.36,676.88,153.47,7.92;3,471.74,676.88,87.58,7.92;3,311.36,686.86,220.20,7.92;3,545.10,686.86,14.28,7.92;3,311.36,696.84,176.97,7.92;3,495.21,696.84,64.19,7.92;3,311.36,706.76,248.05,7.92;3,311.36,716.73,248.02,7.92;3,311.36,726.71,248.05,7.92;3,45.35,246.92,247.99,7.49;3,45.35,255.87,248.04,7.49;3,45.35,264.89,248.01,7.49;3,45.35,273.85,247.99,7.49;3,45.35,282.80,247.97,7.49;3,45.35,291.76,103.37,7.49;3,148.76,289.92,8.18,4.99;3,161.52,291.76,131.85,7.49;3,45.35,300.72,248.05,7.49;3,45.35,309.68,80.74,7.49">Hippocampus to ACC. As in the case of interactions with the mPFC, hippocampal activity modulates the ACC function to support remote memory formation. During remote memory retrieval, the ACC plays a dominant role but remains on the hippocampal input for at least 21 days <ref type="bibr" target="#b59">60,</ref><ref type="bibr" target="#b60">61</ref> . Several studies have suggested that hippocampal engram neurons alter their activity levels and projections to the ACC. Specifically, following memory formation, the number of CA1 axons projecting to the ACC increases over time as memories mature <ref type="bibr" target="#b42">43</ref> . In addition, astrocytes within CA1 contribute to remote memory formation <ref type="bibr" target="#b61">62</ref> and facilitate axonal recruitment toward the ACC <ref type="bibr" target="#b62">63</ref> , suggesting the possibility that hippocampal astrocytes might facilitate the recruitment of ACC-projecting CA1 neurons, thereby contributing to remote memory formation. Consistently, hippocampal lesions In the nucleus, the transcription factor pCREB supports the maintenance of remote memory after memory acquisition. In addition, histone modifications such as histone acetylation and methylation facilitate systems consolidation and improve remote fear memory. ERK5 and EphrineB2 support structural changes after memory formation and Ca 2+ permeable AMPARs are crucial for sustaining remote memories in the hippocampus. P, phosphorylation; me, methylation.</p><p coords="4,35.89,59.21,248.00,7.92;4,35.89,69.19,248.03,7.92;4,35.89,79.11,129.47,7.92;4,180.45,79.11,1.77,7.92">attenuate ACC spinogenesis following remote memory consolidation, supporting an interdependent role of the hippocampus and ACC during systems consolidation <ref type="bibr" target="#b43">44,</ref><ref type="bibr" target="#b63">64</ref> .</p><p coords="4,44.84,89.09,239.10,7.92;4,35.89,99.06,248.01,7.92;4,35.89,109.04,248.02,7.92;4,35.89,118.96,118.68,7.92;4,161.46,118.96,122.47,7.92;4,35.89,128.94,248.03,7.92;4,35.89,138.92,205.97,7.92;4,248.77,138.92,35.11,7.92;4,35.89,148.90,248.03,7.92;4,35.89,158.82,248.03,7.92;4,35.89,168.80,68.20,7.92;4,104.09,166.84,6.86,5.28;4,111.00,168.12,172.91,8.97;4,35.89,178.78,248.04,7.92;4,35.89,188.75,84.80,7.92">Furthermore, interactions between the hippocampus and ACC are regulated by oscillation coupling during sleep. ACC activity is mediated by CA1 activity, which may represent an underlying mechanism of memory transfer <ref type="bibr" target="#b64">65</ref> . Ripple-spindle coupling during sleep is enhanced after learning, and the disruption of this coupling hinders both recent and remote fear memory <ref type="bibr" target="#b65">66</ref> . Notably, the DG engram neurons, which regulate CA3 pattern separation, enhance the reactivation of ACC engram neurons during 2-week memory retrieval 67 . These findings highlight the time-and hippocampal activity-dependent recruitment of the ACC during systems consolidation.</p><p coords="4,35.89,208.33,248.08,8.24;4,35.89,218.63,248.04,7.92;4,35.89,228.55,248.03,7.92;4,35.89,238.53,30.32,7.92;4,77.84,238.53,206.12,7.92;4,35.89,248.51,248.05,7.92;4,35.89,258.49,248.04,7.92;4,35.89,268.41,248.02,7.92;4,35.89,278.38,169.03,7.92;4,211.80,278.39,72.10,7.92;4,35.89,288.36,248.02,7.92;4,35.89,298.34,206.86,7.92;4,257.90,298.34,1.77,7.92">Hippocampus to RSC. The retrosplenial cortex (RSC) serves as a hub for sensory integration and spatial memory. RSC is increasingly regarded as a crucial region for fear memory formation and retrieval <ref type="bibr" target="#b1">2,</ref><ref type="bibr" target="#b67">68</ref> . RSC engages in remote memory processing in a manner different from that of other cortical regions. Although the inactivation of CA1 attenuated the fear memory, the reactivation of RSC alone was sufficient to retrieve fear memory which is independent of hippocampal representation <ref type="bibr" target="#b68">69</ref> . Nevertheless, RSC activity can be reinforced by the hippocampal engram cells, thereby contributing to remote memory consolidation <ref type="bibr" target="#b69">70,</ref><ref type="bibr" target="#b70">71</ref> .</p><p coords="4,44.84,308.26,148.82,7.92;4,212.14,308.26,71.79,7.92;4,35.89,318.24,50.29,7.92;4,93.09,318.24,190.80,7.92;4,35.89,328.22,248.03,7.92;4,35.89,338.14,211.37,7.92;4,254.15,338.14,29.78,7.92;4,35.89,348.12,248.05,7.92;4,35.89,358.09,248.02,7.92;4,35.89,368.07,248.00,7.92;4,35.89,377.99,248.04,7.92;4,35.89,387.97,186.18,7.92;4,237.20,387.97,46.70,7.92;4,35.89,397.95,248.06,7.92;4,35.89,407.93,248.04,7.92;4,35.89,417.85,248.03,7.92;4,35.89,427.83,248.01,7.92;4,35.89,437.80,97.83,7.92;4,140.66,437.81,143.28,7.92;4,35.89,447.10,248.00,8.97;4,35.89,457.70,163.50,7.92;4,206.25,457.70,77.65,7.92;4,35.89,467.68,192.68,7.92;4,235.45,467.68,48.47,7.92;4,35.89,477.66,248.05,7.92;4,35.89,487.58,239.38,7.92;4,282.16,487.58,1.77,7.92;4,35.89,497.56,248.02,7.92;4,35.89,507.54,248.04,7.92;4,35.89,517.51,185.90,7.92">The RSC is involved not only in recent <ref type="bibr" target="#b71">72,</ref><ref type="bibr" target="#b72">73</ref> but also in remote fear memory <ref type="bibr" target="#b73">74</ref> . Optogenetic activation of the RSC reproduced features of remote memory, such as enhanced neocortical connections and reduced hippocampal dependence <ref type="bibr" target="#b74">75</ref> . These studies suggest that RSC functions as a mediator for remote memory formation, facilitating the distribution of memory traces processed within the hippocampus. Supporting this hypothesis, the inhibition of the hippocampus-to-RSC circuit during memory acquisition impaired remote memory formation <ref type="bibr" target="#b69">70,</ref><ref type="bibr" target="#b75">76</ref> . The dorsal CA1-RSC circuit is crucial for cortical engram maturation. Ablation of engram neurons in either CA1 or RSC disrupts remote memory formation and impairs mPFC engram maturation, suggesting that the CA1-RSC pathway conveys critical memory content required for systems consolidation <ref type="bibr" target="#b76">77</ref> . Furthermore, the theta band in the RSC showed increased coherence with CA1 local field potentials during context exposure and fear retrieval <ref type="bibr" target="#b71">72</ref> , and this oscillatory coordination might support systems consolidation <ref type="bibr" target="#b77">78</ref> . In addition, an increase in the hippocampus-to-RSC interaction during phasic rapid eye movement sleep is associated with memory retention <ref type="bibr" target="#b78">79</ref> . These studies have shown that the hippocampus orchestrates RSC activity both directly and indirectly, which is essential for the longterm stabilization and retrieval of fear memories.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,35.89,537.41,161.73,7.92">Fear generalization in the hippocampus</head><p coords="4,35.89,547.39,248.06,7.92;4,35.89,557.37,248.06,7.92;4,35.89,567.29,220.84,7.92;4,263.68,567.29,20.26,7.92;4,35.89,577.27,248.00,7.92;4,35.89,587.25,248.04,7.92;4,35.89,597.17,247.98,7.92;4,35.89,607.15,95.14,7.92;4,137.93,607.15,146.02,7.92;4,35.89,617.12,248.02,7.92;4,35.89,627.10,247.99,7.92;4,35.89,637.02,247.98,7.92;4,35.89,647.00,26.29,7.92;4,69.05,647.00,1.77,7.92">Fear generalization refers to the phenomenon in which conditioned fear responses are expressed not only in the original conditioned context but also in novel or similar contexts <ref type="bibr" target="#b79">80</ref> . This generalization can be adaptive, enhancing survival by promoting caution in uncertain environments, but excessive generalization has been implicated in anxiety disorders such as post-traumatic stress disorder in humans <ref type="bibr" target="#b80">81</ref> . The generalization of fear memories is considered to be the result of the distribution of memory traces from the hippocampus to cortical regions during systems consolidation, rather than restriction to the intrahippocampal circuits <ref type="bibr" target="#b81">82</ref> .</p><p coords="4,44.84,656.98,239.07,7.92;4,35.89,666.96,248.01,7.92;4,35.89,676.88,248.03,7.92;4,35.89,686.86,248.03,7.92;4,35.89,696.83,248.01,7.92;4,35.89,706.76,93.89,7.92;4,153.07,706.76,130.86,7.92;4,35.89,716.73,248.02,7.92;4,35.89,726.71,248.03,7.92;4,301.89,59.21,157.49,7.92;4,474.46,59.21,75.47,7.92;4,301.89,69.19,248.05,7.92;4,301.89,79.11,248.01,7.92;4,301.89,89.09,177.46,7.92">During the initial stages of memory formation, the hippocampus plays a central role in encoding precise contextual information through pattern separation. Impairment of this pattern separation increases fear generalization within 10 days, highlighting that distinct engram patterns in the hippocampus are key modulators of precise fear memory <ref type="bibr" target="#b27">28,</ref><ref type="bibr" target="#b82">83,</ref><ref type="bibr" target="#b83">84</ref> . As memory undergoes systems consolidation, memory dependence on the hippocampus is reduced, whereas the cortical regions become progressively actively involved in fear memory retrieval <ref type="bibr" target="#b60">61,</ref><ref type="bibr" target="#b84">85</ref> . Under the systems consolidation and transformation hypothesis, contextual information becomes less precise over time as memory becomes increasingly independent of the hippocampus.</p><p coords="4,310.85,99.06,239.06,7.92;4,301.89,109.04,248.02,7.92;4,301.89,118.96,239.39,7.92;4,548.16,118.96,1.77,7.92;4,301.89,128.94,248.05,7.92;4,301.89,138.92,248.07,7.92;4,301.89,148.90,248.02,7.92;4,301.89,158.82,248.02,7.92;4,301.89,168.80,248.05,7.92;4,301.89,178.77,70.48,7.92;4,387.50,178.09,162.42,8.97;4,301.89,188.75,248.04,7.92;4,301.89,198.67,248.04,7.92;4,301.89,208.65,248.03,7.92;4,301.89,218.63,248.01,7.92;4,301.89,228.55,248.01,7.92;4,301.89,238.53,248.06,7.92;4,301.89,248.51,248.01,7.92;4,301.89,258.48,33.12,7.92">In particular, IEG expression levels in the hippocampus are reduced in the generalized context, suggesting that decreased discrimination is associated with reduced hippocampal activity <ref type="bibr" target="#b85">86</ref> . In parallel, the ventral hippocampus has been implicated in the modulation of fear generalization at remote time points. The chemogenetic inhibition of the ventral hippocampus reduces freezing in a novel context, in cooperation with the ACC, which assumes a more prominent role in memory retrieval in the consolidated state <ref type="bibr" target="#b29">30,</ref><ref type="bibr" target="#b86">87</ref> . Collectively, these findings suggest that fear generalization is a consequence of the distribution of memory traces during systems consolidation. This distribution process involves dynamic interactions between the hippocampus and various cortical regions, including the ACC. This implies that its role at remote time points may differ from its well-known function in recent memory encoding, which involves participation in memory state after the distribution and transformation of memory.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="4,301.89,288.36,49.38,7.92">DISCUSSION</head><p coords="4,301.89,298.34,248.06,7.92;4,301.89,308.26,248.03,7.92;4,301.89,318.24,248.04,7.92;4,301.89,328.22,248.08,7.92;4,301.89,338.14,248.03,7.92;4,301.89,348.11,248.07,7.92;4,301.89,358.09,248.05,7.92;4,301.89,368.07,247.99,7.92;4,301.89,377.99,248.03,7.92;4,301.89,387.97,248.02,7.92;4,301.89,397.95,248.03,7.92;4,301.89,407.92,248.02,7.92;4,301.89,417.85,248.02,7.92;4,301.89,427.82,248.02,7.92;4,301.89,437.80,248.01,7.92;4,301.89,447.78,248.03,7.92;4,301.89,457.70,248.05,7.92;4,301.89,467.68,247.99,7.92;4,301.89,477.66,30.32,7.92;4,335.68,477.66,214.25,7.92;4,301.89,487.58,248.03,7.92;4,301.89,497.56,192.24,7.92;4,509.22,497.56,40.70,7.92;4,301.89,507.54,248.03,7.92;4,301.89,517.52,248.04,7.92;4,301.89,527.44,248.05,7.92;4,301.89,536.73,248.06,8.97;4,301.89,547.39,247.98,7.92;4,301.89,557.37,248.05,7.92;4,301.89,567.29,25.46,7.92">In this Review, we discussed the role of the hippocampus in remote memory formation, its interaction with other cortical regions, and the association between generalized fear memory and systems consolidation. The hippocampus is not merely a temporal region involved in recent memory processing but also serves as a critical output hub, transferring memory traces via engram neurons to other brain regions. During systems consolidation, the hippocampus primarily interacts with various cortical regions to establish and stabilize remote fear memories. Notably, the hippocampus continues to actively engage in fear retrieval for more than 2 weeks, indicating that the hippocampus preserves the original memory representation over extended periods alongside its cortical representation. Memory traces are distributed in various cortical regions, which may result in the loss of precision and generalized fear memories. However, extended involvement of the hippocampus in remote memory retrieval remains controversial. Although earlier studies reported that the hippocampus did not show higher activity during remote retrieval <ref type="bibr" target="#b5">6</ref> , more recent studies have demonstrated the higher hippocampal activity and persistent reactivation of hippocampal engram neurons during remote memory retrieval <ref type="bibr" target="#b28">29,</ref><ref type="bibr" target="#b42">43</ref> . However, there are relatively few mechanistic studies in which hippocampal activity is documented to modulate interactions with other brain regions during systems consolidation. In addition, the time points classified as 'remote' vary substantially across studies, which may contribute to confusion regarding the hippocampal contribution to systems consolidation at recent, intermediate and remote stages.</p><p coords="4,310.85,577.27,239.08,7.92;4,301.89,587.25,248.02,7.92;4,301.89,597.17,248.04,7.92;4,301.89,607.15,248.05,7.92;4,301.89,617.12,248.06,7.92;4,301.89,627.10,248.06,7.92;4,301.89,637.02,248.06,7.92;4,301.89,647.00,248.02,7.92;4,301.89,656.98,248.00,7.92;4,301.89,666.95,248.05,7.92;4,301.89,676.88,248.05,7.92;4,301.89,686.85,248.04,7.92;4,301.89,696.83,248.05,7.92;4,301.89,706.75,248.03,7.92;4,301.89,716.73,248.03,7.92;4,301.89,726.71,200.22,7.92;4,517.21,726.71,32.70,7.92;5,45.35,59.21,248.03,7.92;5,45.35,69.19,248.02,7.92;5,45.35,79.11,248.06,7.92;5,45.35,89.09,248.05,7.92;5,45.35,99.06,51.71,7.92">Focusing on hippocampal activity, hippocampal engram neurons may alter the transfer of the memory trace to the cortex, in a way such that dependence on the hippocampus during systems consolidation becomes lower, but the properties of the original memory trace are retained. Further research is needed to elucidate how information is transferred from the hippocampus to various cortical regions and how these interactions contribute to memory precision and generalization. In addition to interregional coordination, hippocampal engram neurons may alter their features during systems consolidation via the underlying molecular mechanisms, thereby reducing the dependency of the original memory trace on the hippocampus over time. Finally, it may be crucial to investigate the coordinating activity in various brain regions via the hippocampus. Several studies have suggested that many brain regions, such as the amygdala and thalamus, are involved in systems consolidation <ref type="bibr" target="#b87">88,</ref><ref type="bibr" target="#b88">89</ref> . Future studies need to address how the hippocampus modulates and integrates information transfer across the distributed multiple regions and how this mechanism of transfer occurs, in relation to neuronal activity coupling between the hippocampus and various brain regions.</p><p coords="5,54.31,109.04,239.08,7.92;5,45.35,118.96,248.06,7.92;5,45.35,128.94,248.04,7.92;5,45.35,138.92,21.64,7.92;5,82.09,138.92,211.32,7.92;5,45.35,148.90,248.05,7.92;5,45.35,158.82,143.47,7.92;5,207.21,158.82,86.16,7.92;5,45.35,168.80,97.34,7.92;5,157.78,168.80,135.57,7.92;5,45.35,178.78,248.02,7.92;5,45.35,188.75,248.00,7.92;5,45.35,198.67,248.03,7.92;5,45.35,208.65,247.99,7.92;5,45.35,218.63,248.02,7.92;5,45.35,228.55,247.99,7.92;5,45.35,238.53,247.99,7.92;5,45.35,248.51,82.86,7.92">In terms of synaptic plasticity, connectivity among engram neurons is essential for memory formation and maintenance in the hippocampus and amygdala, which reflects memory states <ref type="bibr" target="#b89">90,</ref><ref type="bibr" target="#b90">91</ref> . Moreover, synaptonuclear signaling, which refers to retrograde signaling from activated synapse to the nucleus, plays a critical role in synaptic potentiation <ref type="bibr" target="#b91">92,</ref><ref type="bibr" target="#b92">93</ref> and induction of gene expression in the nucleus <ref type="bibr" target="#b93">94,</ref><ref type="bibr" target="#b94">95</ref> . In the context of remote memory, mechanistic studies have predominantly focused on the cellular and circuit-level modifications, whereas how individual synapses linking the hippocampus with downstream postsynaptic regions are persistently modified over time remains poorly understood. Future studies that address synaptic mechanism underlying remote memory will be essential to elucidate how remote memories are encoded and maintained through long-lasting synaptic modification.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0" coords="3,45.35,237.32,247.98,8.12;3,45.35,246.92,247.99,7.49;3,45.35,255.87,248.04,7.49;3,45.35,264.89,248.01,7.49;3,45.35,273.85,247.99,7.49;3,45.35,282.80,247.97,7.49;3,45.35,291.76,103.37,7.49;3,148.76,289.92,8.18,4.99;3,161.52,291.76,131.85,7.49;3,45.35,300.72,248.05,7.49;3,45.35,309.68,80.74,7.49;3,55.24,59.39,228.04,171.16"><head>Fig. 2</head><label>2</label><figDesc>Fig.2Remote memory-associated molecules in the hippocampus. In the nucleus, the transcription factor pCREB supports the maintenance of remote memory after memory acquisition. In addition, histone modifications such as histone acetylation and methylation facilitate systems consolidation and improve remote fear memory. ERK5 and EphrineB2 support structural changes after memory formation and Ca 2+ permeable AMPARs are crucial for sustaining remote memories in the hippocampus. P, phosphorylation; me, methylation.</figDesc><graphic coords="3,55.24,59.39,228.04,171.16" type="bitmap" /></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0" coords="2,35.89,753.01,194.45,7.32"><p>Experimental &amp; Molecular Medicine (2026) 58:1010 -1016</p></note>
+		</body>
+		<back>
+
+			<div type="acknowledgement">
+<div><head coords="6,301.89,556.86,91.38,7.92">ACKNOWLEDGEMENTS</head><p coords="6,301.89,567.22,216.98,6.16">This work was supported by the <rs type="funder">Institute for Basic Science</rs> (<rs type="grantNumber">IBS-R001-D3</rs>).</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_cepHmv3">
+					<idno type="grant-number">IBS-R001-D3</idno>
+				</org>
+			</listOrg>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,301.89,597.28,94.36,7.92">COMPETING INTERESTS</head><p coords="6,301.89,607.58,131.12,6.16">The authors declare no competing interests.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head coords="6,301.89,635.04,112.00,7.92">ADDITIONAL INFORMATION</head><p coords="6,301.89,647.38,202.92,6.16;6,301.89,656.34,52.24,6.16">Correspondence and requests for materials should be addressed to Bong-Kiun Kaang.</p><p coords="6,301.89,674.25,247.95,6.16;6,301.89,683.21,22.34,6.16;6,301.89,701.18,248.07,6.16;6,301.89,710.14,138.63,6.16;6,301.89,674.25,172.89,6.16">Reprints and permission information is available at <ref type="url" target="http://www.nature.com/reprints">http://www.nature.com/  reprints</ref> Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Consolidation of remote fear memories involves corticotropin-releasing hormone (CRH) receptor type 1-mediated enhancement of AMPA receptor GluR1 signaling in the dentate gyrus</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Thoeringer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="787" to="796" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Functional integrity of the retrosplenial cortex is essential for rapid consolidation and recall of fear memory</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Katche</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Dorman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Slipczuk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Cammarota</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Medina</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="170" to="173" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Memory engrams: recalling the past and imagining the future</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Josselyn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">367</biblScope>
+			<biblScope unit="page">4325</biblScope>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Time-dependent reorganization of brain circuitry underlying long-term memory storage</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bontempi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Laurent-Demir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Destrade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Jaffard</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">400</biblScope>
+			<biblScope unit="page" from="671" to="675" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Engrams and circuits crucial for systems consolidation of a memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kitamura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">356</biblScope>
+			<biblScope unit="page" from="73" to="78" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The involvement of the anterior cingulate cortex in remote contextual fear memory</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bontempi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">E</forename><surname>Talton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kaczmarek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Silva</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">304</biblScope>
+			<biblScope unit="page" from="881" to="883" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The organization of recent and remote memories</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bontempi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="119" to="130" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Hippocampal CA3 output is crucial for ripple-associated reactivation and consolidation of memory</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Nakashiba</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Buhl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonegawa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">62</biblScope>
+			<biblScope unit="page" from="781" to="787" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Recalling gist memory depends on CA1 hippocampal neurons for lifetime retention and CA3 neurons for memory precision</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Atucha</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S.-P</forename><surname>Ku</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Lippert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Sauvage</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="page">113317</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Toward a molecular definition of long-term memory storage</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Bailey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bartsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="page" from="13445" to="13452" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Interregional synaptic maps among engram cells underlie memory formation</title>
+		<author>
+			<persName><forename type="first">J.-H</forename><surname>Choi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">360</biblScope>
+			<biblScope unit="page" from="430" to="435" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Systems consolidation and the content of memory</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Wiltgen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Z</forename><surname>Tanaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">106</biblScope>
+			<biblScope unit="page" from="365" to="371" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Why there are complementary learning systems in the hippocampus and neocortex: insights from the successes and failures of connectionist models of learning and memory</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcclelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">L</forename><surname>Mcnaughton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychol. Rev</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page">419</biblScope>
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Retrograde amnesia and memory consolidation: a neurobiological perspective</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Alvarez</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="169" to="177" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Memory consolidation, retrograde amnesia and the hippocampal complex</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Nadel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moscovitch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="217" to="227" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Three cases of enduring memory impairment after bilateral damage limited to the hippocampal formation</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">L</forename><surname>Rempel-Clower</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Zola</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>Amaral</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="5233" to="5255" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Autobiographical memory, future imagining, and the medial temporal lobe</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Dede</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Wixted</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">O</forename><surname>Hopkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proc. Natl Acad. Sci. USA</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="13474" to="13479" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Bayley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Gold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">O</forename><surname>Hopkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">The neuroanatomy of remote memory</title>
+		<imprint>
+			<date type="published" when="2005">2005</date>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="799" to="810" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">The hippocampus and related neocortical structures in memory transformation</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Sekeres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Winocur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moscovitch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurosci. Lett</title>
+		<imprint>
+			<biblScope unit="volume">680</biblScope>
+			<biblScope unit="page" from="39" to="53" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The hippocampal indexing theory and episodic memory: updating the index</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Teyler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Rudy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="1158" to="1169" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Conjunctive representations, the hippocampus, and contextual fear conditioning</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Rudy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>O'reilly</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cogn. Affect. Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="66" to="82" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Memory consolidation</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Squire</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Genzel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">T</forename><surname>Wixted</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">G</forename><surname>Morris</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cold Spring Harb. Perspect. Biol</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">21766</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Modality-specific retrograde amnesia of fear</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Fanselow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">256</biblScope>
+			<biblScope unit="page" from="675" to="677" />
+			<date type="published" when="1992">1992</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Inverse temporal contributions of the dorsal hippocampus and medial prefrontal cortex to the expression of long-term fear memories</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Quinn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Q</forename><forename type="middle">D</forename><surname>Ma</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">R</forename><surname>Tinsley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Koch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Fanselow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page" from="368" to="372" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Complete or partial hippocampal damage produces equivalent retrograde amnesia for remote contextual fear memories</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lehmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lacanilao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Sutherland</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="page" from="1278" to="1286" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Absence of systems consolidation of fear memories after dorsal, ventral, or complete hippocampal damage</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Sutherland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>O'brien</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Lehmann</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">18</biblScope>
+			<biblScope unit="page" from="710" to="718" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Recovery of &quot;lost&quot; infant memories in mice</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Guskjolen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="page" from="2283" to="2290" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Hippocampal memory traces are differentially modulated by experience, time, and adult neurogenesis</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Denny</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">83</biblScope>
+			<biblScope unit="page" from="189" to="201" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Reactivation of neural ensembles during the retrieval of recent and remote memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Tayler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Z</forename><surname>Tanaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">G</forename><surname>Reijmers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Wiltgen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="99" to="106" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Activity of the anterior cingulate cortex and ventral hippocampus underlie increases in contextual fear generalization</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">K</forename><surname>Cullen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Gilman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Winiecki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Riccio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Jasnow</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">124</biblScope>
+			<biblScope unit="page" from="19" to="27" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Identification of a functional connectome for long-term fear memory in mice</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Wheeler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS Comput. Biol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">1002853</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">ACC theta improves hippocampal contextual processing during remote recall</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Wirt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Hyman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="2313" to="2327" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Physiological signature of memory age in the prefrontal-hippocampal circuit</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Makino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Polygalov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bolaños</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Benucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="3835" to="3846" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Multi-regional control of amygdalar dynamics reliably reflects fear memory age</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Makino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Mchugh</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">10283</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Cellular and systems reconsolidation in the hippocampus</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Debiec</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Ledoux</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nader</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="527" to="538" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<monogr>
+		<title level="m" type="main">Hippocampal neurogenesis enhancers promote forgetting of remote fear memory after hippocampal reactivation by retrieval</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ishikawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Fukushima</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kida</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page">17464</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Systems-level reconsolidation: reengagement of the hippocampus with memory reactivation</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Myers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Davis</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="340" to="343" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Changes in context-specificity during memory reconsolidation: selective effects of hippocampal lesions</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Winocur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">W</forename><surname>Frankland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sekeres</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fogel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Moscovitch</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="722" to="729" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Reconstructing a new hippocampal engram for systems reconsolidation and remote memory updating</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Lei</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">113</biblScope>
+			<biblScope unit="page" from="471" to="485" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">A ventral hippocampus-basolateral amygdala circuit regulates the unconditioned stimulus retrieval-induced reconsolidation of remote fear memory</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Guo</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jare.2025.10.015</idno>
+		<ptr target="https://doi.org/10.1016/j.jare.2025.10.015" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Adv. Res</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Memory allocation at the neuronal and synaptic levels</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B.-K</forename><surname>Kaang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">BMB Rep</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="page">176</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Increased hippocampal CREB phosphorylation after retrieval of remote contextual fear memories in Carioca high-conditioned freezing rats</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Nunes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">205</biblScope>
+			<biblScope unit="page">107828</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Engram stability and maturation during systems consolidation</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Refaeli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kreisel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Groysman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Adamsky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Goshen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="3942" to="3950" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Dendritic spine density and EphrinB2 levels of hippocampal and anterior cingulate cortex neurons increase sequentially during formation of recent and remote fear memory in the mouse</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Abate</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Colazingari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Accoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Conversi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bevilacqua</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">344</biblScope>
+			<biblScope unit="page" from="120" to="131" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Inducible and conditional deletion of extracellular signalregulated kinase 5 disrupts adult hippocampal neurogenesis</title>
+		<author>
+			<persName><forename type="first">Y.-W</forename><surname>Pan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Biol. Chem</title>
+		<imprint>
+			<biblScope unit="volume">287</biblScope>
+			<biblScope unit="page" from="23306" to="23317" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">The maintenance of established remote contextual fear memory requires ERK5 MAP kinase and ongoing adult neurogenesis in the hippocampus</title>
+		<author>
+			<persName><forename type="first">Y.-W</forename><surname>Pan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Storm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Xia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">50455</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Epigenetic regulation and chromatin remodeling in learning and memory</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B.-K</forename><surname>Kaang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp. Mol. Med</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="281" to="e281" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Histone H2A. Z subunit exchange controls consolidation of recent and remote memory</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">B</forename><surname>Zovkic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Paulukaitis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Day</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Etikala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Sweatt</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">515</biblScope>
+			<biblScope unit="page" from="582" to="586" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<monogr>
+		<title level="m" type="main">Blocking H2A. Z incorporation via Tip60 inhibition promotes systems consolidation of fear memory in mice</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Narkaj</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2018">2018. 2018</date>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="378" to="396" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Hippocampal DNA methylation promotes contextual fear memory persistence by facilitating systems consolidation and cortical engram stabilization</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kupke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Loizou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">P</forename><surname>Bengtson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Sticht</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Oliveira</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Biol. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">98</biblScope>
+			<biblScope unit="page" from="394" to="403" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">The medial prefrontal cortex and fear memory: dynamics, connectivity, and engrams</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Dixsaut</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Graeff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Mol. Sci</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page">12113</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Neuromodulation of hippocampal-prefrontal cortical synaptic plasticity and functional connectivity: implications for neuropsychiatric disorders</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Ruggiero</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Cell. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">732360</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">The three musketeers in the medial prefrontal cortex: subregion-specific structural and functional plasticity underlying fear memory stages</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Sung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B.-K</forename><surname>Kaang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Exp. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page">221</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">A cFos activation map of remote fear memory attenuation</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Silva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Burns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gräff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">236</biblScope>
+			<biblScope unit="page" from="369" to="381" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">Functional ultrasound imaging of recent and remote memory recall in the associative fear neural network in mice</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Grohs-Metz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Smausz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gigg</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Boeckers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hengerer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Brain Res</title>
+		<imprint>
+			<biblScope unit="volume">428</biblScope>
+			<biblScope unit="page">113862</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Ventral hippocampal inputs preferentially drive corticocortical neurons in the infralimbic prefrontal cortex</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Carter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="page" from="7351" to="7363" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Synaptic targeting of double-projecting ventral CA1 hippocampal neurons to the medial prefrontal cortex and basal amygdala</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-H</forename><surname>Cho</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="page" from="4868" to="4882" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Hippocampus and medial prefrontal cortex contributions to trace and contextual fear memory expression over time</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Beeman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">S</forename><surname>Bauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Pierson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Quinn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="page" from="336" to="343" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Synaptic plasticity-related neural oscillations on hippocampus-prefrontal cortex pathway in depression</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Zhang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">292</biblScope>
+			<biblScope unit="page" from="170" to="180" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Novel learning accelerates systems consolidation of a contextual fear memory</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Haubrich</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="924" to="932" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Sequential learning during contextual fear conditioning guides the rate of systems consolidation: Implications for consolidation of multiple memory traces</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Pedraza</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">O</forename><surname>Sierra</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Crestani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Quillfeldt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>De Oliveira Alvares</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Hippocampus</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="518" to="528" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Astrocytes contribute to remote memory formation by modulating hippocampal-cortical communication during learning</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kol</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="1229" to="1239" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Astrocytes control recent and remote memory strength by affecting the recruitment of the CA1→ ACC projection to engrams</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Refaeli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kreisel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Yaish</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Groysman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Goshen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="page">113943</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">The formation of recent and remote memory is associated with time-dependent formation of dendritic spines in the hippocampus and anterior cingulate cortex</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Restivo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Vetere</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bontempi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ammassari-Teule</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="8206" to="8214" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Coordinated interaction between hippocampal sharp-wave ripples and anterior cingulate unit activity</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">V</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ikemoto</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="page" from="10663" to="10672" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<monogr>
+		<title level="m" type="main">Parvalbumin-positive interneurons mediate neocortical-hippocampal interactions that are necessary for memory consolidation</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Xia</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">27868</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Dentate granule cell recruitment of feedforward inhibition governs engram maintenance and remote memory generalization</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Guo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Med</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="438" to="449" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">The retrosplenial cortex is involved in the formation of memory for context and trace fear conditioning</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Kwapis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J</forename><surname>Jarome</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Helmstetter</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="page" from="110" to="116" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Direct reactivation of a coherent neocortical memory of context</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">K</forename><surname>Cowansage</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="432" to="441" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Cortical representations are reinstated by the hippocampus during memory retrieval</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">Z</forename><surname>Tanaka</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="page" from="347" to="354" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Loss of activitydependent Arc gene expression in the retrosplenial cortex after hippocampal inactivation: interaction in a higher-order memory circuit</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kubik</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Miyashita</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kubik-Zahorodna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Guzowski</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">97</biblScope>
+			<biblScope unit="page" from="124" to="131" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Analysis of coherent activity between retrosplenial cortex, hippocampus, thalamus, and anterior cingulate cortex during retrieval of recent and remote context fear memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Corcoran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Frick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Radulovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Kay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neurobiol. Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">127</biblScope>
+			<biblScope unit="page" from="93" to="101" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">Retrosplenial cortex effects contextual fear formation relying on dysgranular constituent in rats</title>
+		<author>
+			<persName><forename type="first">T.-T</forename><surname>Pan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">886858</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">NMDA receptors in retrosplenial cortex are necessary for retrieval of recent and remote context fear memory</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Corcoran</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="page" from="11655" to="11659" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Optogenetic reactivation of memory ensembles in the retrosplenial cortex induces systems consolidation</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">F</forename><surname>De Sousa</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proc. Natl Acad. Sci</title>
+		<meeting>Natl Acad. Sci<address><addrLine>USA</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">116</biblScope>
+			<biblScope unit="page" from="8576" to="8581" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Differential contributions of glutamatergic hippocampal→ retrosplenial cortical projections to the formation and persistence of context memories</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Yamawaki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Corcoran</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Guedea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Shepherd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Radulovic</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cereb. Cortex</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="2728" to="2736" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Neocortical synaptic engrams for remote contextual memories</title>
+		<author>
+			<persName><forename type="first">J.-H</forename><surname>Lee</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">B</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">H</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-H</forename><surname>Cho</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="259" to="273" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Hippocampal ripple coordinates retrosplenial inhibitory neurons during slow-wave sleep</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Opalka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Liu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Liang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">V</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell Rep</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="432" to="441" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Hippocampus-retrosplenial cortex interaction is increased during phasic REM and contributes to memory consolidation</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">G</forename><surname>De Almeida-Filho</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page">13078</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">The neurobiology of fear generalization</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Asok</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">R</forename><surname>Kandel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">B</forename><surname>Rayman</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">329</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Neural substrates of overgeneralized conditioned fear in PTSD</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>Kaczkurkin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">174</biblScope>
+			<biblScope unit="page" from="125" to="134" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b81">
+	<analytic>
+		<title level="a" type="main">Context preexposure prevents forgetting of a contextual fear memory: implication for regional changes in brain activation patterns associated with recent and remote memory tests</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Biedenkapp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Rudy</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Learn. Mem</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="200" to="203" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b82">
+	<analytic>
+		<title level="a" type="main">Loss of ensemble segregation in dentate gyrus, but not in somatosensory cortex, during contextual fear memory generalization</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yokoyama</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Matsuo</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Behav. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">218</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b83">
+	<analytic>
+		<title level="a" type="main">Chemogenetic inactivation of ventral hippocampal glutamatergic neurons disrupts consolidation of contextual fear memory</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Zhu</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychopharmacology</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="1880" to="1892" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b84">
+	<analytic>
+		<title level="a" type="main">Perspectives on fear generalization and its implications for emotional disorders</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Jasnow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Iii</forename><surname>Lynch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">F</forename><surname>Gilman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Riccio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. Res</title>
+		<imprint>
+			<biblScope unit="volume">95</biblScope>
+			<biblScope unit="page" from="821" to="835" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b85">
+	<analytic>
+		<title level="a" type="main">Dynamics of retrieval strategies for remote memories</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Goshen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">147</biblScope>
+			<biblScope unit="page" from="678" to="689" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b86">
+	<analytic>
+		<title level="a" type="main">Anterior cingulate cortex and ventral hippocampal inputs to the basolateral amygdala selectively control generalized fear</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ortiz</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="page" from="6526" to="6539" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b87">
+	<analytic>
+		<title level="a" type="main">Coordinated hippocampal-thalamic-cortical communication crucial for engram dynamics underneath systems consolidation</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">F</forename><surname>Tomé</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sadeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Clopath</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">840</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b88">
+	<analytic>
+		<title level="a" type="main">Systems consolidation induces multiple memory engrams for a flexible recall strategy in observational fear memory in male mice</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">I</forename><surname>Terranova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Yokose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Osanai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Ogawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kitamura</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Commun</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">3976</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b89">
+	<analytic>
+		<title level="a" type="main">Hippocampal engram networks for fear memory recruit new synapses and modify pre-existing synapses in vivo</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Biol</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="page" from="507" to="516" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b90">
+	<analytic>
+		<title level="a" type="main">Synaptic correlates of associative fear memory in the lateral amygdala</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">I</forename><surname>Choi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="2717" to="2726" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b91">
+	<analytic>
+		<title level="a" type="main">Nuclear translocation of CAM-associated protein activates transcription for long-term facilitation in aplysia</title>
+		<author>
+			<persName><forename type="first">S.-H</forename><surname>Lee</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cell</title>
+		<imprint>
+			<biblScope unit="volume">129</biblScope>
+			<biblScope unit="page" from="801" to="812" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b92">
+	<analytic>
+		<title level="a" type="main">Synapse to nucleus signaling during long-term synaptic plasticity: a role for the classical active nuclear import pathway</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Thompson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">44</biblScope>
+			<biblScope unit="page" from="997" to="1009" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b93">
+	<analytic>
+		<title level="a" type="main">Regulated transport of signaling proteins from synapse to nucleus</title>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">A</forename><surname>Herbst</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Martin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Curr. Opin. Neurobiol</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="78" to="84" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b94">
+	<analytic>
+		<title level="a" type="main">Synapse-to-nucleus ERK→ CREB transcriptional signaling requires dendrite-to-soma Ca 2+ propagation mediated by L-type voltage-gated Ca 2+ channels</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Zent</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Dell'acqua</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page">1216242024</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>
