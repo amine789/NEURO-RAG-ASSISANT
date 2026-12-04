@@ -793,6 +793,63 @@ bullets([
     "biomedical models: an open question, not a result.",
 ])
 
+# ---------------------------------------------------------------- 11
+story.append(CondPageBreak(6 * cm))
+p("11. Search comparison reproduced on a new laptop (2026-12-03)", H2)
+bullets([
+    "<b>What</b>: the dense vs hybrid comparison (SE-11) re-run by the workflow_RAG rebuild, "
+    "workflow_RAG/step5b_compare.py, on papers_workflow re-indexed on the new laptop from the saved TEI.",
+    "<b>Result</b>: identical to 2026-11-04 on the 36 English questions.",
+])
+table([
+    ["Mode", "paper@5 (2026-11-04)", "paper@5 (2026-12-03)", "page@5 (2026-11-04)", "page@5 (2026-12-03)"],
+    ["dense", "32/36", "32/36", "24/36", "24/36"],
+    ["hybrid", "30/36", "30/36", "23/36", "23/36"],
+], [2.2 * cm, 3.3 * cm, 3.3 * cm, 3.3 * cm, 3.3 * cm])
+bullets([
+    "<b>What it shows</b>: parse, chunk, index and search are deterministic end to end; the decision "
+    "“dense by one page” stands as measured. Not checked: the 4 multilingual questions' table, and "
+    "chunk-by-chunk identity of the top 5.",
+])
+interview("How do you know your numbers aren't a one-off?",
+          "I rebuilt the pipeline step by step on a new machine, from the saved parser output, and "
+          "re-ran the search comparison: the same 32/36 and 24/36 for dense, 30/36 and 23/36 for "
+          "hybrid. That says the retrieval numbers are reproducible; it doesn't make a one-question "
+          "gap between dense and hybrid meaningful, and I say so.")
+
+# ---------------------------------------------------------------- 12
+story.append(CondPageBreak(6 * cm))
+p("12. Baseline eval reproduced on a new laptop (2026-12-05)", H2)
+bullets([
+    "<b>What</b>: the row 4 baseline (dense top 5, Haiku answer, Haiku judges, 50 English questions) "
+    "re-run by the workflow_RAG rebuild, workflow_RAG/step7_eval.py.",
+    "<b>Retrieval</b>: the same 5 chunks on 50 of 50 questions.",
+])
+table([
+    ["Check", "2026-11-16", "2026-12-05"],
+    ["correctness", "0.67", "0.67"],
+    ["faithful", "0.97", "0.97"],
+    ["paper@5 / page@5", "0.89 / 0.67", "0.89 / 0.67"],
+    ["cites expected", "0.86", "0.89"],
+    ["not covered", "1.00", "1.00"],
+    ["cites papers (borderline)", "0.00", "0.17"],
+    ["p50 / p95", "1.7 s / 3.9 s", "1.9 s / 3.5 s"],
+    ["$ a question", "0.0052", "0.0055"],
+], [5.5 * cm, 4 * cm, 4 * cm])
+bullets([
+    "<b>Where it differs, and why</b>: only in what depends on Claude's answer. q23 and q46: Claude "
+    "said the papers don't directly cover it, then cited related chunks anyway (cites expected +1, "
+    "cites papers +1 of 6).",
+    "<b>Judge noise, seen directly</b>: 8 correctness verdicts flipped between the runs (4 up: q01, q23, "
+    "q28, q33; 4 down: q22, q26, q34, q35) and cancelled out to the same 0.67. The mean is stable; a "
+    "single question's verdict is not.",
+])
+interview("Your correctness matched to two decimals. Is the judge that reliable?",
+          "The mean is; single verdicts aren't. With identical retrieval, 8 of 36 judged questions "
+          "changed verdict between the two runs, four up and four down. That's why I compare "
+          "versions on the mean over all questions, and on repeats when the gap is small, never on "
+          "one question's verdict.")
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)

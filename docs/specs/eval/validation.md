@@ -43,6 +43,7 @@ python -m neuro_rag.eval.run --name baseline
 |---|---|---|---|
 | 2026-11-09 | v3, uncommitted | spec written | not built yet |
 | 2026-11-16 | v3, `24ba0d8` | free tests and EV-10/EV-11 passed; baseline run | folder `eval/results/2026-11-16_1939_baseline/` |
+| 2026-12-05 | workflow_RAG rebuild, new laptop | **baseline reproduced**: `python workflow_RAG/step7_eval.py` (`workflow_RAG/data/eval_2026-12-05_0007.jsonl`) | 50 runs, 0 failed, 0 judge errors, $0.27. correctness **0.67** (= 0.67), faithful **0.97** (= 0.97), paper@5 0.89 (=), page@5 0.67 (=), not covered 1.00 (=); retrieved chunks identical on 50/50 questions. Differs, all from Claude's answers, not retrieval: cites expected 0.89 vs 0.86 (q23: 'papers don't directly address it, however…' then cites the expected paper), cites papers 0.17 vs 0.00 (q46 borderline answered with citations the same way); 8 correctness verdicts flipped (up: q01, q23, q28, q33; down: q22, q26, q34, q35) and cancel out to the same 0.67, i.e. answer + judge noise of ±0.5 on ~1 in 5 judged questions. p50 1.9 s (1.7), p95 3.5 s (3.9), $0.0055 a question (0.0052) |
 
 ### Baseline, 2026-11-16
 

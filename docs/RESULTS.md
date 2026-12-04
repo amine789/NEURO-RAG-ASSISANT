@@ -30,6 +30,7 @@ and in `docs/architecture-decisions.pdf`.
 |---|---|---|
 | **Dense (MiniLM)** (default) | **32/36** | **24/36** |
 | Hybrid (dense + BM25, RRF) | 30/36 | 23/36 |
+| Reproduced by `workflow_RAG/step5b_compare.py` (2026-12-03, new laptop) | dense 32/36, hybrid 30/36 | dense 24/36, hybrid 23/36 |
 | 4 multilingual, both modes | 1/4 | 0/4 |
 
 Top hit only: both 27/36 paper, 15/36 page. Hybrid loses casual/typo questions; dense kept by one page.
@@ -42,10 +43,12 @@ Embedding models (PubMedBERT, MedCPT) vs MiniLM: **not measured** (skipped, too 
 |---|---|---|---|---|---|---|
 | Row 4: baseline (dense top 5) | 0.67 | 0.97 | 0.67 | – | 1.7 s / 3.9 s | $0.0052 |
 | Deployed baseline (2026-11-18) | 0.68 | 0.91 | 0.67 | – | 2.0 s / 3.9 s | $0.0052 |
+| Baseline reproduced, `workflow_RAG/step7_eval.py` (2026-12-05) | 0.67 | 0.97 | 0.67 | – | 1.9 s / 3.5 s | $0.0055 |
 | Row 8: + reranker (dense top 20 → cross-encoder → top 5) | **0.78** | 0.97 | 0.72 | – | 2.5 s / – | $0.0054 |
 | Rows 8 + 10: + on-topic check (3 runs) | 0.769 ± 0.008 | 0.952 | | 0.11 ± 0.10 | 2.94 s / 4.90 s | |
 | **Rows 9 + 10: + corrective loop (3 runs)** | **0.792 ± 0.000** | **0.968** | | **0.89 ± 0.10** | 4.02 s / **22.5 s** | ~$0.0055 |
 
+- Reproduction (2026-12-05): same chunks on 50/50 questions; 8 correctness verdicts flipped both ways and cancelled out (answer + judge noise).
 - Reranker: `Xenova/ms-marco-MiniLM-L-6-v2`; raised correctness 0.67 → 0.78.
 - Loop paths over 150 runs: 25 web answers, 5 fallbacks, 18 declined; off-topic 6/6 declined in every run.
 - p95 22.5 s comes from the web path (15–25 s); answers from the papers stay under 6 s.

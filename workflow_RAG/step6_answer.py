@@ -22,7 +22,11 @@ from dotenv import load_dotenv                      # reads ANTHROPIC_API_KEY fr
 from langchain_anthropic import ChatAnthropic       # Claude through LangChain, as in the project
 from langchain_core.messages import HumanMessage, SystemMessage
 
-from step5_search import Hit, search                # stage 4: question -> top 5 chunks
+from fastembed import SparseTextEmbedding, TextEmbedding   # for main(): the search's embedders
+from qdrant_client import QdrantClient                     # for main(): the search's database
+
+from step4_index import EMBED_MODEL, SPARSE_MODEL   # for main(): the models the chunks were embedded with
+from step5_search import QDRANT_URL, Hit, search    # stage 4: question -> top 5 chunks
 
 load_dotenv()                                       # the key is only ever read from .env, never printed
 
@@ -191,3 +195,74 @@ def answer(question: str, hits: list[Hit], llm) -> Answer:
 
     text = HEADING.sub("", "".join(parts)).strip()
     return Answer(text, sources, citations, input_tokens, output_tokens)
+
+
+class Recorder:
+    """Wraps the Claude client and keeps its last raw reply, so main() can print it.
+
+    answer() calls llm.invoke(...) and only returns the finished Answer; the raw reply (the list of
+    text blocks with their citations) stays inside. Passing a Recorder instead of the client keeps
+    that reply in .last WITHOUT a second, paid call: invoke() forwards to the real client unchanged.
+      rec = Recorder(make_llm()); answer(q, hits, rec); rec.last.content -> the raw blocks
+    """
+    def __init__(self, llm):
+        self.llm = llm
+        self.last = None                    # the last AIMessage; None until the first call
+
+    def invoke(self, messages):
+        self.last = self.llm.invoke(messages)
+        return self.last
+
+
+def main() -> None:
+    """Answers one question and prints each stage: the hits, Claude's raw blocks, the finished answer.
+
+    Usage: python workflow_RAG/step6_answer.py "Does Ythdf1 affect memory?"
+    Steps:
+      1. search the top 5 chunks (dense, as the project), print them with their index: the index is
+         what Claude's citations point at (document_index 0 = hit 0).
+      2. answer() with a Recorder around the client: ONE Claude call (~$0.003).
+      3. print the raw reply: each block's text (repr, so its spaces and newlines show), then under
+         it each citation: document_index -> hit, and the start of cited_text. A block with no
+         citations prints "(no citation)": the hits Claude never cites simply never appear.
+      4. print the finished text with [n] markers, the numbered sources, and the tokens used.
+    Exits with a usage message if no question is given.
+    Needs: Qdrant with papers_workflow (step4_index.py) and ANTHROPIC_API_KEY in .env.
+    """
+    if len(sys.argv) < 2:
+        sys.exit('usage: python workflow_RAG/step6_answer.py "<question>"')
+    question = sys.argv[1]
+
+    client = QdrantClient(url=QDRANT_URL)
+    hits = search(question, client, TextEmbedding(EMBED_MODEL).embed,
+                  SparseTextEmbedding(SPARSE_MODEL).query_embed)
+    print("HITS (what Claude receives, in this order)")
+    for i, hit in enumerate(hits):
+        print(f"  doc {i}  {hit.chunk_id:<22}  {hit.text[:60]!r}")
+
+    rec = Recorder(make_llm())
+    result = answer(question, hits, rec)
+
+    if rec.last is not None:                # None: no hits, so Claude was never called
+        content = rec.last.content
+        if isinstance(content, str):
+            content = [{"type": "text", "text": content}]
+        print(f"\nRAW REPLY ({len(content)} blocks)")
+        for b, block in enumerate(content):
+            print(f"  block {b}  {block.get('type')}  {block.get('text', '')!r}")
+            cites = block.get("citations") or []
+            if not cites:
+                print("           (no citation)")
+            for c in cites:
+                hit = hits[c["document_index"]]
+                print(f"           -> doc {c['document_index']} ({hit.chunk_id})  "
+                      f"cited_text {c['cited_text'][:60]!r}")
+
+    print(f"\nANSWER\n{result.text}\n\nSOURCES")
+    for s in result.sources:
+        print(f"  [{s.n}] {s.pmcid} p{s.page}  {s.title[:60]}")
+    print(f"\ntokens: {result.input_tokens} in, {result.output_tokens} out")
+
+
+if __name__ == "__main__":
+    main()
