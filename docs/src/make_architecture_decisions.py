@@ -920,6 +920,83 @@ interview("Correctness was a tie. Why switch rerankers at all?",
           "was faster. The cost I accepted is one question, q30, coming out unfaithful in two of three "
           "runs, which I keep an eye on.")
 
+# ---------------------------------------------------------------- 15
+story.append(CondPageBreak(6 * cm))
+p("15. Grader rebuilt: smoke test (2026-12-05)", H2)
+bullets([
+    "<b>What</b>: workflow_RAG/step9_grade.py, Jev through OpenRouter's /systemone, on the jina tiny "
+    "reranked top 5. Jev returns only P(yes); good if P(yes) >= 0.5 (fixed, never fitted).",
+])
+table([
+    ["Question", "Chunks", "P(yes)", "Verdict", "Time"],
+    ["Does Ythdf1 affect memory?", "5 x PMC6226095 (the right paper)", "0.980", "good", "0.48 s"],
+    ["why do i forget stuff when im tired", "RSC/CA1, sharp-wave ripples; nothing on tiredness", "0.560", "good (wrong)", "0.31 s"],
+    ["best sourdough recipe", "diet model, lab protocols", "0.010", "weak", "0.43 s"],
+], [4.6 * cm, 5.0 * cm, 1.5 * cm, 2.2 * cm, 1.5 * cm])
+bullets([
+    "<b>The casual question is a grader miss</b>: a weak set judged good, the costly direction (the loop "
+    "answers instead of rewriting), and only just above the cut. With MiniLM's chunks, the project's "
+    "CR-11 graded the same question weak first and the rewrite fixed it. One example, not a rate: Jev's "
+    "measured accuracy is 0.86, with 4 of 20 weak sets judged good.",
+])
+
+# ---------------------------------------------------------------- 16
+story.append(CondPageBreak(6 * cm))
+p("16. Rewriter rebuilt: what a missed weak grade costs (2026-12-05)", H2)
+bullets([
+    "<b>What</b>: workflow_RAG/step10_rewrite.py, the project's prompt word for word (Haiku 4.5). The "
+    "demo forces both rewrites on one casual question and grades each search against the original question.",
+])
+table([
+    ["#", "Query", "Chunks", "Jev P(yes)"],
+    ["1", "why do i forget stuff when im tired", "RSC/CA1, sharp-wave ripples", "0.540 (good)"],
+    ["2", "effects of sleep deprivation on memory consolidation and hippocampal function",
+     "PMC4105720 p4 (sleep), PMC13533836", "0.790 (good)"],
+    ["3", "sleep deprivation and fatigue effects on memory consolidation and hippocampal-dependent learning",
+     "similar", "0.800 (good)"],
+], [1.3 * cm, 6.6 * cm, 4.3 * cm, 2.4 * cm])
+bullets([
+    "<b>Reproduced</b>: rewrite 1 is word for word the project's CR-11 rewrite, and it finds the sleep "
+    "paper CR-11's answer cited.",
+    "<b>The cost of the grader miss</b> (section 15): search 1 already grades good, so in the real loop the "
+    "rewrite never runs and Claude answers from the RSC/CA1 chunks. The fix would be in the grade "
+    "(a better grader or a higher cut), not the rewriter; a cut can't be tuned on the eval questions.",
+    "<b>Jev isn't exactly repeatable</b>: the same chunks scored 0.560, then 0.540.",
+])
+p("Is Jev just lenient? 8 more eval questions", H3)
+table([
+    ["Question", "Expected", "Jev P(yes)", "Right?"],
+    ["Does caffeine help you remember what you studied?", "weak", "0.040", "yes"],
+    ["Does meditation change the structure of the brain?", "weak", "0.070", "yes"],
+    ["How does heavy drinking over many years affect memory?", "weak", "0.110", "yes"],
+    ["whats the deal with ketamine for depression ...", "weak", "0.060", "yes"],
+    ["ythdf1 ko mice learnig problem why", "good", "0.900", "yes"],
+    ["what happens to memry if mice get there heads zapped with neutrons", "good", "0.970", "yes"],
+    ["can mice remember other mice just from seeing a picture?", "good", "0.890", "yes"],
+    ["Why do I forget things when I don't get enough sleep?", "good (half-covered)", "0.820", "yes"],
+], [8.4 * cm, 2.6 * cm, 1.8 * cm, 1.4 * cm])
+bullets([
+    "<b>No</b>: with the two from section 15, 10 of 11 grades are right, with wide margins (weak at 0.04 to "
+    "0.11, good at 0.82 to 0.98). The ketamine chunk names the drug (as an anaesthetic in a protocol) and "
+    "Jev still said weak: it judges whether the chunks answer, not whether the words match.",
+    "<b>The one miss</b>, \u201cwhy do i forget stuff when im tired\u201d, sits at 0.54-0.56, right at the cut: a "
+    "near miss, not a pattern. A spot check, not a measured rate; the measured rate is Jev's 0.86.",
+])
+
+# ---------------------------------------------------------------- 17
+story.append(CondPageBreak(6 * cm))
+p("17. Web search rebuilt: smoke test (2026-12-05)", H2)
+bullets([
+    "<b>What</b>: workflow_RAG/step11_web.py, one Firecrawl call (search + page text as markdown) limited "
+    "to the 9 vetted sites, the domain re-checked in our code, pages chunked like the papers (200 tokens) "
+    "and reranked with jina tiny to 5. Hit gained a url field (default \"\"), so paper hits are unchanged.",
+    "<b>Query</b> \u201cdopamine loss substantia nigra Parkinson's motor symptoms\u201d: 5 hits from 3 pages, all "
+    "vetted: two PMC review articles and the StatPearls chapter on www.ncbi.nlm.nih.gov.",
+    "<b>Found</b>: one of the 5 is page boilerplate (\u201cIssue date 2018 Oct. [PMC Copyright notice]\u201d). "
+    "Navigation text in the markdown gets chunked and can reach the top 5; the project's web_hits does the "
+    "same. A cleaning step would remove it; not added, to keep the rebuild equal to the project.",
+])
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)

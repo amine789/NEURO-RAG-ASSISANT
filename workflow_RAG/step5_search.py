@@ -39,6 +39,8 @@ class Hit:
       score: dense mode, the cosine similarity (e.g. 0.71, higher = closer);
              hybrid mode, the RRF score (e.g. 0.58), only meaningful as a ranking, not a similarity.
     frozen=True: a Hit can't be changed after it is made (results are read, never edited).
+    url: added for stage 10's web hits (their page's address); "" for paper hits, whose link is
+      built from the pmcid. A default, so search() and every earlier step are unchanged.
     """
     chunk_id: str
     pmcid: str
@@ -48,6 +50,7 @@ class Hit:
     license: str
     text: str
     score: float
+    url: str = ""
 
 
 def search(question: str, client: QdrantClient, embed, sparse_embed, k: int = K,
