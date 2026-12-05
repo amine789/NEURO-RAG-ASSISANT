@@ -152,8 +152,9 @@ def answer(question: str, hits: list[Hit], llm) -> Answer:
     Example: pieces ["Mice without Ythdf1 learn worse." (doc 0, page 4), " It is found in the
       hippocampus." (doc 1, page 3), " Both effects need m6A." (doc 0 again)]
       -> "Mice without Ythdf1 learn worse [1]. It is found in the hippocampus [2]. Both effects need m6A [1]."
-    The key is (pmcid, page). (The project uses (url or pmcid, page): its web hits, stage 9, all have
-      pmcid "web", so their url tells them apart. No web hits here, so pmcid is enough.)
+    The key is (url or pmcid, page): web hits (step11_web.py) all have pmcid "web" and page 0, so their
+      url tells them apart; paper hits have url "", so their key stays (pmcid, page). A web source's link
+      is its url; a paper's is built from its pmcid (PMC_URL).
 
     Args: question; hits, from step5_search.search (best first); llm, from make_llm().
     Returns: an Answer (see the class).
@@ -179,11 +180,11 @@ def answer(question: str, hits: list[Hit], llm) -> Answer:
         markers = []                        # the numbers this piece cites, in order, no repeats
         for c in block.get("citations") or []:
             hit = hits[c["document_index"]]
-            key = (hit.pmcid, hit.page)
+            key = (hit.url or hit.pmcid, hit.page)   # web hits all have pmcid "web": their url tells them apart
             if key not in numbers:          # first time this page is cited: it gets the next number
                 numbers[key] = len(numbers) + 1
                 sources.append(Source(numbers[key], hit.pmcid, hit.page, hit.title, hit.citation,
-                                      PMC_URL.format(pmcid=hit.pmcid)))
+                                      hit.url or PMC_URL.format(pmcid=hit.pmcid)))   # a web source links to its page
             citations.append(Citation(numbers[key], c["document_index"], c["cited_text"]))
             if numbers[key] not in markers:
                 markers.append(numbers[key])

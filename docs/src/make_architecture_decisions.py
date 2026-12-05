@@ -997,6 +997,43 @@ bullets([
     "same. A cleaning step would remove it; not added, to keep the rebuild equal to the project.",
 ])
 
+# ---------------------------------------------------------------- 18
+story.append(CondPageBreak(6 * cm))
+p("18. The loop rebuilt: fallback always on, no not_covered path (2026-12-05)", H2)
+bullets([
+    "<b>The project</b>: when every grade is weak (3 paper searches, then the web), a FALLBACK switch decides: "
+    "on, Claude answers from the first search's hits (added for false-premise questions such as q17 and q42, "
+    "whose right chunks Jev rejects because they contradict the question); off, the loop returns "
+    "\u201cnot covered\u201d without calling Claude. The code checked <i>if fallback and first_hits</i>.",
+    "<b>The rebuild's change</b>: dense search always returns 5 chunks, so <i>first_hits</i> is never empty "
+    "and, with the switch on, the not_covered return can never run. workflow_RAG/step12_loop.py drops the "
+    "switch and that return: weak everywhere always goes to Claude.",
+    "<b>Given up</b>: a with/without-fallback comparison. <b>Kept</b>: \u201cnot covered\u201d as an answer (Claude "
+    "says so, with no sources), so the eval's not-covered measure still works.",
+    "<b>The risk accepted</b>: unrelated first chunks reach Claude; its system prompt (answer only from the "
+    "documents) is the guard. In the project's 150 loop runs the fallback ran 5 times.",
+])
+p("First run: the grader's near-miss, end to end", H3)
+bullets([
+    "\u201cwhy do i forget stuff when im tired\u201d: path retrieve -> grade:good -> generate. Claude: \u201cThe "
+    "provided papers don't address why you forget things when you're tired\u201d, no sources.",
+    "Jev's 0.54 sent it down the short path, so the rewrite that finds the sleep paper (section 16, Jev 0.79) "
+    "never ran. The user got \u201cnot covered\u201d for a question the papers half-answer.",
+    "<b>What it shows about the design</b>: the loop trusts the grade and never looks at the answer. An answer "
+    "with no sources right after grade:good is a cheap, free signal that the chunks weren't good after all; "
+    "using it (retry with a rewrite) is an idea, not built.",
+])
+p("Second run: the web path, end to end", H3)
+bullets([
+    "\u201cHow does dopamine loss in the substantia nigra cause the motor symptoms of Parkinson's disease?\u201d: "
+    "3 weak paper searches, 2 rewrites, web, grade:good, generate; used_web True. The same path as the "
+    "project's README example.",
+    "3 web sources, each its own [n] with its own link (two PMC articles, the StatPearls substantia nigra "
+    "chapter), thanks to the step6_answer fix: sources keyed by (url or pmcid, page), linked by url.",
+    "The answer says what the sources cover and names the gap; it doesn't say \u201cfrom the web\u201d in the "
+    "text: the sources and used_web carry that.",
+])
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)
