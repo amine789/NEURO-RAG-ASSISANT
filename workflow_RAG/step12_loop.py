@@ -20,6 +20,7 @@ from step8_rerank import CANDIDATES, RERANK_MODEL, rerank      # retrieve: reran
 from step9_grade import GRADE_CUT, jev_grade        # grade: Jev's P(yes) against the 0.5 cut
 from step10_rewrite import rewrite                  # rewrite: a new search query (Haiku 4.5)
 from step11_web import web_hits                     # web: Firecrawl on the 9 vetted sites
+from step13_on_topic import DECLINED, TOPIC_CUT, on_topic   # before the loop: decline off-topic questions
 
 log = logging.getLogger(__name__)
 
@@ -144,6 +145,8 @@ def main() -> None:
 
     Usage: python workflow_RAG/step12_loop.py "why do i forget stuff when im tired"
     Steps:
+      0. the on-topic check (step13): P(on topic) < TOPIC_CUT -> print DECLINED with path "declined"
+         and stop: no model loaded, no search, no Claude call. A failed check keeps the question.
       1. set everything up ONCE: Qdrant, the embedders, the reranker, the token counter, Haiku.
       2. wrap each step as a small function that fills in that setup, so run_loop only passes
          what changes (the query, the question, the hits).
@@ -160,6 +163,18 @@ def main() -> None:
         sys.exit('usage: python workflow_RAG/step12_loop.py "<question>"')
     question = sys.argv[1]
     logging.basicConfig(level=logging.WARNING)      # show the loop's warnings (a failed grade, rewrite, web)
+
+    # on-topic check first (step13): an off-topic question is declined before any model is loaded or any
+    # search runs. If the check itself fails (network, key), the question is KEPT: never decline
+    # because a service is down; the loop then answers or says the papers don't cover it.
+    try:
+        declined = on_topic(question) < TOPIC_CUT
+    except Exception as e:
+        log.warning("on-topic check failed, question kept: %s", e)
+        declined = False
+    if declined:
+        print(f"\nquestion: {question}\npath:     declined\nused web: False\n\n{DECLINED}")
+        return
 
     client = QdrantClient(url=QDRANT_URL)
     embed = TextEmbedding(EMBED_MODEL).embed        # loaded once, used for every search of the loop

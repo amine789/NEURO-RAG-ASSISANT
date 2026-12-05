@@ -1033,6 +1033,36 @@ bullets([
     "The answer says what the sources cover and names the gap; it doesn't say \u201cfrom the web\u201d in the "
     "text: the sources and used_web carry that.",
 ])
+p("Third run: the fallback, on a false premise", H3)
+bullets([
+    "q17 \u201cWhy does knocking out CPEB4 abolish hippocampal LTP and memory?\u201d (it doesn't): weak on 3 paper "
+    "searches and on the web, then fallback -> generate; the same path as all 3 project runs.",
+    "Claude, given the first search's chunks, corrected the premise: CPEB4 knockout mice show normal "
+    "hippocampus-dependent memory and normal synaptic plasticity [1, PMC3875571], as the reference answer says.",
+    "<b>Why this justifies the always-on fallback</b>: Jev rejected the right chunks four times because they "
+    "contradict the question; without the fallback this question ends as \u201cnot covered\u201d. The grader asks "
+    "\u201cdo these answer the question as asked?\u201d; only Claude can say \u201cthe question is wrong\u201d.",
+])
+
+# ---------------------------------------------------------------- 19
+story.append(CondPageBreak(6 * cm))
+p("19. On-topic check rebuilt: smoke test (2026-12-06)", H2)
+bullets([
+    "<b>What</b>: workflow_RAG/step13_on_topic.py, one Jev call with only the question (no chunks), before any "
+    "search; declined below 0.5 (the cut the project chose on 90 separate jury-labelled questions).",
+])
+table([
+    ["Question", "P(on topic)", "Verdict"],
+    ["Does Ythdf1 affect memory?", "0.950", "kept"],
+    ["Does sleep help memory?", "0.990", "kept"],
+    ["Does caffeine help you remember what you studied? (borderline)", "0.980", "kept"],
+    ["best sourdough recipe", "0.020", "declined"],
+    ["who won the world cup in 2018", "0.020", "declined"],
+], [9.6 * cm, 2.4 * cm, 2.2 * cm])
+bullets([
+    "5 of 5 right, with wide margins: kept at 0.95 or more, declined at 0.02. The borderline caffeine question "
+    "stays in scope, as the roadmap asks (\u201cwhen in doubt, never decline\u201d).",
+])
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
