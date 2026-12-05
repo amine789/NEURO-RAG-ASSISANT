@@ -1,3 +1,4 @@
+import argparse                                         # the --rerank option
 import json
 import time     
 from datetime import datetime
@@ -8,11 +9,13 @@ from typing import Literal
 from langchain_core.messages import HumanMessage, SystemMessage   # the judge's instructions, and what it grades
 from pydantic import BaseModel
 from fastembed import SparseTextEmbedding, TextEmbedding
+from fastembed.rerank.cross_encoder import TextCrossEncoder  # loads the reranker given with --rerank
 from qdrant_client import QdrantClient
 
 from step4_index import EMBED_MODEL, SPARSE_MODEL
 from step5_search import QDRANT_URL, search
 from step6_answer import answer, make_llm
+from step8_rerank import CANDIDATES, rerank               # dense top 20 -> reranked top 5
 
 
 
@@ -344,14 +347,34 @@ def summarize(records: list[dict]) -> None:
 
 
 def main()-> None:
+    """Runs the eval on the 50 English questions, with or without a reranker.
+
+    Usage:
+      python workflow_RAG/step7_eval.py                                          # dense top 5 (row 4)
+      python workflow_RAG/step7_eval.py --rerank Xenova/ms-marco-MiniLM-L-6-v2   # row 8: expect 0.78
+      python workflow_RAG/step7_eval.py --rerank jinaai/jina-reranker-v1-tiny-en
+    --rerank takes any model name TextCrossEncoder supports; it is loaded once, before the loop.
+    With it, search_fn fetches dense top CANDIDATES (20) and rerank() keeps the best 5; without it,
+    plain dense top 5. Nothing else changes: run_one only sees search_fn's 5 hits either way.
+    The output file's name carries the reranker, e.g. eval_2026-12-05_1830_jina-reranker-v1-tiny-en.jsonl.
+    """
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--rerank", default=None, help="reranker model name; omit for plain dense top 5")
+    args = parser.parse_args()
+
     questions = [q for q in load_questions() if not q["type"].startswith("multilingual_")]
     client = QdrantClient(url=QDRANT_URL)
-    embed = TextEmbedding(EMBED_MODEL).embed                 # loaded once, used by both searches
+    embed = TextEmbedding(EMBED_MODEL).embed                 # loaded once, used for all 50 questions
     sparse_embed = SparseTextEmbedding(SPARSE_MODEL).query_embed
     llm = make_llm()
+    scorer = TextCrossEncoder(args.rerank).rerank if args.rerank else None   # loaded once
+    print(f"reranker: {args.rerank or 'none (dense top 5)'}")
 
     def search_fn(question):
-        return search(question, client, embed, sparse_embed)
+        if scorer:                                           # reranking: dense top 20 -> best 5
+            hits = search(question, client, embed, sparse_embed, k=CANDIDATES)
+            return rerank(question, hits, scorer)
+        return search(question, client, embed, sparse_embed) # no reranker: dense top 5, the baseline
 
     def answer_fn(question, hits):
         return answer(question, hits, llm)
@@ -365,13 +388,16 @@ def main()-> None:
         records.append(record)
         print(f"{i}/{len(questions)} {q['id']}" + (" error" if record["error"] else ""))
 
-    out = Path(__file__).parent / "data" / f"eval_{datetime.now():%Y-%m-%d_%H%M}.jsonl"
+    tag = f"_{args.rerank.split('/')[-1]}" if args.rerank else ""   # e.g. "_jina-reranker-v1-tiny-en"
+    out = Path(__file__).parent / "data" / f"eval_{datetime.now():%Y-%m-%d_%H%M}{tag}.jsonl"
     with open(out, "w", encoding="utf-8") as f:
         for r in records:
             f.write(json.dumps(r) + "\n")    # one record a line, the same format as questions.jsonl
     print(f"wrote {out}")
 
     summarize(records)
+    if args.rerank:   # the baseline column is row 4 (no reranker); row 8 is the reranked target
+        print("row 8 (MiniLM-L-6, 2026-11-18): correctness 0.78, faithful 0.97, page@5 0.72, $0.0054")
 
 
 if __name__ == "__main__":

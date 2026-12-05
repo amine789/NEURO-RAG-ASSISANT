@@ -850,6 +850,76 @@ interview("Your correctness matched to two decimals. Is the judge that reliable?
           "versions on the mean over all questions, and on repeats when the gap is small, never on "
           "one question's verdict.")
 
+# ---------------------------------------------------------------- 13
+story.append(CondPageBreak(6 * cm))
+p("13. Rerankers compared: does size matter? (2026-12-05)", H2)
+bullets([
+    "<b>Why</b>: row 8 kept MiniLM-L-6 because the eval improved (0.67 -> 0.78), but no other reranker "
+    "was ever tried. workflow_RAG/step8b_compare_rerankers.py fills that gap.",
+    "<b>How</b>: dense top 20 -> each reranker -> top 5, on the 36 English questions with known pages. "
+    "Retrieval only: free, deterministic, no judge noise.",
+])
+table([
+    ["Reranker", "Size", "paper@5", "page@5", "ms / question"],
+    ["none (dense top 5)", "–", "32/36", "24/36", "4"],
+    ["Xenova/ms-marco-MiniLM-L-6-v2 (row 8)", "0.08 GB", "32/36", "26/36 (+2)", "145"],
+    ["jinaai/jina-reranker-v1-tiny-en", "0.13 GB", "<b>34/36</b>", "27/36 (+3)", "<b>128</b>"],
+    ["jinaai/jina-reranker-v1-turbo-en", "0.15 GB", "33/36", "<b>28/36 (+4)</b>", "182"],
+    ["BAAI/bge-reranker-base", "1.04 GB", "32/36", "25/36 (+1)", "862"],
+], [5.6 * cm, 1.9 * cm, 2.0 * cm, 2.6 * cm, 2.6 * cm])
+bullets([
+    "<b>Reproduced</b>: the dense row matches SE-11, and MiniLM-L-6's 26/36 = 0.72 matches row 8's page@5.",
+    "<b>Size didn't help</b>: the largest model (bge-reranker-base, 13x MiniLM's size) was the slowest "
+    "(6x) and the weakest reranker. Both small jina models beat the project's choice on page@5.",
+    "<b>Caution</b>: the gaps between rerankers are 1-2 questions of 36, suggestive, not proven. "
+    "The winner still has to go through the full eval before it replaces MiniLM-L-6.",
+])
+interview("Why not use the biggest reranker? Bigger models are better.",
+          "I measured it. On my 36 questions, bge-reranker-base, at 1 GB, was the slowest at 860 ms a "
+          "question and found fewer right pages than the 130 MB jina models. Bigger models are trained "
+          "for broader data; on a small, specialised corpus, a small model trained for passage "
+          "ranking did better, and it fits the VM. I'd still confirm the winner on the full eval, "
+          "because a two-question gap on 36 isn't proof.")
+
+# ---------------------------------------------------------------- 14
+story.append(CondPageBreak(6 * cm))
+p("14. Reranked eval: row 8 reproduced, then the candidate (2026-12-05)", H2)
+table([
+    ["Run", "Correct", "Faithful", "paper @5", "page @5", "p50 / p95", "$ / q"],
+    ["Row 4 baseline (no reranker), reproduced", "0.67", "0.97", "0.89", "0.67", "1.9 / 3.5 s", "0.0055"],
+    ["Row 8, MiniLM-L-6 (2026-11-18)", "0.78", "0.97", "–", "0.72", "2.5 s / –", "0.0054"],
+    ["MiniLM-L-6, reproduced (2026-12-05)", "0.76", "1.00", "0.89", "0.72", "2.1 / 3.9 s", "0.0056"],
+    ["jina-reranker-v1-tiny-en, run 1 (2026-12-05)", "0.74", "0.94", "0.94", "0.75", "2.2 / 3.6 s", "0.0056"],
+    ["<b>MiniLM-L-6, 3 runs</b>", "<b>0.767 ± 0.009</b>", "<b>1.00</b>", "0.89", "0.72", "2.1-2.3 / 3.9-4.0 s", "0.0056"],
+    ["<b>jina tiny, 3 runs</b>", "<b>0.763 ± 0.021</b>", "<b>0.96</b>", "0.94", "0.75", "2.2-2.5 / 3.5-3.9 s", "0.0056"],
+], [4.6 * cm, 1.7 * cm, 1.7 * cm, 1.6 * cm, 1.6 * cm, 2.2 * cm, 1.7 * cm])
+bullets([
+    "<b>Same chunks</b> as the 2026-11-18 rerank run on 50 of 50 questions: the reranker step reproduces.",
+    "<b>Correctness 0.76 vs 0.78</b>: 7 verdicts changed (4 down, 3 up), net -0.5, under one question; "
+    "the judge noise seen in section 12 again.",
+    "<b>jina tiny: better retrieval, not better answers</b>. paper@5 0.89 -> 0.94, page@5 0.72 -> 0.75, "
+    "cites expected 0.86 -> 0.94; but correctness 0.74 (vs 0.76) and faithful 0.94 (2 unfaithful: q07, q30). "
+    "11 verdicts differ from the MiniLM run in both directions, one (q15) with the very same chunks, so "
+    "part of it is judge noise.",
+    "<b>Repeated, 3 runs each</b>: correctness is a tie (MiniLM 0.76, 0.78, 0.76; tiny 0.74, 0.79, 0.76). "
+    "Tiny's run 1 to run 2 jump (0.74 to 0.79 with the same chunks) shows how much one run's answers and "
+    "judge vary. Faithfulness: MiniLM 1.00 every time; tiny 0.96, with q30 unfaithful in 2 of 3 runs and "
+    "never with MiniLM, the one hint of a real difference.",
+    "<b>Result</b>: better retrieval (deterministic: +5 points paper@5, +3 page@5, faster) did not become "
+    "better answers.",
+    "<b>Decision: jina-reranker-v1-tiny-en</b> (2026-12-05). With answers tied, the tie-breakers are the "
+    "parts that are measured without noise: it finds more right pages and is faster (128 vs 145 ms). "
+    "Accepted cost: faithfulness 0.96 vs 1.00, so q30 is watched. Applies to the workflow_RAG rebuild; "
+    "the deployed API still runs MiniLM-L-6 until config.RERANK_MODEL changes and the image is rebuilt.",
+])
+interview("Correctness was a tie. Why switch rerankers at all?",
+          "Because a tie on the noisy measure leaves the decision to the measures that aren't noisy. "
+          "Over three runs each, correctness was 0.763 for jina tiny against 0.767, within noise; a single "
+          "run had made tiny look worse, and repeats showed that was the judge and the answer model "
+          "varying. Retrieval is deterministic, and there tiny found more right papers and pages and "
+          "was faster. The cost I accepted is one question, q30, coming out unfaithful in two of three "
+          "runs, which I keep an eye on.")
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)

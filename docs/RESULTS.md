@@ -37,6 +37,22 @@ Top hit only: both 27/36 paper, 15/36 page. Hybrid loses casual/typo questions; 
 Qdrant's RRF: each list adds 1/(rank+1), rank from 1 (1st = 0.5).
 Embedding models (PubMedBERT, MedCPT) vs MiniLM: **not measured** (skipped, too slow on CPU).
 
+## 3b. Rerankers compared (2026-12-05, `workflow_RAG/step8b_compare_rerankers.py`)
+
+Dense top 20 → reranker → top 5, 36 English questions, retrieval only.
+
+| Reranker | Size | paper@5 | page@5 | ms / question |
+|---|---|---|---|---|
+| none (dense top 5) | – | 32/36 | 24/36 | 4 |
+| Xenova/ms-marco-MiniLM-L-6-v2 (project's) | 0.08 GB | 32/36 | 26/36 | 145 |
+| jinaai/jina-reranker-v1-tiny-en | 0.13 GB | **34/36** | 27/36 | **128** |
+| jinaai/jina-reranker-v1-turbo-en | 0.15 GB | 33/36 | **28/36** | 182 |
+| BAAI/bge-reranker-base | 1.04 GB | 32/36 | 25/36 | 862 |
+
+MiniLM-L-6's 26/36 = 0.72 reproduces row 8's page@5. Size didn't help; gaps are 1-2 questions.
+
+Chosen after 3 eval runs each (2026-12-05): **jina tiny** (correctness tie 0.763 vs 0.767; faithful 0.96 vs 1.00; better retrieval, faster). Deployed API still on MiniLM-L-6.
+
 ## 4. End-to-end eval (50 English questions; correctness and faithfulness judged by Claude)
 
 | Version | Correctness | Faithful | page@5 | Everyday answered | p50 / p95 | $ a run (eval) |
@@ -44,6 +60,9 @@ Embedding models (PubMedBERT, MedCPT) vs MiniLM: **not measured** (skipped, too 
 | Row 4: baseline (dense top 5) | 0.67 | 0.97 | 0.67 | – | 1.7 s / 3.9 s | $0.0052 |
 | Deployed baseline (2026-11-18) | 0.68 | 0.91 | 0.67 | – | 2.0 s / 3.9 s | $0.0052 |
 | Baseline reproduced, `workflow_RAG/step7_eval.py` (2026-12-05) | 0.67 | 0.97 | 0.67 | – | 1.9 s / 3.5 s | $0.0055 |
+| Row 8 reproduced, `step7_eval.py --rerank MiniLM-L-6` (2026-12-05) | 0.76 | 1.00 | 0.72 | – | 2.1 s / 3.9 s | $0.0056 |
+| MiniLM-L-6 reranker, 3 runs (2026-12-05) | 0.767 ± 0.009 | 1.00 | 0.72 | – | 2.1–2.3 s / 3.9–4.0 s | $0.0056 |
+| jina-reranker-v1-tiny-en, 3 runs (2026-12-05) | 0.763 ± 0.021 | 0.96 | 0.75 | – | 2.2–2.5 s / 3.5–3.9 s | $0.0056 |
 | Row 8: + reranker (dense top 20 → cross-encoder → top 5) | **0.78** | 0.97 | 0.72 | – | 2.5 s / – | $0.0054 |
 | Rows 8 + 10: + on-topic check (3 runs) | 0.769 ± 0.008 | 0.952 | | 0.11 ± 0.10 | 2.94 s / 4.90 s | |
 | **Rows 9 + 10: + corrective loop (3 runs)** | **0.792 ± 0.000** | **0.968** | | **0.89 ± 0.10** | 4.02 s / **22.5 s** | ~$0.0055 |
