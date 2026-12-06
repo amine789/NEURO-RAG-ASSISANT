@@ -46,11 +46,15 @@ class CragResult:
            one rewrite:   ["retrieve", "grade:weak", "rewrite", "retrieve", "grade:good", "generate"]
     used_web: True only when the answer was written from web hits; False for answers from the papers,
       the fallback included, even if the web was searched (that shows in path as "web").
+    hits: the chunks answer_fn was given, i.e. the ones the answer was written from: the good search's
+      (the question's or a rewrite's), the web's, or, for the fallback, the first search's. The eval
+      needs them for page@5 and the faithfulness judge; they're hidden inside the loop otherwise.
     frozen=True: a result is never changed after the loop returns it.
     """
     answer: object          # an Answer from step6_answer
     path: list
     used_web: bool
+    hits: list              # the Hits the answer was written from
 
 
 def grade(grade_fn, question: str, hits: list, path: list) -> bool:
@@ -111,7 +115,7 @@ def run_loop(question, search_fn, grade_fn, answer_fn, rewrite_fn, web_fn) -> Cr
       any of them degrades instead of crashing. search_fn and answer_fn errors are NOT caught: without
       a search or an answer there is nothing to return, so they propagate to the caller.
     It always ends: at most 3 searches, 2 rewrites, 1 web search, 1 answer.
-    Returns: CragResult(answer, path, used_web), e.g. path ["retrieve", "grade:good", "generate"].
+    Returns: CragResult(answer, path, used_web, hits), e.g. path ["retrieve", "grade:good", "generate"].
     """
     path, query, first_hits = [], question, None
     for attempt in range(MAX_REWRITES + 1):          # 3 tries: the question, rewrite 1, rewrite 2
@@ -120,7 +124,7 @@ def run_loop(question, search_fn, grade_fn, answer_fn, rewrite_fn, web_fn) -> Cr
         if first_hits is None:
             first_hits = hits                        # kept for the fallback
         if grade(grade_fn, question, hits, path):
-            return CragResult(answer_fn(question, hits), path + ["generate"], False)
+            return CragResult(answer_fn(question, hits), path + ["generate"], False, hits)
         if attempt < MAX_REWRITES:                   # no rewrite after the 3rd try: the web is next
             path.append("rewrite")
             try:
@@ -134,10 +138,10 @@ def run_loop(question, search_fn, grade_fn, answer_fn, rewrite_fn, web_fn) -> Cr
         log.warning("web search failed, treated as weak: %s", e)
         hits = []
     if grade(grade_fn, question, hits, path):
-        return CragResult(answer_fn(question, hits), path + ["generate"], True)
+        return CragResult(answer_fn(question, hits), path + ["generate"], True, hits)
     # weak everywhere: the fallback. Claude answers from the first search's hits (the user's own
     # wording), or says in one sentence that the papers don't cover it (its system prompt)
-    return CragResult(answer_fn(question, first_hits), path + ["fallback", "generate"], False)
+    return CragResult(answer_fn(question, first_hits), path + ["fallback", "generate"], False, first_hits)
 
 
 def main() -> None:

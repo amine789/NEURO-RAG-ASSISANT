@@ -14,8 +14,14 @@ from qdrant_client import QdrantClient
 
 from step4_index import EMBED_MODEL, SPARSE_MODEL
 from step5_search import QDRANT_URL, search
-from step6_answer import answer, make_llm
-from step8_rerank import CANDIDATES, rerank               # dense top 20 -> reranked top 5
+from step6_answer import Answer, answer, make_llm
+from step8_rerank import CANDIDATES, RERANK_MODEL, rerank # dense top 20 -> reranked top 5
+from step3_chunk import TokenCounter                      # --crag: web pages are cut like the papers
+from step9_grade import jev_grade                         # --crag: the grader
+from step10_rewrite import rewrite                        # --crag: the rewriter
+from step11_web import web_hits                           # --crag: the web search
+from step12_loop import run_loop                          # --crag: the corrective loop
+from step13_on_topic import DECLINED, TOPIC_CUT, on_topic # --crag: declined before the loop
 
 
 
@@ -192,7 +198,7 @@ def cost(input_tokens: int, output_tokens: int) -> float:
     return (input_tokens * PRICE_IN + output_tokens * PRICE_OUT) / 1_000_000
 
 
-def run_one(question: dict, search_fn, answer_fn, llm) -> dict:
+def run_one(question: dict, search_fn, answer_fn, llm, pipeline=None) -> dict:
     """One question end to end: search, answer, the free checks, the two judges, time and cost.
 
     Steps:
@@ -228,13 +234,29 @@ def run_one(question: dict, search_fn, answer_fn, llm) -> dict:
        "faithfulness": {...}, "cost_usd": 0.0049, "error": None}
     Raises: whatever search_fn or answer_fn raise (Qdrant down, Claude unreachable after retries);
       not caught here: main() records the question as failed and goes on.
+
+    With pipeline (--crag): pipeline(question text) -> (hits, result, path, used_web) replaces step 1:
+      one timed call (the on-topic check, then the loop), so search_s and answer_s are None and the
+      record gains path (e.g. ["retrieve", "grade:good", "generate"] or ["declined"]), used_web,
+      rewrites (how many "rewrite" states) and total_s. hits are the chunks the answer was written
+      from (CragResult.hits), [] when declined; measure() and both judges run on them unchanged.
+      A declined question has no sources, so measure()'s not_covered counts it as a decline.
     """
     # 1. ask the system, timed
-    t0 = time.perf_counter()
-    hits = search_fn(question["question"])
-    t1 = time.perf_counter()
-    result = answer_fn(question["question"], hits)
-    t2 = time.perf_counter()
+    extra = {}
+    if pipeline:                                    # --crag: on-topic check + loop, one timed call
+        t0 = time.perf_counter()
+        hits, result, path, used_web = pipeline(question["question"])
+        extra = {"path": path, "used_web": used_web, "rewrites": path.count("rewrite"),
+                 "total_s": round(time.perf_counter() - t0, 2)}
+        search_s = answer_s = None
+    else:                                           # plain: search, then answer, timed apart
+        t0 = time.perf_counter()
+        hits = search_fn(question["question"])
+        t1 = time.perf_counter()
+        result = answer_fn(question["question"], hits)
+        t2 = time.perf_counter()
+        search_s, answer_s = round(t1 - t0, 2), round(t2 - t1, 2)
 
     # 2. the record: what was asked, what came back, the free checks
     record = {
@@ -246,8 +268,9 @@ def run_one(question: dict, search_fn, answer_fn, llm) -> dict:
         "answer": result.text,
         "sources": [{"n": s.n, "pmcid": s.pmcid, "page": s.page} for s in result.sources],
         **measure(question, hits, result),          # the five checks, merged into the record
-        "search_s": round(t1 - t0, 2),
-        "answer_s": round(t2 - t1, 2),
+        "search_s": search_s,
+        "answer_s": answer_s,
+        **extra,                                    # --crag only: path, used_web, rewrites, total_s
     }
     input_tokens, output_tokens = result.input_tokens, result.output_tokens
 
@@ -295,7 +318,7 @@ def summarize(records: list[dict]) -> None:
       3. correctness: each verdict scored correct 1.0, partial 0.5, wrong 0.0, then averaged over the
          judged records (a judge error counts as not judged, not as wrong). faithful: the share of
          judged answers with faithful True.
-      4. latency: search_s + answer_s of each run; p50 and p95 by nearest rank (sort, take the value
+      4. latency: search_s + answer_s of each run (total_s with --crag); p50 and p95 by nearest rank (sort, take the value
          at position ceil(p/100 * n)): for 50 runs, p95 is the 48th fastest.
       5. cost: mean cost_usd per question (answer + judges) and the total.
 
@@ -322,7 +345,8 @@ def summarize(records: list[dict]) -> None:
         return v is not None and "error" not in v
 
     score = {"correct": 1.0, "partial": 0.5, "wrong": 0.0}
-    seconds = sorted(r["search_s"] + r["answer_s"] for r in ok)
+    # --crag records have total_s (the whole loop) instead of search_s and answer_s
+    seconds = sorted(r["total_s"] if "total_s" in r else r["search_s"] + r["answer_s"] for r in ok)
 
     def pct(p: int) -> str:
         return f"{seconds[ceil(p / 100 * len(seconds)) - 1]:.1f}" if seconds else "–"
@@ -346,29 +370,38 @@ def summarize(records: list[dict]) -> None:
         print(f"{name:<16}{value:>9}{baseline:>10}")
 
 
-def main()-> None:
-    """Runs the eval on the 50 English questions, with or without a reranker.
+def main() -> None:
+    """Runs the eval on the 50 English questions: plain (with or without a reranker) or with the loop.
 
     Usage:
       python workflow_RAG/step7_eval.py                                          # dense top 5 (row 4)
       python workflow_RAG/step7_eval.py --rerank Xenova/ms-marco-MiniLM-L-6-v2   # row 8: expect 0.78
       python workflow_RAG/step7_eval.py --rerank jinaai/jina-reranker-v1-tiny-en
+      python workflow_RAG/step7_eval.py --crag                                   # rows 9-10: the loop
     --rerank takes any model name TextCrossEncoder supports; it is loaded once, before the loop.
     With it, search_fn fetches dense top CANDIDATES (20) and rerank() keeps the best 5; without it,
     plain dense top 5. Nothing else changes: run_one only sees search_fn's 5 hits either way.
-    The output file's name carries the reranker, e.g. eval_2026-12-05_1830_jina-reranker-v1-tiny-en.jsonl.
+    --crag: each question goes through the on-topic check (step13), then run_loop (step12): grade
+      (Jev), rewrite (Haiku), web (Firecrawl), fallback. It always reranks, with --rerank's model or
+      RERANK_MODEL (jina tiny), papers and web alike. After the summary it prints how the questions
+      went through the loop (declined, rewrites, web, fallback) and the project's row 9-10 targets.
+      Needs OPENROUTER_API_KEY and FIRECRAWL_API_KEY too. cost_usd counts only the answer and the
+      judges (as the project): the rewrites (~$0.0005 each), Jev and Firecrawl are left out.
+    The output file's name carries the reranker, and "_crag", e.g. eval_2026-12-06_1830_jina-reranker-v1-tiny-en_crag.jsonl.
     """
     parser = argparse.ArgumentParser()
     parser.add_argument("--rerank", default=None, help="reranker model name; omit for plain dense top 5")
+    parser.add_argument("--crag", action="store_true", help="the on-topic check + the corrective loop")
     args = parser.parse_args()
+    model = args.rerank or (RERANK_MODEL if args.crag else None)   # --crag always reranks
 
     questions = [q for q in load_questions() if not q["type"].startswith("multilingual_")]
     client = QdrantClient(url=QDRANT_URL)
     embed = TextEmbedding(EMBED_MODEL).embed                 # loaded once, used for all 50 questions
     sparse_embed = SparseTextEmbedding(SPARSE_MODEL).query_embed
     llm = make_llm()
-    scorer = TextCrossEncoder(args.rerank).rerank if args.rerank else None   # loaded once
-    print(f"reranker: {args.rerank or 'none (dense top 5)'}")
+    scorer = TextCrossEncoder(model).rerank if model else None   # loaded once
+    print(f"reranker: {model or 'none (dense top 5)'}" + ("  |  corrective loop on" if args.crag else ""))
 
     def search_fn(question):
         if scorer:                                           # reranking: dense top 20 -> best 5
@@ -379,16 +412,38 @@ def main()-> None:
     def answer_fn(question, hits):
         return answer(question, hits, llm)
 
+    pipeline = None
+    if args.crag:
+        count = TokenCounter()                               # loaded once, for the web pages
+
+        def pipeline(question):
+            """The on-topic check, then the loop: the same steps as step12_loop.main().
+            Returns (hits, answer, path, used_web); declined -> ([], DECLINED, ["declined"], False)."""
+            try:
+                declined = on_topic(question) < TOPIC_CUT
+            except Exception as e:                           # never decline because a service is down
+                print(f"  on-topic check failed, question kept: {e}")
+                declined = False
+            if declined:
+                return [], Answer(DECLINED, [], [], 0, 0), ["declined"], False
+            result = run_loop(question, search_fn, jev_grade, answer_fn,
+                              lambda q, last: rewrite(q, last, llm),
+                              lambda query: web_hits(query, scorer, count))
+            return result.hits, result.answer, result.path, result.used_web
+
     records = []
     for i, q in enumerate(questions, 1):
         try:
-            record = run_one(q, search_fn, answer_fn, llm)
+            record = run_one(q, search_fn, answer_fn, llm, pipeline)
         except Exception as e:              # search or answer failed: keep the question, note why
             record = {"id": q["id"], "type": q["type"], "error": str(e)}
         records.append(record)
-        print(f"{i}/{len(questions)} {q['id']}" + (" error" if record["error"] else ""))
+        line = f"{i}/{len(questions)} {q['id']}" + (" error" if record["error"] else "")
+        if args.crag and not record["error"]:
+            line += f"  {' -> '.join(record['path'])}"
+        print(line, flush=True)
 
-    tag = f"_{args.rerank.split('/')[-1]}" if args.rerank else ""   # e.g. "_jina-reranker-v1-tiny-en"
+    tag = (f"_{model.split('/')[-1]}" if model else "") + ("_crag" if args.crag else "")
     out = Path(__file__).parent / "data" / f"eval_{datetime.now():%Y-%m-%d_%H%M}{tag}.jsonl"
     with open(out, "w", encoding="utf-8") as f:
         for r in records:
@@ -396,8 +451,31 @@ def main()-> None:
     print(f"wrote {out}")
 
     summarize(records)
-    if args.rerank:   # the baseline column is row 4 (no reranker); row 8 is the reranked target
+    if args.crag:
+        loop_summary(records)
+    elif args.rerank:   # the baseline column is row 4 (no reranker); row 8 is the reranked target
         print("row 8 (MiniLM-L-6, 2026-11-18): correctness 0.78, faithful 0.97, page@5 0.72, $0.0054")
+
+
+def loop_summary(records: list[dict]) -> None:
+    """--crag only: how the questions went through the loop, then the project's targets.
+
+    One line per question kind (expected_behavior): runs, declined, mean rewrites, web used, fallback.
+    e.g.  answer_from_corpus  30 runs  declined 0  rewrites 0.4  web 1  fallback 2
+    Then the project's rows 9-10 (3 runs, 2026-11-22/25) for comparison. Failed records are left out.
+    Returns: nothing.
+    """
+    ok = [r for r in records if r["error"] is None]
+    print(f"\n{'kind':<20}{'runs':>5}{'declined':>10}{'rewrites':>10}{'web':>5}{'fallback':>10}")
+    for kind in sorted({r["expected_behavior"] for r in ok}):
+        group = [r for r in ok if r["expected_behavior"] == kind]
+        print(f"{kind:<20}{len(group):>5}"
+              f"{sum(r['path'] == ['declined'] for r in group):>10}"
+              f"{sum(r['rewrites'] for r in group) / len(group):>10.1f}"
+              f"{sum(r['used_web'] for r in group):>5}"
+              f"{sum('fallback' in r['path'] for r in group):>10}")
+    print("project, rows 9-10 (3 runs): correctness 0.79, faithful 0.97, cites papers 0.89, "
+          "6/6 off-topic declined, p95 about 22 s")
 
 
 if __name__ == "__main__":

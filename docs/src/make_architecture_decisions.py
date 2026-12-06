@@ -1064,6 +1064,41 @@ bullets([
     "stays in scope, as the roadmap asks (\u201cwhen in doubt, never decline\u201d).",
 ])
 
+# ---------------------------------------------------------------- 20
+story.append(CondPageBreak(6 * cm))
+p("20. The loop evaluated: rows 9-10 reproduced (2026-12-06)", H2)
+bullets([
+    "<b>What</b>: step7_eval.py --crag, 50 English questions; each goes through the on-topic check, then "
+    "run_loop (Jev grade, Haiku rewrites, Firecrawl web, fallback always on), jina tiny reranker. "
+    "CragResult gained <i>hits</i> (the chunks the answer was written from) so page@5 and the faithfulness "
+    "judge still see the right chunks.",
+])
+table([
+    ["Check", "Run 1", "Run 2", "Run 3", "Mean", "Project"],
+    ["correctness", "0.78", "0.82", "0.78", "0.79", "0.79"],
+    ["faithful", "1.00", "1.00", "1.00", "1.00", "0.97"],
+    ["everyday answered", "0.67", "0.83", "0.83", "0.78", "0.89"],
+    ["off-topic declined", "6/6", "6/6", "6/6", "18/18", "6/6"],
+    ["p50 / p95 s", "excl.", "3.8 / 14.4", "3.6 / 14.4", "", "- / ~22"],
+], [4.0 * cm, 1.6 * cm, 2.2 * cm, 2.2 * cm, 1.6 * cm, 2.2 * cm])
+bullets([
+    "<b>Paths</b>: 33 short, 1 rewrite-only, 10 to the web (5 good, 5 weak then fallback), 6 declined. All three "
+    "false premises corrected.",
+    "<b>The gap</b>: caffeine (q45) and heavy drinking (q49) ended \u201cnot covered\u201d after the web was graded weak; "
+    "Parkinson's (q19) too, though the web was good in the manual run the day before: Jev's near-cut decisions "
+    "move between runs. One run only: two more are needed before calling the gap real.",
+    "<b>Latency left out of this run's statistics</b>: it measured a network fault, not the system. IPv6 was broken "
+    "on the laptop's network (curl: IPv4 connects in 0.05 s, IPv6 never connects); Python tried IPv6 first, so every "
+    "Jev call lost ~10 s and every Claude call ~60 s before retrying over IPv4. Fixed by turning IPv6 off on the "
+    "Wi-Fi (requests then 0.2 s); latency is measured from run 2 on.",
+    "<b>Run 2</b> (network fixed): web found good pages for 8 of 10 web-path questions (5 in run 1); only "
+    "caffeine still ended \u201cnot covered\u201d. Latency by path: declined 0.3 s, short 3.6 s, web 13.8 s, so p95 "
+    "14.4 s, inside the project's ~22 s.",
+    "<b>Verdict after 3 runs</b>: rows 9-10 reproduced. Correctness 0.79 equals the project's 0.792, faithfulness "
+    "is higher (1.00), every off-topic question declined and every false premise corrected. Everyday questions "
+    "answered 0.78 vs 0.89: caffeine (q45) ended \u201cnot covered\u201d in all 3 runs, the only steady miss.",
+])
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)
