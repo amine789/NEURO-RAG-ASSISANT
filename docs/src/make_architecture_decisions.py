@@ -1099,6 +1099,20 @@ bullets([
     "answered 0.78 vs 0.89: caffeine (q45) ended \u201cnot covered\u201d in all 3 runs, the only steady miss.",
 ])
 
+# ---------------------------------------------------------------- 21
+story.append(CondPageBreak(6 * cm))
+p("21. The API rebuilt (2026-12-06)", H2)
+bullets([
+    "<b>What</b>: workflow_RAG/step15_api.py, FastAPI. GET /health (no model touched, for Kubernetes) and POST /ask: "
+    "spaces-only question -> 422; on-topic check (a failure keeps the question) -> declined; else run_loop; the "
+    "reply carries answer, sources (SourceOut: n, pmcid, page, title, citation, url), path and used_web.",
+    "<b>Choices</b>: models loaded once at startup, not per request; questions capped at 1,000 characters (422), "
+    "to protect the Claude and Jev bill; search and answer failures wrapped as SearchDown / AnswerDown so the 503 "
+    "says which service is down (the project's design); /ask a plain def, run by FastAPI in a worker thread.",
+    "<b>Checked by hand</b> (uvicorn + curl): health ok, a covered question answered via the short path, sourdough "
+    "declined, a spaces-only question refused with 422. The 503 paths were not exercised.",
+])
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)
