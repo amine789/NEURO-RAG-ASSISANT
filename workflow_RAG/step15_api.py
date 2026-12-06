@@ -2,6 +2,8 @@ import logging                                      # failed checks are logged, 
 
 from fastapi import FastAPI, HTTPException                        # the web app: routes like POST /ask
 from pydantic import BaseModel, Field               # the request and response shapes, checked automatically
+from langfuse import observe                        # tracing: @observe makes a function a step (span) of the trace
+from langfuse.langchain import CallbackHandler      # tracing: every Claude call (LangChain) recorded with its tokens and cost
 from fastembed import SparseTextEmbedding, TextEmbedding    # setup: the search's embedders
 from fastembed.rerank.cross_encoder import TextCrossEncoder # setup: the reranker
 from qdrant_client import QdrantClient                      # setup: the search's database
@@ -91,11 +93,12 @@ embed = TextEmbedding(EMBED_MODEL).embed            # MiniLM: the question as 38
 sparse_embed = SparseTextEmbedding(SPARSE_MODEL).query_embed   # search() needs it, dense mode doesn't use it
 scorer = TextCrossEncoder(RERANK_MODEL).rerank      # jina tiny: papers and web pages alike
 count = TokenCounter()                              # web pages are cut like the papers
-llm = make_llm()                                    # Haiku 4.5: the rewrites and the answer
+llm = make_llm().with_config(callbacks=[CallbackHandler()])                                   # Haiku 4.5: the rewrites and the answer
 
 
 
 # each step wrapped with the setup it needs, so run_loop only passes what changes (as in step12_loop.main)
+@observe(name="retrieve")
 def search_fn(query: str) -> list:
     """Dense top CANDIDATES (20) for the query, reranked to the best 5.
 
@@ -107,7 +110,7 @@ def search_fn(query: str) -> list:
     except Exception as e:
         raise SearchDown() from e
 
-
+@observe(name="generate")
 def answer_fn(question: str, hits: list) -> Answer:
     """The cited answer from these hits (one Claude call).
 
@@ -119,15 +122,42 @@ def answer_fn(question: str, hits: list) -> Answer:
     except Exception as e:
         raise AnswerDown() from e
 
-
+@observe(name="rewrite")
 def rewrite_fn(question: str, last_query: str) -> str | None:
     """A new search query (one Haiku call); None if the rewrite failed."""
     return rewrite(question, last_query, llm)
 
-
+@observe(name="web")
 def web_fn(query: str) -> list:
     """The 5 best web chunks from the vetted sites; [] if the web search failed."""
     return web_hits(query, scorer, count)
+
+
+@observe(name="grade")
+def grade_fn(question: str, hits: list) -> float:
+    """Jev's P(yes) that these hits answer the question; one "grade" step in the trace.
+
+    A wrapper so the grade gets its own span (jev_grade lives in step9_grade, which stays free of
+    Langfuse). Errors are not caught here: run_loop's grade() counts them as weak.
+    e.g. grade_fn("Does Ythdf1 affect memory?", hits) -> 0.91
+    """
+    return jev_grade(question, hits)
+
+
+@observe(name="on_topic")
+def is_on_topic(question: str) -> bool:
+    """True if the question is inside the assistant's scope; one "on_topic" step in the trace.
+
+    Steps: P(on topic) from step13's on_topic (one Jev call), compared with TOPIC_CUT (0.5).
+    If the check itself fails (Jev down, no key), the question is KEPT (True) and a warning is
+    logged: never decline because a service is down.
+    e.g. "Does sleep help memory?" -> True (0.99); "best sourdough recipe" -> False (0.02)
+    """
+    try:
+        return on_topic(question) >= TOPIC_CUT
+    except Exception as e:
+        log.warning("on-topic check failed, question kept: %s", e)
+        return True
 
 
 app = FastAPI()
@@ -144,6 +174,7 @@ def health() -> dict:
 
 
 @app.post("/ask")
+@observe(name="ask")
 def ask(request: AskRequest) -> AskResponse:
     """POST /ask: one question in, the cited answer out, with the path the loop took.
 
@@ -167,16 +198,11 @@ def ask(request: AskRequest) -> AskResponse:
         raise HTTPException(status_code=422, detail="The question is empty.")
 
     # row 10: an off-topic question is declined before anything else runs
-    try:
-        declined = on_topic(question) < TOPIC_CUT    # P(on topic), e.g. 0.02 for sourdough -> declined
-    except Exception as e:                           # Jev down or no key: never decline because a service is down
-        log.warning("on-topic check failed, question kept: %s", e)
-        declined = False
-    if declined:
+    if not is_on_topic(question):                    # a failed check keeps the question (inside is_on_topic)
         return AskResponse(answer=DECLINED, sources=[], path=["declined"], used_web=False)
 
     try:
-        crag = run_loop(question, search_fn, jev_grade, answer_fn, rewrite_fn, web_fn)
+        crag = run_loop(question, search_fn, grade_fn, answer_fn, rewrite_fn, web_fn)
         result, path, used_web = crag.answer, crag.path, crag.used_web
     except SearchDown:
         log.exception("search failed")

@@ -1112,6 +1112,16 @@ bullets([
     "<b>Checked by hand</b> (uvicorn + curl): health ok, a covered question answered via the short path, sourdough "
     "declined, a spaces-only question refused with 422. The 503 paths were not exercised.",
 ])
+p("Tracing, in the same file", H3)
+bullets([
+    "<b>Decision (user's)</b>: no separate tracing file; tracing is decorators, so they go on the API's wrappers. "
+    "Steps 1-14 stay free of Langfuse: the eval and the demos run without its keys; only real requests are traced.",
+    "<b>Spans</b>: ask (one trace per request), on_topic, retrieve, grade, rewrite, web, generate; each Claude call "
+    "records its tokens and cost through LangChain's CallbackHandler. @app.post must sit outside @observe, or "
+    "FastAPI registers the untraced function.",
+    "<b>Checked</b>: traces visible in Langfuse. After a key change nothing showed until the server was restarted: "
+    "keys are read once at startup.",
+])
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
