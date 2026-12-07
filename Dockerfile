@@ -22,4 +22,4 @@ TextCrossEncoder('jinaai/jina-reranker-v1-tiny-en')"
 EXPOSE 8000
 
 # 0.0.0.0, not uvicorn's default 127.0.0.1, so it is reachable from outside the container
-CMD ["uvicorn", "neuro_rag.api.app:broken", "--factory", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "neuro_rag.api.app:create_app", "--factory", "--host", "0.0.0.0", "--port", "8000"]
