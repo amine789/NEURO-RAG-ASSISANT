@@ -197,15 +197,18 @@ step("Give the account's key to GitHub", "DONE", "the cluster, to GitHub",
       ("pbcopy < /dev/null", "empty the clipboard")],
      check="GitHub lists two repository secrets: KUBE_CA and KUBE_TOKEN. Their values can't be read back.",
      happened="Both secrets are listed (2026-12-07).")
-step("Let the repo's workflow upload images", "NEXT", "GitHub, in the browser",
+step("Let the repo's workflow upload images", "DONE", "GitHub, in the browser",
      "github.com/users/amine789/packages/container/neuro-rag-api/settings\n"
      "Manage Actions access > Add Repository > NEURO-RAG-ASSISANT > role: Write",
      "The image was first uploaded from the Mac with a personal token, so the package may not accept uploads from "
      "the repo's workflow. This allows them.",
      [("Manage Actions access", "which repos' workflows may use this package"), ("Write", "may upload new images; Read is not enough")],
-     check="The repo is listed with the role Write.")
+     check="The repo is listed with the role Write. If a run already failed, open it and choose Re-run failed jobs.",
+     happened="The first run's upload failed with \"permission_denied: write_package\": the login and the build worked, "
+              "but the repo had no Write role on the package. Manage access (people) is a different box and doesn't help. "
+              "With the repo added, the same run passed.")
 
-step("GitHub builds and uploads the image", "NEXT", "the Mac, to GitHub",
+step("GitHub builds and uploads the image", "DONE", "the Mac, to GitHub",
      'git add .github/workflows/ci.yml deploy/k8s/github-cd.yaml docs\n'
      'git commit -m "CD: build and push the image after the tests"\ngit push',
      "Adds the deploy job to ci.yml. After the tests pass on main, GitHub's machine builds the image and uploads it, "
@@ -214,7 +217,22 @@ step("GitHub builds and uploads the image", "NEXT", "the Mac, to GitHub",
       ("if: ... refs/heads/main", "in ci.yml: only for pushes to main"),
       ("GITHUB_TOKEN", "a temporary token GitHub makes for each run; replaces the personal token"),
       ("${GITHUB_SHA::7}", "the first 7 characters of the commit, used as the image's tag")],
-     check="In the Actions tab, free-tests and deploy are both green, and the package shows a new tag.")
+     check="In the Actions tab, free-tests and deploy are both green, and the package shows a new tag.",
+     happened="git push was rejected (fetch first): ci.yml had also been edited on the GitHub website. The fix is "
+              "git pull --no-rebase --no-edit -X theirs (merge, keeping GitHub's version where they conflict), then git push. "
+              "After the package permission, deploy went green: image 915def2 is on ghcr.io.")
+
+step("GitHub rolls the image out", "NEXT", "GitHub's machine, to the cluster",
+     'echo "$KUBE_CA" > ca.crt\n'
+     'K="kubectl --server=https://204.168.182.10:6443 --certificate-authority=ca.crt --token=$KUBE_TOKEN"\n'
+     "$K set image deployment/api api=$IMAGE:${GITHUB_SHA::7}\n"
+     "$K rollout status deployment/api --timeout=5m || { $K rollout undo deployment/api; exit 1; }",
+     "The last step of the deploy job in ci.yml. It runs by itself after each successful build; you only git push.",
+     [("--server, --certificate-authority, --token", "where the cluster is, how to recognise it, and the github-cd key"),
+      ("set image deployment/api api=...", "in the Deployment api, give the container api this image"),
+      ("rollout status --timeout=5m", "wait up to 5 minutes for the new pod to be ready"),
+      ("|| { ... undo; exit 1; }", "if it isn't ready: go back to the old version and mark the run red")],
+     check='The step prints "successfully rolled out", and kubectl get deployment api -o wide shows the new tag.')
 
 section("If something breaks: go back")
 step("Return to the previous version", "ONLY IF NEEDED", "the cluster, from the Mac",

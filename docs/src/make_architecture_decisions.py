@@ -1149,6 +1149,8 @@ bullets([
     "CD will depend on this job, so a red run will stop a deploy.",
     "<b>Account created and checked (2026-12-07)</b>: github-cd may update the api Deployment; it may not change Qdrant "
     "or read Secrets. Its key and the cluster's certificate go to GitHub as two secrets, KUBE_TOKEN and KUBE_CA.",
+    "<b>Image built by GitHub (2026-12-07)</b>: after the tests, the deploy job pushed image 915def2 with the run's own "
+    "GITHUB_TOKEN. The first try was refused until the repo got access to the package. The rollout step comes next.",
 ])
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,

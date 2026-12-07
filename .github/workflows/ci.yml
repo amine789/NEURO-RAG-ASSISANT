@@ -47,3 +47,13 @@ jobs:
           TAG=${GITHUB_SHA::7}
           docker build -t $IMAGE:$TAG .
           docker push $IMAGE:$TAG
+
+      - name: Roll out to the server
+        env:
+          KUBE_TOKEN: ${{ secrets.KUBE_TOKEN }}   # the key of github-cd
+          KUBE_CA: ${{ secrets.KUBE_CA }}         # the cluster's certificate
+        run: |
+          echo "$KUBE_CA" > ca.crt
+          K="kubectl --server=https://204.168.182.10:6443 --certificate-authority=ca.crt --token=$KUBE_TOKEN"
+          $K set image deployment/api api=$IMAGE:${GITHUB_SHA::7}
+          $K rollout status deployment/api --timeout=5m || { $K rollout undo deployment/api; exit 1; }
