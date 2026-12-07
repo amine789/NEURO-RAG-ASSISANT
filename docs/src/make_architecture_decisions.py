@@ -1150,7 +1150,15 @@ bullets([
     "<b>Account created and checked (2026-12-07)</b>: github-cd may update the api Deployment; it may not change Qdrant "
     "or read Secrets. Its key and the cluster's certificate go to GitHub as two secrets, KUBE_TOKEN and KUBE_CA.",
     "<b>Image built by GitHub (2026-12-07)</b>: after the tests, the deploy job pushed image 915def2 with the run's own "
-    "GITHUB_TOKEN. The first try was refused until the repo got access to the package. The rollout step comes next.",
+    "GITHUB_TOKEN. The first try was refused until the repo got access to the package.",
+    "<b>First automatic rollout (2026-12-07)</b>: a push to main put image 9126e3b live with no manual step. "
+    "Known gap: the tag in "
+    "api.yaml stays behind what CD deploys, so applying that file by hand would bring an old version back.",
+    "<b>Rollback tested (2026-12-08)</b>: an image that crashes at startup was pushed on purpose. The old pod kept "
+    "answering, and after 5 minutes the cluster was back on 9126e3b. "
+    "The run went red. The repair was then deployed the same way (47781a8).",
+    "<b>Skip when the app didn't change (added 2026-12-08, first run pending)</b>: the deploy job compares the push with "
+    "the previous one, and builds only if src/, Dockerfile, requirements.lock or pyproject.toml changed.",
 ])
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,

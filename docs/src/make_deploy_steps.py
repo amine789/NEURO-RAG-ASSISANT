@@ -152,7 +152,7 @@ step("Test the live server", "DONE", "the VM, from the Mac",
               "graded weak and it ended in the fallback. The log (kubectl logs deployment/api) showed no error. "
               "Asked again with the eval's wording, it answered from 2 web pages (used_web true).")
 
-section("5. CI and CD with GitHub Actions", "CI runs the free tests on every push. CD (in progress) will then build the image and roll it out.")
+section("5. CI and CD with GitHub Actions", "CI runs the free tests on every push. On main, CD then builds the image and rolls it out.")
 step("Check that CI catches a broken test", "DONE", "the Mac, to GitHub",
      "git switch -c ci-test\necho 'def test_red(): assert 1 == 2' > tests/test_red.py\ngit add tests/test_red.py\n"
      'git commit -m "Break CI on purpose"\ngit push -u origin ci-test',
@@ -222,7 +222,7 @@ step("GitHub builds and uploads the image", "DONE", "the Mac, to GitHub",
               "git pull --no-rebase --no-edit -X theirs (merge, keeping GitHub's version where they conflict), then git push. "
               "After the package permission, deploy went green: image 915def2 is on ghcr.io.")
 
-step("GitHub rolls the image out", "NEXT", "GitHub's machine, to the cluster",
+step("GitHub rolls the image out", "DONE", "GitHub's machine, to the cluster",
      'echo "$KUBE_CA" > ca.crt\n'
      'K="kubectl --server=https://204.168.182.10:6443 --certificate-authority=ca.crt --token=$KUBE_TOKEN"\n'
      "$K set image deployment/api api=$IMAGE:${GITHUB_SHA::7}\n"
@@ -232,7 +232,38 @@ step("GitHub rolls the image out", "NEXT", "GitHub's machine, to the cluster",
       ("set image deployment/api api=...", "in the Deployment api, give the container api this image"),
       ("rollout status --timeout=5m", "wait up to 5 minutes for the new pod to be ready"),
       ("|| { ... undo; exit 1; }", "if it isn't ready: go back to the old version and mark the run red")],
-     check='The step prints "successfully rolled out", and kubectl get deployment api -o wide shows the new tag.')
+     check='The step prints "successfully rolled out", and kubectl get deployment api -o wide shows the new tag.',
+     happened="Green on the first try (2026-12-07). The server runs 9126e3b, 1/1 ready, and /health answers ok. "
+              "The undo part has not been tried yet. Note: api.yaml in git still says 107b3c0, so applying that file by "
+              "hand would bring the old version back.")
+
+step("Test the automatic rollback", "DONE", "the Mac, to GitHub, to the cluster",
+     "sed -i '' 's/app:create_app\"/app:broken\"/' Dockerfile\n"
+     'git commit Dockerfile -m "Break the server on purpose (rollback test)"\ngit push\n'
+     "# while deploy runs:\nkubectl get pods -w\ncurl http://204.168.182.10/health\n"
+     "# after the run is red:\nkubectl get deployment api -o wide\ngit revert --no-edit HEAD\ngit push",
+     "Makes the image start a function that doesn't exist. The tests don't start the container, so they pass, but the new "
+     "pod crashes. k3s keeps the old pod until a new one is ready, so the site should stay up.",
+     [("sed ... Dockerfile", "replace create_app with broken in the start command"),
+      ("git commit Dockerfile", "commit only that file"), ("kubectl get pods -w", "show the pods live; Ctrl+C to stop"),
+      ("git revert --no-edit HEAD", "a new commit that undoes the last one; pushing it deploys a working image")],
+     check="The new pod shows Error or CrashLoopBackOff, /health keeps answering ok, the run goes red after about 5 minutes "
+           "with \"rolled back\", and the Deployment shows the previous tag again.",
+     happened="The broken pod (0094092) kept crashing, and /health answered ok each time it was tried. After 5 minutes the "
+              "Deployment went back to 9126e3b and the broken pod was deleted (2026-12-08). The repair push went "
+              "green, and 47781a8 is live. The broken run is red on GitHub, as it should be.")
+
+step("Skip the deploy when only docs change", "NEXT", "the Mac, to GitHub",
+     'git add .github/workflows/ci.yml README.md docs\ngit commit -m "CD: skip the deploy when the app did not change"\ngit push',
+     "Adds a step to the deploy job that compares this push with the previous one. If no app file changed, the login, "
+     "build and rollout steps are skipped and the server is left alone.",
+     [("git diff --quiet A B -- FILES", "in ci.yml: did these files change between A and B? Prints nothing, only answers"),
+      ("src Dockerfile requirements.lock pyproject.toml", "the files the image is made from"),
+      ("github.event.before", "the commit main was on before this push"),
+      ("$GITHUB_OUTPUT", "where a step writes a result for later steps to read"),
+      ("if: ... == 'yes'", "on the last three steps: run only if the app changed")],
+     check="The run is green, its Did the app change? step prints changed=no, and the three steps after it are skipped. If an "
+           "app deploy fails for an outside reason, use Re-run failed jobs: a later docs push won't retry it.")
 
 section("If something breaks: go back")
 step("Return to the previous version", "ONLY IF NEEDED", "the cluster, from the Mac",

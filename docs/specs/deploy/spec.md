@@ -156,6 +156,8 @@ CMD ["uvicorn", "neuro_rag.api.app:create_app", "--factory", "--host", "0.0.0.0"
     (`pytest -m "not integration and not llm"`) on every push and pull
     request. CD (build, push, `kubectl set image`) is added once the manual
     deploy above has worked; it would need the kubeconfig as a GitHub secret.
+    **CD added 2026-12-07:** the `deploy` job in `ci.yml`, with a limited cluster
+    account (`deploy/k8s/github-cd.yaml`) instead of the kubeconfig.
 12. **Dependencies pinned in `requirements.lock`** (added 2026-11-16, after
     the first build). `pyproject.toml` has no versions, so the first image
     took the newest of everything: anthropic 2.9.0 and langfuse 5.2.0 against
@@ -278,7 +280,7 @@ How each one is checked is in [validation.md](validation.md).
 
 ## Out of scope
 
-- CD (choice 11), HTTPS (choice 7), a domain name.
+- HTTPS (choice 7), a domain name.
 - More than one node, replicas, autoscaling, backups of the volume.
 - Auth and client keys (after row 12).
 - Running the eval inside the cluster.

@@ -38,17 +38,32 @@ jobs:
       IMAGE: ghcr.io/amine789/neuro-rag-api
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0                  # the whole history, to compare with the previous push
+
+      # docs, tests or eval changes don't need a new image: the 3 steps below are then skipped
+      - name: Did the app change?
+        id: app
+        run: |
+          if git diff --quiet ${{ github.event.before }} HEAD -- src Dockerfile requirements.lock pyproject.toml; then
+            echo "changed=no" | tee -a $GITHUB_OUTPUT
+          else
+            echo "changed=yes" | tee -a $GITHUB_OUTPUT
+          fi
 
       - name: Log in to ghcr.io
+        if: steps.app.outputs.changed == 'yes'
         run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
 
       - name: Build and push the image
+        if: steps.app.outputs.changed == 'yes'
         run: |
           TAG=${GITHUB_SHA::7}
           docker build -t $IMAGE:$TAG .
           docker push $IMAGE:$TAG
 
       - name: Roll out to the server
+        if: steps.app.outputs.changed == 'yes'
         env:
           KUBE_TOKEN: ${{ secrets.KUBE_TOKEN }}   # the key of github-cd
           KUBE_CA: ${{ secrets.KUBE_CA }}         # the cluster's certificate

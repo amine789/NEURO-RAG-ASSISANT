@@ -106,7 +106,7 @@ Built row by row: each row has a spec with numbered acceptance criteria, and tes
 | 4 | Eval and baseline | ✅ validated: correctness 0.67 |
 | 5 | API (`POST /ask`) | ✅ validated |
 | 6 | Tracing (Langfuse) | ✅ validated |
-| 7 | Deployment (k3s, public URL, CI) | ✅ validated, live |
+| 7 | Deployment (k3s, public URL, CI/CD) | ✅ validated, live |
 | 8 | Reranker | ✅ validated, live: 0.67 → 0.78 |
 | 9 | **Corrective RAG loop** | ✅ validated, live: 0.769 → 0.792, everyday questions answered 0.11 → 0.89 |
 | 10 | Declining off-topic questions | ✅ validated, live: 6/6 declined, no false declines |
@@ -182,7 +182,7 @@ eval/
 docs/
 ├── ROADMAP.md          product, scope, rows and status
 └── specs/<row>/        spec.md (criteria, choices) + validation.md (every result)
-deploy/k8s/        qdrant.yaml, api.yaml, ingress.yaml (k3s manifests)
+deploy/k8s/        qdrant.yaml, api.yaml, ingress.yaml, github-cd.yaml (k3s manifests)
 tests/             one test per acceptance criterion
 ```
 
@@ -201,11 +201,15 @@ internet ─:80─► Traefik (rate limit) ─► API pod ─► Qdrant pod (Sta
   needs `OPENROUTER_API_KEY` and `FIRECRAWL_API_KEY` added to it.
 - **Only port 80 is public;** Qdrant is reachable only inside the cluster.
 
-```bash
-docker build -t ghcr.io/amine789/neuro-rag-api:$(git rev-parse --short HEAD) . && docker push ghcr.io/amine789/neuro-rag-api:$(git rev-parse --short HEAD)
-# set that tag in deploy/k8s/api.yaml, then:
-kubectl apply -f deploy/k8s/
-```
+**CI/CD** ([ci.yml](.github/workflows/ci.yml), GitHub Actions): every push runs the free tests. On `main`,
+if they pass and the app changed (`src/`, `Dockerfile`, `requirements.lock`, `pyproject.toml`), GitHub builds
+the image, pushes it and rolls it out. If the new version isn't ready within 5 minutes, the previous one is
+restored and the run goes red. GitHub uses its own cluster account, limited to the API's Deployment
+([github-cd.yaml](deploy/k8s/github-cd.yaml)).
+
+Before applying `api.yaml` by hand, set its image tag to the live one (`kubectl get deployment api -o wide`):
+CD doesn't update that file, so its tag may be old. Every command is explained in
+[docs/deploy_steps.pdf](docs/deploy_steps.pdf).
 
 First-time setup: [docs/specs/deploy/spec.md](docs/specs/deploy/spec.md), explained command by
 command in [docs/deploy-commands-explained.pdf](docs/deploy-commands-explained.pdf).
