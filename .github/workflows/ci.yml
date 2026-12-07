@@ -25,7 +25,7 @@ jobs:
 
       - name: Free tests
         run: pytest -m "not integration and not llm" -v
-        
+
 
   deploy:
     needs: free-tests                     # only if the tests passed
