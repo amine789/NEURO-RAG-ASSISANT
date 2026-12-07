@@ -1130,7 +1130,10 @@ bullets([
     "<b>Decision</b>: redeploy the project's app (not the rebuild) with the corrective loop and jina tiny. "
     "config.RERANK_MODEL and the Dockerfile both name jinaai/jina-reranker-v1-tiny-en: the image downloads the "
     "model at build time, so a mismatch would make the pod download it at start.",
-    "<b>Status</b>: code changed, not built or deployed yet; the live server still runs image 1518ab4 (row 8).",
+    "<b>Status</b>: image 107b3c0 is live (2026-12-07). Checked by hand: sourdough declined, Ythdf1 answered with "
+    "citations by the short path. Parkinson's reached the web, was graded weak and ended in the fallback; the log "
+    "shows no error. Asked again with the eval's wording, it answered from 2 web pages (used_web true): the web "
+    "grade depends on the wording and the run.",
 ])
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,

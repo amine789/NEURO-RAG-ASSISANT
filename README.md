@@ -17,8 +17,7 @@ search of vetted websites. Off-topic questions are declined up front, and the AP
 exact path each question took.
 
 > **Live:** `http://204.168.182.10/ask` (rate-limited, about 10 requests a minute per IP).
-> The live server still runs row 8 (search, rerank, answer); the corrective loop is validated
-> locally and not deployed yet.
+> It runs the full system: the off-topic check and the corrective loop (since 2026-12-07).
 
 ---
 
@@ -109,8 +108,8 @@ Built row by row: each row has a spec with numbered acceptance criteria, and tes
 | 6 | Tracing (Langfuse) | ✅ validated |
 | 7 | Deployment (k3s, public URL, CI) | ✅ validated, live |
 | 8 | Reranker | ✅ validated, live: 0.67 → 0.78 |
-| 9 | **Corrective RAG loop** | ✅ validated: 0.769 → 0.792, everyday questions answered 0.11 → 0.89 · not deployed yet |
-| 10 | Declining off-topic questions | ✅ validated: 6/6 declined, no false declines |
+| 9 | **Corrective RAG loop** | ✅ validated, live: 0.769 → 0.792, everyday questions answered 0.11 → 0.89 |
+| 10 | Declining off-topic questions | ✅ validated, live: 6/6 declined, no false declines |
 
 Plan: [docs/ROADMAP.md](docs/ROADMAP.md) · every decision, what was tried and dropped:
 [docs/specs/crag/spec.md](docs/specs/crag/spec.md).

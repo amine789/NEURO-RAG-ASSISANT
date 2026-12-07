@@ -1,0 +1,169 @@
+"""Builds docs/deploy_steps.pdf: the redeploy with the loop, command by command (needs reportlab).
+
+    python docs/src/make_deploy_steps.py docs/deploy_steps.pdf
+
+Each command is one step(...) call: add the next ones, and change a status from NEXT to DONE, as the
+redeploy goes on. The first deployment (2026-11) is in docs/deploy-commands-explained.pdf.
+"""
+import sys
+from xml.sax.saxutils import escape
+
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+from reportlab.lib.units import cm
+from reportlab.platypus import KeepTogether, Paragraph, Preformatted, SimpleDocTemplate, Spacer, Table, TableStyle
+
+ss = getSampleStyleSheet()
+H1 = ParagraphStyle("H1", parent=ss["Heading1"], fontSize=20, leading=24, spaceAfter=8)
+H2 = ParagraphStyle("H2", parent=ss["Heading2"], fontSize=14, spaceBefore=14, textColor=colors.HexColor("#1d4ed8"))
+H3 = ParagraphStyle("H3", parent=ss["Heading3"], fontSize=11.5, spaceBefore=8, spaceAfter=4)
+B = ParagraphStyle("B", parent=ss["BodyText"], fontSize=10, leading=14)
+CELL = ParagraphStyle("cell", parent=B, fontSize=9, leading=12)
+PART = ParagraphStyle("part", parent=CELL, fontName="Courier-Bold", fontSize=8.5)
+CODE = ParagraphStyle("code", fontName="Courier-Bold", fontSize=8.6, leading=11.5)
+GREY = colors.HexColor("#9ca3af")
+story, number = [], 0
+
+
+def boxed(text):
+    """A shaded box of preformatted text (a command or a drawing)."""
+    t = Table([[Preformatted(text.strip("\n"), CODE)]], colWidths=[17 * cm])
+    t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#eef2f7")), ("BOX", (0, 0), (-1, -1), 0.6, GREY)]))
+    return t
+
+
+def step(title, status, where, command, what, parts=(), check="", happened=""):
+    """One numbered step: title and status (DONE / NEXT), where it runs, the command, its explanation,
+    a table of (part, meaning) pairs, how to check it, and what happened for us (optional)."""
+    global number
+    number += 1
+    color = "#15803d" if status == "DONE" else "#b45309"
+    block = [Paragraph(f'Step {number}. {title} <font color="{color}">[{status}]</font>', H3),
+             Paragraph(f"<b>Runs on:</b> {where}", CELL), Spacer(1, 3), boxed(command), Spacer(1, 4),
+             Paragraph(f"<b>What it does.</b> {what}", B)]
+    if parts:
+        t = Table([[Paragraph(escape(a), PART), Paragraph(b, CELL)] for a, b in parts], colWidths=[5.6 * cm, 11.4 * cm])
+        t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), 0.4, GREY), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+        block += [Spacer(1, 3), t]
+    if check:
+        block.append(Paragraph(f"<b>How to check it worked.</b> {check}", B))
+    if happened:
+        block.append(Paragraph(f"<b>What happened for us.</b> {happened}", B))
+    story.append(KeepTogether(block + [Spacer(1, 8)]))
+
+
+def section(title, text=""):
+    """A heading, with an optional paragraph under it."""
+    story.append(Paragraph(title, H2))
+    if text:
+        story.append(Paragraph(text, B))
+
+
+story.append(Paragraph("Redeploying Neuro-RAG with the corrective loop", H1))
+story.append(Paragraph("Every command, in order, and what it means. Started 2026-12-07. DONE = already run; "
+                       "NEXT = still to run. The first deployment is in deploy-commands-explained.pdf.", B))
+section("The big picture", "The image is not sent to the VM directly. The Mac uploads it to GitHub's registry, "
+        "and the VM downloads it from there. The API keys travel separately, as a Kubernetes Secret.")
+story += [Spacer(1, 4), boxed("""
+ your Mac  --build + push-->  ghcr.io (GitHub)  <--pull--  VM 204.168.182.10 (k3s)
+ your Mac  --------------- keys from .env, as a Secret -------------->  VM"""), Spacer(1, 4),
+          Paragraph("<b>What changes on the server:</b> image 1518ab4 (search + MiniLM reranker) becomes 107b3c0 "
+                    "(on-topic check, corrective loop, jina tiny reranker).", B)]
+
+section("1. Check and save the code")
+step("Check the VM is reachable", "DONE", "the VM, from the Mac",
+     'ssh root@204.168.182.10 "kubectl get pods"',
+     "Logs into the VM and lists what runs in the cluster. Everything later depends on this access.",
+     [("ssh root@204.168.182.10", "open a secure connection to the VM as its administrator"),
+      ('"kubectl get pods"', "the command to run there: list the running containers (pods)")],
+     happened="Login works from the new laptop.")
+step("Run the free tests", "DONE", "the Mac", 'pytest -m "not integration and not llm" -v',
+     "Runs the tests that need no database and no paid API, before anything is built.",
+     [('-m "not integration and not llm"', "skip the tests that need Qdrant or call Claude"), ("-v", "one line per test")],
+     happened="Passed, after switching the reranker to jina tiny in config.py and the Dockerfile.")
+step("Load the SSH key, then push the commit", "DONE", "the Mac, to GitHub",
+     "ssh-add --apple-use-keychain ~/.ssh/id_ed25519\ngit push origin main",
+     "Unlocks the SSH key so git can prove who you are, then uploads the commit the image is named after.",
+     [("ssh-add", "load a key into the agent, the program that holds unlocked keys"),
+      ("--apple-use-keychain", "save the passphrase in the Mac's keychain"),
+      ("git push origin main", "send the main branch to GitHub")],
+     happened='The first push failed with "Permission denied (publickey)": no key was loaded.')
+
+section("2. Put the image on GitHub")
+step("Log Docker in to GitHub's registry", "DONE", "the Mac, to GitHub",
+     "pbpaste | docker login ghcr.io -u amine789 --password-stdin",
+     "Lets Docker upload images to your account. First create a classic token at github.com/settings/tokens with "
+     "write:packages, and copy it. Never put it in chat or in git.",
+     [("pbpaste |", "send the clipboard (the token) into the next command, so it is never typed or shown"),
+      ("docker login ghcr.io", "log in to GitHub's registry, not Docker Hub"),
+      ("--password-stdin", "read the password from the pipe")], check='It prints "Login Succeeded".',
+     happened='Two tries answered "denied: denied" before the login succeeded. The registry needs a classic token '
+              "(ghp_...); the account password and fine-grained tokens don't work.")
+step("Build the image and upload it", "DONE", "the Mac, to GitHub",
+     "docker buildx build --platform linux/amd64 \\\n    -t ghcr.io/amine789/neuro-rag-api:107b3c0 --push .",
+     "Follows the Dockerfile: installs Python packages, copies the code, downloads the three models, then uploads "
+     "the result. The live server is not touched.",
+     [("docker buildx build", "build an image, able to target another type of processor"),
+      ("--platform linux/amd64", "the VM's type (Linux on Intel/AMD), whatever the Mac has"),
+      ("-t ghcr.io/amine789/...:107b3c0", "the name: registry, account, image, and the git commit as its tag"),
+      ("--push", "upload it when the build ends"), (".", "build from this folder (run it at the repo root)")],
+     check='The last lines say "pushing manifest for ghcr.io/amine789/neuro-rag-api:107b3c0", with no error.',
+     happened="The first try left out the final dot: \"requires 1 argument\". With the dot, it built and pushed.")
+
+section("3. Connect kubectl on this laptop", "The new laptop has no ~/.kube folder, so kubectl doesn't know the cluster yet.")
+step("Copy the cluster's access file", "DONE", "the VM, to the Mac",
+     "mkdir -p ~/.kube\nscp root@204.168.182.10:/etc/rancher/k3s/k3s.yaml ~/.kube/neuro-rag.yaml\n"
+     "sed -i '' 's/127.0.0.1/204.168.182.10/' ~/.kube/neuro-rag.yaml\nchmod 600 ~/.kube/neuro-rag.yaml\n"
+     "export KUBECONFIG=~/.kube/neuro-rag.yaml\nkubectl get nodes",
+     "Gives the Mac remote control of the cluster. The file is an admin key: keep it out of git and chat.",
+     [("mkdir -p", "create the folder if it isn't there"), ("scp", "copy a file between machines over SSH"),
+      ("sed -i '' 's/A/B/'", "replace A with B in the file: 127.0.0.1 means \"this machine\", so it becomes the VM's IP"),
+      ("chmod 600", "only your user can read the file"),
+      ("export KUBECONFIG=...", "tell kubectl which file to use; repeat it in every new terminal"),
+      ("kubectl get nodes", "ask the cluster for its machines")], check="One node, with status Ready.", happened="One node, Ready.")
+
+section("4. Update the keys and roll out")
+step("Update the Secret from .env", "DONE", "the cluster, from the Mac",
+     "kubectl create secret generic neuro-rag-keys --from-env-file=.env \\\n"
+     "    --dry-run=client -o yaml | kubectl apply -f -",
+     "Replaces the keys stored in the cluster. The loop needs OPENROUTER_API_KEY and FIRECRAWL_API_KEY, and the "
+     "Langfuse keys changed with the new account.",
+     [("--from-env-file=.env", "one entry per NAME=value line; quotes and spaces are kept literally, so .env must have none"),
+      ("--dry-run=client -o yaml", "only write the Secret as text, don't create it (it already exists)"),
+      ("| kubectl apply -f -", "send that text to the cluster, which updates the existing Secret")],
+     check='It prints "secret/neuro-rag-keys configured". A warning about a missing annotation is harmless.',
+     happened="It printed configured.")
+step("Switch the server to the new image", "DONE", "the cluster, from the Mac",
+     "sed -i '' 's/neuro-rag-api:1518ab4/neuro-rag-api:107b3c0/' deploy/k8s/api.yaml\n"
+     "kubectl apply -f deploy/k8s/api.yaml\nkubectl rollout status deployment/api",
+     "Tells k3s which image to run. It downloads it and starts a new pod, which also reads the new keys.",
+     [("sed -i '' 's/OLD/NEW/'", "write the new image tag in api.yaml"),
+      ("kubectl apply -f FILE", "make the cluster match the file"),
+      ("rollout status deployment/api", "wait, and report when the new pod is ready")],
+     check='It ends with "successfully rolled out".', happened="Successfully rolled out (2026-12-07).")
+step("Test the live server", "DONE", "the VM, from the Mac",
+     "curl http://204.168.182.10/health\ncurl -X POST http://204.168.182.10/ask \\\n"
+     "    -H \"Content-Type: application/json\" \\\n    -d '{\"question\": \"best sourdough recipe\"}'",
+     "Checks the server answers and runs the new code. Then ask a covered question and the Parkinson's one.",
+     [("-X POST", "send data instead of only reading a page"), ("-H", "a header: the data is JSON"), ("-d", "the data: the question")],
+     check='Health answers ok, and sourdough returns "path": ["declined"], which the old version cannot do.',
+     happened="Sourdough was declined and Ythdf1 was answered with citations. Parkinson's reached the web, but the result was "
+              "graded weak and it ended in the fallback. The log (kubectl logs deployment/api) showed no error. "
+              "Asked again with the eval's wording, it answered from 2 web pages (used_web true).")
+
+section("If something breaks: go back")
+step("Return to the previous version", "ONLY IF NEEDED", "the cluster, from the Mac",
+     "kubectl logs deployment/api --tail=50\nkubectl rollout undo deployment/api",
+     "Shows the last 50 log lines to find the error, then restarts the previous image (1518ab4), which is still "
+     "stored on GitHub. The Secret keeps its new keys.")
+
+
+def footer(canvas, doc):
+    canvas.setFont("Helvetica", 8)
+    canvas.drawRightString(A4[0] - 2 * cm, 1.1 * cm, f"Neuro-RAG: deploy steps, page {doc.page}")
+
+
+SimpleDocTemplate(sys.argv[1], pagesize=A4, leftMargin=2 * cm, rightMargin=2 * cm, topMargin=1.8 * cm, bottomMargin=1.8 * cm,
+                  title="Neuro-RAG: deploy steps").build(story, onFirstPage=footer, onLaterPages=footer)
+print("wrote", sys.argv[1])
