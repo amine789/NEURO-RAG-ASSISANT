@@ -1,0 +1,41 @@
+# GitHub's account on the cluster, for CD: it can update the api Deployment and nothing else.
+# No key in this file: k3s writes it into the Secret below, inside the cluster.
+# Remaining risk: whoever holds that key can make the api Deployment run their own image, and so
+# read the API keys it receives. Keep it only in GitHub's encrypted secrets.
+apiVersion: v1
+kind: ServiceAccount            # WHO: an account for GitHub
+metadata:
+  name: github-cd
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role                      # WHAT it may do
+metadata:
+  name: github-cd
+rules:
+  - apiGroups: ["apps"]
+    resources: ["deployments"]
+    resourceNames: ["api"]      # only the API, not Qdrant
+    verbs: ["get", "list", "watch", "patch"]   # patch = change the image; the others = follow the rollout
+  - apiGroups: ["apps"]
+    resources: ["replicasets"]  # the old versions, read for a rollback
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding               # links WHO to WHAT
+metadata:
+  name: github-cd
+subjects:
+  - kind: ServiceAccount
+    name: github-cd
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: github-cd
+---
+apiVersion: v1
+kind: Secret                    # k3s fills this with the account's key
+metadata:
+  name: github-cd-token
+  annotations:
+    kubernetes.io/service-account.name: github-cd
+type: kubernetes.io/service-account-token

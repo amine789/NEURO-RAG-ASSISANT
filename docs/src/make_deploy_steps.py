@@ -152,6 +152,70 @@ step("Test the live server", "DONE", "the VM, from the Mac",
               "graded weak and it ended in the fallback. The log (kubectl logs deployment/api) showed no error. "
               "Asked again with the eval's wording, it answered from 2 web pages (used_web true).")
 
+section("5. CI and CD with GitHub Actions", "CI runs the free tests on every push. CD (in progress) will then build the image and roll it out.")
+step("Check that CI catches a broken test", "DONE", "the Mac, to GitHub",
+     "git switch -c ci-test\necho 'def test_red(): assert 1 == 2' > tests/test_red.py\ngit add tests/test_red.py\n"
+     'git commit -m "Break CI on purpose"\ngit push -u origin ci-test',
+     "Pushes a test that always fails, on its own branch, so main stays clean.",
+     [("git switch -c ci-test", "create a branch and move to it"),
+      ("echo '...' > FILE", "write that line into a new file"),
+      ("git push -u origin ci-test", "upload the branch; the push starts the workflow in .github/workflows/ci.yml")],
+     check="In the Actions tab on GitHub, the run is red.", happened="It went red (2026-12-07).")
+step("Delete the test branch", "DONE", "the Mac and GitHub",
+     "git switch main\ngit branch -D ci-test\ngit push origin --delete ci-test",
+     "Removes the broken test together with its branch.",
+     [("git switch main", "go back to main; test_red.py disappears from the folder"),
+      ("git branch -D", "delete the branch on the Mac, even though it was never merged"),
+      ("git push origin --delete", "delete it on GitHub")],
+     check="git branch shows only the branches you want to keep.", happened="Only main is left on the Mac.")
+
+step("Create GitHub's account on the cluster", "DONE", "the cluster, from the Mac",
+     "export KUBECONFIG=~/.kube/neuro-rag.yaml\nkubectl apply -f deploy/k8s/github-cd.yaml\n"
+     "kubectl auth can-i patch deployments/api --as=system:serviceaccount:default:github-cd\n"
+     "kubectl auth can-i patch statefulsets/qdrant --as=system:serviceaccount:default:github-cd\n"
+     "kubectl auth can-i get secrets --as=system:serviceaccount:default:github-cd",
+     "Creates an account that can only update the API, then checks its limits. GitHub will use it instead of the admin key.",
+     [("kubectl apply -f FILE", "create the account, its Role, the link between them, and the Secret holding its key"),
+      ("kubectl auth can-i ACTION", "ask the cluster whether something is allowed; nothing is changed"),
+      ("--as=system:serviceaccount:default:github-cd", "ask as GitHub's account (in the default namespace), not as admin")],
+     check="Four lines say created, then: yes, no, no.", happened="yes, no, no (2026-12-07).")
+
+step("Give the account's key to GitHub", "DONE", "the cluster, to GitHub",
+     "kubectl get secret github-cd-token -o jsonpath='{.data.token}' | base64 -d | pbcopy\n"
+     "# paste it on GitHub as the secret KUBE_TOKEN, then:\n"
+     "kubectl get secret github-cd-token -o jsonpath='{.data.ca\\.crt}' | base64 -d | pbcopy\n"
+     "# paste it on GitHub as the secret KUBE_CA, then:\npbcopy < /dev/null",
+     "Copies the key, then the cluster's certificate, to the clipboard without showing them. On GitHub: the repo's Settings, "
+     "Secrets and variables, Actions, New repository secret. Never put the key in chat or in git.",
+     [("-o jsonpath='{.data.token}'", "print only that field of the Secret"),
+      ("base64 -d", "Kubernetes stores Secret values encoded in base64; this decodes them"),
+      ("| pbcopy", "send the result to the clipboard instead of the screen"),
+      ("KUBE_CA", "the cluster's certificate (not secret): lets GitHub check it is talking to your server"),
+      ("Name box / Secret box", "the Name box gets only KUBE_TOKEN (no = sign); the Secret box gets only the pasted text"),
+      ("BEGIN / END CERTIFICATE", "both lines are part of the certificate: keep them"),
+      ("which key this is", "the password of the cluster account github-cd, made by k3s; not one of the API keys in .env"),
+      ("pbcopy < /dev/null", "empty the clipboard")],
+     check="GitHub lists two repository secrets: KUBE_CA and KUBE_TOKEN. Their values can't be read back.",
+     happened="Both secrets are listed (2026-12-07).")
+step("Let the repo's workflow upload images", "NEXT", "GitHub, in the browser",
+     "github.com/users/amine789/packages/container/neuro-rag-api/settings\n"
+     "Manage Actions access > Add Repository > NEURO-RAG-ASSISANT > role: Write",
+     "The image was first uploaded from the Mac with a personal token, so the package may not accept uploads from "
+     "the repo's workflow. This allows them.",
+     [("Manage Actions access", "which repos' workflows may use this package"), ("Write", "may upload new images; Read is not enough")],
+     check="The repo is listed with the role Write.")
+
+step("GitHub builds and uploads the image", "NEXT", "the Mac, to GitHub",
+     'git add .github/workflows/ci.yml deploy/k8s/github-cd.yaml docs\n'
+     'git commit -m "CD: build and push the image after the tests"\ngit push',
+     "Adds the deploy job to ci.yml. After the tests pass on main, GitHub's machine builds the image and uploads it, "
+     "tagged with the commit. The live server is not touched yet.",
+     [("needs: free-tests", "in ci.yml: run only if the tests passed"),
+      ("if: ... refs/heads/main", "in ci.yml: only for pushes to main"),
+      ("GITHUB_TOKEN", "a temporary token GitHub makes for each run; replaces the personal token"),
+      ("${GITHUB_SHA::7}", "the first 7 characters of the commit, used as the image's tag")],
+     check="In the Actions tab, free-tests and deploy are both green, and the package shows a new tag.")
+
 section("If something breaks: go back")
 step("Return to the previous version", "ONLY IF NEEDED", "the cluster, from the Mac",
      "kubectl logs deployment/api --tail=50\nkubectl rollout undo deployment/api",

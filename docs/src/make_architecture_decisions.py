@@ -1136,6 +1136,21 @@ bullets([
     "grade depends on the wording and the run.",
 ])
 
+# ---------------------------------------------------------------- 23
+story.append(CondPageBreak(6 * cm))
+p("23. Adding CD (decided 2026-12-07, in progress)", H2)
+bullets([
+    "<b>Decision</b>: after the tests pass on main, GitHub Actions builds the image, pushes it to ghcr.io and rolls it "
+    "out to k3s, going back to the old version if the rollout fails. Only when the app changes, not for docs.",
+    "<b>Access</b>: GitHub gets its own Kubernetes account, allowed to update only the api Deployment, not the admin "
+    "kubeconfig. Remaining risk: whoever can change that Deployment can run their own image in it, and so read the "
+    "API keys it receives.",
+    "<b>CI checked first (2026-12-07)</b>: a test broken on purpose, on the branch ci-test, turned the run red. "
+    "CD will depend on this job, so a red run will stop a deploy.",
+    "<b>Account created and checked (2026-12-07)</b>: github-cd may update the api Deployment; it may not change Qdrant "
+    "or read Secrets. Its key and the cluster's certificate go to GitHub as two secrets, KUBE_TOKEN and KUBE_CA.",
+])
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)
