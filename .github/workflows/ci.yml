@@ -25,3 +25,25 @@ jobs:
 
       - name: Free tests
         run: pytest -m "not integration and not llm" -v
+
+
+  deploy:
+    needs: free-tests                     # only if the tests passed
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'   # only pushes to main
+    runs-on: ubuntu-latest                # a second, fresh machine
+    permissions:
+      contents: read                      # download the repo
+      packages: write                     # upload the image
+    env:
+      IMAGE: ghcr.io/amine789/neuro-rag-api
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Log in to ghcr.io
+        run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
+
+      - name: Build and push the image
+        run: |
+          TAG=${GITHUB_SHA::7}
+          docker build -t $IMAGE:$TAG .
+          docker push $IMAGE:$TAG
