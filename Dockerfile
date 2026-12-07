@@ -11,13 +11,13 @@ RUN pip install --no-cache-dir -r requirements.lock
 COPY src ./src
 RUN pip install --no-cache-dir --no-deps .
 
-# the two embedding models, downloaded now so the pod starts without network
-# (the names repeat config.py's EMBED_MODEL and SPARSE_MODEL)
+# the two embedding models and the reranker, downloaded now so the pod starts without network
+# (the names repeat config.py's EMBED_MODEL, SPARSE_MODEL and RERANK_MODEL)
 ENV FASTEMBED_CACHE_PATH=/models
 RUN python -c "from fastembed import TextEmbedding, SparseTextEmbedding; \
 from fastembed.rerank.cross_encoder import TextCrossEncoder; \
 TextEmbedding('sentence-transformers/all-MiniLM-L6-v2'); SparseTextEmbedding('Qdrant/bm25'); \
-TextCrossEncoder('Xenova/ms-marco-MiniLM-L-6-v2')"
+TextCrossEncoder('jinaai/jina-reranker-v1-tiny-en')"
 
 EXPOSE 8000
 

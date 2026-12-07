@@ -1123,6 +1123,16 @@ bullets([
     "keys are read once at startup.",
 ])
 
+# ---------------------------------------------------------------- 22
+story.append(CondPageBreak(6 * cm))
+p("22. Redeploy with the loop: reranker switched (2026-12-07)", H2)
+bullets([
+    "<b>Decision</b>: redeploy the project's app (not the rebuild) with the corrective loop and jina tiny. "
+    "config.RERANK_MODEL and the Dockerfile both name jinaai/jina-reranker-v1-tiny-en: the image downloads the "
+    "model at build time, so a mismatch would make the pod download it at start.",
+    "<b>Status</b>: code changed, not built or deployed yet; the live server still runs image 1518ab4 (row 8).",
+])
+
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
                         topMargin=2 * cm, bottomMargin=2 * cm, title="Neuro-RAG: architecture decisions")
 doc.build(story)

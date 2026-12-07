@@ -97,3 +97,4 @@ The examples are in the spec; this file says where each one runs.
   1.00 = 1.00, correctness 0.68 vs 0.67, faithful 0.91 vs 0.97. Accepted 2026-11-18.
 
 | 2026-11-18 | v3 (image `148b1db`) | DP-1 to DP-13 done; row 7 validated | live at `http://204.168.182.10` |
+| 2026-12-07 | redeploy with the loop, in progress | reranker switched to `jinaai/jina-reranker-v1-tiny-en` in `config.py` and the Dockerfile (they must match) | free tests passed (user, `pytest -m "not integration and not llm"`); not built or deployed yet; live server still on image `1518ab4` (row 8), `/health` 200; user can ssh to the VM from the new laptop |
