@@ -253,7 +253,7 @@ step("Test the automatic rollback", "DONE", "the Mac, to GitHub, to the cluster"
               "Deployment went back to 9126e3b and the broken pod was deleted (2026-12-08). The repair push went "
               "green, and 47781a8 is live. The broken run is red on GitHub, as it should be.")
 
-step("Skip the deploy when only docs change", "NEXT", "the Mac, to GitHub",
+step("Skip the deploy when only docs change", "DONE", "the Mac, to GitHub",
      'git add .github/workflows/ci.yml README.md docs\ngit commit -m "CD: skip the deploy when the app did not change"\ngit push',
      "Adds a step to the deploy job that compares this push with the previous one. If no app file changed, the login, "
      "build and rollout steps are skipped and the server is left alone.",
@@ -263,7 +263,28 @@ step("Skip the deploy when only docs change", "NEXT", "the Mac, to GitHub",
       ("$GITHUB_OUTPUT", "where a step writes a result for later steps to read"),
       ("if: ... == 'yes'", "on the last three steps: run only if the app changed")],
      check="The run is green, its Did the app change? step prints changed=no, and the three steps after it are skipped. If an "
-           "app deploy fails for an outside reason, use Re-run failed jobs: a later docs push won't retry it.")
+           "app deploy fails for an outside reason, use Re-run failed jobs: a later docs push won't retry it.",
+     happened="The step printed changed=no (2026-12-08), and the server stayed on 47781a8.")
+
+section("6. Make the rate limit count each visitor", "k3s hid the visitors' IPs from Traefik, so everyone shared the same 10 requests a minute.")
+step("See that the limit is shared", "DONE", "the Mac and a phone on mobile data",
+     'for i in {1..15}; do curl -s -o /dev/null -w "%{http_code}\\n" http://204.168.182.10/health; done\n'
+     "# at once, on the phone: http://204.168.182.10/health",
+     "Uses up the limit from one network, then tries from another.",
+     [("for i in {1..15}; do ...; done", "repeat the command 15 times"), ("-o /dev/null", "throw the page away"),
+      ('-w "%{http_code}"', "print only the status: 200 is ok, 429 is too many requests")],
+     check="If the phone gets an answer, the limit is per visitor. If it is refused too, the limit is shared.",
+     happened="The phone got Too Many Requests: shared (2026-12-08).")
+step("Keep the visitors' real IPs", "DONE", "the cluster, from the Mac",
+     "kubectl apply -f deploy/k8s/traefik-config.yaml\n"
+     "kubectl get svc traefik -n kube-system -o jsonpath='{.spec.externalTrafficPolicy}'",
+     "Sets externalTrafficPolicy to Local, so Traefik sees each visitor's own IP. k3s updates Traefik by itself.",
+     [("HelmChartConfig", "in the file: changes the settings of the Traefik built into k3s"),
+      ("-n kube-system", "the namespace where k3s keeps its own services"),
+      ("externalTrafficPolicy: Local", "hand the request over without replacing the sender's IP")],
+     check="After up to a minute the second command prints Local. Then repeat the phone test: the phone should get ok. "
+           "To undo: kubectl delete -f deploy/k8s/traefik-config.yaml",
+     happened="The phone test was repeated and the phone got ok (2026-12-08).")
 
 section("If something breaks: go back")
 step("Return to the previous version", "ONLY IF NEEDED", "the cluster, from the Mac",

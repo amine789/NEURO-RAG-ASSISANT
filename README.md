@@ -182,7 +182,7 @@ eval/
 docs/
 ├── ROADMAP.md          product, scope, rows and status
 └── specs/<row>/        spec.md (criteria, choices) + validation.md (every result)
-deploy/k8s/        qdrant.yaml, api.yaml, ingress.yaml, github-cd.yaml (k3s manifests)
+deploy/k8s/        qdrant.yaml, api.yaml, ingress.yaml, traefik-config.yaml, github-cd.yaml (k3s manifests)
 tests/             one test per acceptance criterion
 ```
 

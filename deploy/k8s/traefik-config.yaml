@@ -1,0 +1,12 @@
+# Keep visitors' real IPs, so the rate limit in ingress.yaml counts each person separately.
+# Without it k3s replaces every visitor's IP with an internal one, and all share one limit (seen 2026-12-08).
+apiVersion: helm.cattle.io/v1
+kind: HelmChartConfig           # changes the settings of the Traefik that comes with k3s
+metadata:
+  name: traefik
+  namespace: kube-system        # where k3s runs Traefik
+spec:
+  valuesContent: |-
+    service:
+      spec:
+        externalTrafficPolicy: Local

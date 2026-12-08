@@ -1138,7 +1138,7 @@ bullets([
 
 # ---------------------------------------------------------------- 23
 story.append(CondPageBreak(6 * cm))
-p("23. Adding CD (decided 2026-12-07, in progress)", H2)
+p("23. Adding CD (decided 2026-12-07, working since 2026-12-08)", H2)
 bullets([
     "<b>Decision</b>: after the tests pass on main, GitHub Actions builds the image, pushes it to ghcr.io and rolls it "
     "out to k3s, going back to the old version if the rollout fails. Only when the app changes, not for docs.",
@@ -1157,8 +1157,17 @@ bullets([
     "<b>Rollback tested (2026-12-08)</b>: an image that crashes at startup was pushed on purpose. The old pod kept "
     "answering, and after 5 minutes the cluster was back on 9126e3b. "
     "The run went red. The repair was then deployed the same way (47781a8).",
-    "<b>Skip when the app didn't change (added 2026-12-08, first run pending)</b>: the deploy job compares the push with "
+    "<b>Skip when the app didn't change (2026-12-08, checked with a docs-only push)</b>: the deploy job compares the push with "
     "the previous one, and builds only if src/, Dockerfile, requirements.lock or pyproject.toml changed.",
+])
+
+p("24. Checked on the live server (2026-12-08)", H2)
+bullets([
+    "<b>No HNSW index</b>: 4,313 chunks are below the size where Qdrant builds one, so dense search compares the question "
+    "with every chunk (exact results, 0.43 ms on average). Nothing to change at this size.",
+    "<b>Rate limit</b>: set per IP, but in practice one limit shared by everyone: after the Mac used it up, a phone was refused "
+    "too. k3s's default networking hides the visitors' IPs from Traefik. Fixed the same day with externalTrafficPolicy Local "
+    "(deploy/k8s/traefik-config.yaml): in the same test, the phone then got an answer.",
 ])
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
